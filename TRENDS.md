@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-11-28
+Last updated: 2026-11-30
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -3054,7 +3054,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Wang, Keleti).
 
 ### Resolution of Smale's mean value conjecture (1981) — $\sup_d K(d)=4$ (hexagonmath, AI-assisted, unrefereed preprint — claim)
-- stage: seed | confidence: low | first_seen: 2026-11-11 | last_evidence: 2026-11-11
+- stage: seed | confidence: low | first_seen: 2026-11-11 | last_evidence: 2026-11-30
 - what: axis-1 DOMAIN-CADENCE LANDMARK + axis-5 AI-WATCH. Smale's mean value conjecture (Steve
   Smale, 1981) asked whether his proven bound $K(d)\le4$ (relating a polynomial's value at a point
   to its value at a critical point) could be sharpened to $K=1$; Jatar–Ng already disproved "K=1
@@ -3075,11 +3075,23 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-11-11 (v1, superseded by the above, same day) — https://hexagonmath.org/2611.00306v1 —
     same author, "Smale's mean value constant (1981) exceeds 1.1559...": the immediately-preceding
     partial bound, kept as a record of the claim's same-day progression.
+  - 2026-11-30 — https://hexagonmath.org/2611.01296v1 — Ivan Besevic, "A Machine-Certified
+    Degree-1,109 Counterexample to Smale's Mean Value Conjecture...": a NEW, independent
+    contributor (not Dave Goel) sets a new lowest-degree record (1,109, down 9.9% from the prior
+    degree-1,231 record) for explicit counterexamples to the separate "$K\le1$" form of the
+    conjecture, exactly machine-certified (zero floating-point assumptions, independently
+    cross-checked in 600-digit arithmetic). Abstract + author verified via direct page fetch this
+    session.
 - notes: 2026-11-11 (daily, seed creation): caught via today's hexagonmath.org `/rss/all` feed
   sweep (title-triage — named constant/conjecture). Confidence `low` given the self-disclosed
   partial human understanding, single contributor, unrefereed, no-peer-review venue. Watch for: the
   Lean formalization artifact itself (not located this session — check the submission's own source
   files next run); any response from complex-analysis specialists.
+  - 2026-11-30 (daily): a second, independent contributor is now active on this exact problem
+    (explicit-counterexample degree records to the "$K\le1$" sub-question), continuing a
+    record-improving sequence rather than a single abandoned claim — evidence appended
+    (cap 3/10), last_evidence advanced. Stage/confidence unchanged (`seed`/`low` — still no outside
+    expert engagement on the MAIN claim, $\sup_d K(d)=4$).
 
 ### Disproof of the Erdős–Mahler conjecture (1939) on irrationality-exponent continued fractions (Marques)
 - stage: seed | confidence: medium | first_seen: 2026-11-11 | last_evidence: 2026-11-10
@@ -3883,7 +3895,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Scanlon are the field's natural reviewers).
 
 ### OpenAI's claimed disproof of the polynomial Hirsch conjecture
-- stage: seed | confidence: low | first_seen: 2026-11-26 | last_evidence: 2026-11-24
+- stage: seed | confidence: medium | first_seen: 2026-11-26 | last_evidence: 2026-11-24
 - what: axis-1 LANDMARK CLAIM (combinatorial optimization / polytope theory): Hirsch (1957, 69 years
   old) conjectured a $d$-dimensional polyhedron with $n$ facets has graph diameter at most $n-d$;
   Santos (2010/2012, published in the Annals of Mathematics) disproved that exact bound, but left
@@ -3912,6 +3924,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   leading voice on Hirsch-conjecture-adjacent convexity/combinatorics) has posted nothing on this
   per his feed checked today — chase his blog specifically next session, along with any
   polytope-theory specialist reaction.
+  - 2026-11-30 (daily, confidence raise low→medium): closes the above chase — Gil Kalai's
+    2026-11-28 post ("The Polynomial Hirsch Conjecture Is False and Other Big News on Linear
+    Programming," https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/,
+    opened directly this session) gives a detailed technical walk-through of Theorem 1 (the
+    diameter lower bound), quotes Ilan Adler noting the disproof does NOT rule out a strongly
+    polynomial vertex-following LP algorithm, and reports Jesus De Loera is organizing an online
+    seminar specifically to study the result. This is genuine independent expert engagement (not
+    yet endorsement of correctness) — raises confidence `low`→`medium` per the landmark bar's
+    "independently engaged by experts" prong; `high` still requires a second independent
+    authoritative source or sustained confirmation. Watch for: De Loera's seminar outcome.
 
 ### Google Cogentic's unconditional classical algorithms for integer factorization and discrete logarithm
 - stage: seed | confidence: low | first_seen: 2026-11-26 | last_evidence: 2026-11-25
@@ -3972,10 +3994,71 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     independent engagement found). The other four companion results (log-rank, edge reconstruction,
     bimatrix Nash, prophet-inequalities/fictitious-play) remain correctly queued below-bar.
 
+### Proof of Tutte's Snark Conjecture (1966) — and a new proof of the Four Color Theorem
+- stage: seed | confidence: medium | first_seen: 2026-11-30 | last_evidence: 2026-08-24
+- what: axis-1 LANDMARK, CAPTURE-LEAK BACKFILL (~98 days stale): a full proof of Tutte's 1966
+  three-edge-coloring ("snark") conjecture — every snark (a 2-connected cubic graph with no
+  3-edge-coloring other than the trivial exceptions) reduces to the Petersen graph by edge
+  deletion/contraction — via the equivalent statement that every 2-connected APEX cubic graph
+  (planar plus one vertex) is 3-edge-colorable. The proof is constructive (an $O(n^2)$-time
+  reducibility/discharging procedure) and explicitly GENERALIZES the proof technique of the Four
+  Color Theorem (also computer-checked, 633 cases for 4CT vs. 915 here) — i.e. this is also a new,
+  independent proof route to 4CT itself. Named, credentialed human authors (Ken-ichi Kawarabayashi
+  and Bojan Mohar are established graph theorists with long 4CT/structural-graph-theory records);
+  the paper's own abstract discloses that generative-AI reconstructions from its pseudocode were
+  used only as an ADDITIONAL reproducibility check on the computer verification, not as part of
+  the mathematical proof itself. Clears the landmark bar on both prongs: long-standing (60 years,
+  ≥15) AND independently engaged by a non-author expert (John Baez's 2026-11-29 exposition on his
+  Azimuth blog, which also supplies the 4CT-implication argument).
+- evidence:
+  - 2026-08-24 — https://arxiv.org/abs/2608.22870 — Inoue, Kawarabayashi, Matsuo, Miyashita,
+    Mohar, Sonobe, "Three-edge-coloring apex cubic graphs": abstract + author list + date verified
+    via direct arXiv abstract-page fetch this session.
+- notes: 2026-11-30 (daily, seed creation + capture-leak backfill): found via John Baez's Azimuth
+  blog post "The Snark Conjecture" (2026-11-29, opened directly this session), which names and
+  links the paper; the paper itself (arXiv:2608.22870, submitted 2026-08-24) sat uncaptured for
+  ~98 days — a title-blind miss, since neither "snark" nor "Tutte" nor a conjecture-keyword appears
+  in the title ("Three-edge-coloring apex cubic graphs"), only in the abstract. No formal referee
+  report or further independent commentary found this session beyond Baez's exposition (confidence
+  `medium`, not `high`: one non-author expert's exposition, not yet 2 independent authoritative
+  sources or sustained multi-week confirmation). Watch for: journal acceptance; any structural-
+  graph-theory community reaction beyond Baez.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-11-26 — "The KeyBreak Cryptanalysis Agent" (Qi Wang, Zhian Qian, Changhao Yuan, Juanru Li,
+  Xiaogang Zhou, Shi Bai, Yu Yu — Shanghai Jiao Tong University, East China Normal University,
+  China Telecom Quantum Information Technology Group; base model GPT-6 Astra), "Provable Integer
+  Factorization via Multilevel Descent: Approaching Heuristic Bounds" — https://crypto.sjtu.edu.cn/factoring.pdf
+  — a variant of the number field sieve: conditional (GRH) running time $L_N[1/3,2.97]$, PLUS an
+  unconditional bound $L_N[1/3,10^{13}]$ (impractical constant, but hypothesis-free, same exponent
+  class as the already-tracked Google Cogentic factoring trend above — a SECOND independent
+  group/approach in this exact sub-theme, watch for a 3rd to trigger a DIRECTION-trend promotion).
+  The authors' own abstract explicitly states "the result is asymptotic and is not a cryptographic
+  break." PDF opened and read directly this session (`pdftotext`); NOT on arXiv (self-hosted on
+  the university group's own page) — found via a hexagonmath follow-on preprint's bibliography
+  (https://hexagonmath.org/2611.01427v1), itself traced from investigating a 2026-11-29 Hacker News
+  front-page story ("Anthropic has made a major breakthrough in theoretical cryptanalysis," a
+  Twitter/X link only, 358+ points). RESOLVED THE RUMOR'S MISATTRIBUTION this session: the actual
+  primary is this SJTU/ECNU/China-Telecom-led work, not an Anthropic disclosure; the HN thread's
+  "Anthropic" association traces to a follow-on hexagonmath review process (`2611.01427v1`'s own
+  bibliography) using three AI models including "Claude Fable 5.2" as one of three independent
+  "committee" audit seats reviewing the KeyBreak manuscript's errata — an AI-self-audit process
+  internal to the hexagonmath ecosystem, NOT independent human expert peer review, and not an
+  Anthropic-authored result. SOURCES.md: staged `crypto.sjtu.edu.cn` as a new discovered-source
+  candidate (1 sighting).
+- 2026-11-30 — hexagonmath.org, "Bounded gaps between Goldbach primes for almost all even
+  numbers" — https://hexagonmath.org/2611.01403v1 — for each fixed $m\ge2$ there is a finite
+  $H_m$ such that, for almost every even $N$, some interval of diameter $\le H_m$ in $[N/9,N/2)$
+  contains $m$ primes $p$ with $N-p$ also prime; establishes the existence of a new named
+  constant ("Akeno's gap constant" $\Xi^*$) and separately shows the normalized gap $\Xi=0$, via a
+  weighted Maynard sieve + finite Ramsey theory. Does NOT resolve the Goldbach conjecture itself
+  (which concerns existence, not gap statistics) — below the landmark bar (not a named
+  long-standing conjecture's resolution), but a genuine new technical result worth watching for
+  analytic-number-theory community reaction. Abstract opened directly this session; unrefereed
+  hexagonmath preprint, author not yet checked.
 - 2026-07-14 (CAPTURE-LEAK, found 2026-11-28 via the weekly's Amendment G INSPIRE-HEP citation-
   chase pass — the `de <start>-><end>` inline-query syntax fix, see `logs/strategy_notes.md`) —
   GRAVITY Collaboration et al., "Discovery of a star sensitive to the spin of Sagittarius A*" —
@@ -5878,6 +5961,12 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-08-24 (shelf-added 2026-11-30) — [Three-edge-coloring apex cubic graphs](https://arxiv.org/abs/2608.22870) —
+  Inoue–Kawarabayashi–Matsuo–Miyashita–Mohar–Sonobe's proof of Tutte's 1966 Snark Conjecture, via a
+  constructive reducibility/discharging procedure that also gives a new, independent proof route to
+  the Four Color Theorem. A rare case of a major structural-graph-theory landmark that sat
+  uncaptured for ~98 days purely because its title carries no conjecture keyword. See the matching
+  new seed trend above.
 - 2026-11-26 (shelf-added; event dated 2026-11-25) — [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/integer_factorization/paper.pdf) —
   Google Cogentic's claimed removal of all unproven-hypothesis reliance from the fastest known
   rigorous classical factoring bound, closing a 34-year gap (Lenstra–Pomerance 1992) and matching

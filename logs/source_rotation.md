@@ -5880,3 +5880,145 @@ Convergence check: not run as a dedicated full re-scan this session (now 5 sessi
 without one — increasingly owed for the weekly). `observation_queue` now ~267 items (soft cap ~40,
 long-standing deliberate over-cap state per domain cadence — no burndown attempted).
 README.md and SUMMARY.md regenerated in the same commit.
+
+## 2026-11-30 (daily) — FULL CHECK. Shallow-clone check: repo WAS shallow this session — ran
+`git fetch --unshallow` before the orphaned-branch check (2026-W46 amendment); fetched main plus
+two `claude/*` remote branches (modest-bohr-9415kc, peaceful-faraday-n2ehd0), both confirmed with
+zero commits ahead of `main` — no orphan recovery needed; local branch HEAD matched `origin/main`
+exactly. Previous-run completion check: 2026-11-23 through 2026-11-27 daily reports present with
+`Axes:` blocks; the 2026-W48 weekly report (2026-11-28) present and complete with all required
+sections. Tooling: `tvly` reinstalled via `pip install -q tavily-cli`, account plan usage limit
+remains exhausted (standing since prior sessions, confirmed again this session) — all web access
+via direct `curl`/arXiv API/GitHub raw + `WebFetch`.
+Primary sweep (radar-source-sweep): confirmed arXiv-wide holiday+weekend pause persists — direct
+API spot-checks (math.NT/KT/AT/GT/DG/SG/AP/LO) and per-category RSS checks (math.CO/AG/AC/RA/FA/
+CA/CV/OA/OC/DS/PR/RT plus hep-th/hep-ph/gr-qc/quant-ph/astro-ph.CO/cond-mat.str-el) all show ZERO
+items newer than 2026-11-27 ~11:18 UTC (Friday) — Mon 2026-11-30's own announcement batch had not
+yet posted at the time of this session's UTC run (expected: Monday's batch posts late per
+AGENTS.md skipDays; Thu 11-26 Thanksgiving + weekend 11-28/11-29 gap already accounted for). arXiv
+API itself 429/503-rate-limited under rapid sequential category queries this session (backed off,
+confirmed via RSS feeds instead — lighter load, same zero-fresh-items conclusion). Amendment J
+full-abstract pass: moot again (no fresh batch to read), continuing the KT→AG→AC→RA→AP→AG lap from
+last position (math.AG, 11-26) — next live category whenever a fresh batch resumes.
+DAILY-tier non-arXiv primary feeds opened (all routine/0 on-axis catch): CERN Courier, Fermilab
+(DUNE-at-SURF construction-progress item, already-tracked facility, routine), Simons (off-axis),
+IceCube category feed, PRL/PRX/RMP (routine — "Conservative Binary Dynamics to Third
+Post-Minkowskian Order beyond General Relativity" noted, technical not landmark), SciPost API
+(clean JSON, no Anubis challenge, confirmed healthy second session running), Nature Physics (RSS
+via plain `WebFetch`, confirmed HEALED again — 8 clean titles, all routine condensed-matter/
+quantum, 0 on-axis catch), Quantum journal (feed healthy this session, routine), INSPIRE-HEP
+(most-recent window 2026-11-20->2026-11-30, 10 reviewed, all routine). DESI homepage (`WebFetch`):
+nothing new beyond the already-queued/known items (newest is the 2026-11-15 outreach post).
+AI-watch lane: hexagonmath `/rss/all` — fresh 50-item batch, ALL dated 2026-11-30 (after
+yesterday's cutoff) — triaged the 5 most significant individually (Amendment-J-style full-abstract
+read on the day's top candidates, not just title-triage): (1) a GRH/KeyBreak-conditional +
+unconditional subexponential factoring algorithm (queued, see below — major chase this session);
+(2) a new degree-1,109 counterexample record for Smale's Mean Value Conjecture's "K≤1" sub-form
+(evidence append to the existing trend); (3) "Bounded gaps between Goldbach primes for almost all
+even numbers" (queued, new named constant, below landmark bar); (4) a partial result toward
+Kalai's 3^d conjecture (central hyperplane sections of Hanner polytopes — below bar, not
+individually queued, routine-adjacent); (5) "Subexponential-Time Classical Sampling of Quantum
+Circuits from Not ETH" (below bar, complexity-theory technical result, not individually queued).
+Remaining ~45 items title-triaged, below-bar/niche (Grothendieck-localizer category theory,
+Butson-matrix/difference-matrix combinatorics, two companion flat-four-space thermodynamics-of-
+spheres physics papers, Alon-Tarsi-conjecture computational verification at 3 more orders, etc.),
+not individually queued or catalogued this session (triage-for-cost; flag for the weekly to decide
+whether hexagonmath should get its own BATCH PRODUCERS collection trend per AGENTS.md, given its
+sustained ~50/day volume — the ledger currently catalogues/queues its items individually rather
+than bundling, a policy gap worth the weekly's attention). icarm.io/feed: unchanged, 0 new.
+axiommath.ai/research: unchanged (6 November posts, all already tracked), 0 new. vals.ai/blogs:
+unchanged (newest still 11-24), 0 new. mathhelm.org: plain `curl` returns 200 (52KB) this session
+(an improvement on last session's `curl` 403), but the page is a client-rendered app — the "Recent
+activity" listing loads via a JS API call with no embedded JSON/initial-state fallback found in
+the static HTML, so no actual thread titles were extracted; `WebFetch` still 403s. 3rd consecutive
+session without a working full-text read (11-27 WebFetch-403+empty-extraction, today curl-200-but-
+unreadable) — not yet escalating to heal-owed (failure SIGNATURE differs each time, suggesting an
+evolving site, not a stable block) but flagging for next session to try a different path (e.g. a
+discoverable `/api/...` endpoint) before this recurs a 4th time. openai.com/research (`WebFetch`):
+routine product posts only (newest Nov 17, GPT-6.2 Astra/Sol), no math/TCS disclosure beyond the
+already-tracked `github.com/openai/math` channel. anthropic.com/research (`WebFetch`): full
+current post-list re-checked (24 slugs) — no new math/physics disclosure; the ones not already
+tracked (quantum-circuit design Oct-16, vault particles Nov-4, UV-sky map Oct-8, provable
+inference Nov-2) are all pre-11-27 and off-axis/tooling-watch, not genuinely new. GitHub watch:
+lean4 unchanged (v4.37.0-rc1, 11-18), Rocq unchanged (9.3.0, 10-01), mathlib4 daily tag advanced to
+master-2026-11-29 (routine) — all via `WebFetch` on `.atom` (direct curl session-proxy-403s as
+usual). `github.com/yang-mills-group`: org-level last-updated Nov 25 across all repos, unchanged
+since the 4th-statement capture, 0 new. `github.com/google-research/google-research` (Cogentic
+directory): re-opened, unchanged — same 6-paper Nov-25 batch, 0 new.
+TOP STORY / major chase this session: investigated a 2026-11-29 Hacker News front-page story
+("Anthropic has made a major breakthrough in theoretical cryptanalysis," 358+ points, a bare
+Twitter/X link, no primary) that named Anthropic specifically. Checked anthropic.com/research in
+full (see above) — no matching post exists. Chased HN comments (a Scott Aaronson blog quote
+surfaced via a comment) and traced the actual primary via a hexagonmath follow-on preprint's own
+bibliography to "The KeyBreak Cryptanalysis Agent" (Qi Wang et al., Shanghai Jiao Tong University/
+East China Normal University/China Telecom Quantum Information Technology Group, base model GPT-6
+Astra — an OpenAI model, NOT Anthropic's), self-hosted at crypto.sjtu.edu.cn/factoring.pdf (not on
+arXiv), dated 2026-11-26. PDF opened and read in full (`pdftotext`) this session: a GRH-conditional
+L_N[1/3,2.97] + unconditional L_N[1/3,10^13] variant of the number-field-sieve, explicitly
+disclaiming "this... is not a cryptographic break." The "Anthropic" association traces to a
+SEPARATE hexagonmath follow-on paper (2611.01427v1) citing an informal "Committee" of three AI
+models — including "Claude Fable 5.2" — acting as independent audit seats reviewing the KeyBreak
+manuscript's errata inside hexagonmath's own self-organized review process; this is an AI-self-
+audit internal to that ecosystem, not an Anthropic publication or independent human expert review.
+Queued with full misattribution write-up (see TRENDS.md observation_queue); staged
+`crypto.sjtu.edu.cn` as a new SOURCES.md discovered-source candidate (1 sighting). This also
+surfaces a SECOND independent group/approach (after Google Cogentic) in the exact sub-theme of
+unconditional subexponential integer factorization — flagged in the queue entry for convergence
+tracking (a 3rd independent group would clear the ≥3-source DIRECTION-trend bar).
+SECOND STORY: John Baez's Azimuth blog (feed checked, found genuinely new: "The Snark Conjecture,"
+2026-11-29) reports a full proof of Tutte's 1966 snark conjecture (Inoue–Kawarabayashi–Matsuo–
+Miyashita–Mohar–Sonobe, arXiv:2608.22870, submitted 2026-08-24) — a capture-leak backfill, ~98 days
+stale, found only because the paper's title ("Three-edge-coloring apex cubic graphs") carries no
+conjecture keyword. Confirmed via direct arXiv abstract-page fetch (authors/date). Clears the
+landmark bar (60-year-old conjecture, independently exposited by a non-author expert) — new seed
+trend created; also added to `study_shelf`. Also closed a standing flagged chase: Gil Kalai's blog
+(feed checked) posted "The Polynomial Hirsch Conjecture Is False and Other Big News on Linear
+Programming" (2026-11-28, opened directly) — detailed technical engagement with the already-
+tracked OpenAI PHC-disproof trend, quoting Ilan Adler and naming Jesus De Loera's planned seminar;
+confidence raised low→medium on that trend (evidence/note appended, no new evidence item needed —
+same underlying primary).
+Community pulse (radar-pulse): Hacker News front page (Algolia API) — the cryptanalysis-rumor
+chase above was the main catch; routine noise otherwise (chip-smuggling, GPU-supply, product
+stories correctly left uncaptured). MathOverflow `/feeds` (curl, 200, Atom format) — routine
+questions incl. meta-commentary ("No more AI! Purely human proofs"), 0 catch. Physics SE `/feeds`
+(curl, 200) — routine homework-level questions, 0 catch. Mathstodon public timeline — generic
+fediverse noise (non-math-specific), 0 catch. r/math/r/mathematics/r/Physics family — standing
+domain-wide block, not re-tested (monthly cadence, not due). Digest/explainer blogs, ALL
+opened/feed-checked directly this session: Tao (feed checked, no new post since the already-
+tracked 11-25 "G.R.H. Polymath"), Kalai (NEW — see Second Story above), Woit (feed checked, no new
+post since the already-tracked "The Shepherds Release the Flock," 11-25), Gowers (feed checked,
+confirmed still stale since 10-16, correctly not re-tested further), Baez (NEW — see Second Story
+above; "Finite Groups with Order a Power of Two," 11-24, remains title-triaged-only, still not
+independently opened in full, now 2 sessions running — open next session if it recurs),
+Strassler (feed checked, confirmed still stale since 10-30), Hossenfelder (not independently
+re-opened this session, folded into the Yang-Mills/KeyBreak chases instead; flag as owed — now 2
+sessions running without independently opening her two flagged 11-24+ posts). n-Category Café —
+still on its monthly-downgrade cadence (next due ~2026-12-21), not re-tested. SOURCES.md: staged
+ONE new source-discovery candidate (`crypto.sjtu.edu.cn`, 1 sighting — see above).
+Repo/release & watch (radar-repo-watch): covered above under GitHub watch; no dedicated fork-tree
+scan run this session (triage-for-cost, flag as owed — now several sessions running without one).
+Exploration slot (radar-explore, OFF-AXIS rotation, roster continuing from econ.TH 11-27): picked
+math.NA (numerical analysis) — genuinely off-axis, 15 most-recent entries scanned regardless of
+sub-topic (finite-element/Stokes-problem discretizations, splitting methods, optimization
+algorithms throughout), 0 catch, correctly off-axis; next: nlin.SI/nlin.CD or cs.CC, not yet tried
+this cycle.
+Self-heals: none completed this session (mathhelm.org re-attempted, see above — partial progress,
+not a full heal); `tvly` reinstall routine, quota still exhausted (standing, not a fix).
+DORMANCY PROBE: not run as a dedicated pass this session (no trend crosses a 60-day line today per
+last session's check; Ramsey-number lower-bound trend flagged by the W48 weekly as approaching its
+60-day line ~2026-12-04 — watch next few sessions).
+Trend recalibration (radar-ledger-update): ONE new seed trend (Tutte's Snark Conjecture,
+capture-leak backfill) + two evidence appends to existing trends (Smale's Mean Value Conjecture;
+OpenAI polynomial-Hirsch-disproof, with a confidence raise low→medium) + two new `observation_queue`
+items (KeyBreak factoring; Goldbach-primes bounded-gaps result) + one new `study_shelf` item
+(the Snark Conjecture paper) + one SOURCES.md discovered-source candidate staged
+(`crypto.sjtu.edu.cn`). `capture-leak: 1 id checked / 1 queued` — the Snark-conjecture paper itself
+IS this session's capture-leak find (arXiv:2608.22870, ~98 days stale), now seeded rather than
+queued given it clears the landmark bar directly; no separate mechanical full-ledger re-sweep run
+this session (triage-for-cost, per the standing flag for the weekly to decide the cadence — now 6+
+sessions running on spot-checks only). `observation_queue` now ~269 items (soft cap ~40,
+long-standing deliberate over-cap state per domain cadence — no burndown attempted). Convergence
+check: not run as a dedicated full re-scan this session (now 6 sessions running without one —
+increasingly owed for the weekly; note the KeyBreak/Cogentic 2-group factoring sub-theme above as
+a specific candidate to watch).
+README.md and SUMMARY.md regenerated in the same commit.

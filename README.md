@@ -1,17 +1,18 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-79-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-2-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-266-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--28-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-80-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-2-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-269-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--30-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-11-28):** the weekly recalibration archived a dormant trend, found a self-reported correctness defect on an extraordinary claim, and backfilled a ~4.5-month-old capture-leak via a fixed citation-chase pass.
-- Archived: [Stanley-Gasharov claw-free Schur-positivity refutation](ARCHIVE.md) — 121 days quiet past the 120-day line, dormancy probe empty (no 4th independent group, no referee outcome).
-- Vetting outcome: the [Binary Goldbach Conjecture claim](TRENDS.md#an-elementary-proof-of-the-binary-goldbach-conjecture-unrefereed-preprint--claim)'s own v2 revision admits "[a] couple of flaws have been identified."
-- New to the watchlist: [GRAVITY Collaboration's discovery of a star sensitive to the spin of Sagittarius A*](https://arxiv.org/abs/2607.12664) (Nature, 2026-07-14) — a ~4.5-month-old catch via this week's fixed INSPIRE-HEP citation-chase pass.
+**Since last scan (2026-11-30):** a ~98-day capture-leak backfill surfaced a major graph-theory landmark, and a flagged chase closed with genuine expert engagement on an existing claim.
+- New trend: [Tutte's Snark Conjecture (1966), proved](TRENDS.md#proof-of-tuttes-snark-conjecture-1966--and-a-new-proof-of-the-four-color-theorem) — [Inoue–Kawarabayashi–Matsuo–Miyashita–Mohar–Sonobe](https://arxiv.org/abs/2608.22870) give a constructive proof that also yields a new, independent route to the Four Color Theorem.
+- Confidence raised: [OpenAI's polynomial Hirsch conjecture disproof](TRENDS.md#openais-claimed-disproof-of-the-polynomial-hirsch-conjecture) low → medium — [Gil Kalai's detailed technical post](https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/) is the first independent expert engagement, naming a planned community seminar.
+- New evidence: a second, independent contributor sets a new [lowest-degree counterexample record](https://hexagonmath.org/2611.01296v1) for Smale's Mean Value Conjecture's "K≤1" sub-form.
+- Watchlist: a [GRH-conditional + unconditional factoring result](TRENDS.md#observation_queue) from a Shanghai Jiao Tong/ECNU team resolves a misattributed Hacker News rumor and flags a second independent group in the unconditional-factoring sub-theme.
 
 ## Trends
 
-🌱 70 · 📈 3 · 🚀 2 · 🌊 0 · 🏔 0 · 📉 0 · 💤 4
+🌱 71 · 📈 3 · 🚀 2 · 🌊 0 · 🏔 0 · 📉 0 · 💤 4
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -20,10 +21,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) | 📈 emerging | [2026-11-17](https://arxiv.org/abs/2605.27221) |
 | [Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)](TRENDS.md#resolution-of-the-komls--beck-fiala-discrepancy-conjectures-ai-discovered-human-confirmed) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.03427) |
 | [A candidate nonperturbative lattice definition of the Standard Model (Craig, chiral fermions)](TRENDS.md#a-candidate-nonperturbative-lattice-definition-of-the-standard-model-craig-chiral-fermions) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.05051) |
+| [Resolution of Smale's mean value conjecture (1981) — $\sup_d K(d)=4$ (hexagonmath, AI-assisted, unrefereed preprint — claim)](TRENDS.md#resolution-of-smales-mean-value-conjecture-1981--supd-kd4-hexagonmath-ai-assisted-unrefereed-preprint--claim) | 🌱 seed | [2026-11-30](https://hexagonmath.org/2611.01296v1) |
 | [Yunhao Sun's claimed resolution of the Tate conjecture for finite fields (positive characteristic, unrefereed)](TRENDS.md#yunhao-suns-claimed-resolution-of-the-tate-conjecture-for-finite-fields-positive-characteristic-unrefereed) | 🌱 seed | [2026-11-26](https://arxiv.org/abs/2611.28178) |
 | [Tangli Ge's claimed resolution of the Zilber–Pink conjecture for algebraic tori (hexagonmath, unrefereed)](TRENDS.md#tangli-ges-claimed-resolution-of-the-zilberpink-conjecture-for-algebraic-tori-hexagonmath-unrefereed) | 🌱 seed | [2026-11-26](https://hexagonmath.org/2611.01093v1) |
 | [OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion](TRENDS.md#openais-claimed-proof-of-yangmills-existence-and-a-qcdstandard-model-completion) | 🌱 seed | [2026-11-25](https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf) |
-| [Alpöge's claimed Lean-formalized proof of the Riemann Hypothesis and GRH for Dirichlet L-functions (Claude-assisted)](TRENDS.md#alpges-claimed-lean-formalized-proof-of-the-riemann-hypothesis-and-grh-for-dirichlet-l-functions-claude-assisted) | 🌱 seed | [2026-11-25](https://alpo.ge/remark.pdf) |
+| [Alpöge's claimed Lean-formalized proof of the Riemann Hypothesis and GRH for Dirichlet L-functions (Claude-assisted)](TRENDS.md#alpges-claimed-lean-formalized-proof-of-the-riemann-hypothesis-and-grh-for-dirichlet-l-functions-claude-assisted) | 🌱 seed | [2026-11-25](https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/,) |
 | [Alpöge–Smith's AI-assisted disproof of the Loewner and Carathéodory conjectures (capture-leak backfill)](TRENDS.md#alpgesmiths-ai-assisted-disproof-of-the-loewner-and-carathodory-conjectures-capture-leak-backfill) | 🌱 seed | [2026-11-25](https://arxiv.org/abs/2610.34036) |
 | [Google Cogentic's unconditional classical algorithms for integer factorization and discrete logarithm](TRENDS.md#google-cogentics-unconditional-classical-algorithms-for-integer-factorization-and-discrete-logarithm) | 🌱 seed | [2026-11-25](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/integer_factorization/paper.pdf) |
 | [Claimed proof that VP ≠ VNP over every field (Anthropic-internal Claude research model; hexagonmath, unrefereed)](TRENDS.md#claimed-proof-that-vp--vnp-over-every-field-anthropic-internal-claude-research-model-hexagonmath-unrefereed) | 🌱 seed | [2026-11-24](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) |
@@ -51,7 +53,6 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Proof of the quantum Kazhdan–Lusztig conjecture for quantum loop algebras](TRENDS.md#proof-of-the-quantum-kazhdanlusztig-conjecture-for-quantum-loop-algebras) | 🌱 seed | [2026-11-12](https://hexagonmath.org/2611.00322v1) |
 | [Proof of Euler's 1747 conjecture on sums of integers with restricted prime factors](TRENDS.md#proof-of-eulers-1747-conjecture-on-sums-of-integers-with-restricted-prime-factors) | 🌱 seed | [2026-11-12](https://hexagonmath.org/2611.00370v1) |
 | [Undecidability and a counterexample to any-dimensional Hilbert's 17th problem (Debus–Schabert)](TRENDS.md#undecidability-and-a-counterexample-to-any-dimensional-hilberts-17th-problem-debusschabert) | 🌱 seed | [2026-11-12](https://arxiv.org/abs/2611.16690) |
-| [Resolution of Smale's mean value conjecture (1981) — $\sup_d K(d)=4$ (hexagonmath, AI-assisted, unrefereed preprint — claim)](TRENDS.md#resolution-of-smales-mean-value-conjecture-1981--supd-kd4-hexagonmath-ai-assisted-unrefereed-preprint--claim) | 🌱 seed | [2026-11-11](https://hexagonmath.org/2611.00282v1) |
 | [Resolution of the Falconer distance conjecture in all dimensions (OpenAI internal model; independent human exposition)](TRENDS.md#resolution-of-the-falconer-distance-conjecture-in-all-dimensions-openai-internal-model-independent-human-exposition) | 🌱 seed | [2026-11-10](https://arxiv.org/abs/2611.13789) |
 | [Disproof of the Erdős–Mahler conjecture (1939) on irrationality-exponent continued fractions (Marques)](TRENDS.md#disproof-of-the-erdsmahler-conjecture-1939-on-irrationality-exponent-continued-fractions-marques) | 🌱 seed | [2026-11-10](https://arxiv.org/abs/2611.13604) |
 | [Proof of Gromov's conjecture on nilpotent groups (integrable measure equivalence)](TRENDS.md#proof-of-gromovs-conjecture-on-nilpotent-groups-integrable-measure-equivalence) | 🌱 seed | [2026-11-09](https://arxiv.org/abs/2611.12009) |
@@ -85,6 +86,7 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Resolution of Lehmer's 1965 permutation conjecture (neighbor-swap Hamiltonicity)](TRENDS.md#resolution-of-lehmers-1965-permutation-conjecture-neighbor-swap-hamiltonicity) | 🌱 seed | [2026-10-02](https://arxiv.org/abs/2610.01240) |
 | [The Hopf problem — a complex structure on S⁶ (Alpöge/Claude, 1947 problem)](TRENDS.md#the-hopf-problem--a-complex-structure-on-s-alpgeclaude-1947-problem) | 🌱 seed | [2026-09-27](https://arxiv.org/abs/2609.33785) |
 | [Proof of Chvátal's 1972 conjecture on intersecting families in ideals (Chang–Liu–Liu, extended by Keevash, re-proved by Ellis–Filmus–Friedgut)](TRENDS.md#proof-of-chvtals-1972-conjecture-on-intersecting-families-in-ideals-changliuliu-extended-by-keevash-re-proved-by-ellisfilmusfriedgut) | 🌱 seed | [2026-09-23](https://arxiv.org/abs/2609.28404) |
+| [Proof of Tutte's Snark Conjecture (1966) — and a new proof of the Four Color Theorem](TRENDS.md#proof-of-tuttes-snark-conjecture-1966--and-a-new-proof-of-the-four-color-theorem) | 🌱 seed | [2026-08-24](https://arxiv.org/abs/2608.22870) |
 | [M23 realized as a Galois group over Q, completing the inverse Galois problem for sporadic groups (Huang–Jackson–Lee–Poonen–Pries–Zhang)](TRENDS.md#m23-realized-as-a-galois-group-over-q-completing-the-inverse-galois-problem-for-sporadic-groups-huangjacksonleepoonenprieszhang) | 🌱 seed | [2026-08-09](https://arxiv.org/abs/2608.08538) |
 | [Resolution of Graham's rearrangement conjecture (additive combinatorics)](TRENDS.md#resolution-of-grahams-rearrangement-conjecture-additive-combinatorics) | 🌱 seed | [2026-08-08](https://arxiv.org/abs/2608.10015) |
 | [Solution to the Banach-Ulam conjecture (1935) on invariant finitely-additive measures on compact metric spaces](TRENDS.md#solution-to-the-banach-ulam-conjecture-1935-on-invariant-finitely-additive-measures-on-compact-metric-spaces) | 🌱 seed | [2026-06-08](https://arxiv.org/abs/2606.09783) |
@@ -92,11 +94,21 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Disproof of the Erdős unit-distance conjecture (OpenAI model, human-verified by Alon et al.)](TRENDS.md#disproof-of-the-erds-unit-distance-conjecture-openai-model-human-verified-by-alon-et-al) | 🌱 seed | [2026-05-20](https://arxiv.org/abs/2605.20695) |
 | [Resolution of Sarnak's positive trace gap conjecture (hyperbolic lattices)](TRENDS.md#resolution-of-sarnaks-positive-trace-gap-conjecture-hyperbolic-lattices) | 💤 dormant | [2026-09-25](https://arxiv.org/abs/2609.29033) |
 | [Proof of the Cassels–Swinnerton-Dyer conjecture for smooth cubic surfaces](TRENDS.md#proof-of-the-casselsswinnerton-dyer-conjecture-for-smooth-cubic-surfaces) | 💤 dormant | [2026-09-25](https://arxiv.org/abs/2609.15930) |
-| [Sharpening the exponent in Marton's conjecture / polynomial Freiman-Ruzsa (additive combinatorics)](TRENDS.md#sharpening-the-exponent-in-martons-conjecture--polynomial-freiman-ruzsa-additive-combinatorics) | 💤 dormant | [2026-09-15](https://arxiv.org/abs/2404.02244) |
+| [Sharpening the exponent in Marton's conjecture / polynomial Freiman-Ruzsa (additive combinatorics)](TRENDS.md#sharpening-the-exponent-in-martons-conjecture--polynomial-freiman-ruzsa-additive-combinatorics) | 💤 dormant | [2026-09-15](https://arxiv.org/abs/2608.30336) |
 | [First evidence that X(2370) is dominantly a glueball (BESIII Collaboration)](TRENDS.md#first-evidence-that-x2370-is-dominantly-a-glueball-besiii-collaboration) | 💤 dormant | [2026-09-01](https://arxiv.org/abs/2609.01342) |
 
 ## Worth studying
 
+
+Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
+why`). The trend bar does NOT apply here; opened primary sources only.
+
+- 2026-08-24 (shelf-added 2026-11-30) — [Three-edge-coloring apex cubic graphs](https://arxiv.org/abs/2608.22870) —
+  Inoue–Kawarabayashi–Matsuo–Miyashita–Mohar–Sonobe's proof of Tutte's 1966 Snark Conjecture, via a
+  constructive reducibility/discharging procedure that also gives a new, independent proof route to
+  the Four Color Theorem. A rare case of a major structural-graph-theory landmark that sat
+  uncaptured for ~98 days purely because its title carries no conjecture keyword. See the matching
+  new seed trend above.
 - 2026-11-26 (shelf-added; event dated 2026-11-25) — [Unconditional Integer Factorization in Time L_N[1/3, O(1)]](https://github.com/google-research/google-research/blob/master/cogentic_research_papers/integer_factorization/paper.pdf) —
   Google Cogentic's claimed removal of all unproven-hypothesis reliance from the fastest known
   rigorous classical factoring bound, closing a 34-year gap (Lenstra–Pomerance 1992) and matching
@@ -894,18 +906,19 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
   claiming resolution of a named conjecture → PROVISIONAL until independent vetting; worth knowing as a
   claim a representation theorist should watch, not a confirmed result.
 
+
 ## Community pulse
 
-- Hacker News carried a Thanksgiving-holiday front page this session — no on-axis story beyond
-  what the direct source checks above already captured.
-- [Peter Woit's blog](https://www.math.columbia.edu/~woit/wordpress/) posted two new entries on
-  the Yang–Mills vetting story (already captured as trend evidence above).
-- [Terence Tao's blog](https://terrytao.wordpress.com/) hosted a guest-post exposition of the
-  Euler-blowup paper, written by its own co-author (already captured above).
+- A Hacker News front-page story ("Anthropic has made a major breakthrough in theoretical
+  cryptanalysis," a bare Twitter/X link) was chased this session — the actual primary traces to a
+  Shanghai Jiao Tong/ECNU team, not Anthropic (see the watchlist above).
+- [John Baez's blog](https://johncarlosbaez.wordpress.com/) and [Gil Kalai's blog](https://gilkalai.wordpress.com/)
+  both carried genuinely new posts this session, both captured above.
 - MathOverflow and Physics SE were routine this session — no uncaptured primary surfaced.
+- Mathstodon's public timeline remains generic fediverse noise, not a math-specific signal.
 - Reddit's own feeds (r/math, r/mathematics, r/Physics, r/cosmology, r/ParticlePhysics,
   r/AskPhysics) remain hard-blocked domain-wide on direct fetch, a long-standing issue.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (ledger of record) · [watchlist (266 items)](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-11-27](reports/2026-11-27.md)) · weekly: [2026-W48](reports/weekly/2026-W48.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (ledger of record) · [watchlist](TRENDS.md#observation_queue) (269 items) · [reports/](reports/) ([latest daily](reports/2026-11-30.md)) · [weekly reports](reports/weekly/) ([latest](reports/weekly/2026-W48.md)) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

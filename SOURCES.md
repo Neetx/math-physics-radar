@@ -662,6 +662,18 @@ cleared from this staging list.
   same session (the README IS the index — no separate "what's new" page to open). HELD below the
   ≥2-sighting bar (1 sighting, today); no feed, access via direct
   `raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/<dir>/paper.pdf`.
+- crypto.sjtu.edu.cn (Shanghai Jiao Tong University cryptography group) — 1 — "The KeyBreak
+  Cryptanalysis Agent" (Qi Wang, Zhian Qian, Changhao Yuan, Juanru Li, Xiaogang Zhou, Shi Bai, Yu
+  Yu — SJTU/East China Normal University/China Telecom Quantum Information Technology Group; base
+  model GPT-6 Astra), "Provable Integer Factorization via Multilevel Descent: Approaching
+  Heuristic Bounds" — https://crypto.sjtu.edu.cn/factoring.pdf (2026-11-26) — first seen 2026-11-30
+  — found via a hexagonmath follow-on preprint's bibliography while chasing a Hacker News
+  front-page rumor misattributing this result to Anthropic; a university crypto group's own
+  self-hosted paper page, same off-arXiv self-publication-disclosure pattern as cims.nyu.edu/
+  alpo.ge. VERIFIED LIVE this session via plain `curl`/`pdftotext` (the PDF opened and read in
+  full); no "what's new" index page located at this domain beyond the single PDF URL. HELD below
+  the ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no
+  feed found, not on arXiv.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 
