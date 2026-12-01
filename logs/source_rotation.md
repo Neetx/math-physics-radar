@@ -6022,3 +6022,120 @@ check: not run as a dedicated full re-scan this session (now 6 sessions running 
 increasingly owed for the weekly; note the KeyBreak/Cogentic 2-group factoring sub-theme above as
 a specific candidate to watch).
 README.md and SUMMARY.md regenerated in the same commit.
+
+## 2026-12-01 (daily)
+State recovery: repo started shallow this session — ran `git fetch --unshallow` before the
+orphaned-branch check; two new remote branches found (`claude/modest-bohr-9415kc`,
+`claude/peaceful-faraday-n2ehd0`), neither carrying unmerged `radar:` commits (not orphan
+recoveries). Previous runs (11-24 through 11-30, incl. the W48 weekly on 11-28) completed
+cleanly, reports present with `Axes:` blocks. `tvly` quota HEALED this session (was
+quota-exhausted for several prior sessions) — full Tavily access available throughout.
+arXiv API rotation: full-category batch query across math (NT/CO/AG/AC/RA/KT/AT/GT/DG/SG/AP/FA/
+CA/CV/OA/OC/DS/LO/PR/RT) and physics (hep-th/hep-ph/hep-ex/hep-lat/gr-qc/cond-mat.*/quant-ph/
+astro-ph.*/math-ph) categories, ~300 items dated 2026-11-28 through 2026-11-30 (the first
+post-weekend/holiday-pause batch) title-triaged in full; a handful of conjecture-keyword hits
+(equitable vertex arboricity conjecture, Manturov connected-sum counterexample, local Krzyż
+conjecture, Chern conjecture partial result) individually opened via full abstract and held
+below the landmark bar (recent/minor conjectures, or partial-result-only). Amendment J
+full-abstract pass: math.KT (18 fresh entries since 11-20, read in full) — surfaced the day's
+TOP STORY (see Ledger changes): "A short proof of Serre positivity" (Linquan Ma, 2611.31796)
+opens by crediting an OpenAI proof of Serre's 1965 positivity conjecture (including ramified
+mixed characteristic) — an uncaptured ~70-day-old item from the already-tracked OpenAI
+mass-disclosure collection (result family #193), now independently engaged and promoted to its
+own seed trend. DAILY-tier non-arXiv feeds, ALL opened directly this session: CERN Courier,
+Fermilab (routine: IBM/Nvidia quantum-codesign partnership, DUNE construction progress —
+already-tracked facility, Steve Nahn APS Fellowship — none on-axis/new), Simons, PRL/PRX/RMP
+(routine), Nature Physics (RSS clean, 8 titles, 0 on-axis), hexagonmath `/rss/all` (TWO fresh
+~50-item batches this session, dated 11-30 and 12-01 — individually triaged the most significant
+candidates: "Chen's theorem for every even integer under GRH," "Frobenius factorization and the
+Murty-Patankar conjecture," several "Grothendieck's ... after X" cluster papers, none clearing
+the landmark bar; remaining ~90 items title-triaged below-bar/niche, not individually catalogued
+this session — triage-for-cost, same standing flag for the weekly on hexagonmath's own
+BATCH PRODUCERS status), icarm.io/feed (unchanged), axiommath.ai/research/blog (unchanged, MMP
+post already tracked), vals.ai/blogs (unchanged; one off-axis note: a first-ever Lean
+formalization of a 2006 Smoktunowicz theorem via their Autoform-Hard benchmark — axis-5-adjacent
+but minor, not queued), INSPIRE-HEP (healthy, routine), SciPost API (healthy, routine), DESI
+(unchanged), openai.com/research (routine product posts, no new math/TCS disclosure beyond the
+tracked github.com/openai/math channel), anthropic.com/research (full 24-slug post-list
+re-checked, no new math/physics disclosure), agmai.org (unchanged, Oct 25/26 posts still
+newest). GitHub watch: lean4 unchanged (v4.37.0-rc1), Rocq unchanged (9.3.0), mathlib4 daily
+auto-tag cadence continuing (feed snapshot showed up to master-2026-11-25); yang-mills-group
+unchanged; google-research/cogentic_research_papers README re-fetched directly via
+`raw.githubusercontent.com` (cleaner than `tvly extract`'s tree view) — confirmed unchanged
+(still the Nov-25 6-paper + Nov-23/18/Oct-30 batch, no new entries).
+SELF-HEAL (mathhelm.org, closing a 3+-session unreadable-listing problem): found a clean,
+working Atom feed at `https://mathhelm.org/feed.atom` (plain `curl`, 200 OK) — recorded in
+SOURCES.md. Using this + a `tvly extract` read of `/?sort=new`, surfaced a dense capture-leak
+cluster from the SAME 2026-11-24 OpenAI release this ledger had already partially tracked
+(the polynomial-Hirsch-conjecture disproof and the matrix-multiplication-exponent/VP≠VNP
+trends): a companion paper, "Strongly polynomial linear programming," resolves Smale's NINTH
+problem (1998) and a "Backgammon is in P" stochastic-game result — missed even though the
+11-30 daily had read Gil Kalai's blog post on this exact release in full, because it captured
+only the post's Hirsch-conjecture half and not its own title's "...and Other Big News on Linear
+Programming." Re-opening Kalai's post directly this session (https://gilkalai.wordpress.com/
+2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/)
+confirmed BOTH this gap and a second: the same Nov-24 batch also resolves the Erdős–Rado
+sunflower conjecture (Kalai personally ran Polymath10 on it), bundled inside the already-tracked
+matrix-mult-exponent result family (#379) but never surfaced on its own. Both promoted to their
+own seed trends this session, cross-referenced from the pre-existing trends. All three primaries
+(Smale's-9th paper, sunflower paper, Serre-positivity paper) opened directly via
+`raw.githubusercontent.com` + `pdftotext` and confirmed against `github.com/openai/math`'s own
+`CONTENTS.md`.
+Community pulse (radar-pulse): Hacker News front page (Algolia API) — the top non-tech story was
+"Initial Assessment of Anthropic's Findings on Lattice Cryptography" (461 pts) / "Galactic
+quasi-polynomial quantum algorithms for integral and module lattices" (217 pts): verified this is
+a REAL Anthropic disclosure (four theoretical papers on lattice cryptography, using unreleased
+Claude models, reviewed pre-release by outside cryptographers and the US government) — but
+squarely quantum-ALGORITHM/cryptanalysis-TECHNOLOGY territory (attacking ML-KEM/ML-DSA/lattice
+PQC), the sibling quantum-computing radar's beat per this ledger's own axis-4 scope note, not
+this radar's math/physics-science axis — correctly left uncaptured, noted here for the record
+(significant, off-axis). MathOverflow/Physics SE (`curl`, both 200 OK — an earlier empty-grep
+false alarm was a title-tag-attribute mismatch in the extraction regex, not a real failure — 30
+routine questions each, 0 catch). Mathstodon (generic fediverse noise, 0 catch). r/math family
+(standing domain-wide block, not re-tested, monthly cadence not due). Digest blogs, ALL
+opened/feed-checked directly: Tao (new post, "On a Physicist's Version of Proofs and Prompts" —
+AI-in-math-methodology commentary, axis-5 WATCH only, not a result), Woit (new post, "First
+Concrete Evidence for String Theory" — opened directly, confirmed this is Woit being sarcastic
+about a Cumrun Vafa "dark dimension"/swampland dark-sector talk, NOT new experimental evidence;
+correctly left uncaptured per the hard rule's hype-skepticism — the "dark dimension" program is
+a years-old speculative framework re-fitted to existing DESI/DES data, not a new primary result),
+Kalai (re-opened in full, see TOP STORY above), Gowers (feed checked, 2 new posts, both AI-policy
+commentary not math results, 0 catch), Baez (feed checked, no new post since the already-tracked
+11-29 "Snark Conjecture"), Strassler ("So Much News, So Little Time" — a digest roundup, not
+independently opened in full this session, flag as owed next session), Hossenfelder (feed
+connection failed this session, `tvly extract` not attempted — flag, 1st occurrence this
+specific failure mode, not yet heal-owed). n-Category Café — monthly-downgrade cadence (next due
+~2026-12-21), not re-tested.
+Repo/release & watch (radar-repo-watch): covered above under GitHub watch; no dedicated fork-tree
+scan run this session (triage-for-cost, flag as owed — now several sessions running without one).
+Exploration slot (radar-explore, OFF-AXIS rotation, roster continuing from math.NA 11-30): picked
+nlin.SI (integrable systems) — genuinely off-axis, 15 most-recent entries scanned regardless of
+sub-topic (soliton/Painlevé/Hamiltonian-lattice technical results throughout), 0 catch, correctly
+off-axis; next: nlin.CD or cs.CC, not yet tried this cycle.
+DORMANCY PROBE (first run in several sessions to actually act, not just flag as owed): using the
+first_seen-based dormancy-clock convention (TRENDS.md's own 2026-W40 precedent note on the
+Graham's-rearrangement trend — the clock runs from when THIS LEDGER started tracking a trend, not
+from a backfilled primary's own old date), identified 12 trends whose first_seen crosses the
+60-day line; most have been recently/actively probed already (Ramsey, non-invertible symmetries,
+Komlós/Beck-Fiala, ζ(5), poset linear-extension, Graham's, Hamilton-Perelman, the OpenAI
+mass-disclosure collection). Two genuinely quiet since creation, actively probed this session on
+their own evidence channels (MathOverflow thread re-checked; targeted searches for a Lean repo/
+referee reaction), found nothing new, moved to `dormant`: "The Hopf problem — a complex structure
+on S⁶" (61 days) and "Resolution of Lehmer's 1965 permutation conjecture" (60 days). A third,
+Graham's rearrangement conjecture's own probe (searching for the still-open general-finite-
+abelian-group case it was watching for) found a genuine NEW follow-on (arXiv:2610.34424,
+2026-10-25) — held NOT dormant, evidence appended. Two further 55-60-day candidates (Linear
+Hadwiger Conjecture, 2026 Nobel Prize in Physics) not yet probed this session — flag for next.
+Self-heals: mathhelm.org (see above, SELF-HEAL). `tvly` quota heal confirmed (standing good).
+`capture-leak: 4 checked / 4 routed` — all 4 found this session (Serre positivity, Smale's ninth
+problem, the sunflower conjecture, Graham's-rearrangement finite-abelian-group extension) were
+promoted directly to seed trends or appended as evidence (none merely queued, each clears its
+respective bar on its own merits or extends an already-seeded trend); no separate mechanical
+full-ledger re-sweep of all 538 arXiv ids currently on this ledger run this session
+(triage-for-cost, now 7+ sessions running on spot-checks/found-in-context only — standing flag
+for the weekly to decide the cadence). `observation_queue` now ~271 items (soft cap ~40,
+long-standing deliberate over-cap state per domain cadence — no burndown attempted; 2 new items
+this session, see Ledger changes). Convergence check: scanned the queue for the KeyBreak/Cogentic
+factoring sub-theme flagged yesterday — still only 2 independent groups, no 3rd found this
+session; no dedicated full re-scan run (now 7 sessions running without one).
+README.md and SUMMARY.md regenerated in the same commit.

@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -705,7 +705,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Voisin's own cited reduction paper still not independently opened (standing chase item).
 
 ### Resolution of Graham's rearrangement conjecture (additive combinatorics)
-- stage: seed | confidence: high | first_seen: 2026-09-29 | last_evidence: 2026-08-08
+- stage: seed | confidence: high | first_seen: 2026-09-29 | last_evidence: 2026-10-25
 - what: Ronald Graham's 1971 conjecture — that any sequence of distinct nonzero residues mod a
   prime p can be reordered so that all partial sums are distinct — is fully resolved via a
   four-paper chain spanning four independent author groups (2022-2026), each extending the
@@ -730,6 +730,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Graham's Rearrangement Conjecture": extends the resolved prime case to composite cyclic groups
     $\mathbb{Z}_{tp}$, building directly on Pham–Sauermann. Abstract + authors verified via direct
     arXiv API fetch this session.
+  - 2026-10-25 (found 2026-12-01, DORMANCY PROBE catch) — https://arxiv.org/abs/2610.34424 —
+    "Graham's rearrangement conjecture in finite abelian groups": extends the result once more,
+    from the composite-cyclic case above to EVERY sufficiently large finite abelian group (not just
+    cyclic), also resolving a related conjecture of Alspach and Liversidge for large sets. Abstract
+    + date verified via direct arXiv API fetch this session.
 - notes: 2026-09-29 (daily, seed creation): caught via a Quanta Magazine piece ("Mathematicians
   Harness Randomness To Crack a 55-Year-Old Conjecture," 2026-09-28, Shalma Wegsman) found in the
   community-pulse digest sweep; all four arXiv ids opened and verified this session (a ~7-month-old
@@ -767,9 +772,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     genuine follow-on, but not itself a new independent resolution of the main conjecture — the
     general-abelian-group case remains open, as 2602.19989 states explicitly); added as a 5th
     evidence line (within cap) and last_evidence advances 2026-02-17 → 2026-08-08. NOT dormant.
+  - 2026-12-01 (daily, DORMANCY PROBE catch, NOT dormant): the general-abelian-group open question
+    flagged by the W48 probe above is itself now resolved — arXiv:2610.34424 (2026-10-25, found via
+    this session's search-based probe of exactly that open question) extends the result to every
+    sufficiently large finite abelian group. Added as a 6th evidence line; last_evidence advances
+    2026-08-08 → 2026-10-25. Genuinely active follow-on chain, not quiet — stays `seed`/`high`.
 
 ### The Hopf problem — a complex structure on S⁶ (Alpöge/Claude, 1947 problem)
-- stage: seed | confidence: medium | first_seen: 2026-10-01 | last_evidence: 2026-09-27
+- stage: dormant | confidence: medium | first_seen: 2026-10-01 | last_evidence: 2026-09-27
 - what: Heinz Hopf's 1947 problem — does the six-dimensional sphere S⁶ admit an integrable complex
   structure? — one of the most famous open problems in differential geometry (Borel–Serre: only S²
   and S⁶ even admit *almost*-complex structures). Levent Alpöge (Anthropic), using an internal
@@ -810,9 +820,18 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   there is no completed peer review and open mathematician-level disagreement on correctness. Watch
   for: a peer-reviewed outcome, direct confirmation/refutation from a named specialist, or the
   Alexeev Lean repo opened and verified directly.
+  - 2026-12-01 (daily, DORMANCY PROBE → dormant): 61 days since this ledger started tracking
+    (first_seen), with no further activity found. Probed on the channels this trend's own evidence
+    comes from: the MathOverflow "Is there a complex structure on the 6-sphere?" thread (opened
+    directly this session) is UNCHANGED since the original Aug-23/24 comments — no new answer, no
+    resolution of the "mixed reaction" noted at creation; a targeted search for the reported
+    Alexeev Lean repo and for any peer-reviewed outcome found nothing newer than this trend's
+    existing evidence. Genuinely quiet, not a capture failure — moved to `dormant` per the domain-
+    cadence 60-day window (AGENTS.md § Domain cadence). Re-check on any future signal naming Alpöge,
+    Viaclovsky, Engel, or S⁶ specifically.
 
 ### Resolution of Lehmer's 1965 permutation conjecture (neighbor-swap Hamiltonicity)
-- stage: seed | confidence: medium | first_seen: 2026-10-02 | last_evidence: 2026-10-02
+- stage: dormant | confidence: medium | first_seen: 2026-10-02 | last_evidence: 2026-10-02
 - what: D.H. Lehmer conjectured in 1965 that the permutations of every multiset admit an
   "imperfect Hamiltonian traversal" by adjacent (neighbor) swaps — posed as an unsolved research
   problem in Knuth's *The Art of Computer Programming*. Tom Verhoeff (TU Eindhoven), who in 2017
@@ -838,6 +857,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   weighting a machine-checked formalization above the usual unrefereed-single-author floor. Watch
   for: the Lean repository itself opened and verified directly (not yet done this session — only
   the arXiv abstract was read), and any community/referee reaction.
+  - 2026-12-01 (daily, DORMANCY PROBE → dormant): 60 days since first_seen, zero follow-on evidence
+    added since creation. Probed this session: a targeted search for Verhoeff's Lean repository and
+    for any community/referee reaction on this specific conjecture found nothing beyond the
+    original arXiv preprint (a same-named but UNRELATED repo, `dillon-11/lehmer-E10`, concerns
+    Lehmer's 1933 Mahler-measure conjecture, not this permutation conjecture — confirmed distinct,
+    not a match). Genuinely quiet — moved to `dormant` per the domain-cadence 60-day window
+    (AGENTS.md § Domain cadence). Re-check on any future signal naming Verhoeff or the neighbor-swap
+    graph construction specifically.
 
 ### Proof of the Linear Hadwiger Conjecture (Norin–Steiner, GPT-6 Astra-assisted)
 - stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-10-04
@@ -1447,6 +1474,58 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Yanki Lekili and Nick Sheridan, both established symplectic/mirror-symmetry geometers —
     resolving the standing "author identity not independently confirmed" flag from 2026-10-23.
     Not a substantive change; no last_evidence advance (predates 2026-11-01).
+  - 2026-12-01 (daily): THREE further result families promoted out to their own seed trends this
+    session, each via independent expert engagement found through a `mathhelm.org` re-heal
+    (see `logs/strategy_notes.md`): result family #380 ("Strongly polynomial-time linear
+    programming" → Smale's ninth problem, companion to the already-promoted polynomial-Hirsch
+    trend), result family #379's sunflower manuscript (→ the Erdős–Rado sunflower conjecture,
+    companion to the already-promoted matrix-multiplication-exponent trend), and the Sep-23
+    "Positivity of Serre's Intersection Multiplicity" manuscript (→ its own trend below) — all per
+    the BATCH PRODUCERS "promoted when it later clears the bar" rule. No last_evidence change
+    (these are the SAME Oct-6/ongoing disclosure batch, not new intake to this collection trend
+    itself).
+
+### Resolution of Serre's intersection-multiplicity positivity conjecture, including ramified mixed characteristic (OpenAI; independent simplification by Linquan Ma)
+- stage: seed | confidence: low | first_seen: 2026-12-01 | last_evidence: 2026-11-24
+- what: axis-1 LANDMARK CLAIM (commutative algebra), CAPTURE-LEAK BACKFILL (~70 days stale): Serre's
+  1965 "Local Algebra" lecture notes posed three intersection-multiplicity conjectures for a
+  commutative Noetherian regular local ring $(R,\mathfrak m)$ and finite modules $M,N$ with
+  $M\otimes_R N$ of finite length: vanishing, nonnegativity, and (when $\dim M+\dim N=\dim R$)
+  STRICT POSITIVITY of $\chi^R(M,N)$. Serre himself proved positivity in equicharacteristic/
+  unramified settings; Gabber later proved nonnegativity unconditionally; P. Roberts and,
+  independently, Gillet–Soulé proved positivity via algebraic K-theory and local Chern characters
+  in several cases — but the general RAMIFIED MIXED-CHARACTERISTIC case of positivity remained
+  open for decades. This OpenAI preprint claims the FULL, unconditional positivity conjecture —
+  every regular local ring, no characteristic/ramification restriction — via a descent result on
+  rational K-theory with support plus a construction identifying asymptotic complexes with perfect
+  complexes over a derived ring. Independently engaged within ~2 months: Linquan Ma (Purdue; an
+  established expert in mixed-characteristic commutative algebra via perfectoid/$A_{\inf}$
+  techniques) published "A short proof of Serre positivity," explicitly building on and
+  simplifying one of the two main steps of the OpenAI proof (substituting a "reduction to the
+  diagonal via $A_{\inf}$" trick for the asymptotic-complexes step) while relying on the OTHER step
+  as given — a genuine but PARTIAL independent engagement (confirms the shape/plausibility of the
+  result and simplifies part of it, short of an independent from-scratch re-verification of the
+  whole proof). 61 years old (≥15) and a named, foundational conjecture in commutative algebra —
+  clears the landmark bar on long-standing AND independently-engaged-by-an-expert grounds. MAXIMUM
+  hype-skepticism caution: still wholly AI-generated, unrefereed, and only partially independently
+  checked.
+- evidence:
+  - 2026-09-23 — https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf
+    — OpenAI, "Positivity of Serre's Intersection Multiplicity" (result family #193 per `CONTENTS.md`):
+    Theorem 1.1, unconditional strict positivity for every regular local ring. PDF opened directly
+    via `raw.githubusercontent.com` and read (`pdftotext`) this session.
+  - 2026-11-24 — https://arxiv.org/abs/2611.31796 — Linquan Ma, "A short proof of Serre positivity":
+    opens by stating "Recently, OpenAI found a proof of the positivity of Serre's intersection
+    multiplicity," then gives a simplified proof of one of its two main steps via an
+    $A_{\mathrm{inf}}$-construction "reduction to the diagonal" trick. Abstract + full text verified
+    via direct arXiv API fetch this session.
+- notes: 2026-12-01 (daily, seed creation + capture-leak backfill): the OpenAI preprint sat
+  uncaptured for ~70 days (part of the already-tracked mass-disclosure collection trend's long
+  tail, result family #193, never individually surfaced) until Linquan Ma's independent
+  simplification appeared in today's math.KT Amendment-J full-abstract pass; promoted out per the
+  BATCH PRODUCERS "clears the bar later" rule. Watch for: a full independent re-verification of the
+  OTHER (descent/asymptotic-complexes) step Ma's paper does not re-derive; any commutative-algebra
+  community commentary beyond Ma (MathOverflow, AMS Notices).
 
 ### First operating thorium-229 nuclear clocks (Vienna + Beijing, independent teams)
 - stage: seed | confidence: medium | first_seen: 2026-10-08 | last_evidence: 2026-10-07
@@ -3934,6 +4013,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     yet endorsement of correctness) — raises confidence `low`→`medium` per the landmark bar's
     "independently engaged by experts" prong; `high` still requires a second independent
     authoritative source or sustained confirmation. Watch for: De Loera's seminar outcome.
+  - 2026-12-01 (daily, capture-leak correction): the same Kalai post (read in full again this
+    session via a `mathhelm.org` re-heal) was itself titled "...and Other Big News on Linear
+    Programming" — it independently engages a SEPARATE, companion claim from the same result
+    family (the "Strongly polynomial linear programming" manuscript, resolving Smale's ninth
+    problem) that the 11-30 session's capture missed; promoted to its own seed trend today (see
+    "OpenAI's claimed resolution of Smale's ninth problem" below) rather than folded in here, since
+    it is a distinct theorem statement with its own fame/history independent of the Hirsch result.
 
 ### Google Cogentic's unconditional classical algorithms for integer factorization and discrete logarithm
 - stage: seed | confidence: low | first_seen: 2026-11-26 | last_evidence: 2026-11-25
@@ -4024,10 +4110,106 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   sources or sustained multi-week confirmation). Watch for: journal acceptance; any structural-
   graph-theory community reaction beyond Baez.
 
+### OpenAI's claimed resolution of Smale's ninth problem (strongly polynomial-time linear programming)
+- stage: seed | confidence: medium | first_seen: 2026-12-01 | last_evidence: 2026-11-24
+- what: axis-1 LANDMARK CLAIM (optimization / theoretical computer science), CAPTURE-LEAK BACKFILL
+  (~7 days stale): Smale's ninth problem (Steve Smale's 1998 "Mathematical Problems for the Next
+  Century" list; the question itself traces to Megiddo and, for real-valued data, Tarjan) asks for
+  a STRONGLY polynomial-time algorithm for linear programming — one whose number of arithmetic
+  steps is polynomial in the numbers of variables/constraints alone, with no dependence on the bit
+  length of the input (unlike Khachiyan's 1979 ellipsoid method or Karmarkar's 1984 interior-point
+  method, both polynomial only in bit length). This OpenAI preprint (same Nov-24 release/result
+  family as the already-tracked polynomial-Hirsch-conjecture disproof below — the two are companion
+  manuscripts in one result family) claims a deterministic strongly polynomial algorithm for LP
+  over arbitrary real coefficients (also yielding strongly polynomial convex quadratic programming,
+  and a strongly polynomial algorithm for deterministic finite turn-based perfect-information
+  mean-payoff/stochastic games — Gil Kalai's "Backgammon is in P" framing, resolving a question he
+  posed on his blog in 2011). Independently engaged the SAME DAY it was released: Gil Kalai (who
+  ran two Polymath projects directly on LP-diameter/complexity questions) devoted a detailed blog
+  post to it, situating it against Megiddo/Tarjan/Smale's original question and reporting Jesus De
+  Loera is organizing a seminar to study it; Ilan Adler's commentary (quoted in the same post) adds
+  substantive technical engagement. Clears the landmark bar on both prongs: long-standing (1998,
+  28 years, predates even Smale by Megiddo's 1980s question) AND celebrated/independently engaged.
+  MAXIMUM hype-skepticism caution nonetheless: a 7-day-old, wholly AI-generated, unrefereed claim —
+  track the vetting outcome, not the claim.
+- evidence:
+  - 2026-11-24 — https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf
+    — OpenAI, "Strongly polynomial linear programming": Theorem 1, a deterministic strongly
+    polynomial algorithm for LP over arbitrary real coefficients, answering Smale's ninth problem;
+    also gives strongly-polynomial convex QP and strongly-polynomial/polynomial-bit algorithms for
+    deterministic/stochastic perfect-information mean-payoff games. PDF opened directly via
+    `raw.githubusercontent.com` and read (`pdftotext`) this session.
+  - 2026-11-28 — https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/
+    — Gil Kalai, "...and Other Big News on Linear Programming": independent exposition of Theorem 2
+    (strongly polynomial LP) and Theorem 3 (strongly polynomial stochastic-game solving), with
+    historical context (Khachiyan 1979, Karmarkar 1984, his own 2011 "Is Backgammon in P?" post)
+    and Ilan Adler's commentary; reports Jesus De Loera is convening a seminar. Opened directly
+    this session.
+- notes: 2026-12-01 (daily, seed creation + capture-leak backfill): this result sat uncaptured for
+  ~7 days despite the 2026-11-30 daily having READ Kalai's blog post in full (it captured only the
+  post's Hirsch-conjecture half, missing that the post's own title — "...and Other Big News on
+  Linear Programming" — flagged a second, separate, arguably bigger claim) — a genuine capture
+  leak, found this session via a `mathhelm.org` full read (newly re-healed this session, see
+  `logs/strategy_notes.md`) surfacing the companion thread directly. Also surfaces a candidate
+  THIRD sub-result (Backgammon/stochastic-perfect-information-games) from the same paper, folded in
+  here rather than split out (same theorem statement, same evidence). Watch for: De Loera's seminar
+  outcome; any further specialist (LP-complexity / combinatorial-optimization) commentary beyond
+  Kalai/Adler.
+
+### OpenAI's claimed resolution of the Erdős–Rado sunflower conjecture
+- stage: seed | confidence: medium | first_seen: 2026-12-01 | last_evidence: 2026-11-24
+- what: axis-1 LANDMARK CLAIM (extremal combinatorics), CAPTURE-LEAK BACKFILL (~7 days stale): the
+  Erdős–Rado sunflower conjecture (1960) asks whether, for each fixed number of petals $r$, the
+  largest family of $k$-element sets containing no $r$-sunflower is bounded by $B_r^k$ for a
+  constant $B_r$ depending only on $r$ (not $k$) — i.e. a bound EXPONENTIAL in $k$ with a FIXED
+  base, sharpening the classical $k!(r-1)^k$ bound. (The 2019 Alweiss–Lovett–Wu–Zhang near-
+  exponential bound, widely covered including by Quanta, was itself treated as a major breakthrough
+  without fully resolving the fixed-base form.) This OpenAI preprint claims a full proof, with an
+  explicit bound $\log B_r = O((\log r)^4(\log\log(2r))^{5/2})$. Part of the same Nov-24 release
+  bundle (result family) as the already-tracked matrix-multiplication-exponent trend (the bundling
+  paper, "Euclidean tensor geometry and its applications to complexity and combinatorics," packages
+  the sunflower bound alongside the $\omega=9/4$ claim and circuit-lower-bound claims; see that
+  trend). Independently engaged the SAME DAY: Gil Kalai — who personally ran Polymath10 (2015/2016)
+  specifically on this conjecture — states on his blog that "[t]he Erdos-Rado sunflower conjecture
+  that we tried to solve in Polymath10 is correct!", crediting the Nov-24 OpenAI release. Clears the
+  landmark bar: long-standing (66 years, ≥15) AND celebrated (one of extremal combinatorics' most
+  famous open problems) AND independently engaged by a non-author expert with direct personal
+  history on the exact question. MAXIMUM hype-skepticism caution: a 7-day-old, wholly AI-generated,
+  unrefereed claim — Kalai's post endorses the PROBLEM'S significance and his own history with it,
+  not (yet) a line-by-line verification of the proof.
+- evidence:
+  - 2026-11-24 — https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf
+    — OpenAI, "An exponential bound for sunflowers": Theorem 1.1, for every $r\ge3$ a family of
+    distinct sets of size $\le k$ with no $r$-sunflower has at most $B_r^k$ members, $B_r$
+    depending only on $r$ — the fixed-petal sunflower conjecture of Erdős and Rado. PDF opened
+    directly via `raw.githubusercontent.com` and read (`pdftotext`) this session.
+  - 2026-11-28 — https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/
+    — Gil Kalai's post names this as resolving "both problems" he posed in Polymath3/Polymath10,
+    linking directly to this paper for the sunflower half. Opened directly this session (same post
+    as the Smale's-ninth-problem trend above — a single post independently engaging THREE distinct
+    landmark claims from the same Nov-24 batch).
+- notes: 2026-12-01 (daily, seed creation + capture-leak backfill): found via the same `mathhelm.org`
+  re-heal (see the Smale's-ninth-problem trend above) and confirmed directly against
+  `github.com/openai/math`'s own `CONTENTS.md` (result family #379). Distinct from, but bundled in
+  the same source family as, the already-tracked matrix-multiplication-exponent trend (ω=9/4) — a
+  one-line cross-reference added there. Watch for: any extremal-combinatorics specialist reaction
+  beyond Kalai; whether Alweiss/Lovett/Wu/Zhang or other 2019-breakthrough authors comment.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-11-30 (found 2026-12-01, SIGNIFICANT BUT OFF-AXIS — logged for the record, not tracked) —
+  Anthropic released four theoretical papers on lattice cryptography (using unreleased Claude
+  models), including a quantum algorithm for integral/module lattices and an assessment of its
+  real-world impact on ML-KEM/ML-DSA/HAWK; reviewed pre-release by outside cryptographers and the
+  US government (per Anthropic's own announcement). Hacker News front page, 461 + 217 points.
+  Verified real (not a misattribution, unlike the prior session's KeyBreak rumor) via `tvly
+  search` this session; NOT opened at the primary-source level. OUT OF SCOPE for this ledger: this
+  is quantum-ALGORITHM/cryptanalysis TECHNOLOGY (attacking post-quantum cryptography), the sibling
+  quantum-computing radar's beat per this ledger's own axis-4 scope note ("track the physics/math,
+  not the machine") — queued here only so a genuinely significant off-axis item isn't silently
+  dropped, per the exploration-slot convention. Do not promote to a trend on this ledger.
 - 2026-11-26 — "The KeyBreak Cryptanalysis Agent" (Qi Wang, Zhian Qian, Changhao Yuan, Juanru Li,
   Xiaogang Zhou, Shi Bai, Yu Yu — Shanghai Jiao Tong University, East China Normal University,
   China Telecom Quantum Information Technology Group; base model GPT-6 Astra), "Provable Integer
@@ -5961,6 +6143,17 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-11-24 (shelf-added 2026-12-01) — [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) —
+  a claimed deterministic strongly polynomial-time algorithm for linear programming, answering
+  Smale's ninth problem (1998) — open since Megiddo first posed the question in the 1980s.
+  Independently engaged the same week by Gil Kalai, who situates it against Khachiyan (1979) and
+  Karmarkar (1984) and reports a seminar is being organized to study it. See the matching new seed
+  trend above.
+- 2026-11-24 (shelf-added 2026-12-01) — [An exponential bound for sunflowers](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) —
+  a claimed full proof of the Erdős–Rado sunflower conjecture (1960), sharpening the 2019
+  Alweiss–Lovett–Wu–Zhang near-exponential bound to the fixed-base exponential form Erdős and Rado
+  originally asked for. Gil Kalai, who ran Polymath10 on exactly this question, calls it resolved.
+  See the matching new seed trend above.
 - 2026-08-24 (shelf-added 2026-11-30) — [Three-edge-coloring apex cubic graphs](https://arxiv.org/abs/2608.22870) —
   Inoue–Kawarabayashi–Matsuo–Miyashita–Mohar–Sonobe's proof of Tutte's 1966 Snark Conjecture, via a
   constructive reducibility/discharging procedure that also gives a new, independent proof route to

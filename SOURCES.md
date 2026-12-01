@@ -215,9 +215,14 @@ Experiments & data-release collaborations (the real "new-artifact drop" of this 
   and the Mark Lewko Kakeya-maximal-inequality discussion thread — plus continued use 11-20)]** —
   AI-WATCH-LANE PRIMARY, same self-publication/discussion-forum pattern as mathcommunity.github.io/
   oai-math-revised; real-name/verified-institutional-email registration, no AI-training use of
-  content. No RSS located yet; access via direct `curl -A "Mozilla/5.0"`/`WebFetch` on
-  `mathhelm.org` (the "Recent activity" listing is the what's-new surface). Fold into the DAILY-tier
-  AI-watch-lane sweep going forward.
+  content. **HEALED 2026-12-01 (daily, closes the 3+-session unreadable-listing problem): a clean
+  Atom feed exists at `https://mathhelm.org/feed.atom`** (plain `curl -A "Mozilla/5.0"`, 200 OK,
+  full post titles + author + summary, sorted newest-first — verified this session) — prefer this
+  feed going forward over scraping the JS-rendered HTML front page (which has no embedded
+  JSON/API data reachable from static HTML; `tvly extract` on the plain page or on `/?sort=new`
+  also works as a secondary method and renders full thread content including replies). This
+  session's `/?sort=new` read via `tvly extract` surfaced a significant capture-leak cluster (see
+  TRENDS.md: the Smale's-ninth-problem and Erdős–Rado-sunflower seed trends, both ~7 days stale).
 
 Mathematics institutes — **[WEEKLY-SWEPT tier]** (Perimeter, Clay, IAS above also move here; weekly operator sweeps):
 - IHES — https://www.ihes.fr/en/ · SLMath (ex-MSRI) — https://www.slmath.org/ · MPIM Bonn — https://www.mpim-bonn.mpg.de/ · Fields Institute — https://www.fields.utoronto.ca/ · Isaac Newton Institute — https://www.newton.ac.uk/ **[all verified 2026-07-02; HTML → `tvly extract`]** — major mathematics institutes (programs, results, workshops). SLMath DEGRADED a 3rd consecutive weekly on `tvly extract` (W41 2026-10-10: "Failed to fetch url" again) — crossed the heal-owed bar this session; HEALED: `WebFetch` directly on `https://www.slmath.org/news` returns the page cleanly (no JS-shell/empty-body issue) — prefer `WebFetch` first going forward for this source, `tvly search "slmath.org news <year>"` as fallback. **REGRESSED 2026-10-17 (W42): the W41 WebFetch heal no longer works — WebFetch now returns only the page `<title>` with no body, `tvly extract` fails outright ("Failed to fetch url"), and direct `curl` returns a 200 but only a 3.5KB JS-shell with no news content — a genuine new JS-render block, not a transient. Only `tvly search "slmath.org news October 2026"` recovers any content (partial — surfaced 2 items, not a full "what's new" browse). First occurrence of this specific failure mode (3rd distinct failure mode on this source overall) — not yet heal-owed, re-test next weekly before escalating. STILL DEGRADED 2026-10-31 (W44, 4th consecutive weekly): `tvly` was quota-exhausted this session (no fallback available) and plain `curl -A "Mozilla/5.0"` returns 200 but still only the 3.5KB JS-shell (`<title>` only, no body) — same W42 failure mode persists; crosses heal-owed again, no new fix found this session (flag for W45: try a headless-render path or `tvly extract` once quota resets).** **HEAL-OR-REMOVE DECISION (2026-11-07, W45, 5th

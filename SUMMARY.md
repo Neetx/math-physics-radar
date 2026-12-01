@@ -1,6 +1,8 @@
-# Math-Physics Radar — 2026-11-30
+# Math-Physics Radar — 2026-12-01
 
-- **New trend** · [Tutte's Snark Conjecture, proved](TRENDS.md#proof-of-tuttes-snark-conjecture-1966--and-a-new-proof-of-the-four-color-theorem) — a 1966 problem resolved, also yielding a new proof of the Four Color Theorem.
-- **Stage** · [OpenAI's polynomial Hirsch disproof](TRENDS.md#openais-claimed-disproof-of-the-polynomial-hirsch-conjecture) low → medium — [Gil Kalai's analysis](https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/): independent expert engagement, a seminar planned.
-- **New** · [A Machine-Certified Degree-1,109 Counterexample](https://hexagonmath.org/2611.01296v1) — new lowest-degree record for Smale's Mean Value Conjecture counterexamples (→ [Smale's mean value conjecture](TRENDS.md#resolution-of-smales-mean-value-conjecture-1981--supd-kd4-hexagonmath-ai-assisted-unrefereed-preprint--claim)).
-- **Study pick** · [Three-edge-coloring apex cubic graphs](https://arxiv.org/abs/2608.22870) — the Snark Conjecture proof, worth reading for its new route to the Four Color Theorem.
+- **New trend** · [OpenAI's claimed resolution of Smale's ninth problem](TRENDS.md#openais-claimed-resolution-of-smales-ninth-problem-strongly-polynomial-time-linear-programming) — a strongly polynomial algorithm for linear programming (claim).
+- **New trend** · [OpenAI's claimed resolution of the Erdős–Rado sunflower conjecture](TRENDS.md#openais-claimed-resolution-of-the-erdsrado-sunflower-conjecture) — fixed-base exponential bound on sunflower-free families (claim).
+- **New trend** · [Resolution of Serre's intersection-multiplicity positivity conjecture](TRENDS.md#resolution-of-serres-intersection-multiplicity-positivity-conjecture-including-ramified-mixed-characteristic-openai-independent-simplification-by-linquan-ma) — full positivity, including ramified mixed characteristic (claim).
+- **New** · [A short proof of Serre positivity](https://arxiv.org/abs/2611.31796) — an independent simplification of one step of the proof above (preprint).
+- **Study pick** · [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) — answers a 1998 question of Smale on linear programming.
+- **Study pick** · [An exponential bound for sunflowers](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) — proves the 1960 Erdős–Rado sunflower conjecture.
