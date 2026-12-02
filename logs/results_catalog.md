@@ -2230,3 +2230,23 @@ Read only what a decision needs; this file is not part of a run's default read.
 - notes: 2026-11-20 (daily, seed creation): caught via the 35-category arXiv RSS sweep; a
   foundational comparison theorem in the Casselman-Wallach theory of admissible representations,
   no outside engagement found yet.
+
+- 2026-12-02 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, ~45 items beyond the
+  5 individually triaged this session — see `TRENDS.md` observation_queue for those): a
+  per-submitter concentration cluster from Robert Kadlec (six same-day "Explicit effective
+  irrationality measures" papers on ζ(3)/ζ(4)/ζ(5)/L(2,χ₋₃)/Catalan's constant, hexagon ids
+  2612.00136–2612.00151 approx.) and from Christopher D. Long (five same-day permutation-statistics
+  papers on Luce/Sukhatme permutations, hexagon ids 2612.00167–2612.00174); a #P-completeness
+  result on counting reduced decompositions "contributed" by Igor Pak but disclosed as "fully
+  written by ChatGPT-6 Pro in response to a single prompt" with no mathematical contribution
+  claimed by the named contributor (hexagon:2612.00176); a disputed refutation of the "cubic grid
+  conjecture of Arends, Ouaknine, and Wampler" (hexagon:2612.00181); a claimed refutation of
+  twelve residue classes of Grünbaum's 2010 conjecture on point sets with few lines through every
+  point (hexagon:2612.00175); two Floris Alderliefste "Connes's cutoff trace formula" papers
+  (over the rationals and over number fields, hexagon:2612.00153/2612.00155) that cite the
+  already-tracked Alpöge RH/GRH claim as an established theorem (unverified by this radar — flagged
+  for that trend's own watch); and routine technical results (envy-free cake cutting, a Mingxuan Wu
+  conjecture STATEMENT with no resolution claimed, queen-domination-number certification, Erdős
+  Problem 1132, an elementary Erdős-pentagon-bound proof). None individually opened/verified this
+  session; title-triage only. No referee/human-review signal on any item (hexagonmath's own
+  provenance disclosures: "Primarily AI-generated," "No human has checked" on most).

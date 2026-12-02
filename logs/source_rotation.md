@@ -6139,3 +6139,59 @@ this session, see Ledger changes). Convergence check: scanned the queue for the 
 factoring sub-theme flagged yesterday — still only 2 independent groups, no 3rd found this
 session; no dedicated full re-scan run (now 7 sessions running without one).
 README.md and SUMMARY.md regenerated in the same commit.
+
+2026-12-02 (daily, ~scheduled) — TOOLING NOTE: `tvly` CLI was missing this session; reinstalled via
+`pip install -q tavily-cli` per AGENTS.md fallback instruction (succeeds, though the CLI prints its
+own PyPI-deprecation notice each call — noted for the weekly, not yet heal-owed, still functional).
+Direct `curl`/arXiv-API access is proxy-403'd in this environment for export.arxiv.org; worked around
+via `WebFetch` on `arxiv.org/list/<cat>/recent` and `arxiv.org/abs/<id>` pages throughout (both work
+cleanly) and `tvly search` for Reddit/MathOverflow. Primary-feed sweep (radar-source-sweep): arXiv
+category-rotation this session covered math.AG (50/273 shown), math.CO (50/180), hep-th (50/100),
+gr-qc (50 shown), quant-ph (50/186), cs.CC (exploration slot, see below) via `/recent` listing pages
+(the plain RSS feeds for math.NT/math.CO/hep-th were EMPTY at fetch time — no items posted yet for
+today's cycle, a timing gap not a break; `/list/<cat>/recent` carries the actual Tue 1 Dec batch).
+INSPIRE-HEP most-recent query opened but returned off-axis instrumentation/engineering records (the
+`q=date today` syntax is not the Amendment-G-fixed form; citation-chase syntax is a weekly-tier task,
+not retried this session). SciPost API opened (healthy, 15 most-recent — found the already-tracked
+thorium-clock PRL's sibling SciPost items, all routine/off-axis). PRL RSS opened (36/~60 shown — KEY
+CATCH: the thorium-229 nuclear-clock trend's founding preprint is now published, PRL 2026-11-30, see
+TRENDS.md). Quantum journal opened (30 items, all routine quantum-info/computing, 0 on-axis catch for
+the foundations/entanglement-theory axis beyond what's already tracked). CERN Courier opened (feed
+large/truncated, 4 items visible, all routine). Fermilab news opened (10 items, all routine —
+DUNE/SURF construction progress, prize announcements). hexagonmath `/rss/all` opened — LARGE batch
+(50+ items spanning Dec 1-2): 5 individually triaged (S⁶ series reactivating the Hopf-problem trend,
+Mumford-Tate/Ogus, Grothendieck-conjectures counterexamples, a "Igor Pak"-contributed #P-completeness
+result, plus Zilber-Pink/Y(1)³ from arXiv not hexagonmath); remainder bundled to
+`logs/results_catalog.md` per BATCH PRODUCERS (Robert Kadlec 6-paper and Christopher D. Long 5-paper
+same-day concentration clusters flagged). openai/math `history.md` 503'd this session (not retried via
+`raw.githubusercontent.com` — flag for next session); anthropic.com/research and openai.com/research
+opened directly (both current only to mid/late Nov, nothing newer found beyond what's already
+tracked). AGMAI, DESI, IceCube all opened (all current only through late Oct/Nov, nothing new).
+Community pulse (radar-pulse): Terence Tao opened (3 posts incl. a new axis-5 discovered-source
+candidate, "Physics and Prompts" — staged in TRENDS.md queue), Not Even Wrong/Woit opened (10 posts —
+"The Shepherds Release the Flock" already captured by the 2026-11-27 daily, no action needed), Gil
+Kalai opened (10 posts, all already-tracked through Nov 28), Matt Strassler opened (1 new post,
+commentary/no primary), Backreaction/Hossenfelder opened successfully (HEALED — 1st clean fetch after
+the standing degraded flag; 25 items, all routine pop-sci, 0 on-axis), Quanta opened (5 items, all
+off-axis/philosophy-of-biology), Hacker News front_page opened (30 items via Algolia API, nothing
+on-axis beyond already-tracked Quanta/physics-philosophy piece), MathOverflow opened via `tvly search`
+fallback (WebFetch direct access still fails per the standing note) — surfaced routine chatter on the
+Alpöge RH trend (already tracked) and a closed meta-question (not evidence). r/math/r/mathematics
+opened via `tvly search --include-domains reddit.com` fallback (direct `.rss` still blocked per the
+standing domain-wide note) — surfaced only already-tracked Alpöge-RH chatter and one dead-end lead
+(a Reddit post attributing an August-2026 Scientific American Maynard quote to "the recent RH proof" —
+checked directly, confirmed OLD material about the Claude zeta-zeros-simplicity result, not new, no
+action). Mathstodon, YouTube/PIRSA, SciRate NOT reached this session — flag for next daily.
+Repo/release watch (radar-repo-watch): mathlib4 `releases.atom` opened (master-2026-12-01 daily tag,
+routine); lean4/rocq not re-checked this session (flag). Exploration slot (radar-explore): cs.CC
+(off-axis rotation, following nlin.SI on 12-01) — 50/89 items read regardless of sub-topic; nothing
+cleared the landmark bar (a couple of conditional/AI-assisted algebraic-complexity claims noted,
+below-bar). DORMANCY PROBE: no trend crosses the 60-day first_seen/last_evidence line exactly today;
+Linear Hadwiger Conjecture (57d) and the 2026 Nobel Prize in Physics (56d) remain the nearest
+upcoming candidates — not yet due. Self-heal: Backreaction/Hossenfelder's standing 3-session-failure
+flag is CLOSED this session (clean fetch, see above). `capture-leak`: today's 7 new primaries (6
+individually captured + 1 catalog bundle) all routed same-session; no separate mechanical full
+544-id re-sweep run (triage-for-cost, now 8+ sessions on spot-checks only — standing flag for the
+weekly to decide the cadence). `observation_queue` grows by ~6 items this session (soft cap ~40,
+long-standing deliberate over-cap state per domain cadence). Convergence check: no new ≥3-group
+cluster found. README.md and SUMMARY.md regenerated in the same commit.

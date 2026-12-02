@@ -1,8 +1,5 @@
-# Math-Physics Radar — 2026-12-01
+# Math-Physics Radar — 2026-12-02
 
-- **New trend** · [OpenAI's claimed resolution of Smale's ninth problem](TRENDS.md#openais-claimed-resolution-of-smales-ninth-problem-strongly-polynomial-time-linear-programming) — a strongly polynomial algorithm for linear programming (claim).
-- **New trend** · [OpenAI's claimed resolution of the Erdős–Rado sunflower conjecture](TRENDS.md#openais-claimed-resolution-of-the-erdsrado-sunflower-conjecture) — fixed-base exponential bound on sunflower-free families (claim).
-- **New trend** · [Resolution of Serre's intersection-multiplicity positivity conjecture](TRENDS.md#resolution-of-serres-intersection-multiplicity-positivity-conjecture-including-ramified-mixed-characteristic-openai-independent-simplification-by-linquan-ma) — full positivity, including ramified mixed characteristic (claim).
-- **New** · [A short proof of Serre positivity](https://arxiv.org/abs/2611.31796) — an independent simplification of one step of the proof above (preprint).
-- **Study pick** · [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) — answers a 1998 question of Smale on linear programming.
-- **Study pick** · [An exponential bound for sunflowers](https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) — proves the 1960 Erdős–Rado sunflower conjecture.
+- **New trend** · [Manickam–Miklós–Singhi conjecture](TRENDS.md#resolution-of-the-manickammiklssinghi-conjecture-1988) — a 1988 extremal-set-theory conjecture resolved, with extremal-family uniqueness and a stability theorem.
+- **New** · [Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of 229Th](http://link.aps.org/doi/10.1103/kpbs-7d6l) — the founding thorium-229-clock preprint is now peer-reviewed and published in PRL (→ [First operating thorium-229 nuclear clocks](TRENDS.md#first-operating-thorium-229-nuclear-clocks-vienna--beijing-independent-teams)).
+- **Stage** · [The Hopf problem on S⁶](TRENDS.md#the-hopf-problem--a-complex-structure-on-s-alpgeclaude-1947-problem) dormant → seed — [The (3,4,∞) family of complex six-spheres. IV](https://hexagonmath.org/2612.00165): a wholly AI-generated, unchecked follow-on extends the construction (claim).

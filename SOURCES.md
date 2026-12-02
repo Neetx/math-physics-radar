@@ -679,6 +679,14 @@ cleared from this staging list.
   full); no "what's new" index page located at this domain beyond the single PDF URL. HELD below
   the ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no
   feed found, not on arXiv.
+- physicsandprompts (a new physicist-run forum for AI-in-physics discussion, modeled on
+  proofsandprompts.com) — 1 — launch guest post by Marc Klinger, Charlie Cummings, Cynthia Keeler
+  on Terence Tao's blog (2026-11-30) — first seen 2026-12-02 — discovered via the Tao-feed
+  community-pulse sweep; same AI-watch-lane governance/community-infrastructure pattern as
+  proofsandprompts.com/mathcommunity.github.io/mathhelm.org, but physics-side. NOT yet
+  independently opened this session (only Tao's guest-post summary read; the forum's own URL not
+  located/verified). HELD below the ≥2-sighting bar (1 sighting); verify the forum's own URL and
+  open it directly on next sighting.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

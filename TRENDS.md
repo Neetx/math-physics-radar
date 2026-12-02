@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -779,7 +779,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     2026-08-08 → 2026-10-25. Genuinely active follow-on chain, not quiet — stays `seed`/`high`.
 
 ### The Hopf problem — a complex structure on S⁶ (Alpöge/Claude, 1947 problem)
-- stage: dormant | confidence: medium | first_seen: 2026-10-01 | last_evidence: 2026-09-27
+- stage: seed | confidence: medium | first_seen: 2026-10-01 | last_evidence: 2026-12-02
 - what: Heinz Hopf's 1947 problem — does the six-dimensional sphere S⁶ admit an integrable complex
   structure? — one of the most famous open problems in differential geometry (Borel–Serre: only S²
   and S⁶ even admit *almost*-complex structures). Levent Alpöge (Anthropic), using an internal
@@ -805,6 +805,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     examples" — the strongest peer-track-record corroboration signal found this session (an
     established differential geometer treating the base construction as solid enough to extend).
     Abstract + author verified via arXiv API this session.
+  - 2026-12-02 — https://hexagonmath.org/2612.00165 — Floris Alderliefste, "The (3,4,∞) family of
+    complex six-spheres. IV. Smooth monodromy in the group of homotopy seven-spheres": Paper IV of
+    a 5-paper hexagonmath series computing the smooth monodromy of marked torus-fibred complex
+    six-spheres valued in Θ₇≅Z/28, directly citing and building on "Claude and L. Alpöge['s]" 2026
+    manuscript (this trend's founding artifact). MAXIMUM caution: the page's own provenance
+    statement labels the text "Primarily AI-generated" (GPT-5.6 Sol, GPT-6 Astra, Claude Fable 5.2,
+    Claude Opus 5.5) and states plainly "No human has checked the mathematics" — a further
+    AI-generated extension of the construction, NOT independent human corroboration (unlike
+    Viaclovsky/Engel above). Opened directly via `WebFetch` this session.
 - notes: 2026-10-01 (daily, seed creation, COVERAGE-GAP): caught via a Scientific American piece
   ("AI solves 79-year-old math mystery of six-dimensional spheres") found in today's community-pulse
   digest sweep — a 5+ week-late capture (original claim 2026-08-23/24), flagged in today's report as
@@ -829,6 +838,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     existing evidence. Genuinely quiet, not a capture failure — moved to `dormant` per the domain-
     cadence 60-day window (AGENTS.md § Domain cadence). Re-check on any future signal naming Alpöge,
     Viaclovsky, Engel, or S⁶ specifically.
+  - 2026-12-02 (daily, REACTIVATION, dormant → seed): hexagonmath's `/rss/all` batch sweep surfaced
+    a new 5-paper series on this exact construction (Floris Alderliefste, see evidence) — genuine
+    new activity inside what was, as of yesterday, a confirmed-empty dormancy window. Held at
+    `seed`/medium, NOT raised: the new paper is wholly AI-generated with explicit "no human has
+    checked the mathematics" disclosure — a further unverified extension, not the independent
+    human-expert vetting signal this trend is actually watching for. Per-submitter concentration
+    note: Alderliefste also submitted two other hexagonmath items today (queued below) — 1st of
+    several same-day items from this submitter on this ledger. Watch continues for: a peer-reviewed
+    outcome, direct confirmation/refutation from a named specialist, or the Alexeev Lean repo opened
+    and verified directly.
 
 ### Resolution of Lehmer's 1965 permutation conjecture (neighbor-swap Hamiltonicity)
 - stage: dormant | confidence: medium | first_seen: 2026-10-02 | last_evidence: 2026-10-02
@@ -1528,7 +1547,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   community commentary beyond Ma (MathOverflow, AMS Notices).
 
 ### First operating thorium-229 nuclear clocks (Vienna + Beijing, independent teams)
-- stage: seed | confidence: medium | first_seen: 2026-10-08 | last_evidence: 2026-10-07
+- stage: seed | confidence: high | first_seen: 2026-10-08 | last_evidence: 2026-11-30
 - what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind measurement/detection): the first SUSTAINED,
   operating nuclear clocks based on the thorium-229 nuclear isomer transition (long sought for
   ~20 years as a nuclear alternative to electronic atomic clocks, with potential sensitivity to
@@ -1550,12 +1569,23 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     nuclear clock, feedback updated every ~10s over a 30-hour record, fractional frequency
     instability ~1.24x10^-13 at 10^4s. Abstract + full author list verified via arXiv API this
     session.
+  - 2026-11-30 — http://link.aps.org/doi/10.1103/kpbs-7d6l — "Solid-State Nuclear Clock Based on
+    VUV Absorption Spectroscopy of 229Th," Phys. Rev. Lett. (Pengfei Wang, Xu-Fei Yin, Hanlin Wang,
+    ... Yu-Ao Chen): the REFEREE OUTCOME on this trend's founding preprint — same title/author
+    pattern as arXiv:2610.10056 above, now peer-reviewed and published. Title/authors/DOI/date
+    verified via the APS PRL RSS feed this session (the arXiv abstract page's own journal-reference
+    field has not yet updated to reflect the publication).
 - notes: 2026-10-08 (daily, seed creation): caught via Hacker-News-adjacent press chase (NYT
   headline on the front page of community pulse) and the physics.atom-ph arXiv sweep
   independently surfacing the same preprint — convergent discovery. NOT yet located: the specific
   Tsinghua-led and/or TU-Wien-solo Nature paper(s) the press describes as the "second independent
   team" — chase next session (search Nature.com directly, or author names from the press pieces).
   Also added to `study_shelf`.
+- notes: 2026-12-02 (daily, PROMOTION medium → high): the founding preprint's peer-reviewed PRL
+  publication (see evidence) is a genuine referee outcome, clearing the confidence-to-high bar
+  independent of the still-unlocated second-team paper. last_evidence advances 2026-10-07 →
+  2026-11-30. Chase continues: the Tsinghua-led/TU-Wien-solo Nature paper(s) referenced by the
+  original press coverage.
 
 ### Finiteness of planar central configurations for five bodies (Smale's sixth problem)
 - stage: seed | confidence: medium | first_seen: 2026-10-12 | last_evidence: 2026-11-12
@@ -4195,10 +4225,81 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   one-line cross-reference added there. Watch for: any extremal-combinatorics specialist reaction
   beyond Kalai; whether Alweiss/Lovett/Wu/Zhang or other 2019-breakthrough authors comment.
 
+### Resolution of the Manickam–Miklós–Singhi conjecture (1988)
+- stage: seed | confidence: medium | first_seen: 2026-12-02 | last_evidence: 2026-11-30
+- what: axis-1 DOMAIN-CADENCE LANDMARK (extremal/additive combinatorics): a full proof of the
+  Manickam–Miklós–Singhi conjecture (1988) — for $n\ge4k$, every set of $n$ real numbers with
+  nonnegative sum has at least $\binom{n-1}{k-1}$ nonnegative-sum $k$-element subsets — a
+  38-year-old, well-known named conjecture in the field (surveyed repeatedly as a benchmark
+  extremal-set-theory problem). The authors also prove uniqueness of the extremal family and a
+  quantitative stability theorem. Ordinary human-authored result, no AI involvement disclosed —
+  standard unrefereed-preprint caution only, no hype-skepticism escalation needed.
+- evidence:
+  - 2026-11-30 (v1) — https://arxiv.org/abs/2611.41040 — Liangdong Fan, Yaojun Chen, "A proof of
+    the Manickam–Miklós–Singhi conjecture": full resolution, extremal-family uniqueness, and a
+    stability theorem. Abstract + authors + date verified via direct arXiv page fetch this session
+    (math.CO, Tue 1 Dec 2026 listing batch).
+- notes: 2026-12-02 (daily, seed creation): caught via today's math.CO recent-listing title-triage
+  sweep. Clears the landmark bar on long-standing grounds alone (38 years, ≥15); well-known enough
+  within extremal combinatorics to likely draw expert commentary. Watch for: referee outcome,
+  independent citation/engagement, and whether Yaojun Chen's group (Nanjing University) has
+  further related work.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-11-30 — https://arxiv.org/abs/2611.40441 — Bei Niu, Xin Zhang, "A proof of the equitable
+  vertex arboricity conjecture": settles the equitable vertex arboricity conjecture of Wu, Zhang,
+  Li (2013) in full — every simple graph $G$ equitably partitions into $r$ induced forests whenever
+  $r\ge\lceil(\Delta(G)+1)/2\rceil$. Human-authored, clean; below this ledger's landmark bar (13
+  years old, <15-year threshold; not celebrated/independently engaged yet). Opened directly via
+  arXiv API this session (math.CO title-triage sweep).
+- 2026-11-29 — https://arxiv.org/abs/2611.39180 — Georgios Papas, "The Zilber-Pink conjecture for
+  curves in $Y(1)^3$": a preliminary (20pp) proof of the Zilber-Pink conjecture for the curve case
+  in $Y(1)^3$, via a polynomial height bound combining G-functions with an interpolated
+  André-Bombieri Hasse principle. PARTIALLY CONDITIONAL on an unverified primary: the paper's own
+  notes rely on "the author's notes on [an] OpenAI paper" ("Quaternionic division points on curves
+  in the Siegel threefold," not independently opened this session). Cross-referenced to the
+  already-tracked "Tangli Ge's claimed resolution of the Zilber-Pink conjecture for algebraic tori"
+  trend (a different sub-case, same named conjecture) — not merged, not itself a full resolution.
+  Opened directly via WebFetch this session (math.AG title-triage sweep).
+- 2026-12-02 (hexagonmath, AI-generated, BATCH PRODUCERS individual pick) —
+  https://hexagonmath.org/2612.00182 — Sihan Chen, "The Mumford-Tate and Ogus conjectures":
+  CONDITIONAL result only — proves the Mumford-Tate conjecture implies Ogus's absolute Tate
+  conjecture for abelian varieties, with unconditional cases limited to abelian surfaces and
+  geometrically-simple prime-dimension abelian varieties; neither named conjecture is resolved in
+  general. "Primarily AI-generated" (ChatGPT/GPT 6.2 Astra); page states human reviewers checked
+  the main argument and found no errors, but simplification/attribution work is unfinished. Below
+  landmark bar (partial/conditional, not independently engaged). Opened via `WebFetch` this session.
+- 2026-12-02 (hexagonmath, AI-generated, BATCH PRODUCERS individual pick, EXTREME caution) —
+  https://hexagonmath.org/2612.00160 — Floris Alderliefste, "Grothendieck's conjectures on the
+  cohomological dimension of affine schemes": claims counterexamples to three of four conjectures
+  from Grothendieck's unpublished Montpellier notes (cote 31, sheet 84) bounding l-cohomological
+  dimension of excellent affine schemes, plus corrected/partial versions. Page states plainly: text
+  and counterexamples are wholly AI-generated (GPT-6 Astra finding counterexamples, Claude Opus 5.5
+  writing proofs, a separate Claude instance "refereeing") and "No human has checked it; nothing is
+  formalized here." Notable only for the Grothendieck attribution — does NOT clear the landmark bar
+  (not celebrated as a public conjecture, zero independent human engagement). Per-submitter
+  concentration: Alderliefste's 2nd of 3+ same-day items on this ledger today (see also the
+  reactivated Hopf-S⁶ trend above). Opened via `WebFetch` this session.
+- 2026-12-02 (hexagonmath batch, below-bar, not individually evidenced — BATCH PRODUCERS catalog
+  pointer) — a further ~45-item same-day/next-day hexagonmath `/rss/all` batch triaged by title;
+  five items (above) individually opened, the rest bundled to `logs/results_catalog.md` under the
+  hexagonmath producer line, including a per-submitter concentration cluster (Robert Kadlec: six
+  same-day "Explicit effective irrationality measures" papers on ζ(3)/ζ(5)/Catalan's constant/
+  Euler-Mascheroni-adjacent constants; Christopher D. Long: five same-day permutation-statistics
+  papers), plus a "Igor Pak"-contributed #P-completeness result explicitly disclosed as "fully
+  written by ChatGPT-6 Pro in response to a single prompt" with "no mathematical contribution" from
+  the named contributor, a disputed cubic-grid-conjecture refutation, and two Alderliefste "Connes's
+  cutoff trace formula" papers that cite the already-tracked Alpöge RH/GRH claim as an established
+  theorem (unverified, flag for that trend's own watch).
+- 2026-12-01 (found via today's Terence Tao blog sweep, axis-5 WATCH, discovered-source candidate
+  staged in SOURCES.md) — "Physics and Prompts" (physicsandprompts, per the guest post by Klinger,
+  Cummings, Keeler, https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/)
+  — a new physicist-run forum for AI-in-physics discussion, modeled directly on the already-tracked
+  proofsandprompts.com (mathematicians' equivalent). No math/physics primary result; a governance/
+  community-infrastructure launch. Opened directly this session.
 - 2026-11-30 (found 2026-12-01, SIGNIFICANT BUT OFF-AXIS — logged for the record, not tracked) —
   Anthropic released four theoretical papers on lattice cryptography (using unreleased Claude
   models), including a quantum algorithm for integral/module lattices and an assessment of its
@@ -6143,6 +6244,10 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-11-30 — [A proof of the Manickam–Miklós–Singhi conjecture](https://arxiv.org/abs/2611.41040) —
+  a clean, human-authored resolution of a 38-year-old benchmark extremal-set-theory conjecture,
+  with extremal-family uniqueness and a quantitative stability theorem — the kind of ordinary,
+  well-executed result this radar's `study_shelf` should surface alongside the AI-disclosure noise.
 - 2026-11-24 (shelf-added 2026-12-01) — [Strongly polynomial linear programming](https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf) —
   a claimed deterministic strongly polynomial-time algorithm for linear programming, answering
   Smale's ninth problem (1998) — open since Megiddo first posed the question in the 1980s.
