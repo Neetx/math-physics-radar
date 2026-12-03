@@ -1,5 +1,6 @@
-# Math-Physics Radar — 2026-12-02
+# Math-Physics Radar — 2026-12-03
 
-- **New trend** · [Manickam–Miklós–Singhi conjecture](TRENDS.md#resolution-of-the-manickammiklssinghi-conjecture-1988) — a 1988 extremal-set-theory conjecture resolved, with extremal-family uniqueness and a stability theorem.
-- **New** · [Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of 229Th](http://link.aps.org/doi/10.1103/kpbs-7d6l) — the founding thorium-229-clock preprint is now peer-reviewed and published in PRL (→ [First operating thorium-229 nuclear clocks](TRENDS.md#first-operating-thorium-229-nuclear-clocks-vienna--beijing-independent-teams)).
-- **Stage** · [The Hopf problem on S⁶](TRENDS.md#the-hopf-problem--a-complex-structure-on-s-alpgeclaude-1947-problem) dormant → seed — [The (3,4,∞) family of complex six-spheres. IV](https://hexagonmath.org/2612.00165): a wholly AI-generated, unchecked follow-on extends the construction (claim).
+- **New trend** · [First evidence of neutrino absorption on argon (DEAP-3600)](TRENDS.md#first-evidence-of-neutrino-absorption-on-argon-via-8b-solar-neutrinos-deap-3600-collaboration) — a first-of-kind 4σ measurement, published in PRL.
+- **New trend** · [Counterexample to the invariant subspace problem on ℓ²](https://hexagonmath.org/2612.00240) — contradicts Neville's 2023 claimed proof (claim).
+- **New** · [Tweaking the constant in the Linear Hadwiger Theorem](https://arxiv.org/abs/2610.10831) — an independent expert sharpens the proof's constant (→ [Linear Hadwiger Conjecture](TRENDS.md#proof-of-the-linear-hadwiger-conjecture-norinsteiner-gpt-6-astra-assisted)).
+- **Study pick** · [The amplituhedron is a ball](https://arxiv.org/abs/2612.04015) — settles a topological question about scattering-amplitude geometry.

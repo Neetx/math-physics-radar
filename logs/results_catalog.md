@@ -2250,3 +2250,21 @@ Read only what a decision needs; this file is not part of a run's default read.
   Problem 1132, an elementary Erdős-pentagon-bound proof). None individually opened/verified this
   session; title-triage only. No referee/human-review signal on any item (hexagonmath's own
   provenance disclosures: "Primarily AI-generated," "No human has checked" on most).
+
+- 2026-12-03 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, ~45 items beyond the 5
+  individually triaged this session — see `TRENDS.md` observation_queue/Active trends for those):
+  notable items by title (none independently opened this session) include "The exact de
+  Bruijn–Newman constant of the Davenport–Heilbronn function," "A proof of Stanley's..."-adjacent
+  continued combinatorics work, "The pro-2 Grothendieck-Teichmüller group," "An effective form of
+  the Chudnovsky–Fischler–Rivoal theorem on values of E-functions," an effective abc-triples
+  divisor-product estimate via Shimura-curve integrality bounds, "Gaussian networks with product
+  formulas: Conjectures 6.1 and 6.3 proved, 6.2 disproved," a "Complete 50/50 Unconditional
+  Zero-GRH Closure of Totally Real Degree-8 Nauru Free-Core Fields" item (cites the already-tracked
+  Alpöge GRH claim as an input), and routine technical results (Auslander–Reiten quiver components,
+  matroid-intersection budget pricing, GT-shadows, odd-perfect-number least-prime-factor bounds,
+  union-closed-families frequent elements, queen-domination on chessboards, convex-set piercing,
+  polytope inscribability, Fourier extension on spheres, Hilton–Milner for s-stable sets, Goldbach
+  partition peaks, a disputed cubic-grid-conjecture refutation, a disputed Grünbaum-2010-conjecture
+  partial refutation, two Floris Alderliefste "Connes's cutoff trace formula" papers). None
+  individually opened/verified this session; title-triage only. No referee/human-review signal
+  disclosed on any item.

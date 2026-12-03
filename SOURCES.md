@@ -632,8 +632,9 @@ cleared from this staging list.
   hexagonmath reader's-guide cluster and John Baez's blog post respectively, NOT independently
   opened) — first seen 2026-11-23 — flagged for next session to open directly and complete the
   Amendment M index check before treating either as a swept source; both are plausible high-signal
-  venues for the ongoing RH/GRH and Euler/Navier-Stokes story. STILL NOT OPENED 2026-11-24 (2nd
-  session running) — open directly next session, do not let this slip a 3rd time.
+  venues for the ongoing RH/GRH and Euler/Navier-Stokes story. STILL NOT OPENED 2026-12-03 (now
+  several sessions running, incl. 11-24) — open directly next session, do not let this slip
+  further; this is now the longest-standing Amendment M backlog item on this list.
 - leanprover-community.github.io/blog — 1 — "Lean verification of the Riemann Hypothesis"
   (2026-11-21), a joint Lean FRO + Mathlib Initiative certification statement — first seen
   2026-11-24 — found via the Baez/Masullo post while chasing the GRH story; VERIFIED LIVE via
@@ -644,18 +645,22 @@ cleared from this staging list.
   the ≥2-sighting bar (1 sighting); no RSS found, access via direct `WebFetch` on
   `leanprover-community.github.io/blog/`.
 - sites.google.com/view/tmotp (Alessandro Masullo's own site, "The Music of the Primes") — 1 —
-  his rival GRH manuscript's self-publication page — first seen 2026-11-24 — found via the Baez
-  post, NOT independently opened this session (only the URL itself was located, via a link grep;
-  content not fetched — open directly next session). Same self-publication-page pattern as
-  alpo.ge/cims.nyu.edu. HELD below the ≥2-sighting bar.
+  his rival GRH manuscript's self-publication page — first seen 2026-11-24 — VERIFIED LIVE via
+  `WebFetch` 2026-12-03 (Amendment M index check done same session: Home/Statements/Original-post
+  sections, confirms the paper was "never meant to be seen... in its current state," revisions
+  expected "in the coming months"). HELD below the ≥2-sighting bar (1 sighting; likely a one-off
+  tied to this specific claim).
 - github.com/mccorvie/riemann-masullo (crowdsourced formalization effort for Masullo's incomplete
   GRH proof), github.com/enaslund/rh-verification (Eric Naslund's independent review repo, the
   source of the reported prime-2 holomorphy objection), github.com/jimjamzola/RH-Alpoge-Reconstruction
-  (a community natural-language reconstruction of Alpöge's Lean proof) — each named only via the
-  Baez post this session, NOT independently opened (found via a link grep of that post only) —
-  first seen 2026-11-24 — open directly next session and complete the Amendment M index check
-  before any further staging action; all three are plausible community-verification signals for
-  the ongoing GRH story.
+  (a community natural-language reconstruction of Alpöge's Lean proof) — first seen 2026-11-24 —
+  ALL THREE VERIFIED LIVE via `WebFetch` 2026-12-03, closing the standing Amendment M backlog
+  (findings routed into the Alpöge-GRH trend's notes in TRENDS.md: ~13,200 Lean theorems in
+  riemann-masullo with one open gap, Theorem 12.5.1.1; a fully-specified prime-2 contradiction in
+  enaslund/rh-verification; a Tate–Shafarevich-bound "landmine" flagged in jimjamzola's
+  reconstruction). HELD below the ≥2-sighting bar each (1 sighting each); all three are active,
+  fast-moving community-verification repos — re-check status each session while the GRH story is
+  live.
 - github.com/google-research/google-research (`cogentic_research_papers` directory) — 1 — a
   same-day six-paper batch (2026-11-25: unconditional integer factorization, discrete logarithm,
   log-rank-conjecture improvement, edge reconstruction, bimatrix Nash, plus two earlier Oct30/
@@ -679,14 +684,16 @@ cleared from this staging list.
   full); no "what's new" index page located at this domain beyond the single PDF URL. HELD below
   the ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no
   feed found, not on arXiv.
-- physicsandprompts (a new physicist-run forum for AI-in-physics discussion, modeled on
-  proofsandprompts.com) — 1 — launch guest post by Marc Klinger, Charlie Cummings, Cynthia Keeler
-  on Terence Tao's blog (2026-11-30) — first seen 2026-12-02 — discovered via the Tao-feed
-  community-pulse sweep; same AI-watch-lane governance/community-infrastructure pattern as
-  proofsandprompts.com/mathcommunity.github.io/mathhelm.org, but physics-side. NOT yet
-  independently opened this session (only Tao's guest-post summary read; the forum's own URL not
-  located/verified). HELD below the ≥2-sighting bar (1 sighting); verify the forum's own URL and
-  open it directly on next sighting.
+- physicsandprompts.com (a new physicist-run forum for AI-in-physics discussion, modeled on
+  proofsandprompts.com) — 2 — launch guest post by Marc Klinger, Charlie Cummings, Cynthia Keeler
+  on Terence Tao's blog (2026-11-30); own site independently opened 2026-12-03 (articles incl.
+  "An Invitation to the Physics and Prompts Platform," 2026-11-10) — first seen 2026-12-02 —
+  CLEARS the ≥2-sighting bar this session (URL verified live via `WebFetch`: sections for
+  articles, a newsfeed of events/papers, and contributions; recent posts dated 2026-12-01/12-02).
+  Same AI-watch-lane governance/community-infrastructure pattern as proofsandprompts.com/
+  mathcommunity.github.io/mathhelm.org, but physics-side. Flagged for the WEEKLY to promote into
+  Primary feeds (AI-watch lane, DAILY tier) per the daily-stages/weekly-promotes split; no feed
+  located yet, access via direct `WebFetch` on `physicsandprompts.com`.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

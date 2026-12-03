@@ -6195,3 +6195,56 @@ individually captured + 1 catalog bundle) all routed same-session; no separate m
 weekly to decide the cadence). `observation_queue` grows by ~6 items this session (soft cap ~40,
 long-standing deliberate over-cap state per domain cadence). Convergence check: no new ≥3-group
 cluster found. README.md and SUMMARY.md regenerated in the same commit.
+
+2026-12-03 (daily, ~scheduled) — Shallow-clone check (Amendment, 2026-W46): repo started shallow
+this session, unshallowed via `git fetch --unshallow` before any orphaned-branch check; 2 historical
+remote branches found, both fully ancestors of `main` (no unmerged `radar:` commits) — no recovery
+needed. Previous runs (11-26 through 12-02, incl. W48 weekly) verified complete, all reports present
+with `Axes:` blocks. `tvly` CLI missing this session, reinstalled per AGENTS.md fallback. Primary-feed
+sweep (radar-source-sweep): arXiv category-rotation this session covered math.DG (50/244 shown),
+math.GT (50/106 shown), hep-th (50/94 shown), gr-qc (50/61 shown), quant-ph (50/94 shown) via
+`/list/<cat>/recent`; Amendment J full-abstract pass via the arXiv API on math.PR (40 entries,
+`export.arxiv.org/api/query` reachable via `WebFetch` this session — closes a standing access
+question, no capture, all routine/below-bar). hexagonmath `/rss/all` opened — full 50-item same-day
+batch (Dec 2 19:15 -> Dec 3 05:15 UTC): 5 individually triaged (see TRENDS.md — the invariant-
+subspace-problem counterexample promoted to a new seed trend; Erdős Problem 1152, Hajnal's
+Conjecture, van Geemen-van der Geer conjecture, and a quantum one-way-communication separation
+queued/noted), remainder (~45) bundled to `logs/results_catalog.md`. PRL RSS opened (39/~60+ shown
+— KEY CATCH: DEAP-3600's first-evidence neutrino-absorption-on-argon result, new seed trend; also
+"Self-dual gravity from higher-spin theory," queued below-bar). SciPost API opened (20 most-recent,
+routine). INSPIRE-HEP opened (`sort=mostrecent&size=20`, returned off-axis engineering/instrument
+records again — same recurring non-Amendment-G query-syntax issue, not fixed this session). CERN
+Courier and Fermilab news opened (both routine, no new items beyond what's tracked). Community pulse
+(radar-pulse): Terence Tao opened (4 posts — "G.R.H. Polymath" already captured 11-25; "On a
+Physicist's Version of Proofs and Prompts" gives physicsandprompts.com's own URL, 2nd sighting,
+flagged for weekly promotion), Woit opened (10 posts, all already tracked, no new since 11-25), Gil
+Kalai opened (10 posts, all already tracked, no new since 11-28), Hacker News front page opened (20
+of 30 shown, nothing on-axis beyond already-tracked threads). MathOverflow, reddit, Strassler,
+Backreaction, Quanta, Mathstodon, YouTube/PIRSA, SciRate NOT reached this session — flag for next
+daily (coverage gap, same as yesterday's unflagged items recurring). Repo/release watch
+(radar-repo-watch): mathlib4 releases.atom (master-2026-12-02, routine daily tag), lean4
+releases.atom (v4.37.0-rc2, 2026-12-02, routine version bump), rocq releases.atom (unchanged at
+9.3.0 since Oct 1, stale but not degraded), openai/math `history.md` now resolves via
+`raw.githubusercontent.com` (closes the standing 503 flag) — Nov 24 entries (Family 379/380, VP≠VNP)
+all already captured in existing trends, no leak. Also closed a standing Amendment M backlog:
+independently opened github.com/mccorvie/riemann-masullo, github.com/enaslund/rh-verification,
+github.com/jimjamzola/RH-Alpoge-Reconstruction, and sites.google.com/view/tmotp (all named-only via
+a secondary source since 11-24) — substantive findings routed into the Alpöge-GRH trend's notes.
+leanprover.zulipchat.com and Ravi Vakil's Math 216 blog STILL NOT independently opened (now the
+longest-standing Amendment M backlog item — flag for next session). Exploration slot (radar-explore):
+q-bio.PE (off-axis rotation) — 25/25 items read, 0 catch, correctly off-axis. DORMANCY PROBE: Linear
+Hadwiger Conjecture trend hit exactly 60 days quiet by its recorded last_evidence — probed and found
+a CAPTURE FAILURE (David Wood's independent constant-optimization paper, arXiv:2610.10831, never
+captured); fixed, last_evidence now 2026-10-16, stage held (not dormant). 2026 Nobel Prize in Physics
+trend approaches 60 days (58d) but is a one-time historical award needing no further evidence — not
+flagged for dormancy action. Self-heal: none owed this session (no repeating degraded source).
+`capture-leak`: 9 new primaries routed this session (2 new seeds, 1 evidence-append capture-leak fix,
+5 queue items, 1 below-bar queue note) + 3 Amendment-M-backlog repo findings routed as trend notes;
+no separate mechanical full ~555-id re-sweep run (triage-for-cost, now 9+ sessions on spot-checks
+only — standing flag for the weekly to decide the cadence, now growing). `observation_queue` grows by
+~6 items this session (soft cap ~40, long-standing deliberate over-cap state per domain cadence).
+Convergence check: no new ≥3-group cluster found (spot-checked the AI-claimed-conjecture-resolution
+sub-themes already flagged in past weeklies). README.md and SUMMARY.md regenerated in the same
+commit. AXIS FLOOR: axis 2 (theoretical & mathematical physics) had been zero-routed for 3 consecutive
+dailies (11-30, 12-01, 12-02) — UNDER FLOOR as of yesterday's report; today routes one item
+(self-dual-gravity, below-bar queue note), closing the flag.

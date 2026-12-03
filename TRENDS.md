@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -886,7 +886,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     graph construction specifically.
 
 ### Proof of the Linear Hadwiger Conjecture (Norin–Steiner, GPT-6 Astra-assisted)
-- stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-10-04
+- stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-10-16
 - what: claims a full proof of the LINEAR Hadwiger conjecture — there exists a constant C such that
   every K_t-minor-free graph is Ct-colorable — the asymptotic/linear form of Hadwiger's 1943
   conjecture that has been a central target of structural graph theory for decades (the strongest
@@ -907,6 +907,12 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     the Linear Hadwiger Conjecture": states $K_t$-minor-free graphs are $Ct$-colorable for some
     absolute constant $C$; proof credited to GPT-6 Astra under the authors' direction. Abstract +
     authors + date verified via arXiv API this session.
+  - 2026-10-16 (v2 of 2026-10-07) — https://arxiv.org/abs/2610.10831 — David R. Wood (Monash), an
+    independent, named, leading structural-graph-theory expert, "Tweaking the constant in the
+    Linear Hadwiger Theorem": uses AI assistance to optimise Norin–Steiner's argument, sharpening
+    their own order-$10^{100}$ constant to the explicit bound $\chi(G)\le 1{,}118{,}430\cdot
+    \mathrm{had}(G)$. Independent expert engagement with the proof's substance (not merely a
+    citation) — abstract/author/dates verified via direct arXiv fetch this session.
 - notes: 2026-10-06 (daily, seed creation): caught in today's full math.CO RSS sweep (same-day v1,
   2 days old). Promoted straight to seed per the Hopf-problem/S⁶ (Alpöge–Claude) and ζ(5)/Lehmer
   precedents — a named, credentialed mathematician (here, the field's own leading expert on this
@@ -916,6 +922,22 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   fast, high-profile scrutiny given Norin's standing in this exact subfield), any gap found, and
   whether this interacts with the already-tracked "dominating Hadwiger" disproof (same Steiner,
   different sub-conjecture — the two are logically independent, not a contradiction).
+- notes: 2026-12-03 (daily, DORMANCY PROBE — the trend sat at exactly 60 days quiet by its
+  recorded last_evidence): probed arXiv math.CO/the trend's own citation trail + a `tvly search`
+  news sweep rather than moving to dormant on the raw date gap. Result: CAPTURE FAILURE, not
+  silence — David Wood's independent constant-optimization paper (evidence above, dated 2026-10-07/
+  revised 2026-10-16) had never been captured; this is exactly the independent-expert-engagement
+  signal this ledger's hype-skepticism tracking wants and was sitting unrouted. Captured now;
+  last_evidence advances 2026-10-04 → 2026-10-16, so the trend is NOT dormant (46 days quiet from
+  the corrected date). Also found via the same search: a Lean 4 formalization
+  (github.com/snorin239/LinearHadwiger, self-formalization by the paper's own authors via Codex,
+  build green as of 2026-09-25) and a related-but-distinct "shorter proof of the linear LIST
+  Hadwiger conjecture" (arXiv:2610.01946) — noted, not separately queued (a different named
+  sub-conjecture, self-formalization not independent verification). Confidence held at `medium`:
+  Wood's refinement engages with and builds on the proof's conclusion, not a from-scratch
+  independent re-derivation or a human-digested correctness read of the GPT-6 Astra argument
+  itself — still no referee report or explicit "I checked this and it's correct" from an outside
+  expert.
 
 ### Refutation of the 3SUM and APSP hypotheses (Alman–Vassilevska Williams, Claude-discovered)
 - stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-10-11
@@ -3593,6 +3615,60 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   SAME proof, not a second method. README itself states it has "passed machine checks only" and no
   mathematician has reviewed it — does not advance watch item (1) (a human-digested account).
   last_evidence advances 2026-11-24 → 2026-11-25 (repo's own evident activity date).
+- notes: 2026-12-03 (daily): closes a standing Amendment M backlog — independently opened the
+  three repos named only via a secondary source since 2026-11-24 (github.com/mccorvie/
+  riemann-masullo, github.com/enaslund/rh-verification, github.com/jimjamzola/
+  RH-Alpoge-Reconstruction). Substantive findings, routed here as notes (the trend's 10-item
+  evidence cap already holds its strongest primaries): (1) mccorvie/riemann-masullo (a full Lean
+  formalization of Masullo's manuscript) now reports ~13,200 Lean theorems stated, all chapters
+  feeding the trace formula proved except Theorem 12.5.1.1 (zero-cancellation outside the critical
+  strip, still open), and 293 printed statements already shown FALSE with machine-checked
+  negations (as of 2026-11-27) — sharpens, with hard numbers, the "not ready" status already
+  tracked; (2) enaslund/rh-verification gives the full technical detail behind the previously
+  vague "prime-2 holomorphy objection": an explicit contradiction in equation (11.3.2.3) (one
+  factor needs the exponent of 2 nonzero, another needs it zero) showing the claimed limit cannot
+  equal log 2, plus two attempted repairs that both fall short; (3) jimjamzola/
+  RH-Alpoge-Reconstruction's human-readable reconstruction of ALPÖGE's proof (the other side of
+  this trend) flags its own "landmine": a Tate–Shafarevich-group bound appearing stronger than
+  published literature, which the manuscript itself states only as a hypothesis, not a proved
+  claim — a specific point for a future session to track if it resurfaces. None of these three are
+  independent human mathematicians' own correctness verdicts (all are AI-assisted audit/
+  reconstruction tooling); watch item (1) (a human-digested account) remains open for the Alpöge
+  side. Not a stage change.
+
+### AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)
+- stage: seed | confidence: low | first_seen: 2026-12-03 | last_evidence: 2026-12-03
+- what: axis-1 LANDMARK CLAIM: the invariant subspace problem for (separable, infinite-dimensional)
+  Hilbert space — whether every bounded operator on $\ell^2$ has a nontrivial closed invariant
+  subspace — is one of operator theory's oldest and most famous open problems (studied since the
+  1930s-40s; Enflo (1976) and Read found counterexamples for general/$\ell^1$ Banach spaces, but
+  the Hilbert-space case has resisted resolution for decades and is celebrated well beyond its own
+  subfield). This Hexagon preprint claims a NEGATIVE resolution: a bounded operator $T$ on
+  $\ell^2$, built as a norm-limit of nilpotent operators on a chain of finite-dimensional spaces,
+  whose only closed invariant subspaces are $\{0\}$ and $\ell^2$ itself. EXTREME caution, several
+  compounding red flags beyond the usual unrefereed-preprint tier: (1) no individual human author
+  is named — the page lists the contributor as "Anthropic" itself; (2) "Human understanding: all
+  parts" is claimed but the provenance statement's first-person voice ("I worked through the proof
+  by hand... some parts are not intuitive to me") is unattributed to any named person; (3) the
+  paper's own reference list cites Neville's 2023 preprint as a claimed PROOF of the invariant
+  subspace conjecture FOR separable Hilbert spaces (the opposite conclusion) and does not reconcile
+  the two — a direct, unaddressed contradiction with prior literature is a materially stronger
+  warning sign than a routine unrefereed claim. Track-don't-adjudicate: this ledger does not referee
+  which (if either) is correct, only the vetting outcome.
+- evidence:
+  - 2026-12-03 (v1) — https://hexagonmath.org/2612.00240 — "A counterexample to the invariant
+    subspace problem on ℓ²," contributor "Anthropic," Hexagon preprint with Lean files and a
+    Mathlib commit listed, no peer review. Opened directly via `WebFetch` this session
+    (hexagonmath `/rss/all` daily batch sweep).
+- notes: 2026-12-03 (daily, seed creation): caught in today's hexagonmath batch sweep (BATCH
+  PRODUCERS individual pick, most significant of today's ~50-item batch). Clears the landmark bar
+  structurally (a 80-90-year-old, famous-beyond-subfield open problem) but held at confidence
+  `low` given the compounding caution flags above, well below this ledger's usual bar even for a
+  fresh AI claim. Watch for: (1) any reconciliation with/retraction of Neville's 2023 claim; (2)
+  a named human mathematician's own read of the construction; (3) whether Anthropic's own
+  research-disclosure channel (anthropic.com/research, already DAILY-tier) ever posts this
+  officially (as of this session it does not — same unofficial-personal/no-company-post pattern
+  already seen with the Alpöge GRH claim).
 
 ### Unforced finite-time blowup claimed for 3D incompressible Euler and Navier–Stokes (Alpöge–Buckmaster–Coiculescu; a direct Clay Millennium Problem claim)
 - stage: seed | confidence: low | first_seen: 2026-11-23 | last_evidence: 2026-11-23
@@ -4244,6 +4320,32 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   within extremal combinatorics to likely draw expert commentary. Watch for: referee outcome,
   independent citation/engagement, and whether Yaojun Chen's group (Nanjing University) has
   further related work.
+
+### First evidence of neutrino absorption on argon via ⁸B solar neutrinos (DEAP-3600 Collaboration)
+- stage: seed | confidence: high | first_seen: 2026-12-03 | last_evidence: 2026-11-30
+- what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind measurement): the DEAP-3600 dark-matter
+  detector (SNOLAB) reports the first evidence for electron-neutrino charged-current interactions
+  (neutrino absorption, $\nu_e$ CC) from $^8$B solar neutrinos on $^{40}$Ar — a channel
+  "unobserved until now." 6 candidate events in a 10.5-13.0 MeV region of interest against a
+  background expectation of $0.48^{+0.16}_{-0.15}$, a 4σ significance (evidence-tier, not yet
+  5σ discovery-tier — held at `high` confidence, not treated as a discovery claim, per this
+  ledger's own N-sigma caution rule), with a measured cross-section
+  $\langle\sigma_{CC}\rangle_{ROI}=4.0^{+2.2}_{-1.7}\times10^{-41}\,\mathrm{cm}^2$. Published in
+  Physical Review Letters (peer-reviewed, not a bare preprint) — confidence `high` reflects the
+  collaboration/peer-review authority, while the "evidence not discovery" significance caveat is
+  carried explicitly in the trend text per the hard-rule N-sigma caution.
+- evidence:
+  - 2026-11-30 — https://journals.aps.org/prl (PRL RSS, title "Solid-State Nuclear Clock..." batch
+    also carried this item) + https://arxiv.org/abs/2605.12769 — DEAP-3600 Collaboration, "First
+    evidence of neutrino absorption on argon using $^8$B solar neutrinos in DEAP-3600": abstract,
+    event counts, significance, and cross-section verified via direct fetch this session (today's
+    PRL RSS sweep).
+- notes: 2026-12-03 (daily, seed creation): caught in today's routine PRL RSS sweep (axis-3,
+  under-floor no longer after this catch). A legitimate first-of-kind measurement from an
+  established, already-tracked experiment class (DEAP-3600 was promoted to this ledger's
+  Experiments block 2026-09-05 for dark-matter results; this is its first neutrino-physics
+  result). Watch for: an independent second measurement (e.g. a competing argon-based detector)
+  and whether the significance grows toward 5σ discovery-tier with more exposure.
 
 ## observation_queue
 
@@ -6227,6 +6329,59 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   216 further signatories. Axis-5 AI-watch-lane vetting-status signal, directly relevant to the
   OpenAI Yang-Mills trend's release-practice debate (Woit cites it the same day). Opened directly
   via `WebFetch` this session; new source staged in SOURCES.md.
+- 2026-12-03 — https://arxiv.org/abs/2612.04015 — Thomas Lam, "The amplituhedron is a ball": proves
+  the tree amplituhedron for the physical case $m=4$ (Arkani-Hamed–Trnka's 2013 construction
+  encoding scattering amplitudes in planar N=4 SYM) is a closed ball — resolving a stated topological
+  conjecture about the object. Below this ledger's landmark bar: the amplituhedron program is only
+  ~13 years old (<15-year threshold), despite being well-known across combinatorics/hep-th. Strong
+  single-author result (a leading combinatorialist); also added to `study_shelf`. Abstract/authors/
+  date verified via direct arXiv fetch this session (hep-th daily-tier sweep).
+- 2026-12-03 — https://arxiv.org/abs/2611.40306 — Vladimir Chernov, Rustam Sadykov, "A counterexample
+  to Manturov's connected-sum conjecture": an explicit 9-crossing Gauss-word counterexample (GPT-6
+  Astra-credited) to Manturov's conjecture that his parity-projection map respects connected sums of
+  virtual knots. Below bar (conjecture's age/fame not established; narrow knot-theory technical
+  question). Abstract/authors verified via direct arXiv fetch this session (math.GT title-triage).
+- 2026-12-03 (hexagonmath, AI-generated, BATCH PRODUCERS individual pick) —
+  https://hexagonmath.org/2612.00277 — Qiyuan Gu (GPT-6 Astra; "Human understanding: no parts"), "On
+  Erdős Problem 1152": claims an affirmative, strengthened answer (the $o(n)$-degree case of
+  almost-everywhere Lagrange-interpolation divergence). Below bar (not a long-standing celebrated
+  named conjecture by this ledger's definition; zero human understanding disclosed). First posted to
+  erdosproblems.com/Zenodo per the paper's own provenance note — flag erdosproblems.com as a possible
+  future source-discovery candidate if it recurs. Opened via `WebFetch` this session.
+- 2026-12-03 (hexagonmath, AI-assisted, BATCH PRODUCERS individual pick) —
+  https://hexagonmath.org/2612.00280 — Tyler B. Hughes (human-directed; Claude + Codex), "Proof of
+  Hajnal's Conjecture [2022] and Reshetnikov's Floor Formula": proves the converse direction of
+  Hajnal's 2022 "Layman permutations" conjecture, Lean-verified (112 declarations). Below bar (the
+  conjecture is only ~4 years old, far short of the 15-year threshold); "No human mathematician has
+  yet refereed the proof" per the page itself. Opened via `WebFetch` this session.
+- 2026-12-03 (hexagonmath, AI-generated, BATCH PRODUCERS individual pick, EXTREME caution) —
+  https://hexagonmath.org/2612.00275 — Ryo Nishimura ("Human understanding: no parts"; Claude Fable
+  5.2 + GPT-6.2 Astra), "A proof of the van Geemen-van der Geer conjecture on the base locus of
+  $\Gamma_{00}$": claims to characterize Jacobians among indecomposable principally polarized
+  abelian varieties of dimension $\ge4$ via the base locus of $\Gamma_{00}$. The underlying
+  conjecture (van Geemen–van der Geer 1986) is ~40 years old but no celebrated/independent-expert-
+  engagement signal found this session — held below bar, flagged for a promotion check if expert
+  commentary surfaces. Page states no human expert has checked the proof. Opened via `WebFetch`
+  this session.
+- 2026-12-03 — https://arxiv.org/abs/2607.14569 — Anubhav Chaturvedi, "No Finite NPA Level
+  Characterizes the Complete Quantum Set in the Simplest Bell Scenario": proves no finite level of
+  the Navascués–Pironio–Acín hierarchy (2007/2008, ~18 years) exactly characterizes the quantum
+  correlation set even in the minimal CHSH-type Bell scenario — a question that "has remained open"
+  since the hierarchy's introduction. Published, and covered independently by The Quantum Insider
+  (2026-12-02, trade-press, not quite the Quanta/SciAm/Nature-News tier this ledger treats as
+  "celebrated"). Axis-4 (quantum foundations) — held at queue rather than seeded pending a stronger
+  independent-engagement signal; candidate for promotion if expert commentary appears. Verified via
+  `tvly search` + INSPIRE-HEP/arXiv this session (axis-4 PRL/INSPIRE sweep).
+- 2026-12-03 — https://arxiv.org/pdf/2603.21822 (PRL accepted: https://journals.aps.org/prl/accepted/10.1103/8k2b-hgc3)
+  — "Self-dual gravity from higher-spin theory": shows self-dual gravity with a cosmological
+  constant emerges as the unique rigid part of higher-spin interactions. Axis-2 (theoretical physics)
+  — genuinely on-axis structural result but not a named-conjecture resolution; below bar. Verified
+  via `tvly search` this session (today's PRL RSS sweep).
+- 2026-12-03 (hexagonmath batch, below-bar, not individually evidenced — BATCH PRODUCERS catalog
+  pointer) — a further ~45-item same-day hexagonmath `/rss/all` batch (today's full daily batch,
+  Dec 2 19:15 UTC -> Dec 3 05:15 UTC) triaged by title; one item individually promoted to a new seed
+  trend (the invariant-subspace-problem counterexample, above) and four more individually queued
+  (above); the rest bundled to `logs/results_catalog.md` under the hexagonmath producer line.
 
 ## source_rotation
 
@@ -6244,6 +6399,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-03 — [The amplituhedron is a ball](https://arxiv.org/abs/2612.04015) — Thomas Lam proves
+  the tree amplituhedron for the physical case $m=4$ is a closed ball, settling a stated topological
+  question about Arkani-Hamed–Trnka's scattering-amplitude geometry; a clean single-author result
+  spanning combinatorics and hep-th, below the trend bar on conjecture age but exactly the kind of
+  artifact a frontier researcher should know about.
 - 2026-11-30 — [A proof of the Manickam–Miklós–Singhi conjecture](https://arxiv.org/abs/2611.41040) —
   a clean, human-authored resolution of a 38-year-old benchmark extremal-set-theory conjecture,
   with extremal-family uniqueness and a quantitative stability theorem — the kind of ordinary,
