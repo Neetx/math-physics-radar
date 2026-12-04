@@ -1,6 +1,8 @@
-# Math-Physics Radar — 2026-12-03
+# Math-Physics Radar — 2026-12-04
 
-- **New trend** · [First evidence of neutrino absorption on argon (DEAP-3600)](TRENDS.md#first-evidence-of-neutrino-absorption-on-argon-via-8b-solar-neutrinos-deap-3600-collaboration) — a first-of-kind 4σ measurement, published in PRL.
-- **New trend** · [Counterexample to the invariant subspace problem on ℓ²](https://hexagonmath.org/2612.00240) — contradicts Neville's 2023 claimed proof (claim).
-- **New** · [Tweaking the constant in the Linear Hadwiger Theorem](https://arxiv.org/abs/2610.10831) — an independent expert sharpens the proof's constant (→ [Linear Hadwiger Conjecture](TRENDS.md#proof-of-the-linear-hadwiger-conjecture-norinsteiner-gpt-6-astra-assisted)).
-- **Study pick** · [The amplituhedron is a ball](https://arxiv.org/abs/2612.04015) — settles a topological question about scattering-amplitude geometry.
+- **New trend** · [First measurements of quantum entanglement between Z bosons in Higgs decays](TRENDS.md#first-measurements-of-quantum-entanglement-between-z-bosons-in-higgs-decays-atlas--cms) — ATLAS peer-reviewed, 4.7σ; CMS independently confirms at >6σ.
+- **New trend** · [Fyodorov–Mirlin critical-crossover confirmation for 1D band matrices](TRENDS.md#confirmation-of-the-fyodorovmirlin-critical-crossover-prediction-for-1d-band-matrices-ghosalremy-axiommath-formalized) — named academic co-author, Lean4-formalized.
+- **New** · [Bergman invariant-subspace construction citing the Claude counterexample](https://arxiv.org/abs/2612.05976) — independently re-derives its proof (→ [invariant subspace problem claim](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof)).
+- **New** · [Alien Hodge Motives IV](https://hexagonmath.org/2612.00362v1) — proves Grothendieck's standard conjectures for several fourfold classes in positive characteristic (preprint).
+- **Study pick** · [First measurements of quantum entanglement between Z bosons in Higgs decays](https://arxiv.org/abs/2603.26463) — first entanglement measurement for spin-1 particles.
+- **Study pick** · [Quantum unique ergodicity for 1D band matrices](https://arxiv.org/abs/2611.15085) — confirms a 35-year-old random-matrix-theory prediction.

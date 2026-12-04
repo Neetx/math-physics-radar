@@ -2268,3 +2268,18 @@ Read only what a decision needs; this file is not part of a run's default read.
   partial refutation, two Floris Alderliefste "Connes's cutoff trace formula" papers). None
   individually opened/verified this session; title-triage only. No referee/human-review signal
   disclosed on any item.
+
+- 2026-12-04 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, ~45 items beyond the 3
+  individually triaged this session — see `TRENDS.md` observation_queue for those: "Alien Hodge
+  Motives I-IV," the Mason-Elliott/Smith/Stahl-Nuttall/Gonchar-Chudnovskies four-conjecture paper,
+  and the Shareshian-Wachs chessboard-complex conjecture proof): notable items by title (none
+  independently opened this session) include "Comment on 'Counting over non-planar graphs': A
+  Counterexample and Corrections to the Generalized Pfaffian Algorithm," "The base-b irrationality
+  exponent of π is one," "On Ruzsa's density-one conjecture for additive complements of the
+  primes," "Padrol-Philippe (Combinatorica 2024) Question 7.21 Answered No in Every Rank r >= 4,"
+  "Functorial Type Theory: the endash Proof Assistant for ω-Categories with a Certified Computer
+  Algebra System" (axis-5 watch), and routine technical results (quantum-group no-go theorems,
+  flag-algebra Caccetta-Häggkvist bounds, partition-valuation papers, Weaire-Phelan foam geometry,
+  capture-recapture statistics series, Dedekind-zeta zero-counting arcs, circulant weighing
+  matrices, tournament 3-cycle extremization). None individually opened/verified this session;
+  title-triage only. No referee/human-review signal disclosed on any item.

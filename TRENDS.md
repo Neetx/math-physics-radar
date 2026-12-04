@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -10,7 +10,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 ## Active trends
 
 ### Ramsey-number lower-bound breakthroughs (extremal combinatorics)
-- stage: accelerating | confidence: medium | first_seen: 2026-07-03 | last_evidence: 2026-10-05
+- stage: dormant | confidence: medium | first_seen: 2026-07-03 | last_evidence: 2026-10-05
 - what: A 2025–2026 wave of independent breakthroughs on Ramsey-number LOWER bounds, breaking
   decades-old barriers. Ma–Shen–Xie broke the Erdős probabilistic-method barrier for off-diagonal
   graph Ramsey numbers r(ℓ, Cℓ); Bradač then pushed the classical off-diagonal r(s,k) lower bound to
@@ -42,6 +42,18 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     predating this week — see that trend's own note). Not promoted to a 7th-group confidence bump;
     confidence held medium (unrefereed-preprint caution unchanged). Watch continues for a genuine 7th
     independent group or a referee outcome.
+  - 2026-12-04 (daily, DORMANCY PROBE — hit exactly 60 days quiet by last_evidence): probed the
+    trend's own channel (arXiv math.CO, abstract search for "Ramsey" + "lower bound," last ~15
+    submissions back to 2026-11-14) — no new entry on this trend's specific tracked sub-theme
+    (off-diagonal r(s,k) or hypergraph r₄(n) lower bounds). Found one RELATED but DISTINCT item:
+    Chen, Fan, Wang, "A new upper bound for diagonal Ramsey numbers R(n,n)" (arXiv:2612.04894,
+    2026-12-03) — an upper-bound improvement ($R(n,n)\le3.4451^n$), the exact "diagonal r(k,k)
+    barrier" this trend's own notes flagged watching for, but on the UPPER-bound side, not this
+    trend's lower-bound theme — queued separately (observation_queue), not folded in as evidence
+    here. A genuinely empty probe for THIS trend's own sub-theme → STAGE MOVED to `dormant` per
+    the domain-cadence 60-day threshold (AGENTS.md § Domain cadence); this records that the
+    9-independent-group wave has gone quiet, not that it is wrong or closed — a later paper on the
+    same sub-theme reactivates it. Confidence held `medium`.
   - 2026-09-22 — https://arxiv.org/abs/2512.17718 — Hunter, Milojević, Sudakov, "Gaussian random graphs
     and Ramsey numbers": an independent SIMPLER/alternate proof of the Ma–Shen–Xie exponential
     improvement, via Gaussian random graphs — a SEVENTH independent author group, predating this
@@ -3070,7 +3082,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   "peer-review before being merged into mathlib" standard.
 
 ### Complete Lean formalization of the Weil Conjectures (AxiomMath)
-- stage: seed | confidence: low | first_seen: 2026-11-09 | last_evidence: 2026-11-06
+- stage: seed | confidence: low | first_seen: 2026-11-09 | last_evidence: 2026-11-30
 - what: axis-5 LANDMARK formalization (EXTREME caution tier — same brand-new org as the
   already-tracked CFSG-in-Lean claim, no outside verification yet). AxiomMath (lead Tony Yue Yu;
   contributors incl. Kenny Lau, Jannis Limperg, Ken Ono) reports a complete, sorry-free Lean
@@ -3088,12 +3100,22 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     https://axiommath.ai/research/the-weil-conjectures-formalized-in-lean/ (dated 2026-11-06,
     "repository scope and review status checked November 5, 2026") opened directly via `WebFetch`
     this session.
+  - 2026-11-30 — https://axiommath.ai/research/ramanujan-tau-function/ — AxiomMath, fills exactly
+    the gap flagged above: a dedicated Lean formalization of the Ramanujan-Petersson bound
+    ($|a(p)|\le2p^{(k-1)/2}$ for normalized Hecke eigenforms, Deligne's theorem), extended to every
+    integer weight $k\ge2$, every level, and every character — companion repository
+    `github.com/AxiomMath/RamanujanPetersson`. Opened directly via `WebFetch` this session
+    (axiommath.ai/research/blog routine sweep).
 - notes: 2026-11-09 (daily, seed creation): caught via today's axiommath.ai/research/ sweep.
   Confidence `low` (same EXTREME-caution tier as the org's CFSG-in-Lean claim: brand-new org, no
   independent Lean/mathlib-community review of the repository yet, no arXiv write-up). Watch for:
   Lean/mathlib-community commentary on the repository (Kenny Lau's involvement as a contributor is
   a point in favor of technical credibility but not itself independent verification); whether the
   repo's claimed sorry-free status holds up under outside inspection.
+- notes: 2026-12-04 (daily): the previously-flagged gap (no formal proof of the Ramanujan tau
+  bound) is now closed by AxiomMath's own follow-on formalization (above) — last_evidence advances
+  2026-11-06 → 2026-11-30. Still no independent Lean/mathlib-community review located for either
+  artifact; confidence held `low`.
 
 ### Disproof of Guralnick's conjecture (unbounded cohomology of finite simple groups)
 - stage: seed | confidence: medium | first_seen: 2026-11-10 | last_evidence: 2026-11-17
@@ -3637,7 +3659,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   side. Not a stage change.
 
 ### AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)
-- stage: seed | confidence: low | first_seen: 2026-12-03 | last_evidence: 2026-12-03
+- stage: seed | confidence: medium | first_seen: 2026-12-03 | last_evidence: 2026-12-04
 - what: axis-1 LANDMARK CLAIM: the invariant subspace problem for (separable, infinite-dimensional)
   Hilbert space — whether every bounded operator on $\ell^2$ has a nontrivial closed invariant
   subspace — is one of operator theory's oldest and most famous open problems (studied since the
@@ -3660,6 +3682,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     subspace problem on ℓ²," contributor "Anthropic," Hexagon preprint with Lean files and a
     Mathlib commit listed, no peer review. Opened directly via `WebFetch` this session
     (hexagonmath `/rss/all` daily batch sweep).
+  - 2026-12-04 — https://arxiv.org/abs/2612.05976 — Chen, Cheng, Fang, Hou, "A Construction of
+    Bergman Invariant Subspaces with Infinite-Dimensional Gaps": an independent, named-author
+    math.FA paper that explicitly builds its construction on "the finite-block method of Claude
+    (Anthropic) [6], whose proof we include" — i.e. this group independently reproduced and wrote
+    out the proof of the ℓ² counterexample's finite-block technique before re-using it for a
+    different (Bergman-space) invariant-subspace question. Opened directly via the arXiv API this
+    session (math.AC/FA title-triage).
+  - 2026-12-04 — https://arxiv.org/abs/2612.05491 — Krzysztof Leśniewski, "From invariant
+    subspaces to universal approximation in optimization": a second, independent math.FA paper
+    citing and using "a finite block from the recent construction of Claude (Anthropic)." Opened
+    directly via the arXiv API this session.
 - notes: 2026-12-03 (daily, seed creation): caught in today's hexagonmath batch sweep (BATCH
   PRODUCERS individual pick, most significant of today's ~50-item batch). Clears the landmark bar
   structurally (a 80-90-year-old, famous-beyond-subfield open problem) but held at confidence
@@ -3669,6 +3702,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   research-disclosure channel (anthropic.com/research, already DAILY-tier) ever posts this
   officially (as of this session it does not — same unofficial-personal/no-company-post pattern
   already seen with the Alpöge GRH claim).
+- notes: 2026-12-04 (daily): CONFIDENCE RAISED low → medium — within 24h, TWO independent,
+  named-author math.FA papers (different author groups, no overlap) have taken the "finite-block
+  method" underlying this claim seriously enough to independently re-derive its proof and reuse it
+  for their own (different) invariant-subspace constructions — exactly the "named human
+  mathematician's own read of the construction" watch item flagged yesterday, materializing fast.
+  This is real independent engagement with the TECHNIQUE, not a resolution of the vetting
+  question: neither paper addresses or reconciles the still-unresolved contradiction with
+  Neville's 2023 claimed proof of the opposite conclusion, and Anthropic's own research-disclosure
+  channel still has not posted this officially. Track-don't-adjudicate stands; watch items (1) and
+  (3) from yesterday remain open.
 
 ### Unforced finite-time blowup claimed for 3D incompressible Euler and Navier–Stokes (Alpöge–Buckmaster–Coiculescu; a direct Clay Millennium Problem claim)
 - stage: seed | confidence: low | first_seen: 2026-11-23 | last_evidence: 2026-11-23
@@ -3876,6 +3919,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   (both remain unrefereed AI claims; confidence held `low`). last_evidence advances 2026-11-23 →
   2026-11-24. Watch for: whether either lab's Lean formalization becomes independently checkable,
   and any human-expert reconciliation of the two different lower-bound constructions.
+- notes: 2026-12-04 (daily, provenance clarification, no stage/confidence change): OpenAI's own
+  `history.md` (opened directly this session) clarifies that an EARLIER OpenAI manuscript, "VP and
+  VNP are different" (released 2026-11-23, one day before the already-tracked "Paths, trees and
+  grids" paper, same family #379) exists and is "subsumed" by the later hierarchy/circuit-lower-
+  bound papers — explicitly NOT a correctness retraction ("the original manuscript remains
+  available unchanged"), a supersession by a stronger follow-up, same as a human research group
+  publishing a strengthened version. Found via a mathhelm.org thread (t/397) citing this earlier
+  manuscript directly; no new independent-expert content there beyond what's already captured.
 
 ### OpenAI's claimed resolution of the matrix multiplication exponent (ω = 9/4 exactly, unrefereed)
 - stage: seed | confidence: low | first_seen: 2026-11-25 | last_evidence: 2026-11-24
@@ -4347,10 +4398,170 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   result). Watch for: an independent second measurement (e.g. a competing argon-based detector)
   and whether the significance grows toward 5σ discovery-tier with more exposure.
 
+### Confirmation of the Fyodorov–Mirlin critical-crossover prediction for 1D band matrices (Ghosal–Remy, AxiomMath-formalized)
+- stage: seed | confidence: medium | first_seen: 2026-12-04 | last_evidence: 2026-11-11
+- what: axis-1/2 DOMAIN-CADENCE LANDMARK (mathematical physics, random matrix theory): Promit
+  Ghosal (University of Chicago) and Guillaume Remy (Axiom Math) prove quantum unique ergodicity
+  for bulk eigenvectors of 1D Gaussian band matrices (periodic block form) whenever $W^2/N\to\infty$,
+  and at the critical threshold $N/W^2\to\tau\in(0,\infty)$ show the joint eigenvalue/eigenvector
+  law depends only on $\tau$, interpolating between the delocalized (sine-process) and localized
+  (Poisson) regimes — CONFIRMING, for this specific band-matrix model, the 1991 Fyodorov–Mirlin
+  prediction for the Anderson localization-delocalization critical crossover (the mobility-edge
+  universality question tied to P.W. Anderson's 1958 localization theory, a cornerstone of
+  condensed-matter physics). A specific-model confirmation, not the fully general conjecture.
+  Credibility note: unlike several other AxiomMath claims, this has a REAL, named, established
+  academic co-author (Ghosal, U Chicago) alongside AxiomMath's Remy, materially stronger than an
+  internal-model-only claim; the full 302-page proof was additionally autoformalized in Lean4 by
+  AxiomProver, which the announcement says caught and required repair of missing steps/overstated
+  claims in the AI-assisted first draft (a self-reported error-catch, a point in favor of the
+  formalization's value, track-don't-adjudicate on the underlying math itself).
+- evidence:
+  - 2026-11-11 (v1) — https://arxiv.org/abs/2611.15085 — Ghosal, Remy, "Quantum unique ergodicity
+    and the critical crossover for 1-d Gaussian band matrices" (math.PR/math-ph, 302pp): abstract,
+    authors, and the Fyodorov-Mirlin confirmation claim verified via the arXiv API this session.
+  - 2026-11-30 — https://axiommath.ai/research/conductors-insulators-and-a-referee-made-of-silicon/
+    — AxiomMath's own announcement, naming the companion Lean formalization
+    (`github.com/AxiomMath/BandMatrixQUE`, ~1.2M lines) and the self-reported Lean-caught-errors
+    detail above. Opened directly via `WebFetch` this session (axiommath.ai/research/blog routine
+    sweep).
+- notes: 2026-12-04 (daily, seed creation, CAPTURE-LEAK fix): the arXiv preprint itself is 3+ weeks
+  old and was not previously on this ledger; caught only via today's routine axiommath.ai blog
+  sweep pointing back to it. Clears the landmark bar on long-standing (35y) grounds; "celebrated"
+  within random-matrix-theory/mesoscopic-physics specifically rather than universally beyond
+  physics, but the parent Anderson-localization phenomenon it bears on is Nobel-tied and
+  famous well beyond its own subfield — confidence set to `medium` (not the usual fresh-claim
+  `low`) given the named academic co-author and the specific, falsifiable mathematical content.
+  Watch for: independent random-matrix-theory community commentary; extension beyond the 1D
+  periodic-block model to the general band-matrix conjecture.
+
+### First measurements of quantum entanglement between Z bosons in Higgs decays (ATLAS + CMS)
+- stage: seed | confidence: medium | first_seen: 2026-12-04 | last_evidence: 2026-12-04
+- what: axis-3/4 crossover DOMAIN-CADENCE LANDMARK (first-of-kind measurement): ATLAS and CMS each
+  independently report the first measurements of quantum entanglement between massive spin-1
+  particles (Z bosons, described as "spin qutrits") produced in $H\to ZZ^*\to4\ell$ decays at the
+  LHC. ATLAS's own abstract states these are "the first measurements of quantum entanglement
+  between spins in pairs of $Z$ bosons," disfavoring the separable (non-entangled) hypothesis at
+  4.7σ (peer-reviewed, Phys. Rev. Lett. 137 (2026) 111804). CMS's independent polarization-matrix
+  analysis (138 fb⁻¹ at 13 TeV + 62 fb⁻¹ at 13.6 TeV) excludes the only non-entangled configuration
+  at >6σ, assuming CP conservation (which it separately tests and finds consistent). This extends
+  the collaborations' prior top-quark-pair entanglement measurements (spin-½) to a higher-spin
+  (spin-1) system for the first time, at the electroweak scale.
+- evidence:
+  - 2026-03-27 (v1, pub. 2026) — https://arxiv.org/abs/2603.26463 — ATLAS Collaboration,
+    "Measurements of Z-boson pair entanglement in decays of Higgs bosons at the ATLAS experiment":
+    abstract, significance (4.7σ, expected 4.9σ), and journal reference (PRL 137, 111804) verified
+    via the arXiv API this session.
+  - 2026-11-13 — https://cerncourier.com/a/z-bosons-entangle-in-higgs-decays/ — CERN Courier's
+    joint ATLAS+CMS writeup, with on-record quotes from Alan Barr (Oxford, ATLAS), Zhiyuan Huang
+    (Johns Hopkins, CMS) and Leyun Gao (Peking, CMS) giving the CMS significance (>6σ) and dataset
+    (138 fb⁻¹ @ 13 TeV + 62 fb⁻¹ @ 13.6 TeV); CMS's own arXiv id not yet independently located —
+    follow up next session. Opened directly via `curl` this session (routine CERN Courier sweep;
+    the feed's own dated entries have not advanced past 2026-11-13, a standing staleness already
+    on file for this source, but this specific item had not previously been captured).
+- notes: 2026-12-04 (daily, seed creation): caught in today's routine CERN Courier sweep (the feed
+  itself is stale — unchanged since 2026-11-13 across multiple sessions — but this article had not
+  been individually opened/captured before today). Clears the landmark bar on first-of-kind
+  grounds (ATLAS's own abstract claims the "first" measurement of this kind). Held at `medium`
+  (not `high`) pending: (1) locating CMS's own arXiv preprint directly; (2) independent
+  quantum-foundations commentary beyond the collaborations' own papers. Distinct from, but
+  axis-4-adjacent to, the quantum-entanglement-at-colliders line of work generally (top-quark
+  entanglement was not previously tracked on this ledger either — checked, no existing trend).
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-04 — https://arxiv.org/abs/2610.01946 — "A shorter proof of the linear LIST Hadwiger
+  conjecture": CAPTURE-LEAK fix (mechanical sweep this session) — named only in the Linear Hadwiger
+  Conjecture trend's own notes ("noted, not separately queued") rather than as its own queue item.
+  A different named sub-conjecture (the LIST variant) from that trend's own result, self-
+  formalized by its own authors (not independent verification) — below bar on its own. Queued now
+  per this session's capture-leak reconciliation sweep.
+- 2026-12-04 — https://arxiv.org/abs/2612.04894 — Guantao Chen, Qiong Fan, Chunxiang Wang, "A new
+  upper bound for diagonal Ramsey numbers R(n,n)": computer-assisted proof that
+  $R(n,n)\le3.4451^n$, improving on Zhao/Booth-Clibborn/Schwahn and the Campos-Griffiths-Morris-
+  Sahasrabudhe/Gupta-Ndiaye-Norin-Wei line of diagonal-upper-bound work. Found via today's
+  DORMANCY PROBE on the (now-dormant) Ramsey-lower-bound trend — related sub-theme (the "diagonal
+  r(k,k) barrier" that trend's notes flagged watching for) but upper-bound, not lower-bound;
+  below this ledger's landmark bar on its own (an incremental numeric improvement). Opened
+  directly via the arXiv API this session.
+- 2026-12-04 — https://hexagonmath.org/2612.00362v1 (series: 2612.00359v1, 2612.00360v1,
+  2612.00362v1, + part I not yet located) — Vincent Liu (contributor), "Alien Hodge Motives
+  I-IV": claims to prove Grothendieck's standard conjectures (incl. the Hodge-type conjecture) —
+  one of algebraic geometry's most famous open problem families, posed 1968 — for SEVERAL specific
+  classes of varieties (smooth cubic fourfolds, certain Fano complete-intersection fourfolds,
+  "almost all" reductions of rationally connected fourfolds over number fields, Gushel-Mukai
+  fourfolds, Fermat hypersurfaces at supersingular primes) in positive characteristic, NOT the
+  general conjecture. Does not clear this ledger's landmark bar (partial/case-restricted progress,
+  not a resolution) but flagged prominently given the conjecture's extreme fame — would be a
+  first-rank landmark if later work extends the method to the general case or draws expert
+  commentary. AI-assisted ("mix of human-written and AI-generated text"), named contributor,
+  "human understanding: all parts" claimed. Opened directly via `WebFetch` this session
+  (hexagonmath `/rss/all` daily batch sweep, most significant item of today's ~50-item batch).
+- 2026-12-04 — https://hexagonmath.org/2612.00395v1 — anonymous (student-submitted, "no author
+  listed," GPT-6-Pro-assisted), "Proofs of the Mason–Elliott, Smith, Stahl–Nuttall, and
+  Gonchar–Chudnovskies conjectures": four specialist conjectures (approximation theory /
+  continued fractions, 1984-2006) at once. Below bar (narrow specialist conjectures, no fame
+  beyond their own subfields). NOTABLE META-DETAIL: the poster states they were contacted by "a
+  platform" called "Proofs and People" and plans to submit further manuscripts there — a
+  possible new AI-math-disclosure-lane source, not yet independently verified/staged (flag for
+  next session to locate and check it; same pattern as proofsandprompts.com/physicsandprompts.com
+  but NOT yet confirmed to be a real, distinct site — could be a rendering of one of those two).
+  Opened directly via `WebFetch` this session.
+- 2026-12-04 — https://hexagonmath.org/2612.00366v1 — "A proof of the Shareshian–Wachs exponent
+  conjecture for the chessboard complex" (Shareshian-Wachs, 2001): below bar (specialist
+  topological-combinatorics conjecture). Opened directly via `WebFetch` this session.
+- 2026-12-04 — https://mathhelm.org/files/817/radical-bound-blms.pdf (via
+  https://mathhelm.org/t/403/a-uniform-refinement-of-the-stewart-yu-bound-for-abc-triples) — Zihuan
+  Xu (Capital Normal University), "A uniform refinement of the Stewart-Yu bound for abc triples":
+  an unconditional improvement of the Stewart-Yu bound toward the abc conjecture
+  ($\log c\le R^{1/3}\exp(-\tau\log R/\log\log R)$). Human-authored, not AI-assisted. Below bar — a
+  technical strengthening of a known partial result, not a resolution of the abc conjecture
+  itself. CAPTURE-LEAK fix (posted 2026-12-01, named only via today's routine mathhelm.org feed
+  check, not previously queued). Opened directly via `tvly extract` this session.
+- 2026-12-04 — https://mathhelm.org/files/797/GS_X0N_All_Levels_20261122.pdf (via
+  https://mathhelm.org/t/396/gross-schoen-heights-on-modular-curves-of-arbitrary-level-ai-generated)
+  — an anonymous-poster-shared, GPT-6.0-Astra-generated claim of a lower bound on Gross-Schoen
+  heights of modular curves $X_0(N)$ for all sufficiently large level $N$ (implying strict
+  positivity), posted explicitly for "open mathematical discussion and independent verification" —
+  no verification yet, no named author takes responsibility for the mathematics. EXTREME caution
+  tier (unattributed AI claim, posted by a third party, zero vetting). Below bar; relevant to the
+  Gross-Schoen-cycle/Bogomolov-conjecture area. CAPTURE-LEAK fix (posted 2026-11-22/seen 2026-11-24
+  on mathhelm, not previously queued). Opened directly via `tvly extract` this session.
+- 2026-12-04 — https://arxiv.org/abs/2611.41207 — Eren Ercan, "Counterexamples to Haiman's
+  conjectures in every dimension greater than two": disproves
+  Haiman's polygraph-freeness conjecture and a normality assertion for principal isospectral
+  Hilbert schemes (generalizations of Haiman's own proved Polygraph Theorem, math/0010246,
+  2000-2001) in every ambient dimension >2. Below this ledger's landmark bar: the specific
+  generalization conjectured is old enough (`tvly search` confirms Haiman's original polygraph
+  work dates to ~2000-2001, so a dependent later conjecture is plausibly ≥15y) but is a specialist
+  commutative-algebra/algebraic-combinatorics statement, not celebrated beyond its subfield, and
+  has no independent engagement yet. Opened directly via the arXiv API this session (math.AC
+  title-triage sweep).
+- 2026-12-04 — https://arxiv.org/abs/2611.41902 — Hao Chen, Yulin Hu, "A proof of Minh's
+  conjecture" (edge-ideal symbolic/ordinary-power regularity equality), AND a second, CONFIRMED
+  independent proof 3 days later by a disjoint author group — https://arxiv.org/abs/2612.02034 —
+  Trung Chau, Amit Roy, Kamalesh Saha, "The regularity of symbolic-ordinary discrepancy of edge
+  ideals and Minh's conjecture": two near-simultaneous, independently-authored resolutions of the
+  same named commutative-algebra conjecture (no author overlap, verified via the arXiv API this
+  session). Still below this ledger's landmark bar — a specialist technical conjecture, age/fame
+  not established, no independent expert commentary yet — but the two-group near-simultaneous
+  convergence is itself a notable signal to watch (could clear the ≥3-independent-source
+  DIRECTION-trend bar if a third group follows). Opened directly via the arXiv API this session
+  (math.AC title-triage sweep).
+- 2026-12-04 — https://arxiv.org/abs/2612.04952 — Dinh, Le, Ho, "The Corrected BMV Conjecture and
+  Centrality in Finite von Neumann Algebras": proves a von-Neumann-algebra-setting generalization
+  ("corrected" variant) of the Bessis-Moussa-Villani conjecture (the original BMV conjecture was
+  already resolved, Lieb-Vaaler/Stahl, ~2011-2013). Below bar — a technical extension, not a fresh
+  resolution of a still-open named conjecture. Opened directly via the arXiv API this session
+  (math.FA title-triage sweep).
+- 2026-12-04 — https://arxiv.org/abs/2612.06189 — Yannick Meurice, "Roadmap for proving the
+  Yang-Mills gap with the Tensor Renormalization Group": a methodology/roadmap paper (not a claimed
+  proof) outlining a TRG-based rigorous approach to the Yang-Mills mass-gap problem — axis-2,
+  adjacent to this ledger's tracked Yang-Mills-gap claim/Shepherding-Committee trend but a
+  different author and a different (rigorous-approach, not claimed-proof) angle; no stage change
+  to that trend. Below bar on its own (a proposed program, not a result). Opened directly via the
+  arXiv API this session (hep-th title-triage sweep).
 - 2026-11-30 — https://arxiv.org/abs/2611.40441 — Bei Niu, Xin Zhang, "A proof of the equitable
   vertex arboricity conjecture": settles the equitable vertex arboricity conjecture of Wu, Zhang,
   Li (2013) in full — every simple graph $G$ equitably partitions into $r$ induced forests whenever
@@ -6399,6 +6610,17 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-04 — [First measurements of quantum entanglement between Z bosons in Higgs decays](https://arxiv.org/abs/2603.26463) —
+  ATLAS's own peer-reviewed (PRL 137, 111804) abstract calls these "the first measurements of
+  quantum entanglement between spins in pairs of Z bosons," extending collider entanglement
+  measurements from spin-½ (top quarks) to spin-1 for the first time; CMS independently confirms
+  at >6σ (see TRENDS.md trend above) — exactly the kind of concrete, well-vetted, peer-reviewed
+  axis-3/4 crossover result a frontier physicist should know about.
+- 2026-12-04 — [Quantum unique ergodicity and the critical crossover for 1-d Gaussian band matrices](https://arxiv.org/abs/2611.15085) —
+  Ghosal (U Chicago) and Remy confirm, for a specific band-matrix model, the 1991 Fyodorov–Mirlin
+  prediction for the Anderson localization-delocalization critical crossover — a real named
+  academic co-author, a 302-page proof, and a from-scratch Lean4 formalization that the authors
+  say caught and forced repair of gaps in the AI-assisted first draft.
 - 2026-12-03 — [The amplituhedron is a ball](https://arxiv.org/abs/2612.04015) — Thomas Lam proves
   the tree amplituhedron for the physical case $m=4$ is a closed ball, settling a stated topological
   question about Arkani-Hamed–Trnka's scattering-amplitude geometry; a clean single-author result

@@ -6248,3 +6248,66 @@ sub-themes already flagged in past weeklies). README.md and SUMMARY.md regenerat
 commit. AXIS FLOOR: axis 2 (theoretical & mathematical physics) had been zero-routed for 3 consecutive
 dailies (11-30, 12-01, 12-02) — UNDER FLOOR as of yesterday's report; today routes one item
 (self-dual-gravity, below-bar queue note), closing the flag.
+
+### 2026-12-04 (daily)
+Primary-feed sweep (radar-source-sweep): arXiv title-triage on math.AC, math.FA, hep-th, gr-qc,
+quant-ph (~40 each via the arXiv API); Amendment J full-abstract pass on math.AC (closes a
+category explicitly flagged in AGENTS.md as a past gap-class). PRL RSS opened (60+ titles,
+routine — DEAP-3600/self-dual-gravity/NPA-hierarchy items already on file, nothing new). CERN
+Courier opened (feed itself stale since 2026-11-13 across multiple sessions, standing — but two
+previously-uncaptured individual articles opened and checked: "LZ records an intriguing event"
+[already-tracked 248 keV hint, no new info] and "Z bosons entangle in Higgs decays" [KEY CATCH —
+new seed trend, see TRENDS.md]). Fermilab, Simons Foundation, Quantum journal all opened, routine.
+SciPost API opened (healthy, 20 most-recent, routine). INSPIRE-HEP most-recent SELF-HEALED this
+session (see SOURCES.md): `q=<category>` (e.g. `q=hep-th`) restricts cleanly to real physics
+papers, closing the long-standing "returns off-axis engineering/instrument records" complaint;
+re-checked hep-th/hep-ph/gr-qc/astro-ph with the fix, all routine. Nature Physics + Nature
+Communications opened via `WebFetch` (routine, off-axis). Science Advances `showFeed` opened
+(routine, off-axis beyond one adjacent black-hole-photon-ring item). Experiments block: IceCube
+(routine logistics), DESI (nothing new beyond already-tracked items), LIGO/CERN-home on their
+downgraded monthly cadence (not due). AI-watch-lane: anthropic.com/research, openai.com/research,
+agmai.org, vals.ai, axiommath.ai/research/blog, icarm.io/feed, cims.nyu.edu (redirects to
+courant.nyu.edu, not independently re-checked this session — flag for next), physicsandprompts.com
+(3 new posts, all opinion/essay, no primary content) all opened — KEY CATCHES on axiommath.ai:
+"Conductors, insulators, and a referee made of silicon" (Ghosal-Remy Fyodorov-Mirlin confirmation,
+new seed trend) and "Ramanujan's tau function" (closes a previously-flagged gap on the Weil
+Conjectures trend). hexagonmath.org `/rss/all` full ~50-item batch triaged (BATCH PRODUCERS; 3
+individually picked — Alien Hodge Motives I-IV, Mason-Elliott/Smith/Stahl-Nuttall/
+Gonchar-Chudnovskies, Shareshian-Wachs — remainder bundled to `logs/results_catalog.md`).
+mathhelm.org `feed.atom` opened — found 4 capture leaks via its own thread history (Stewart-Yu abc
+refinement, Gross-Schoen heights AI claim, both queued; VP≠VNP/Smale's-ninth-problem threads
+cross-checked against already-tracked evidence, one provenance-clarification note added).
+Community pulse (radar-pulse): Tao, Woit, Kalai, Baez, Strassler, Gowers all opened via RSS — all
+routine/already-tracked except Woit's "First Concrete Evidence for String Theory" (2026-11-22),
+checked and found to be unsubstantiated hype that Woit himself calls "complete nonsense" — no
+capture (no verifiable claim exists to point to). Backreaction feed grep-failed, re-fetch needed
+next session (tooling issue, not a site block — flag). MathOverflow, Physics SE opened via `curl
+-L -A "Mozilla/5.0"` (both routine Q&A, no landmark). Mathstodon public timeline opened (general
+instance firehose, not math-specific — 0 on-axis, as expected of this endpoint). Hacker News front
+page opened (20 items, 0 on-axis). SciRate checked via `tvly search` (no clean top-scited listing
+recovered this session — low-priority lane, not escalated). Repo/release watch (radar-repo-watch):
+mathlib4 (master-2026-12-03), lean4 (v4.37.0-rc2, 2026-12-02/12-03), rocq (unchanged 9.3.0) all via
+`WebFetch` on `.atom` (direct `curl` still proxy-scoped-blocked, as expected); openai/math
+`history.md` re-opened (unchanged since 11-24, routine; clarified the Nov-23→Nov-24 VP≠VNP
+manuscript-supersession detail via mathhelm, noted on that trend). Exploration slot (radar-explore,
+OFF-AXIS rotation): math.LO (not read in the recent rotation) — top 30 fresh entries read via the
+arXiv API regardless of sub-topic, 0 landmark-tier catch, correctly off-axis. DORMANCY PROBE:
+Ramsey-number lower-bound breakthroughs trend hit exactly 60 days quiet — probed its own channel
+(arXiv math.CO), found no new evidence on its specific tracked sub-theme (one related-but-distinct
+diagonal-upper-bound paper queued separately) → moved to `dormant` per the domain-cadence 60-day
+threshold. Self-heal: INSPIRE-HEP most-recent query fixed this session (see above; 1 of cap 1-2).
+`capture-leak` mechanical sweep (`grep -oE` arXiv ids, 484 distinct ids checked via a script
+cross-referencing evidence/queue/study_shelf/queue_history blocks): 1 genuine leak found and queued
+(arXiv:2610.01946, "a shorter proof of the linear LIST Hadwiger conjecture," previously only in a
+trend's own notes) — several other candidates the script initially flagged were false positives
+(recalibration sub-bullets, context citations, or items already correctly aged out to
+`logs/queue_history.md`), matching the known false-positive pattern flagged 2026-11-25.
+`observation_queue` now ~290+ items (soft cap ~40, long-standing deliberate over-cap state per
+domain cadence, unchanged policy). Convergence check: no new ≥3-group cluster found (the Minh's-
+conjecture 2-independent-group near-simultaneous resolution, found today, is flagged to watch for
+a 3rd). AXIS FLOOR: Axis 1 (6+ items: Minh's conjecture x2, Haiman counterexample, invariant-
+subspace independent-engagement, Fyodorov-Mirlin, LIST-Hadwiger leak), Axis 2 (2 items: Alien Hodge
+Motives, Yang-Mills TRG roadmap), Axis 3 (2 items: DEAP-3600-adjacent LZ recap + Z-boson
+entanglement new seed), Axis 4 (Z-boson entanglement crossover), Axis 5 (Ramanujan-Petersson
+formalization, Mason-Elliott provenance note re "Proofs and People" candidate) — no axis under
+floor today.
