@@ -2384,3 +2384,28 @@ coding) this week. No redirection needed.
   refutation, Maxwell conjecture disproof) — each already preserved verbatim in its own day's
   report (2026-07-24/27/28/29/30). 151 items remain (158 → 151); the next-oldest entry
   (2026-07-31, Gorenstein Symmetry Conjecture) is exactly at the 120-day line today, not yet over.
+- 2026-12-05 (weekly, W49) — hexagonmath.org's BATCH PRODUCERS collection trend created, closing
+  a decision that sat flagged in every daily report for a full week (and in the W48 weekly report
+  before that) without being acted on: the source has sustained ~45-50 items/day since its W43
+  promotion, far past the ≥10/7-days collection-trend bar, yet had no stage/confidence/evidence
+  home of its own until this session. Proposal (cooling period, review W50): a BATCH PRODUCER
+  crossing the collection-trend volume bar should get its collection trend created the SAME
+  weekly that notices the crossing, not merely flagged for a future weekly to decide (see
+  Amendment S in `logs/calibration.md`).
+- 2026-12-05 (weekly, W49) — AXIS FLOOR: axes 2 (theoretical/mathematical physics), 3 (modern
+  experimental physics) and 4 (quantum foundations/QI) all fell under half their fair share of
+  routed items for a SECOND consecutive week (W48 and W49), which is the standing "2 consecutive
+  weeks" threshold for an amendment signal. NOT escalated to a structural amendment this week:
+  AGENTS.md's domain-cadence section explicitly cautions that this field's physics/foundations
+  axes are structurally lower-volume than pure math, axis 2 was explicitly flagged UNDER FLOOR
+  mid-week (12-03) and addressed the same day (not left silent), and this is only the second week
+  this precise floor-share computation has existed at all. Flagged for a 3rd-consecutive-week
+  check at W50 before treating this as a real routing imbalance rather than the field's natural
+  shape.
+- 2026-12-05 (weekly, W49) — Amendment O precision gap found: a study_shelf entry's prose stating
+  "surfaced via Quanta Magazine, 2026-09-10" (or similar) is NOT a valid `shelf-added`/`found`/
+  `surfaced DATE` annotation in the format Amendment O requires (the keyword must be immediately
+  followed by the date) — one item (the 4CT-linearly-many-configs pick) was pruned this session
+  under the strict leading-date default as a result, despite prose implying a later real add
+  date. Future adds should use the exact annotation format so a later weekly's prune doesn't have
+  to guess.

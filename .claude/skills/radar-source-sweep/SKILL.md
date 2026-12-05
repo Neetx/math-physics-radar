@@ -29,6 +29,27 @@ conditional on a genuinely new entry.
 4. Log the sweep in `logs/source_rotation.md` every run, even when nothing is new
    ("lab-sweep: no new posts").
 
+## arXiv revision stream (Amendment R, applied 2026-W49 — proposed W48, motivated by the
+Amendment-I version-history spot-check's repeated catches: 2 genuine previously-uncaptured
+revisions at W48 alone, plus 3 further multi-month/year-old revision-triggered catches already on
+file before that, and this same W49 session's own batch again surfacing immaterial-but-real
+version mismatches on 3+ tracked trends — the revision stream is a persistent, under-exploited
+capture channel, not noise)
+
+The arXiv API's `search_query` supports filtering by `announce_type` (`new` vs `replace` vs
+`cross`). The standing title-triage/full-abstract sweep above only ever looks at `:new` entries —
+a same-author silent revision (a `replace`) carries no new arXiv id, so it is invisible to every
+title-keyword scan and surfaces only via the separate, slower Amendment I per-trend version-history
+spot-check (AGENTS.md/routines/weekly.md). Each run, ADDITIONALLY query one in-scope category's
+`announce_type:replace` entries since the last scan (e.g.
+`search_query=cat:math.CO+AND+announce_type:replace&sortBy=submittedDate`), rotating categories the
+same way the title-triage/full-abstract passes already do — log which category got the replace-check
+alongside the day's other category-rotation lines in `logs/source_rotation.md`. This is a bounded
+addition (one category/run), not a full replace-stream read of every category every day. A hit whose
+revision changes the claim's substance (a new bound, a withdrawn claim, a fixed gap) routes through
+the normal capture rules exactly like any other primary; a cosmetic/typo revision is not evidence
+and needs no separate line.
+
 ## Venue moves (every run)
 
 When ANY lane surfaces a page on a host or path that SOURCES.md does not list,

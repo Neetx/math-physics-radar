@@ -682,3 +682,119 @@ routing-leak n`.
   Oort's-conjecture partial, Rump's Retraction Conjecture) — the revision stream looks like a
   real, under-exploited capture channel, not noise. Regression check: no amendment from the last
   two weeks regressed — no rollback.
+- 2026-12-05 — retro M12 (fourth monthly hit/miss retrospective; covers November 2026, the
+  busiest month on file: 36 new seed trends by `first_seen` date, driven by continued OpenAI
+  mass-disclosure spin-offs, a sustained hexagonmath.org AI-claim volume, and the Alpöge RH/GRH
+  saga's deep community-verification chase).
+  HITS: the Alpöge RH/GRH claim was tracked through its full vetting arc — Lamzouri's independent
+  re-derivation, Arias de Reyna's exposition (which also caught a genuine "doesn't work as
+  written" defect in the original manuscript, a real hype-skepticism catch), and by 12-03 a
+  closed Amendment-M backlog on 3 community-verification repos plus Masullo's rival-claim site,
+  each opened directly rather than left as a secondary pointer. The DESI+DES dynamical-dark-
+  energy sub-theme was correctly promoted to its own multi-group `emerging` trend (11-17) rather
+  than left to rot in the queue since 07-15, with the vetting-skeptic voice (Kim-Mota-Tamosiunas)
+  kept on file alongside the convergence signal, not filtered out. Linear Hadwiger's dormancy
+  probe (12-03) caught a real capture-leak (David Wood's constant-optimization paper) specifically
+  BECAUSE the probe looked at the trend's own channel instead of assuming silence — the dormancy-
+  probe-before-demotion discipline doing exactly the job it exists for. Fast backfill catches
+  continued (Tutte's Snark Conjecture, ~98 days stale, via a Baez blog pointer with no title
+  keyword to catch it any other way).
+  MISSES (real gaps): (a) hexagonmath.org's BATCH PRODUCERS collection trend. The source was
+  promoted to the swept registry 2026-10-24 (W43) already producing ~45-50 items/day — comfortably
+  over the ≥10/7-days BATCH PRODUCERS bar from day one — yet no collection trend was created for
+  over SIX WEEKS. The daily routine correctly triaged ≤5 items/day individually and several
+  legitimately cleared the seed bar on their own (Smale's MVC, VP≠VNP, etc.), but the bulk stream
+  itself sat with no stage/confidence/evidence home, flagged as a standing "decide this" item in
+  the W48 report and then in every single daily this week (11-30 through 12-04) without ever being
+  decided — a genuine process gap: a decision flagged repeatedly but never actually made. Closed
+  this weekly (see Self-amendment-adjacent ledger change above). (b) Amendment L (per-trend size
+  cap) drifted on 4 trends this month: Ramsey (21 dated sub-entries), Non-invertible symmetries
+  (19), the quasi-Riemann-Hypothesis claim (16), and OpenAI's Yang-Mills claim (19) all now exceed
+  the ~15 trigger; only OpenAI's mass-disclosure trend (26) was relocated this session (its W41
+  entries moved to `logs/trend_history.md`) — the other three are flagged, not yet acted on
+  (triage-for-cost this session; genuinely owed next weekly, not a one-off miss to repeat). (c)
+  The INSPIRE-HEP Amendment G citation-chase window from last week (2026-07-01->2026-08-28) was
+  immediately followed by this week's window (2026-08-28->2026-09-28) surfacing a dense ~20-paper
+  theoretical-interpretation cascade on the already-tracked LZ 248 keV event, with the
+  collaboration's OWN 182-citation follow-up paper (2609.02823) sitting uncaptured for 3 months —
+  a citable primary from an ALREADY-TRACKED collaboration on an ALREADY-TRACKED study-shelf pick,
+  missed simply because a study_shelf pick doesn't get the same evidence-list follow-up discipline
+  an active trend does. Closed this session (queued).
+  NO ACTION NEEDED: the Nobel Prize in Physics trend's move to `dormant` this week is the correct,
+  not alarming, terminal state for a one-time award (not a capture failure); the Binary Goldbach
+  claim's self-reported v2 flaws correctly kept it at `low` confidence rather than being silently
+  dropped.
+  PROPOSAL MOTIVATED BY THIS RETROSPECTIVE: a BATCH PRODUCER whose volume crosses the collection-
+  trend bar should get its collection trend created THE SAME WEEKLY that crosses it, not merely
+  flagged — see Self-amendment section below.
+
+- 2026-12-05 — W49: queue 294→295 (net: -1 dropped [a 141-day-old compound July community-pulse
+  item, all distinguishable sub-threads already resolved/promoted/captured elsewhere — see
+  report], +2 added [Amendment G citation-chase catches, LZ collaboration's own extended-window
+  search 2609.02823 and a second Higgsino interpretation 2609.01504, both on the already-tracked
+  248 keV event], +1 re-dated [SAIR Lean Kernel Challenge, deadline passed, no results page found
+  yet] — the 13-item 60+-day cohort, below the ~100-item Amendment-P sampling threshold, read in
+  full; all correctly classified still-live/settled-record, 0 further drops) · evidence/moves: 1
+  new trend from the weekly itself (hexagonmath.org BATCH PRODUCERS collection, closing a 6-week-
+  standing decision) plus this week's 5 dailies' moves (9 new seeds, 1 reactivation, 3 dormancy
+  moves [Hopf-S⁶ briefly, Lehmer's conjecture, Ramsey], 2 confidence promotions) · 1 further
+  dormancy move this weekly (2026 Nobel Prize in Physics, a terminal one-time-award trend reaching
+  its 60-day line with nothing further to probe for) · 0 archivals (nothing crosses 120 days this
+  week; all already-dormant trends reconciled against current windows, no stale decision found) ·
+  exploration 5/5 (100%) across the week's 5 dailies (math.NA, nlin.SI, cs.CC, q-bio.PE, math.LO)
+  · off-axis 0/5 — non-alarm per this domain's relaxed threshold · AXIS FLOOR shares (5 dailies):
+  axis 1 ≈ 28 (dominant), axis 2 ≈ 3, axis 3 ≈ 3, axis 4 ≈ 2, axis 5 crossover-only (not separately
+  counted, by design) — fair share ≈ 9 for axes 1-4; axes 2, 3 AND 4 all fall under half their fair
+  share (≈4.5) for a SECOND consecutive week (W48 had the same three axes under half-share) —
+  this crosses the standing "2 consecutive weeks" amendment-signal threshold. However: this domain's
+  own cadence rules (AGENTS.md § Domain cadence) explicitly caution that physics/foundations axes
+  are structurally lower-volume than pure math in this field, and axis 2 was explicitly flagged
+  UNDER FLOOR and addressed mid-week (12-03) rather than left silent — judged REAL low volume, not
+  crowding-out, so NOT proposing a structural amendment this week; flagged for a 3rd-consecutive-
+  week check next weekly before escalating further, per the domain-cadence caution against treating
+  this narrow field's natural imbalance as a routing failure. discovery lag: the Tutte-Snark-
+  Conjecture backfill (~98 days, this week's dailies) is the standout; otherwise mostly same-session
+  captures · coverage: DAILY tier fully named explicitly in every one of this week's 5 coverage-log
+  lines (closes the W48 Nature-Physics/DESI naming-gap finding — both now named by name every day)
+  · WEEKLY-SWEPT tier NOT separately live-re-swept this session (triage-for-cost; the Amendment G
+  citation-chase pass and the annual-prize checklist substituted for part of it) — flag as owed
+  next weekly, same precedent as W48 · routing-leak 0 (2607.00762/2607.01815, flagged by a trend's
+  own prose as a "separately-tracked queue thread," checked and confirmed correctly preserved in
+  `logs/queue_history.md`, not a leak) · capture-leak: 496 ids checked (484 TRENDS.md + 12 this
+  week's 5 report ids, block-aware mechanical sweep) / 0 missing (11 raw candidates from a naive
+  single-line sweep were all the known false-positive pattern — background/context citations
+  inside properly-dated notes, confirmed by individual inspection); SEPARATELY, the Amendment G
+  citation-chase lane surfaced 2 new captures not caught by the mechanical sweep (see queue above)
+  · source-discovery: physicsandprompts.com PROMOTED (2 sightings, verified live → Primary feeds,
+  AI-watch lane, DAILY tier); all other staged candidates checked against this week's reports, none
+  recurred a 2nd time. Amendment K annual-prize checklist: all 5 tracked 2026 laureates (Abel,
+  Breakthrough, Shaw, Fields, Nobel Physics) confirmed present (Breakthrough/Shaw live in
+  `logs/queue_history.md`, both legitimate permanent homes) — 0 gap. Amendment I version-history
+  spot-check: a 50-id batch run this session (of ~190 active-trend ids) found several revisions,
+  nearly all immaterial (same title/author/result, predating the owning trend's last_evidence) —
+  folded into the DESI dark-energy-convergence trend and the Banach-Ulam trend's notes; ~140 ids
+  still owed, same standing triage-for-cost pattern as recent weeks. Amendment L (per-trend size
+  cap): OpenAI mass-disclosure (26 notes entries, first created W41, now 9 cycles old) relocated
+  this session (W41-dated entries moved to `logs/trend_history.md`); 3 further trends now also
+  exceed the ~15 trigger (Ramsey 21, Non-invertible symmetries 19, Yang-Mills 19, quasi-RH 16) —
+  flagged, not relocated this session (budget; genuinely owed next weekly). `study_shelf` pruned:
+  11 items genuinely >120 days old by their real (non-"shelf-added") add date (158→147) — each
+  preserved verbatim in its own original daily report (2026-03-25 through 2026-08-06 entries); one
+  item (the 4CT-linearly-many-configs pick) had a prose "surfaced via Quanta... 2026-09-10" note
+  that was NOT in the formal `shelf-added`/`found`/`surfaced DATE` annotation format Amendment O
+  requires, so it pruned under the strict default (leading date governs) rather than being
+  protected — flag for future adds to use the exact annotation format, not prose that merely
+  implies a later add date. Monthly hit/miss retrospective DUE this week (`date +%d` = 05 ≤ 7) —
+  see retro M12 above.
+
+Self-amendment: Amendment R (proposed W48: extend `radar-source-sweep`'s arXiv checks to cover
+`announce_type:replace` entries) APPLIED this session — cooling period elapsed, signal persisted
+(this session's own Amendment I batch again surfaced real, if mostly immaterial, silent revisions
+on inspection; W48's proposal cited 2 genuine finds plus 3 further multi-month/year-old revision-
+triggered catches already on file) — added to `.claude/skills/radar-source-sweep/SKILL.md` as a
+bounded one-category/run addition, mirroring the existing title-triage/full-abstract rotation
+pattern. New proposal (cooling period, review W50): (S) a BATCH PRODUCER crossing the collection-
+trend volume bar should get its collection trend created the SAME weekly that notices the
+crossing, not merely flagged for a future weekly to decide — motivated by this retrospective's
+hexagonmath finding (6 weeks of "flagged, not decided" limbo). Regression check: no amendment
+applied in the last two weeks (Q, R) has regressed — no rollback.

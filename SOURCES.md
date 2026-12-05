@@ -223,6 +223,16 @@ Experiments & data-release collaborations (the real "new-artifact drop" of this 
   also works as a secondary method and renders full thread content including replies). This
   session's `/?sort=new` read via `tvly extract` surfaced a significant capture-leak cluster (see
   TRENDS.md: the Smale's-ninth-problem and Erdős–Rado-sunflower seed trends, both ~7 days stale).
+- physicsandprompts.com (a physicist-run forum for AI-in-physics discussion, modeled on
+  proofsandprompts.com) — **[promoted 2026-W49 weekly; verified live via `WebFetch` this session
+  (200 OK) — cleared the ≥2-sighting bar staged 2026-12-02 (launch guest post by Marc Klinger,
+  Charlie Cummings, Cynthia Keeler on Terence Tao's blog, 2026-11-30; own site independently
+  opened 2026-12-03, recent posts dated 2026-12-01/12-02)]** — AI-WATCH-LANE PRIMARY, same
+  community-infrastructure/governance pattern as mathhelm.org/proofsandprompts.com but
+  physics-side: sections for articles, a newsfeed of events/papers, and contributions. No feed
+  located yet, access via direct `WebFetch`/`tvly extract` on `physicsandprompts.com`; check for
+  an Atom/RSS feed on next sweep (mathhelm.org precedent: a working feed often exists even when
+  not obvious from the front page).
 
 Mathematics institutes — **[WEEKLY-SWEPT tier]** (Perimeter, Clay, IAS above also move here; weekly operator sweeps):
 - IHES — https://www.ihes.fr/en/ · SLMath (ex-MSRI) — https://www.slmath.org/ · MPIM Bonn — https://www.mpim-bonn.mpg.de/ · Fields Institute — https://www.fields.utoronto.ca/ · Isaac Newton Institute — https://www.newton.ac.uk/ **[all verified 2026-07-02; HTML → `tvly extract`]** — major mathematics institutes (programs, results, workshops). SLMath DEGRADED a 3rd consecutive weekly on `tvly extract` (W41 2026-10-10: "Failed to fetch url" again) — crossed the heal-owed bar this session; HEALED: `WebFetch` directly on `https://www.slmath.org/news` returns the page cleanly (no JS-shell/empty-body issue) — prefer `WebFetch` first going forward for this source, `tvly search "slmath.org news <year>"` as fallback. **REGRESSED 2026-10-17 (W42): the W41 WebFetch heal no longer works — WebFetch now returns only the page `<title>` with no body, `tvly extract` fails outright ("Failed to fetch url"), and direct `curl` returns a 200 but only a 3.5KB JS-shell with no news content — a genuine new JS-render block, not a transient. Only `tvly search "slmath.org news October 2026"` recovers any content (partial — surfaced 2 items, not a full "what's new" browse). First occurrence of this specific failure mode (3rd distinct failure mode on this source overall) — not yet heal-owed, re-test next weekly before escalating. STILL DEGRADED 2026-10-31 (W44, 4th consecutive weekly): `tvly` was quota-exhausted this session (no fallback available) and plain `curl -A "Mozilla/5.0"` returns 200 but still only the 3.5KB JS-shell (`<title>` only, no body) — same W42 failure mode persists; crosses heal-owed again, no new fix found this session (flag for W45: try a headless-render path or `tvly extract` once quota resets).** **HEAL-OR-REMOVE DECISION (2026-11-07, W45, 5th
@@ -698,16 +708,9 @@ cleared from this staging list.
   full); no "what's new" index page located at this domain beyond the single PDF URL. HELD below
   the ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no
   feed found, not on arXiv.
-- physicsandprompts.com (a new physicist-run forum for AI-in-physics discussion, modeled on
-  proofsandprompts.com) — 2 — launch guest post by Marc Klinger, Charlie Cummings, Cynthia Keeler
-  on Terence Tao's blog (2026-11-30); own site independently opened 2026-12-03 (articles incl.
-  "An Invitation to the Physics and Prompts Platform," 2026-11-10) — first seen 2026-12-02 —
-  CLEARS the ≥2-sighting bar this session (URL verified live via `WebFetch`: sections for
-  articles, a newsfeed of events/papers, and contributions; recent posts dated 2026-12-01/12-02).
-  Same AI-watch-lane governance/community-infrastructure pattern as proofsandprompts.com/
-  mathcommunity.github.io/mathhelm.org, but physics-side. Flagged for the WEEKLY to promote into
-  Primary feeds (AI-watch lane, DAILY tier) per the daily-stages/weekly-promotes split; no feed
-  located yet, access via direct `WebFetch` on `physicsandprompts.com`.
+PROMOTED 2026-W49 (weekly): physicsandprompts.com (2 sightings, verified live via `WebFetch` this
+session → Primary feeds, AI-watch lane, DAILY tier) — see its entry above; cleared from this
+staging list.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

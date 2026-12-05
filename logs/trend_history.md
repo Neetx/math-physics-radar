@@ -679,3 +679,75 @@ VERBATIM, unaltered. TRENDS.md keeps the trend's header/evidence/what fields, it
     No 11th independent group found via the other lanes swept (PRL/PRX/RMP, digest blogs,
     MathOverflow). Trend HELD accelerating/high (confidence ceiling); last_evidence 2026-09-04 now
     4 days old.
+
+## OpenAI's mass mathematical-results disclosure (github.com/openai/math, Oct 2026 — 722 manuscripts/372 result families)
+Relocated 2026-12-05 (W49 weekly, Amendment L applied) — per-day recalibration/vetting-status
+history older than the most recent ~8 weekly cycles (W41 dated entries, 2026-10-08 through
+2026-10-12), moved here VERBATIM, unaltered, per the Self-amendment policy's 'never rewrite
+published history' guarantee. TRENDS.md keeps the trend's header/evidence/what fields, its
+original 2026-10-07 creation note, a one-line pointer to this section, and the W42-onward notes.
+
+  - 2026-10-08 (daily): vetting-status / community-reaction catch. (a) The Association for Human
+    Mathematics (AHM), a newly-identified mathematician advocacy organization, published a
+    statement (its own site, opened directly this session: https://www.ahmath.org — also reposted
+    by Terence Tao, https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/)
+    condemning the October 6 release as "a demonstration of power" rather than scholarship and
+    urging mathematicians to "discontinue their work with OpenAI" — the first organized
+    organizational (not just individual-blogger) pushback this ledger has tracked against an
+    AI math disclosure. AHM staged as a discovered-source candidate in SOURCES.md. (b) Quanta
+    Magazine, "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines"
+    (opened directly this session: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/)
+    clarifies that OpenAI's release's unique-games-conjecture-adjacent claim is specifically a
+    Lean-verified proof of Khot's "2-to-1 games conjecture," in an AI-generated manuscript with NO
+    human editing or independent expert review — a concrete vetting-status data point (Lean-checked
+    ≠ independently reviewed, same caveat as the Bastounis–Circelli–Hansen Navier-Stokes critique
+    already tracked). The same article reports an independent HUMAN result rushed to preprint
+    (mid-September 2026) by Dor Minzer (MIT) with graduate students Yumou Fei and Shuo Wang,
+    proving a weaker "4-to-1 games conjecture" variant with the same key consequences, explicitly to
+    predate the rumored OpenAI announcement — praised on record by Ryan O'Donnell (CMU) and Mark
+    Braverman (Princeton). The underlying arXiv preprint was NOT located via the arXiv API this
+    session (author-name search returned no September 2026 match) — queued below with the Quanta
+    article as its only source pending primary-ID location (not evidence per the hard rules; chase
+    next session).
+  - 2026-10-09 (daily): AGMAI itself — the IAS advisory group whose "Responsible Release"
+    recommendations this disclosure explicitly follows — published its own vetting-status statement
+    on the release, "On OpenAI's Release of Mathematical Results" (agmai.org, dated 2026-10-06;
+    opened directly via `WebFetch`/`tvly extract` this session — a primary already in the swept
+    list, not previously captured as its own evidence/note, only alluded to generically on 10-07).
+    Stance: explicitly declines to judge the results' correctness or endorse OpenAI's release
+    process ("not a judgment... or an endorsement"), and places verification entirely in the
+    mathematical community's hands ("only the mathematical community can undertake the assessment
+    that is needed") — the disclosure is "a first step," understanding still to come. A concrete,
+    named-institution confirmation of this trend's PROVISIONAL/unreviewed status, distinct from
+    AHM's adversarial framing (10-08) and Quanta's Lean-checked-≠-reviewed clarification (10-07).
+  - 2026-10-09 (daily): FIRST CONCRETE VETTING OUTCOME — caught via a Hacker News front-page story
+    ("OpenAI withdraws three mathematical results," 276 points) pointing directly to OpenAI's own
+    `history.md` changelog (opened directly this session, see evidence). On 2026-10-07 OpenAI
+    withdrew 3 of the 722 manuscripts, including a claimed case of the HODGE CONJECTURE (a Clay
+    Millennium Prize Problem) for products of K3 surfaces, after a sign error was found in a shared
+    argument; separately revised 14 others with proof repairs. This is exactly the "gaps found in
+    review" outcome the hard rules' hype-skepticism caution anticipates — a genuine, OpenAI-
+    self-reported correction, not yet an outside referee, but the first concrete per-result
+    vetting signal on this specific disclosure (distinct from the AHM/Quanta/AGMAI community-
+    reaction notes above, which are about process/governance, not a specific result's correctness).
+    Feeds directly into the next weekly's standing flag to reconcile this trend's scale-as-landmark
+    seeding against the "Ten Advances" precedent — note that unlike Ten Advances' misconduct
+    finding (plagiarism/prior-art, found by outsiders), this correction was self-reported by OpenAI
+    itself as part of its own ongoing-revision process, a different and arguably healthier vetting
+    pattern worth the weekly distinguishing.
+  - 2026-10-12 (daily): COMMUNITY-GOVERNANCE continuation, two more named-mathematician voices on
+    the standing AI-in-math vetting/values question this disclosure crystallized. (a) Terence Tao,
+    "Math 2.0" (https://terrytao.wordpress.com/2026/10/10/math-2-0/, also a Caltech 2026 talk,
+    front-paged on Hacker News 2026-10-11 at 366+364 points) — argues traditional ("Math 1.0")
+    mathematical progress is valued not just for the proof itself but for the followup activity
+    (talks, workshops, new collaborations, textbook digestion) a breakthrough generates, and that
+    "Math 2.0" needs to value this more holistically if AI-generated proofs are not to short-
+    circuit that process. (b) Thomas Hales, guest post on Tao's blog, "What mathematicians should
+    know about the Lean Theorem Prover: questions of reliability and AI"
+    (https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/)
+    — a formal-verification expert's primer on what Lean-checked actually guarantees (and does
+    not), aimed squarely at mathematicians evaluating AI-era Lean-formalization claims (directly
+    relevant to this radar's own "Lean-verified ≠ independently reviewed" vetting caveat). Both
+    opened directly this session. Intake-lane sources (Tao's blog); captured as evidence of
+    continuing expert/community vetting discourse per the hard rules' "cite... expert commentary"
+    allowance, not as new primary math results. last_evidence advances 2026-10-07 → 2026-10-10.

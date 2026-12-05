@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -1041,7 +1041,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   result becomes unconditional as a consequence.
 
 ### 2026 Nobel Prize in Physics — Francis Halzen / IceCube astrophysical neutrinos
-- stage: seed | confidence: high | first_seen: 2026-10-07 | last_evidence: 2026-10-06
+- stage: dormant | confidence: high | first_seen: 2026-10-07 | last_evidence: 2026-10-06
 - what: the Royal Swedish Academy of Sciences awarded the 2026 Nobel Prize in Physics to Francis
   Halzen (University of Wisconsin–Madison) "for decisive contributions to the IceCube Neutrino
   Observatory and the discovery of high-energy neutrinos of astrophysical origin" — a DOMAIN-CADENCE
@@ -1065,6 +1065,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   "Popular information"/"Scientific background" documents (not yet opened this session) if more
   physics detail is needed later; no vetting-status tracking needed here (a Nobel award is not a
   provisional claim).
+  - 2026-W49 recalibration (DORMANCY PROBE → dormant): 60 days since `last_evidence`/`first_seen`
+    (the two are one day apart; this trend was never going to accumulate "evidence" beyond the
+    award itself). Probed the trend's own channel (IceCube's news feed, checked routinely all
+    week) and a targeted search for the Nobel Committee's "Popular information"/"Scientific
+    background" documents — nothing further found, as expected: a single-laureate prize
+    announcement is a TERMINAL event, not a developing story, so dormancy here reflects the
+    trend's true, permanent state rather than a capture failure. Moved to `dormant` per the
+    domain-cadence 60-day window for ledger truthfulness (same treatment as every other trend);
+    will reach the 120-day archive line around 2026-12-26 absent some unexpected later
+    development (e.g. a disputed-priority challenge), at which point it archives as an ordinary
+    one-line post-mortem, same as any closed landmark.
 
 ### AI-assisted Lean formalization of the Hamilton–Perelman proof of the Poincaré Conjecture (two independent efforts)
 - stage: seed | confidence: medium | first_seen: 2026-10-07 | last_evidence: 2026-10-09
@@ -1298,70 +1309,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     that independent human engagement (a MathOverflow collaborative-verification proposal)
     specifically on that result-family has appeared, fulfilling note (b)'s standing flag that
     individual results inside this bundle may need their own trend entries.
-  - 2026-10-08 (daily): vetting-status / community-reaction catch. (a) The Association for Human
-    Mathematics (AHM), a newly-identified mathematician advocacy organization, published a
-    statement (its own site, opened directly this session: https://www.ahmath.org — also reposted
-    by Terence Tao, https://terrytao.wordpress.com/2026/10/07/ahm-statement-on-openais-october-6-release-of-mathematical-documents/)
-    condemning the October 6 release as "a demonstration of power" rather than scholarship and
-    urging mathematicians to "discontinue their work with OpenAI" — the first organized
-    organizational (not just individual-blogger) pushback this ledger has tracked against an
-    AI math disclosure. AHM staged as a discovered-source candidate in SOURCES.md. (b) Quanta
-    Magazine, "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines"
-    (opened directly this session: https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/)
-    clarifies that OpenAI's release's unique-games-conjecture-adjacent claim is specifically a
-    Lean-verified proof of Khot's "2-to-1 games conjecture," in an AI-generated manuscript with NO
-    human editing or independent expert review — a concrete vetting-status data point (Lean-checked
-    ≠ independently reviewed, same caveat as the Bastounis–Circelli–Hansen Navier-Stokes critique
-    already tracked). The same article reports an independent HUMAN result rushed to preprint
-    (mid-September 2026) by Dor Minzer (MIT) with graduate students Yumou Fei and Shuo Wang,
-    proving a weaker "4-to-1 games conjecture" variant with the same key consequences, explicitly to
-    predate the rumored OpenAI announcement — praised on record by Ryan O'Donnell (CMU) and Mark
-    Braverman (Princeton). The underlying arXiv preprint was NOT located via the arXiv API this
-    session (author-name search returned no September 2026 match) — queued below with the Quanta
-    article as its only source pending primary-ID location (not evidence per the hard rules; chase
-    next session).
-  - 2026-10-09 (daily): AGMAI itself — the IAS advisory group whose "Responsible Release"
-    recommendations this disclosure explicitly follows — published its own vetting-status statement
-    on the release, "On OpenAI's Release of Mathematical Results" (agmai.org, dated 2026-10-06;
-    opened directly via `WebFetch`/`tvly extract` this session — a primary already in the swept
-    list, not previously captured as its own evidence/note, only alluded to generically on 10-07).
-    Stance: explicitly declines to judge the results' correctness or endorse OpenAI's release
-    process ("not a judgment... or an endorsement"), and places verification entirely in the
-    mathematical community's hands ("only the mathematical community can undertake the assessment
-    that is needed") — the disclosure is "a first step," understanding still to come. A concrete,
-    named-institution confirmation of this trend's PROVISIONAL/unreviewed status, distinct from
-    AHM's adversarial framing (10-08) and Quanta's Lean-checked-≠-reviewed clarification (10-07).
-  - 2026-10-09 (daily): FIRST CONCRETE VETTING OUTCOME — caught via a Hacker News front-page story
-    ("OpenAI withdraws three mathematical results," 276 points) pointing directly to OpenAI's own
-    `history.md` changelog (opened directly this session, see evidence). On 2026-10-07 OpenAI
-    withdrew 3 of the 722 manuscripts, including a claimed case of the HODGE CONJECTURE (a Clay
-    Millennium Prize Problem) for products of K3 surfaces, after a sign error was found in a shared
-    argument; separately revised 14 others with proof repairs. This is exactly the "gaps found in
-    review" outcome the hard rules' hype-skepticism caution anticipates — a genuine, OpenAI-
-    self-reported correction, not yet an outside referee, but the first concrete per-result
-    vetting signal on this specific disclosure (distinct from the AHM/Quanta/AGMAI community-
-    reaction notes above, which are about process/governance, not a specific result's correctness).
-    Feeds directly into the next weekly's standing flag to reconcile this trend's scale-as-landmark
-    seeding against the "Ten Advances" precedent — note that unlike Ten Advances' misconduct
-    finding (plagiarism/prior-art, found by outsiders), this correction was self-reported by OpenAI
-    itself as part of its own ongoing-revision process, a different and arguably healthier vetting
-    pattern worth the weekly distinguishing.
-  - 2026-10-12 (daily): COMMUNITY-GOVERNANCE continuation, two more named-mathematician voices on
-    the standing AI-in-math vetting/values question this disclosure crystallized. (a) Terence Tao,
-    "Math 2.0" (https://terrytao.wordpress.com/2026/10/10/math-2-0/, also a Caltech 2026 talk,
-    front-paged on Hacker News 2026-10-11 at 366+364 points) — argues traditional ("Math 1.0")
-    mathematical progress is valued not just for the proof itself but for the followup activity
-    (talks, workshops, new collaborations, textbook digestion) a breakthrough generates, and that
-    "Math 2.0" needs to value this more holistically if AI-generated proofs are not to short-
-    circuit that process. (b) Thomas Hales, guest post on Tao's blog, "What mathematicians should
-    know about the Lean Theorem Prover: questions of reliability and AI"
-    (https://terrytao.wordpress.com/2026/10/09/what-mathematicians-should-know-about-the-lean-theorem-proverquestions-of-reliability-and-ai/)
-    — a formal-verification expert's primer on what Lean-checked actually guarantees (and does
-    not), aimed squarely at mathematicians evaluating AI-era Lean-formalization claims (directly
-    relevant to this radar's own "Lean-verified ≠ independently reviewed" vetting caveat). Both
-    opened directly this session. Intake-lane sources (Tao's blog); captured as evidence of
-    continuing expert/community vetting discourse per the hard rules' "cite... expert commentary"
-    allowance, not as new primary math results. last_evidence advances 2026-10-07 → 2026-10-10.
+  - [Amendment L relocation, 2026-12-05 (W49 weekly): the 2026-10-08 through 2026-10-12 dated
+    entries (AHM/Quanta vetting-status catches, the AGMAI statement, OpenAI's first self-reported
+    withdrawal, and the Tao/Hales community-governance posts) moved VERBATIM, unaltered, to
+    `logs/trend_history.md` § "OpenAI's mass mathematical-results disclosure" — now older than the
+    most recent ~8 weekly cycles. See that log for the full text.]
   - 2026-10-15 (daily): TWO closures. (a) The 4-to-1 Games Conjecture primary flagged
     "not located" since the 2026-10-08 report (Quanta's profile of Dor Minzer's human race against
     this disclosure's Unique-Games-adjacent claim) is now LOCATED: Fei, Minzer, Wang, "On the
@@ -3383,6 +3335,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   below-bar queue lines on this same saga (07-15, 07-29/07-31, 08-04/08-05) remain in
   `observation_queue` for now rather than being retroactively pruned (no silent deletion); treat
   this trend as the forward-looking home for new evidence on this theme going forward.
+  - 2026-W49 recalibration (Amendment I version-history spot-check): three of the four tracked
+    preprints show silent revisions, all IMMATERIAL (same title/authors/result, revision dates
+    predating this trend's own last_evidence) — 2605.27221 to v2 (updated 2026-06-02), 2607.28918
+    to v3 (updated 2026-10-22), 2608.04763 to v2 (updated 2026-09-21). No new groups, no
+    last_evidence change.
 
 ### A proof of the Erdős–Herzog–Piranian lemniscate conjecture (univalent polynomials)
 - stage: seed | confidence: low | first_seen: 2026-11-17 | last_evidence: 2026-11-09
@@ -3809,6 +3766,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 - notes: 2026-11-23 (daily, seed creation): long-standing (91y) conjecture bearing two celebrated
   names directly tied to the widely-known Banach-Tarski paradox literature; single-author, unrefereed
   preprint — no outside engagement found yet. Watch for referee/expert commentary.
+  - 2026-W49 recalibration (Amendment I version-history spot-check): the tracked preprint is
+    actually v2 (updated 2026-11-20), three days BEFORE this trend's own creation — a capture-depth
+    gap (the creating session cited it as v1 without checking version history), not a new silent
+    revision since last check. No outside engagement signal in v2 beyond what's already on file;
+    no change to stage/confidence/last_evidence.
 
 ### Bloch's conjecture completed for (anti-)symplectic automorphisms of surfaces with trivial canonical bundle
 - stage: seed | confidence: low | first_seen: 2026-11-23 | last_evidence: 2026-11-20
@@ -4467,10 +4429,72 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   axis-4-adjacent to, the quantum-entanglement-at-colliders line of work generally (top-quark
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
+### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-04
+- what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
+  (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
+  mathematical results across every discipline, almost all wholly or primarily AI-generated and
+  explicitly self-disclosed as largely or entirely unchecked by any human ("No human has checked
+  the mathematics" is hexagonmath's own standing disclosure on many items). Promoted to the swept
+  registry 2026-10-24 (W43 weekly); this collection trend formalizes the STREAM/EVENT itself at its
+  sustained ≥10/week volume (far exceeding the daily routine's BATCH PRODUCERS bar), not any
+  individual claim. Per-run protocol: the daily triages at most 5 of the day's items individually
+  (most significant first); items clearing this radar's own trend/seed bar on their own merits
+  (independent human engagement, a long-standing/celebrated conjecture, a named academic
+  co-author) are promoted OUT to their own trend block — already repeated several times (Smale's
+  mean value conjecture, the Erdős maximum-term problem, the claimed VP≠VNP disproof, the claimed
+  Zilber–Pink-for-tori resolution, the Hopf-problem-on-S⁶ reactivation, the ℓ² invariant-subspace-
+  problem counterexample, among others — see Active trends above). Everything else — the
+  overwhelming majority of the daily volume — is bundled one line per day in
+  `logs/results_catalog.md` under this producer's own heading. A recurring per-submitter
+  concentration pattern (e.g. Robert Kadlec, Christopher D. Long, Floris Alderliefste each
+  producing same-day multi-paper clusters) is flagged per-item per the Amendment-M per-submitter-
+  concentration note, not tracked as separate evidence here. HEAVIEST hype-skepticism caution
+  applies to the stream as a whole: no referee process, frequent "primarily/fully AI-generated"
+  self-disclosure, and at least two internally-DISPUTED items already logged in the catalog (a
+  cubic-grid-conjecture refutation, a partial Grünbaum-2010-conjecture refutation).
+- evidence:
+  - 2026-10-24 — https://hexagonmath.org/rss/all — Hexagon Mathematics Foundation's own full RSS
+    feed, opened the session this source was promoted to the swept registry (W43); per-category
+    feeds at `hexagonmath.org/rss/<cat>`.
+  - 2026-12-02 — https://hexagonmath.org/rss/all — a ~50-item same-day batch (hexagon ids
+    ≈2612.00136–2612.00181), bundled in `logs/results_catalog.md`; includes two same-day
+    per-submitter clusters (Kadlec, 6 papers; Long, 5 papers).
+  - 2026-12-03 — https://hexagonmath.org/rss/all — a further ~45-item same-day batch, bundled in
+    `logs/results_catalog.md`.
+  - 2026-12-04 — https://hexagonmath.org/rss/all — a further ~50-item same-day batch; 3 items
+    individually promoted out ("Alien Hodge Motives I-IV"; a Mason-Elliott/Smith/Stahl-Nuttall/
+    Gonchar-Chudnovskies four-conjecture paper; the Shareshian-Wachs chessboard-complex conjecture
+    proof), remainder bundled in `logs/results_catalog.md`.
+- notes: 2026-12-05 (weekly, W49, seed creation): creates the standing BATCH PRODUCERS collection
+  trend for hexagonmath.org, closing a decision flagged every daily this week (11-30 through
+  12-04) and already standing unresolved from the W48 report — the source has sustained ~45-50
+  items/day since at least late November, far past the ≥10/7-days BATCH PRODUCERS bar, and the
+  daily routine's own bundling into `logs/results_catalog.md` (beginning 2026-12-02) already
+  matches this trend's intended function; this block formalizes it with a proper stage/confidence/
+  evidence home, consistent with the OpenAI-mass-disclosure precedent above. `first_seen` set to
+  2026-10-24 (the source's own promotion date, W43), not the date catalog-bundling began, since
+  individual hexagonmath items were already being tracked/triaged from that date onward.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-09-02 (CAPTURE-LEAK, found 2026-12-05 via the weekly's Amendment G INSPIRE-HEP
+  citation-chase pass, `sort=mostcited&q=de 2026-08-28->2026-09-28`) — LZ Collaboration, "Search
+  for dark matter particle interactions in an extended nuclear recoil energy window with the
+  LUX-ZEPLIN (LZ) experiment" — https://arxiv.org/abs/2609.02823 (182 citations per INSPIRE-HEP,
+  unusually high for a ~3-month-old paper) — the collaboration's OWN extended-window (up to
+  ~270 keV) search paper for the already-tracked "248 keV event" (see `study_shelf`), covering
+  EFT and inelastic dark-matter models; directly on-topic for that study pick but never itself
+  queued. Abstract + authors verified via direct arXiv API fetch this session. Axis 3.
+- 2026-09-01 (CAPTURE-LEAK, found 2026-12-05 via the same Amendment G pass) — JiJi Fan, Matthew
+  Reece, "Higgsino Above the Sea of Fog" — https://arxiv.org/abs/2609.01504 (113 citations) — a
+  SECOND independent theoretical interpretation of the LZ 248 keV event as inelastic Higgsino
+  dark matter, alongside the already-tracked arXiv:2609.01583 — a genuine second-group
+  convergence data point on this sub-theme, below the seed bar on its own (theoretical
+  interpretation, not a new observation). Abstract + authors verified via direct arXiv API fetch
+  this session. Axis 3.
 - 2026-12-04 — https://arxiv.org/abs/2610.01946 — "A shorter proof of the linear LIST Hadwiger
   conjecture": CAPTURE-LEAK fix (mechanical sweep this session) — named only in the Linear Hadwiger
   Conjecture trend's own notes ("noted, not separately queued") rather than as its own queue item.
@@ -5738,52 +5762,6 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   Conjecture-for-SU(2) counterexample (arXiv:2607.19012) that previously lived here was promoted
   to "Disproof and classification of the Mathieu (Mathieu–Zhao) conjecture..." this session —
   see `## Active trends`; no longer a queue item.
-- 2026-07-17 → 07-23 (Pass 2) — community-pulse (intake, UNVERIFIED — never evidence) — a multi-model AI-assisted-mathematics WAVE now landing CONCRETE arXiv artifacts, not just chatter: (07-17, r/math) GPT-5.6 reported to solve all six IMO 2026 problems + a claimed Lean-verified closing of a ~30-year gap in convex optimization; (07-20→23, HN front page + r/math) the JACOBIAN-CONJECTURE counterexample now the center of gravity — "Terence Tao is left scratching his head about the Jacobian Conjecture counterexample" (r/math top) + "Terence Tao's ChatGPT conversation about the Jacobian Conjecture counterexample" (HN front page), David Speyer's "The new counterexample to the Jacobian conjecture" (Secret Blogging Seminar) working through it; the counterexample (3-variable, refuting the general conjecture) attributed to Anthropic's Claude Fable 5 (Levant Alpöge's X announcement, >20M views per Fortune); an AMS Notices interview with Fields-frontrunner Jacob Tsimerman on AI in math; (07-22) an unverified RUMOR that the 2026 Fields Medal winner list leaked ahead of the ICM opening ceremony — https://www.reddit.com/r/math/ · https://news.ycombinator.com/ — WATCH area per scope: AI-assisted math is the sibling AI radars' beat. STATUS OF PRIMARIES (re-checked this session): the wave now has FIVE distinct AI-assisted results (four with concrete arXiv artifacts, one off-arXiv): OpenAI Cycle-Double-Cover proof (Geelen 2607.15399 + Oum 2607.16356 expositions), Batyrev-conjecture counter-example via ChatGPT (2607.19184), mod-4 Kawauchi proof via Claude Fable 5 (2607.18655), the Jacobian-conjecture counterexample via Claude Fable 5 — whose FIRST on-arXiv mathematical analysis appeared 07-22 (Shaska, 2607.20210, captured; the counterexample MAP itself is still announced only OFF-arXiv → the map stays intake, the analysis paper is the primary) — and NEW THIS PASS (07-23), a claimed disproof of the ~30-year-old DINITZ–GARG–GOEMANS conjecture on single-source unsplittable flows (Kleinberg/Dinitz–Garg–Goemans 1999: any fractional single-source flow can be rounded to an unsplittable one raising each edge by < d_max), attributed to Dmitry Rybin using GPT-5.6 Pro — announced OFF-arXiv (X post + Digg, surfaced via r/math + r/mathematics this pass); NO arXiv primary locatable this session (searched arXiv for Rybin/unsplittable-flow, only pre-existing DGG-related works) → stays UNVERIFIED community-pulse intake exactly like the Jacobian map, WATCH area (track the RESULT if/when a primary lands, not the method), extraordinary-claim caution (a 30-yr conjecture "disproof" is provisional until vetting). Community engaging = a vetting SIGNAL, not an OUTCOME (all unrefereed; Tao publicly scrutinizing). STILL NO IMU primary for the Fields Medal "leak": the mathunion.org Fields-Medal page (RE-OPENED this Pass 2, ~13:48 UTC) is STILL the static statute page — no 2026 laureates listed; a broad news search returned zero Fields-Medal hits (only sports/politics noise) → the announcement has NOT propagated as of this pass (ICM opening ceremony 23–30 Jul in Philadelphia; Fields Medals announced at the ceremony — still pending). CONFIRMED this pass that the 20th IMU General Assembly IS in session (NYC 20–21 Jul): r/math surfaced the GA vote selecting GLASGOW as ICM 2030 host (ecosystem, intake). Chase the official Fields announcement first thing next run. IMO-2026 results still have no arXiv artifact.
-  - RE-CHECKED 2026-10-17 (W42 weekly, queue-aging review): the Fields-Medal-"leak" thread above is
-    now MOOT — the official 2026 Fields Medals (Deng, Pardon, Tsimerman, Wang) were announced and
-    captured as their own evidence/study_shelf line on 2026-07-24 (see elsewhere on this ledger).
-    The Dmitry Rybin / GPT-5.6-Pro claimed Dinitz–Garg–Goemans-conjecture disproof remains
-    UNVERIFIED — still no arXiv primary locatable this session; still watched, not yet promoted or
-    dropped.
-  - RESOLVED 2026-11-07 (W45 weekly, queue-aging review): PROMOTED — the missing primary was never
-    going to be an arXiv paper; it is an Isabelle/AFP formal-verification entry
-    (isa-afp.org/entries/Dinitz_Garg_Goemans_Counterexample.html, opened this session). See the new
-    "Disproof of Goemans's cost-preserving unsplittable-flow conjecture" seed trend above.
-  - 2026-07-28 (daily) — wave continues, two more data points (still community-pulse/ecosystem, not
-    primaries): (i) Peter Woit's blog (Not Even Wrong, "Requiem for a Field?", 2026-07-26, opened via
-    RSS this session) reports 2026 Fields medalist **Jacob Tsimerman announced he is joining OpenAI**,
-    hours after his medal was announced — quoting Kevin Hartnett's framing of his own Fields-week profile
-    of Tsimerman as reading "like a requiem for a field," i.e. a leading pure mathematician moving into an
-    AI lab; ties directly to the AMS Notices Tsimerman/AI-in-math interview already noted 07-23. (ii) the
-    SECOND independent Werner-state 2-copy-distillability paper captured today (arXiv:2607.24309, queue)
-    self-describes as "found and written up with AI tools" — a second concrete arXiv artifact (after the
-    mod-4 Kawauchi and Batyrev items) explicitly AI-assisted outside the Jacobian-cluster/CDC storylines,
-    reinforcing the wave is broadening across sub-fields (quantum information, not just pure geometry/
-    combinatorics). Still WATCH-area, track results not methods.
-  - 2026-07-29 (daily) — ICM 2026 (Philadelphia, closes tomorrow 07-30) puts AI-in-math on the PLENARY
-    PROGRAM itself, not just community chatter: Terence Tao's ICM public lecture "Mathematics in the age
-    of AI" (delivered 2026-07-24; slides at https://teorth.github.io, opened via `tvly search` this
-    session) argues formalization + AI verification could resolve math's "crisis of trust" in an
-    AI-accelerated era; the newly-published ICM 2026 Proceedings Vol. 2 (Plenary Lectures, SIAM,
-    epubs.siam.org, `tvly search` this session) includes Alex Kontorovich's plenary on "how computational
-    tools currently interact with mathematical practice" and Peter Bartlett's ML-theory plenary — i.e.
-    TWO of this cycle's plenary lecture slots are explicitly about AI/math, alongside Tao's own public
-    lecture (he chaired the ICM Structure Committee through Aug 2025). Gil Kalai's blog ("The Ramanujan
-    Challenge for AI", opened via RSS this session) is a further community data point in the same vein.
-    SEPARATELY, a SIXTH concrete AI-assisted arXiv artifact landed this session: arXiv:2607.21508
-    (Matherne–Morales, refuting Stanley's claw-free Schur-positivity conjecture via ChatGPT-5.6 Sol Pro —
-    captured as its own queue item above). All WATCH-area (sibling AI radars' beat) — but the wave has now
-    visibly moved from "arXiv artifacts + blog chatter" to "the field's own flagship congress dedicating
-    plenary slots to it," worth noting as the ecosystem's own signal of significance.
-  - 2026-07-30 (daily) — INSTITUTIONAL RESPONSE (ecosystem/policy, not a tracked result): CERN Courier
-    reports arXiv has formalized a "one-strike" content policy — a year-long submission suspension for
-    "incontrovertible evidence of hallucinatory AI generation" (e.g. hallucinated references, citations
-    to non-existent papers, stray model meta-commentary left in the text), per arXiv scientific director
-    Steinn Sigurðsson, driven by a rising volume of AI-generated submissions straining moderation.
-    https://cerncourier.com/a/arxivs-one-strike-rule-on-ai/ opened via `tvly extract` this session. The
-    radar's own primary venue is now visibly reacting to the same wave tracked here since 07-17 — a
-    direct institutional-response data point, still WATCH-area (policy/ecosystem, not a math/physics
-    result; sibling AI radars' beat for the AI-method side).
 - 2026-09-04 (surfaced via community pulse — a Hacker-News front-page thread pointing to a
   Reddit post — chased to the primary same session; also see `study_shelf`) — Claude (Anthropic)
   with human author Justin Leder, "θ(p_c) = 0 for Bernoulli bond percolation on ℤ^d in all
@@ -5844,6 +5822,14 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   deadline 2026-11-20). Blog post opened in full via `tvly extract` this session. NOT a result — a
   second axis-5 competition launch this month (after the Andrews-Curtis Conjecture Challenge,
   09-11, already queued) — queued purely as a WATCH item for future submissions, same pattern.
+  - 2026-W49 recalibration (aging review): the 2026-11-20 deadline has now PASSED (15 days ago); a
+    `WebSearch` chase this session found no primary results/leaderboard page, only the Lean kernel
+    team's own general "Lean Kernel Arena" benchmark and a separate SAIR "Mathematics Distillation
+    Challenge" Stage 2 (a different, still-running competition) — neither independently opened/
+    verified as this specific challenge's outcome. Re-dated, still genuinely worth watching (a
+    concluded competition's results are a plausible near-term catch): chase
+    `competition.sair.foundation` directly next session for the Lean Kernel Challenge's own results
+    page.
 - 2026-11-19 (daily, VETTING-STATUS DEVELOPMENT) — Zhen Lei, Xiao Ren, "Finite-Time Blowup for
   Navier-Stokes with Smooth Forcing, Part I" — https://arxiv.org/abs/2609.35406 — found via a new
   source this session, MathHelm (research-mathematician forum, staged in SOURCES.md): an
@@ -7070,10 +7056,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   — settles a 1970s-open foundational problem in von Neumann algebra theory (together with Takesaki's
   classification problem for flows on the hyperfinite II_1 factor), central to the classification of
   type III factors; unrefereed single preprint, but arguably today's top story.
-- 2026-03-25 (v1; surfaced via Quanta Magazine, 2026-09-10) — [The Four Color Theorem with linearly many reducible configurations (Inoue, Kawarabayashi, Miyashita, Mohar, Thomassen, Thorup)](https://arxiv.org/abs/2603.24880)
-  — a structurally new proof of the Four Color Theorem giving a near-linear-time 4-coloring
-  algorithm (vs. the 1996 quadratic-time algorithm), by exploiting previously-overlooked "flat"
-  regions of planar graphs; a ~5.5-month capture-leak catch, now peer-attention-confirmed via Quanta.
 - 2026-09-07 (self-published, opened via Terence Tao's blog, 2026-09-10) — [Stable Singularity of the Euler Equations on R^3 without forcing (Ganeshram, Duruisseaux, Anandkumar)](https://anima-ai.org/2026/09/07/stable-singularity-of-the-euler-equations-on-r3-without-forcing/)
   — a PINN-discovered, interval-arithmetic-argued self-similar blowup for UNFORCED 3D incompressible
   Euler, the fourth entry in this week's AI-assisted fluid-blowup cluster and the closest yet to the
@@ -7336,17 +7318,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   verified via arXiv API this session (v1 2026-08-13). Unrefereed but completes a ~94-year-old
   classical conjecture building on established prior work — worth knowing as a clean
   closure of a foundational question in Banach-space geometry.
-- 2026-08-05 (v1 on proofatlas.ai; digested by Terence Tao 2026-08-12, surfaced this session) — [A Computer-Assisted Proof of Sendov's Conjecture (Lech Mazur, using OpenAI GPT-5.6 Pro; digestion + Lean formalization by Terence Tao)](https://www.proofatlas.ai/papers/sendov-conjecture/SENDOV_CONJECTURE_PROOF_AUGUST_5_2026.pdf)
-  — an AI-generated, Lean-4-formalized proof claims to resolve Sendov's ~68-year-old
-  conjecture (1958) IN FULL GENERALITY for all polynomial degrees, extending Tao's own 2020
-  partial resolution (axis 1, math.CV). PDF + Tao's companion GitHub formalization
-  (https://github.com/teorth/sendov) + his digestion blog post opened this session. HEAVY
-  CAVEATS (hype-skepticism + AI-watch rules): off-arXiv, self-published, explicitly
-  AI-substantial per its own disclosure → PROVISIONAL, not confirmed mathematics — but worth
-  knowing for an unusually strong vetting signal this radar has not seen before in the
-  AI-math wave: the world's leading expert on this exact conjecture personally re-deriving,
-  human-digesting, and independently formalizing the argument in Lean, rather than merely
-  publicly commenting on it.
 - 2026-08-12 (v1 2023-05-08; now published Annals of Mathematics 2025, Quanta feature
   2026-08-12, surfaced this session) — [Fractal uncertainty in higher dimensions (Alex Cohen), arXiv:2305.05022](https://arxiv.org/abs/2305.05022)
   — extends the Bourgain–Dyatlov fractal uncertainty principle to all higher dimensions,
@@ -7375,74 +7346,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   shtukas, capping a numbered series by leaders of the arithmetic Gan–Gross–Prasad / relative-
   Langlands program (axis 1, math.NT/AG). Abstract + authors verified via arXiv API this session
   (v1 2026-08-07).
-- 2026-07-21 (v1; surfaced this session, accessed 2026-08-10) — [Counterexamples to the xz-Conjecture and the Mathieu Conjecture for SU(2) (Long), arXiv:2607.19012](https://arxiv.org/abs/2607.19012)
-  — refutes the ~29-year-old Mathieu conjecture for SU(2), a named conjecture directly connected
-  to the Jacobian-conjecture research program already tracked on this ledger (axis 1, math.RA/AG).
-  Abstract + author verified via arXiv API this session. A capture-leak catch — worth knowing
-  despite the 3-week discovery delay.
-- 2026-08-06 — [Linear dependence of time-frequency shifts of a Schwartz function (Faulhuber, Petersen, van Velthoven, Voigtlaender), arXiv:2608.05044](https://arxiv.org/abs/2608.05044)
-  — disproves the ~30-year-old HRT (Heil–Ramanathan–Topiwala) conjecture in time-frequency
-  analysis via an explicit 12-shift linear dependence (axis 1, math.CA/FA). Abstract + authors
-  verified via arXiv API this session (v1 2026-08-05). AI-assisted (responsibly disclosed per the
-  authors) but independently reconstructed and engaged same-day by Terence Tao — worth knowing as
-  a famous named conjecture falling, with unusually fast, credible community vetting already
-  underway.
-- 2026-08-05 — [The distribution of $\ell^\infty$-Selmer groups in degree $\ell$ twist families I/II (Smith), arXiv:2207.05674 / arXiv:2207.05143](https://arxiv.org/abs/2207.05674)
-  — resolves the notoriously hard $\ell=2$ case of the Cohen–Lenstra(–Gerth) heuristics — the
-  2-primary class-group distribution problem tracing to Gauss's genus theory (~200 years open) —
-  now published as J. Amer. Math. Soc. 39(1)/39(2) (2026): a rare item on this shelf that is
-  peer-reviewed, not provisional (axis 1, math.NT).
-- 2026-08-04 — [A solution to Crouzeix's conjecture (Lorist, Schwenninger), arXiv:2608.03841](https://arxiv.org/abs/2608.03841)
-  — proves Crouzeix's 2004 conjecture ($\|f(A)\|\le 2\sup_{z\in W(A)}|f(z)|$ for any square matrix
-  $A$ and polynomial $f$, $W(A)$ the numerical range), a famous ~two-decade open problem in
-  operator/matrix theory (axis 1, math.FA). Abstract + authors verified via arXiv API this session
-  (v1 2026-08-04). Unrefereed but an incremental culmination of the authors' own prior partial
-  results (weaker bounds, special cases) — worth knowing as the resolution of a benchmark conjecture
-  every operator theorist has tried their hand at.
-- 2026-08-04 — [The period-index conjecture is false (Perry), arXiv:2608.03684](https://arxiv.org/abs/2608.03684)
-  — for every uncountable algebraically closed field of characteristic 0 and every dimension $d\ge3$,
-  constructs a variety with a Brauer class violating the period-index conjecture (already false over
-  $\overline{\mathbf Q}$ at $d=3$) — a foundational open problem on Brauer groups (axis 1,
-  math.AG). Abstract + author verified via arXiv API this session (v1 2026-08-04). A landmark
-  refutation of a long-standing named conjecture in algebraic geometry.
-- 2026-08-01 — [OpenAI's "Ten Advances in Mathematics and Theoretical Computer Science" (internal
-  model "Astra")](https://openai.com/index/ten-advances-in-mathematics/) — an unreleased OpenAI
-  model claims new results on ten long-standing open problems in one release: a disproof of
-  Connes's rigidity conjecture, an explicit non-sofic group, a superexponential multicolor-Ramsey
-  lower bound (resolving Erdős problem 183 — see the reactivated Ramsey trend), a proof of
-  Ehrhart's volume conjecture, and six more spanning sphere packing, coding theory, circuit
-  complexity, quantum parallel repetition, lattice cryptography and extremal graph theory. Official
-  publication page + full technical PDF (cdn.openai.com/pdf/ten-proofs-oai.pdf) opened this session
-  (dated 2026-08-01). HEAVY CAVEATS (hype-skepticism + AI-watch rules): unrefereed, AI-generated,
-  off-arXiv — the single most extraordinary claim this radar has tracked, PROVISIONAL on every one
-  of the ten results until independent vetting; worth knowing as the story every mathematician is
-  discussing this week (topped r/math and Hacker News), not as confirmed mathematics.
-- 2026-08-02 — [A computer-assisted counterexample to the planar Pompeiu and Schiffer conjectures
-  (Colbrook, Stepaniants), arXiv:2608.01579](https://arxiv.org/abs/2608.01579) — refutes both the
-  1929 planar Pompeiu problem and the associated Schiffer conjecture via an explicit noncircular
-  domain supporting a boundary-constant Neumann eigenfunction (axis 1, analysis/spectral geometry).
-  Abstract + authors verified via arXiv API this session (v1 2026-08-02). A clean, non-AI,
-  computer-assisted refutation of two classical ~97-year-old conjectures — the same rigorous
-  computer-assisted-proof pattern as Kuperberg's six-cylinder conjecture, already on this shelf.
-- 2025-09-09 (shelf-added 2026-08-03; leading date is the original preprint's v1, not the
-  add date — flagged W32 recalibration so a future weekly's 120-day shelf-pruning check does
-  not misread this as stale) — [Testing the problem of time with cold atoms (Barontini), arXiv:2509.07745](https://arxiv.org/abs/2509.07745)
-  — the FIRST experimental test of relational-time constructions motivated by the Wheeler-DeWitt
-  "problem of time": an isolated ultracold-atom Bose-Einstein condensate (24,000 atoms) split into
-  observed/unobserved sectors yields an entropic "internal time" that robustly orders events across
-  repeated expansion/recollapse cycles, with an effective Schrödinger equation in that internal time
-  reproducing the measured dynamics (axis 4, quantum foundations / quantum-gravity interface).
-  Original preprint 2025-09-09, now published in Physical Review Research and freshly covered by the
-  University of Birmingham (opened via `tvly` this session, ~2026-07-09). A landmark-quality
-  first-of-kind experimental probe of a central open question in quantum-gravity foundations that a
-  physicist should know — single group so far, watch for independent replication.
-- 2026-07-31 — [On a proof of the Gorenstein Symmetry Conjecture (Li), arXiv:2607.28011](https://arxiv.org/abs/2607.28011)
-  — a homological proof of the Gorenstein Symmetry Conjecture (one-sided finiteness of the self-injective
-  dimension of an Artin algebra implies Gorensteinness), a famous long-standing open problem in the
-  representation theory of Artin algebras (axis 1, math.RT/RA). Abstract + author verified via arXiv API
-  this session (v1 2026-07-30). HEAVY CAVEAT (hype-skepticism rule): unrefereed SINGLE-AUTHOR preprint
-  claiming resolution of a named conjecture → PROVISIONAL until independent vetting; worth knowing as a
-  claim a representation theorist should watch, not a confirmed result.
 
 ## calibration
 

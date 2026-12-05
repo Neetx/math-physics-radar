@@ -6311,3 +6311,41 @@ Motives, Yang-Mills TRG roadmap), Axis 3 (2 items: DEAP-3600-adjacent LZ recap +
 entanglement new seed), Axis 4 (Z-boson entanglement crossover), Axis 5 (Ramanujan-Petersson
 formalization, Mason-Elliott provenance note re "Proofs and People" candidate) — no axis under
 floor today.
+
+2026-W49 weekly (2026-12-05) — WEEKLY-SWEPT tier NOT separately live-re-swept this session
+(triage-for-cost; flagged as owed next weekly, same precedent as W48). Source-strategy work
+done instead: physicsandprompts.com PROMOTED (2 sightings, verified live via `WebFetch` →
+Primary feeds, AI-watch lane, DAILY tier); hexagonmath.org's sustained ~45-50/day volume
+formalized into its own BATCH PRODUCERS collection trend (closing a 6-week-standing decision).
+Amendment G citation-chase: INSPIRE-HEP `sort=mostcited&q=de 2026-08-28->2026-09-28` (20
+reviewed) surfaced a dense ~20-paper theoretical-interpretation cascade on the already-tracked
+LZ 248 keV event; 2 genuine captures queued (the LZ collaboration's own 182-citation extended-
+window search, 2609.02823; a second independent Higgsino interpretation, 2609.01504), the
+remaining ~18 held below bar (more interpretation papers of the same single data point).
+Amendment I version-history spot-check: 50/~190 active-trend ids checked via one arXiv API
+batch query; several silent revisions found, nearly all immaterial (predating the owning
+trend's last_evidence) — folded into the DESI dark-energy-convergence and Banach-Ulam trends'
+notes; ~140 ids still owed. Amendment L (per-trend size cap): OpenAI mass-disclosure (26 dated
+sub-entries, created W41, now 9 cycles old) relocated — its 2026-10-08 through 2026-10-12
+entries moved verbatim to `logs/trend_history.md`; 3 further trends (Ramsey 21, Non-invertible
+symmetries 19, Yang-Mills 19, quasi-RH 16) now also exceed the ~15 trigger but were NOT
+relocated this session (budget; flagged for next weekly). Dormancy: the 2026 Nobel Prize in
+Physics trend moved to `dormant` (a terminal one-time award reaching its 60-day line, nothing
+further to probe for). Capture-leak mandatory sweep: 496 ids checked (484 TRENDS.md ids +
+12 this week's 5 report ids, block-aware mechanical script) / 0 missing (11 raw single-line-regex
+candidates were all the known false-positive pattern, individually confirmed). Routing-leak: 0
+(2607.00762/2607.01815, flagged by a trend's own prose as a "separately-tracked queue thread,"
+confirmed correctly preserved in `logs/queue_history.md`, not a leak). `observation_queue`
+aging review: the 13-item 60+-day cohort (below the ~100-item Amendment-P sampling threshold)
+read in full — 1 dropped (a 141-day-old compound July community-pulse item, all distinguishable
+sub-threads already resolved/promoted/captured elsewhere), 1 re-dated (SAIR Lean Kernel
+Challenge, deadline passed, no results page found yet), 11 held (still-live/settled-record, no
+action). `study_shelf` 120-day prune: 11 items genuinely >120 days old by their real
+(non-"shelf-added") add date (158→147), each preserved verbatim in its own original daily
+report. Annual-prize laureate checklist: all 5 tracked 2026 laureates confirmed present
+(Breakthrough/Shaw live in `logs/queue_history.md`) — 0 gap. Self-amendment: Amendment R
+(proposed W48) APPLIED — `.claude/skills/radar-source-sweep/SKILL.md` amended to add a bounded
+one-category/run `announce_type:replace` check. New proposal (S, cooling period): a BATCH
+PRODUCER crossing the collection-trend volume bar should get its collection trend created the
+same weekly that notices the crossing. README.md regenerated from the updated ledger in the
+same commit (89 trends, 295-item watchlist).
