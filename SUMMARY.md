@@ -1,8 +1,8 @@
-# Math-Physics Radar — 2026-12-04
+# Math-Physics Radar — 2026-12-08
 
-- **New trend** · [First measurements of quantum entanglement between Z bosons in Higgs decays](TRENDS.md#first-measurements-of-quantum-entanglement-between-z-bosons-in-higgs-decays-atlas--cms) — ATLAS peer-reviewed, 4.7σ; CMS independently confirms at >6σ.
-- **New trend** · [Fyodorov–Mirlin critical-crossover confirmation for 1D band matrices](TRENDS.md#confirmation-of-the-fyodorovmirlin-critical-crossover-prediction-for-1d-band-matrices-ghosalremy-axiommath-formalized) — named academic co-author, Lean4-formalized.
-- **New** · [Bergman invariant-subspace construction citing the Claude counterexample](https://arxiv.org/abs/2612.05976) — independently re-derives its proof (→ [invariant subspace problem claim](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof)).
-- **New** · [Alien Hodge Motives IV](https://hexagonmath.org/2612.00362v1) — proves Grothendieck's standard conjectures for several fourfold classes in positive characteristic (preprint).
-- **Study pick** · [First measurements of quantum entanglement between Z bosons in Higgs decays](https://arxiv.org/abs/2603.26463) — first entanglement measurement for spin-1 particles.
-- **Study pick** · [Quantum unique ergodicity for 1D band matrices](https://arxiv.org/abs/2611.15085) — confirms a 35-year-old random-matrix-theory prediction.
+- **New trend** · [OpenAI's claimed disproof of the smooth 4D Poincaré conjecture](TRENDS.md#openais-claimed-disproof-of-the-smooth-4-dimensional-poincar-conjecture-exotic-four-spheres-unrefereed-preprint--claim) — six manuscripts claim exotic four-spheres via Khovanov homology (claim).
+- **New trend** · [OpenAI's September 2026 disproofs of Kaplansky's zero-divisor, Kadison–Kaplansky, and Baum–Connes conjectures](TRENDS.md#openais-september-2026-disproofs-of-kaplanskys-zero-divisor-kadisonkaplansky-and-baumconnes-conjectures) — three famous conjectures fell in one release (preprint).
+- **Stage** · [Poincaré-conjecture Lean formalization](TRENDS.md#ai-assisted-lean-formalization-of-the-hamiltonperelman-proof-of-the-poincar-conjecture-two-independent-efforts) medium → high — [Justin Sun Prize/MathDB](https://www.hejustinsun.com/prize/laureates): first independent Lean verification of one team's proof.
+- **New** · [Hyperkähler fourfolds with b₂=23 are of K3[2] type](https://fujiemath.com/pdfs/hyperkahler-fourfolds-b2-23.pdf) — independently applies the hyperkähler SYZ conjecture (→ [Hyperkähler SYZ conjecture](TRENDS.md#proof-of-the-hyperkhler-syz-conjecture-engelmauri)).
+- **Study pick** · [Perspectives on Bost, Baum–Connes, Farrell–Jones, Novikov, and Stable GLR](https://arxiv.org/abs/2612.09636) — Lück and Schick's survey, written in direct response to the OpenAI disproofs.
+- **New** · [abc conjecture, effective Roth/Mordell, Vojta (Alpöge)](https://alpo.ge/statements_only.tar.gz) — announced on X; released material is 41 Lean theorem statements, no proofs (claim).

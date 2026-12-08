@@ -708,6 +708,32 @@ cleared from this staging list.
   full); no "what's new" index page located at this domain beyond the single PDF URL. HELD below
   the ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no
   feed found, not on arXiv.
+- fujiemath.com (Jie Fu's own academic page) — 1 — "Hyperkähler fourfolds with b₂=23 are of K3[2]
+  type" (Fu, Wang, Zheng; arXiv submission pending public indexing at fetch time) — first seen
+  2026-12-08 — a working mathematician's own self-publication page, same off-arXiv-disclosure-lane
+  pattern as cims.nyu.edu/alpo.ge; found while chasing the hyperkähler-SYZ-conjecture trend's
+  dormancy probe (this paper cites and uses the tracked Engel–Mauri result). VERIFIED LIVE this
+  session via plain `curl` + `pdftotext` (full PDF opened and read). HELD below the ≥2-sighting bar
+  (1 sighting); access via direct `curl -A "Mozilla/5.0"` + `pdftotext`, no feed, not yet on arXiv.
+- hejustinsun.com/prize (the "Justin Sun Prize," in collaboration with MathDB — a Lean-verification
+  math platform built by Caltech professor Tony Yue Yu) — 1 — first award (JSP-000007, ~2026-11-25)
+  to Chow/Liao/Qin/Khaitan for their Lean formalization of the Poincaré conjecture, MathDB-verified
+  — first seen 2026-12-08 — found while probing the Poincaré-Lean-formalization trend's dormancy
+  window; a novel axis-5 independent-verification/prize body (crypto-funded, not an academic
+  institution) distinct from the Lean FRO/Mathlib Initiative already tracked. VERIFIED LIVE this
+  session via plain `curl` (Framer-rendered page, metadata confirmed real). HELD below the
+  ≥2-sighting bar (1 sighting); access via direct `curl -A "Mozilla/5.0"`, no feed found; the
+  `/prize/laureates` page is its own running index of all awards (check there for new ones, not
+  just this announcement).
+- proofweave.org — 1 — a structured third-party tracking site for OpenAI Math Release items (per-
+  item pages with Lean-scope and "Comparator replay" verification status, e.g. its item #285 page
+  for the Baum–Connes/Kadison–Kaplansky counterexamples) — first seen 2026-12-08 — found while
+  chasing the OpenAI Baum–Connes/Kaplansky capture-leak; a candidate independent-tracking/vetting-
+  status pointer surface for the already-tracked OpenAI mass-disclosure BATCH PRODUCER, same class
+  as the already-tracked mathcommunity.github.io/oai-math-revised. NOT independently verified for
+  accuracy this session (used only as a pointer to locate primaries, itself not cited as evidence).
+  HELD below the ≥2-sighting bar (1 sighting); access via direct `WebFetch`/`tvly extract`, no feed
+  checked yet.
 PROMOTED 2026-W49 (weekly): physicsandprompts.com (2 sightings, verified live via `WebFetch` this
 session → Primary feeds, AI-watch lane, DAILY tier) — see its entry above; cleared from this
 staging list.

@@ -2283,3 +2283,19 @@ Read only what a decision needs; this file is not part of a run's default read.
   capture-recapture statistics series, Dedekind-zeta zero-counting arcs, circulant weighing
   matrices, tournament 3-cycle extremization). None individually opened/verified this session;
   title-triage only. No referee/human-review signal disclosed on any item.
+- 2026-12-08 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, ~50-item batch covering
+  the Dec 5-8 gap since the last daily sweep; 3 items opened in detail, remainder title-triage
+  only): "Counterexamples to the spectral Chvátal conjecture H" (hexagonmath.org/2612.00756v1) —
+  refutes "Conjecture H" of Ellis, Filmus and Friedgut (a tightness conjecture for the weighted
+  Hoffman bound on disjointness graphs of hereditary set families) — directly connected to this
+  ledger's tracked Chvátal 1972 conjecture trend (same authors' independent re-proof is evidence
+  there), but Conjecture H itself is recent (not long-standing), so below bar on its own; "An
+  Asymptotic Form of the Hadamard Conjecture" (hexagonmath.org/2612.00752v1) — a density result
+  (orthogonal-vector count within $O(n^{3/4})$ of optimal), NOT a resolution of the full 1893
+  Hadamard-matrix-existence conjecture — below bar; "Discrete logarithms on every elliptic curve
+  over $\mathbb F_p$, conditional on counting-engine hypotheses" (hexagonmath.org/2612.00740v2) —
+  explicitly conditional on unrefereed auxiliary claims (including an OpenAI appendix), extreme
+  caution, below bar, axis-1/5 crypto-adjacent watch item only. Remainder of the batch (~47 items)
+  title-triage only, nothing else landmark-shaped by title (survey/translation volumes — Gauss's
+  collected works — fiscal-theory and ML-infrastructure items correctly off-axis). No referee/
+  human-review signal disclosed on any item.

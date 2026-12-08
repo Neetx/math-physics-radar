@@ -6349,3 +6349,86 @@ one-category/run `announce_type:replace` check. New proposal (S, cooling period)
 PRODUCER crossing the collection-trend volume bar should get its collection trend created the
 same weekly that notices the crossing. README.md regenerated from the updated ledger in the
 same commit (89 trends, 295-item watchlist).
+
+### 2026-12-08 (daily)
+Load-state: repo started shallow this session — unshallowed via `git fetch --unshallow` before any
+orphaned-branch check (W46 amendment). Two new remote branches found on unshallow
+(claude/modest-bohr-9415kc, claude/peaceful-faraday-n2ehd0), both fully-merged ancestors of `main`
+(empty diff) — no recovery needed. Previous 7 days' commits (12-04 daily, W49 weekly) both have
+reports with `Axes:` blocks; no incomplete-run flag. Gap noted: no daily ran 12-05 through 12-07
+(scheduler gap, not a failure — W49 weekly covered source-strategy work on 12-05 but not a full
+DAILY-tier primary-feed sweep), so today's sweep covers the Dec 5-8 window.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered math.AG,
+math.AC, math.RA, math.KT (60 each via the API, title-triage), hep-th, gr-qc, quant-ph (60 each),
+hep-ph, cond-mat.str-el (40 each) — closes a chunk of the algebra/geometry rotation AGENTS.md
+flags by name. PRL/PRX RSS opened (both full batches, routine — "Self-Dual Gravity from
+Higher-Spin Theory" and the DEAP-3600 result already tracked). SciPost API opened (healthy, 25
+most-recent, routine). INSPIRE-HEP hep-th opened (`q=hep-th&sort=mostrecent`, routine, 0 on-axis
+beyond the already-tracked amplituhedron item). CERN Courier, Fermilab, Simons Foundation, Quantum
+journal all opened — all routine (CERN Courier feed still stale since 11-13, no new individual
+articles found this session). Experiments block: IceCube (routine logistics post), DESI (routine,
+nothing beyond already-tracked), LIGO/CERN-home on their downgraded monthly cadence (not due).
+AI-watch lane: icarm.io/feed opened (routine, all already-tracked), axiommath.ai/research/blog
+opened — KEY CATCH readable but below-bar (Collatz density refinement, queued) — the Ghosal-Remy
+item already tracked. mathhelm.org not reached this session (flag for next). hexagonmath.org
+`/rss/all` full ~50-item batch opened (covers the Dec5-8 gap) — 3 individually triaged (Chvátal-
+adjacent "Conjecture H" refutation, Hadamard-conjecture asymptotic form, conditional elliptic-curve
+discrete-log result — all below bar, queued/catalogued), remainder bundled to
+`logs/results_catalog.md`.
+**MAJOR CAPTURE (not from a routine lane — a citation trail followed from the day's math.AG
+batch):** a Lück–Schick survey citing an OpenAI Baum–Connes disproof led to locating and directly
+opening THREE OpenAI manuscripts (Sept 23, 2026) disproving Kaplansky's zero-divisor conjecture,
+the Kadison–Kaplansky projection conjecture, and the coefficient-free reduced Baum–Connes
+conjecture (both injectivity and surjectivity) — never previously captured on this ledger (not
+even in `logs/results_catalog.md`) despite being named in passing in an already-tracked trend's
+evidence description. New seed trend created; see TRENDS.md.
+**SECOND MAJOR CAPTURE (via the openai/math `history.md` changelog, reached while verifying repo
+watch):** OpenAI's Dec 4, 2026 release claims a disproof of the smooth 4-dimensional Poincaré
+conjecture (exotic four-spheres) — zero named human author, zero independent verification (the
+Comparator Challenge Lean stub is unfilled `sorry`). New seed trend created, EXTREME caution.
+Community pulse (radar-pulse): Tao, Woit, Kalai, Baez, Gowers, Strassler all opened via RSS — all
+routine/already-tracked (Shepherds' 4th statement, Chvátal, Snark, quasi-RH, Masullo-RH already on
+file) except Gowers's Leiden-Declaration/LLM-math posts (axis-5 watch only, correctly not
+captured). Backreaction grep-failed again (tooling issue, not escalated — single commentary source,
+already on monthly-retest cadence). Hacker News front page opened (20/30 shown, 0 on-axis).
+MathOverflow opened — KEY CATCH: a question about Alpöge's just-announced abc-conjecture claim led
+to locating and independently downloading/verifying the primary Lean-statement archive directly
+(`alpo.ge/statements_only.tar.gz`, 41 files, confirmed every proof body is `sorry`) — queued with
+extreme caution, flagged top priority for next session. Physics SE opened, routine. Reddit still
+domain-blocked (standing). Mathstodon/SciRate/YouTube-PIRSA not reached this session — flag for
+next daily. Repo/release watch (radar-repo-watch): mathlib4, lean4, rocq releases.atom all
+unreachable via this session's direct `curl` (expected proxy-scoping); openai/math `history.md`
+opened via `raw.githubusercontent.com` — confirms the Dec 4 exotic-four-spheres family (6
+manuscripts) independently of the secondary-press trail above. Exploration slot (radar-explore,
+OFF-AXIS rotation): cs.CC (computational complexity) — 30/30 fresh entries read via the arXiv API
+regardless of sub-topic, 0 landmark-tier catch, correctly off-axis (genuinely CS-theory, not
+math/physics). DORMANCY PROBES: Hyperkähler SYZ conjecture trend hit 61 days quiet — probed, found
+a genuine CAPTURE (an independent group's paper using the tracked result in its own proof, not yet
+on public arXiv — opened via the authors' own self-hosted PDF) → NOT dormant, last_evidence
+advances. Poincaré-Lean-formalization trend hit exactly 60 days quiet — probed, found a genuine
+CAPTURE (the Justin Sun Prize/MathDB's first independent verification award) → NOT dormant,
+confidence promoted medium→high. Self-heal: none owed this session (no repeating degraded source
+beyond the standing monthly-cadence downgrades, not re-logged per their own decisions).
+Source-discovery: staged fujiemath.com (a working mathematician's own page), hejustinsun.com/prize
++ MathDB (a new independent-verification/prize body), and proofweave.org (a third-party OpenAI-
+release tracker) in SOURCES.md → Discovered-source candidates.
+`capture-leak` mechanical sweep (561 distinct arXiv ids checked via a block-aware script,
+cross-referencing every dated bullet containing each id): 1 raw candidate (2507.00973), manually
+checked and confirmed a non-leak (cited only as background context for why the Hyperkähler SYZ
+conjecture matters, not an independent finding) — 561 ids checked / 0 queued from the mechanical
+sweep. Separately, today's live research lanes above routed 5 new items via non-mechanical capture
+(the Baum–Connes/Kaplansky trend, the exotic-4-sphere trend, the Alpöge abc/Vojta queue item, the
+Collatz/Hertling/L'vov-Kaplansky queue items, the hexagonmath 3-item triage). `observation_queue`
+now 302 items (soft cap ~40, long-standing deliberate over-cap state per domain cadence, unchanged
+policy). Convergence check: no new ≥3-group cluster found. One pre-existing data-quality fix:
+Sarnak's positive trace gap conjecture trend's `last_evidence` field (2026-09-25) was one day out
+of sync with its own evidence line's corrected date (2026-09-24, fixed at W42) — synced. README.md
+and SUMMARY.md regenerated from the updated ledger in the same commit (91 trends, 302-item
+watchlist). AXIS FLOOR: Axis 1 (7+ items: Baum-Connes/Kaplansky, exotic-4-sphere Poincaré, abc/
+Vojta, Collatz, Hertling, L'vov-Kaplansky, Chvátal-H/Hadamard/discrete-log triage), Axis 2 (0 items
+routed today — UNDER FLOOR, 1st occurrence), Axis 3 (0 items — UNDER FLOOR, 1st occurrence), Axis 4
+(0 items — UNDER FLOOR, 1st occurrence; the Baum-Connes/Kaplansky and exotic-4-sphere trends are
+axis-1 pure math, not axis 2/3/4 physics), Axis 5 (Poincaré-Lean MathDB verification, Collatz
+AxiomMath watch note) — axes 2/3/4 all under floor today, first occurrence (not yet a 3-consecutive-
+daily pattern; today's primary-feed/experiments-block sweep of those exact lanes was routine/empty,
+not skipped).
