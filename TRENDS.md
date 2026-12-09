@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -3914,6 +3914,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   available unchanged"), a supersession by a stronger follow-up, same as a human research group
   publishing a strengthened version. Found via a mathhelm.org thread (t/397) citing this earlier
   manuscript directly; no new independent-expert content there beyond what's already captured.
+- notes: 2026-12-09 (daily, independent-exposition note, no stage/confidence change): an expository
+  walkthrough at https://www.daniellowengrub.com/blog/2026/11/29/vnp (author "lowdanie," a
+  self-described former grad-school researcher in the area; opened directly this session) works
+  through the Anthropic/OpenAI constructions in detail, calling the key Balanced Cut Circuit Bound
+  an "innocent-looking theorem" with "beautiful ideas" — genuine independent technical engagement,
+  but an exposition, not an independent re-verification (it relies on a cited "Euclidean Spectral
+  Point Theorem" from a companion preprint rather than re-proving it, and gives no explicit
+  correctness verdict). Found via Peter Woit's 2026-12-08 "The Singularity" post. Confidence held
+  `low`.
 
 ### OpenAI's claimed resolution of the matrix multiplication exponent (ω = 9/4 exactly, unrefereed)
 - stage: seed | confidence: low | first_seen: 2026-11-25 | last_evidence: 2026-11-24
@@ -4501,30 +4510,39 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   2026-10-24 (the source's own promotion date, W43), not the date catalog-bundling began, since
   individual hexagonmath items were already being tracked/triaged from that date onward.
 
-### OpenAI's September 2026 disproofs of Kaplansky's zero-divisor, Kadison–Kaplansky, and Baum–Connes conjectures
-- stage: seed | confidence: medium | first_seen: 2026-12-08 | last_evidence: 2026-12-06
+### OpenAI's September 2026 disproofs of Kaplansky's zero-divisor, Kadison–Kaplansky, Baum–Connes, and quasitrace conjectures
+- stage: seed | confidence: medium | first_seen: 2026-12-08 | last_evidence: 2026-12-04
 - what: axis-1 DOMAIN-CADENCE LANDMARK CLUSTER, CAPTURE-LEAK CLOSURE (~2.5 months stale): a
-  same-week (2026-09-23) OpenAI release disproved THREE textbook-famous, long-standing group-ring/
-  operator-K-theory conjectures via explicit torsion-free-group constructions: (1) Kaplansky's
+  same-week (2026-09-23) OpenAI release disproved FOUR textbook-famous, long-standing group-ring/
+  operator-algebra conjectures via explicit constructions: (1) Kaplansky's
   zero-divisor conjecture (posed in Higman's 1940 thesis, formalized in Kaplansky's 1956 Problem 6
   — ~70-86 years old, one of the most cited open problems in the field); (2) the Kadison–Kaplansky
   projection conjecture (1950s, the companion "idempotent" question for reduced group C*-algebras);
   (3) the coefficient-free reduced Baum–Connes conjecture (Baum–Connes 1982) — both its surjectivity
   (via an irrational-trace projection) and its rational injectivity (via an infinite-order kernel
-  class), disproved separately. All three were named only in passing inside this ledger's already-
+  class), disproved separately; (4) Kaplansky's quasitrace conjecture (whether every 2-quasitrace
+  on a unital C*-algebra is a trace — a decades-old question in the AW*-algebra/W*-algebra
+  classification program), via a separable unital C*-algebra admitting only nonadditive normalized
+  2-quasitraces, with a consequence for tensor-product stable finiteness. The first three were named only in passing inside this ledger's already-
   tracked `Kaplansky's group-ring conjectures fail in positive characteristic` trend's evidence
   description (`arXiv:2611.04599`, which explicitly builds on "OpenAI's random construction") —
-  never given their own evidence/queue line, a genuine capture leak now closed. INDEPENDENT
+  never given their own evidence/queue line, a genuine capture leak closed 2026-12-08; the fourth
+  (quasitrace) prong, from the SAME September 23 batch, was a separate capture leak closed THIS
+  session (found via the math.OA exploration slot, not the positive-characteristic trend). INDEPENDENT
   ENGAGEMENT, clearing the landmark bar on top of age/fame alone: (a) 2611.04599's own text reports
   "Ivanov...a line-by-line check of OpenAI's proofs" of the zero-divisor construction, plus an
   independent extension to odd characteristic — already tracked as its own seed trend above; (b) a
   2026-12-06 survey by Wolfgang Lück and Thomas Schick (both leading, uninvolved Baum–Connes
   experts) reviews the Baum–Connes disproof directly ("In September 2026, OpenAI announced
   counterexamples to the reduced Baum–Connes Conjecture without coefficients") and proves new
-  related inheritance results. HYPE-SKEPTICISM CAUTION applies in full (AI-generated, OpenAI
+  related inheritance results; (c) a 2026-12-04 exposition by Bruce Blackadar and Mikael Rørdam
+  (two of the field's most senior operator-algebra classification experts — Blackadar is the
+  conjecture's own namesake) presents "the OpenAI proof" of the quasitrace result directly.
+  HYPE-SKEPTICISM CAUTION applies in full (AI-generated, OpenAI
   unrefereed preprints, same source as the already-tracked OpenAI mass-disclosure BATCH PRODUCER
-  trend) — confidence `medium`, not `high`, since the Kadison–Kaplansky and Baum–Connes prongs
-  individually have only expert commentary/survey engagement so far, not a full independent
+  trend) — confidence `medium`, not `high`, since the Kadison–Kaplansky, Baum–Connes, and
+  quasitrace prongs
+  individually have only expert commentary/exposition/survey engagement so far, not a full independent
   re-verification (unlike the zero-divisor prong's Ivanov check).
 - evidence:
   - 2026-09-23 — https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf — OpenAI, "A Torsion-Free Group Algebra with Zero Divisors": constructs a finitely presented torsion-free group $G$ with nonzero $\alpha,\beta\in\mathbb F_2[G]$, $\alpha\beta=0$, disproving Kaplansky's zero-divisor conjecture. Full manuscript opened and read directly this session.
@@ -4532,6 +4550,8 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-09-23 — https://github.com/openai/math/blob/main/preprints/An-Irrational-Trace-Counterexample-to-Reduced-Baum-Connes-September-23-2026/build/introduction.tex — OpenAI, "An irrational-trace counterexample to reduced Baum–Connes": a projection of irrational canonical trace whose K0-class lies outside the coefficient-free reduced Baum–Connes assembly image. Introduction section opened and read directly this session.
   - 2026-09-23 — https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/paper.pdf — OpenAI, "A torsion-free counterexample to reduced Baum–Connes injectivity": disproves rational injectivity of the coefficient-free reduced assembly map via an infinite-order kernel class. Full manuscript opened and read directly this session.
   - 2026-12-06 — https://arxiv.org/abs/2612.09636 — Wolfgang Lück, Thomas Schick, "Perspectives concerning the conjectures of Bost, Baum–Connes, Farrell–Jones, and Novikov, and the Stable Gromov–Lawson–Rosenberg Conjecture": independent-expert survey reviewing the OpenAI Baum–Connes disproof and proving new inheritance properties for the assembly map's injectivity. Abstract + authors verified via arXiv API this session.
+  - 2026-09-23 — https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf — OpenAI, "A counterexample to Kaplansky's quasitrace conjecture and failure of tensor-product stable finiteness" (result #294): a separable unital C*-algebra with normalized 2-quasitraces but no tracial state, disproving Kaplansky's quasitrace conjecture; consequence that a minimal tensor product of two unital simple stably finite C*-algebras can be properly infinite. Located via `openai/math`'s own `CONTENTS.md`, opened directly this session.
+  - 2026-12-04 — https://arxiv.org/abs/2612.08292 — Bruce Blackadar, Mikael Rørdam, "On the OpenAI resolution of the quasitrace problem for C*-algebras": an independent exposition by two of the field's leading experts, presenting the OpenAI proof as a negative answer to the Kaplansky-credited question of whether a type II$_1$ AW*-factor must be a W*-algebra. Abstract + authors verified via arXiv API this session.
 - notes: 2026-12-08 (daily, seed creation, CAPTURE-LEAK CLOSURE): found while doing this session's
   math.AG/AC/RA/KT category-rotation triage — the Lück–Schick survey's own prose ("OpenAI announced
   counterexamples...") was the thread pulled to locate and verify the three original manuscripts
@@ -4540,9 +4560,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Kadison–Kaplansky manuscripts specifically (as opposed to the already-independently-checked
   positive-characteristic extension), and any further Lück–Schick-style expert engagement with the
   Baum–Connes disproof.
+- notes: 2026-12-09 (daily, CAPTURE-LEAK CLOSURE, title updated to add "quasitrace"): found via
+  today's math.OA off-axis exploration slot (arXiv:2612.08292, Blackadar–Rørdam), which led to
+  locating the underlying OpenAI manuscript (result #294, same 2026-09-23 batch as the other three
+  prongs) directly in `openai/math`'s own `CONTENTS.md`. `last_evidence` advances 2026-09-23 →
+  2026-12-04. Watch for: any further expert engagement with the quasitrace result specifically
+  (Blackadar/Rørdam's piece is exposition, not a stated correctness verdict), and whether this
+  batch holds any further uncaptured prongs (not fully re-swept this session).
 
 ### OpenAI's claimed disproof of the smooth 4-dimensional Poincaré conjecture (exotic four-spheres, unrefereed preprint — claim)
-- stage: seed | confidence: low | first_seen: 2026-12-08 | last_evidence: 2026-12-04
+- stage: seed | confidence: low | first_seen: 2026-12-08 | last_evidence: 2026-12-07
 - what: axis-1 LANDMARK CLAIM, HEAVY HYPE-SKEPTICISM CAUTION. The smooth 4-dimensional Poincaré
   conjecture — whether every smooth homotopy 4-sphere is diffeomorphic to the standard $S^4$ — is
   the LAST open case of the Poincaré-conjecture family (Perelman settled the smooth 3D case 2002-03,
@@ -4565,6 +4592,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-12-04 — https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md — OpenAI, "Exotic four-spheres detected by Khovanov homology" (part of "Exotic four-spheres and the smooth Poincaré conjecture"): constructs smooth homotopy 4-spheres whose every handle decomposition requires both 1- and 3-handles, giving an exotic compact 4-ball that cannot smoothly embed in the standard 4-sphere — disproving the smooth 4D Poincaré conjecture. README + citation metadata opened and read directly this session.
   - 2026-12-04 — https://github.com/openai/math/blob/main/lean/OAI/Geometry/SmoothPoincare.lean — OpenAI's own Lean formalization of `smooth_dimension_four_false`, via a separate nonabelian-monopole/Yamabe-invariant argument (not the Khovanov-homology route); file opened and read directly this session — a completed proof term (not `sorry`), but OpenAI-internal, not independently rebuilt.
   - 2026-12-04 — https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.lean — the companion independent-verification "Comparator Challenge" stub for the identical statement: opened and read directly this session, body is `sorry` (UNPROVEN/unverified by the independent-challenge track as of this session) — the concrete evidence that no outside Lean check has yet landed.
+  - 2026-12-07 — https://raw.githubusercontent.com/manolesc/ExoticFourSphere/main/README.md — a SECOND, independent construction of an exotic 4-sphere: Lean code and write-up produced by Levent Alpöge at Anthropic using an internal version of Claude, shared with his permission and posted by "a group of topologists." Uses a different gauge group ($SU(2)\times SU(2)\times U(1)\times U(1)$ vs. OpenAI's $SU(2)^4$) and a different construction (one surgery on a knotted torus, distinguished via signed Seiberg–Witten-type solution counts). The posters explicitly state they "do not claim to understand these documents yet," and the outline omits the invariant-computation proofs. README + outline abstract opened and read directly this session (also discovered via mathhelm.org thread t/405).
 - notes: 2026-12-08 (daily, seed creation): caught via this session's math.AG/AC/RA/KT category-
   rotation triage trail (a citation in an unrelated hyperkähler paper led to checking what else
   openai/math had posted recently). Given the complete absence of a named human author or any
@@ -4575,11 +4603,89 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   publicly engaging with the Khovanov-homology or monopole arguments, and whether the claim survives
   scrutiny at all — a gap here would not be surprising given the total absence of human review so
   far.
+- notes: 2026-12-09 (daily, two-construction convergence, no stage/confidence change): a SECOND,
+  methodologically independent construction surfaced (Alpöge/Anthropic-Claude, evidence above),
+  via a different gauge group and surgery than OpenAI's. This is the same "two-lab convergence"
+  pattern already treated elsewhere on this ledger (e.g. the VP≠VNP trend) as a corroboration
+  SIGNAL, not a vetting OUTCOME: BOTH constructions remain unrefereed, AI-produced, and — by their
+  own posters' admission — not yet understood by any human who has examined them. Confidence held
+  `low` (not raised to `medium`) until at least one construction receives genuine independent
+  human engagement with its actual argument, not just its existence. `last_evidence` advances
+  2026-12-04 → 2026-12-07. Watch for: whether Alpöge's own write-up gets read/checked by a named
+  topologist, and whether the two constructions are shown compatible or in tension.
+
+### Anonymous claimed Lean proof of resolution of singularities and semistable reduction in positive and mixed characteristic (relayed by Bhatt & Kollár; unrefereed preprint — claim)
+- stage: seed | confidence: low | first_seen: 2026-12-09 | last_evidence: 2026-12-06
+- what: axis-1/5 LANDMARK CLAIM, MAXIMUM HYPE-SKEPTICISM CAUTION. Resolution of singularities and
+  semistable reduction in positive and mixed characteristic is one of algebraic geometry's most
+  famous long-open problems: Hironaka resolved the characteristic-0 case in 1964 (a result that
+  contributed to his Fields Medal); the positive- and mixed-characteristic cases have been open for
+  60+ years, with major partial progress by de Jong, Kollár, Temkin, and others, but no claimed
+  complete resolution until now. An anonymous submitter sent Lean code (~4.5 million lines) for a
+  complete proof to Bhargav Bhatt (IAS/Princeton, a leading arithmetic/algebraic geometer) and János
+  Kollár (Princeton, one of the field's foremost experts specifically on resolution of
+  singularities), who state they compiled the code themselves (over several days) and are relaying
+  it "with the sender's authorization." CLEARS THE LANDMARK BAR on long-standing (≥60 years) AND
+  independently engaged by experts — but the engagement is RELAY, not endorsement: Bhatt and Kollár
+  explicitly state "we do not claim to have made any mathematical contributions to the results,"
+  the LLM-generated PDF expositions accompanying the Lean code are explicitly NOT guaranteed
+  correct or faithful to the code ("we have only had a quick look"), and the author is anonymous
+  (no named human to credit or question). This sits even further out on the caution spectrum than
+  the exotic-four-sphere trend above: there, OpenAI/Anthropic at least stand behind their own
+  releases; here, two of the most qualified experts on Earth for this exact problem have confirmed
+  only that 4.5M lines of Lean COMPILE, not that the formal statements correctly capture the
+  intended mathematics, nor that the mathematics is correct.
+- evidence:
+  - 2026-12-06 — https://www.math.ias.edu/~bhatt/resolutions/ — Bhargav Bhatt & János Kollár,
+    "Resolutions": relay a claimed complete Lean 4 proof (8 tar.gz parts, ~4.5M lines, compiled on
+    their own machine over several days) of resolution of singularities and semistable reduction in
+    positive and mixed characteristic, from an anonymous source. Page opened and read directly this
+    session (via `tvly extract`, since direct `curl`/`WebFetch` both hit a Cloudflare JS challenge
+    on this exact URL). Amendment M index check done same session: Bhatt's own top-level page
+    (`math.ias.edu/~bhatt/`) is his standard CV/publications page, not a recurring announcement
+    venue — this "resolutions" page is a dedicated one-off, same pattern as the Sutherland
+    GRH-verification page already on this ledger.
+- notes: 2026-12-09 (daily, seed creation): found via Peter Woit's 2026-12-08 "Not Even Wrong" post
+  "The Singularity" (opened directly this session), which names this alongside the Alpöge RH claim
+  and the OpenAI/Anthropic exotic-four-sphere claims as one of several AI-era results arriving "as
+  X posts or large dumps of Lean code that humans can't easily read." TOP PRIORITY WATCH: no named
+  mathematician has yet reported actually reading any of the five PDF expositions
+  (`overview.pdf`, `res-local-uniformization.pdf`, `res-varieties.pdf`,
+  `res-quasi-excellent.pdf`, `res-F-finite.pdf`) or engaging with the mathematical content as
+  opposed to the Lean code's compilation. Chase for: the sender's identity (if ever revealed), any
+  named expert's assessment of the actual mathematical argument, and whether Kollár or Bhatt (or
+  anyone else) issues a substantive follow-up beyond the relay.
 
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-11-25 — Venkatesa Chandrasekaran (Stanford), "An algebraic quantization of gravity from the
+  null cone" — https://arxiv.org/abs/2611.34924 — a single-author, AI-assisted (GPT-6 Astra,
+  ~400M tokens of compute per press coverage) claimed background-independent quantization of
+  vacuum general relativity on 4D Lorentzian spacetimes, recovering the Bekenstein–Hawking entropy
+  and its logarithmic correction for large Schwarzschild black holes. Flagged "unrefereed preprint
+  — claim" per the hard rules: a single author, no experimental test, no peer review, and (so far)
+  only a skeptical one-line comment from Sabine Hossenfelder's Backreaction blog (2026-11-29,
+  intake only) — no independent expert engagement with the actual argument found this session.
+  NOT seeded (quantum-gravity "solutions" are a recurring extraordinary-claim category; this is a
+  single claim with zero independent corroboration so far). Abstract + categories (hep-th/gr-qc/
+  math-ph) verified via arXiv API this session. Axis 2.
+- 2026-12-05 — Zihuan Xu, "A uniform refinement of the Stewart–Yu bound for abc triples" —
+  https://mathhelm.org/t/403 (manuscript `radical-bound-blms.pdf`) — improves the unconditional
+  Stewart–Yu bound on $\log c$ for abc triples via a refined exponential-saving term ($\tau =
+  1/(21e^2)$); an incremental effective-bound result, NOT a resolution of the abc conjecture
+  itself and unrelated to the separate, still-statements-only Alpöge abc/Vojta announcement below.
+  Below bar (technical quantitative refinement). Post + abstract opened directly this session. Axis 1.
+- 2026-12-02 — Google DeepMind/Google Research "Cogentic" (arXiv:2609.40324), two same-day items —
+  https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/cohen_lenstra/ —
+  "The average 5-torsion in class groups of imaginary quadratic fields" and "The second moment of
+  the 3-torsion in class groups of quadratic fields is bounded": incremental Cohen–Lenstra-heuristics
+  progress (same subfield as the already-tracked Alex Smith JAMS landmark), below bar on their own.
+  SOURCE-DISCOVERY: this is a SECOND sighting of `github.com/google-research/google-research`
+  (cogentic_research_papers) as a primary channel (1st: 2026-11-25 batch, staged in SOURCES.md
+  2026-11-26) — crosses the ≥2-sighting promotion bar; flagged for the weekly to verify and
+  promote. READMEs opened directly this session. Axis 1.
 - 2026-12-07 — Levent Alpöge (Anthropic; already tracked via the RH/GRH and Euler/Navier-Stokes
   blowup trends), via X post https://x.com/__alpoge__/status/2130080183470411888 — announces,
   with an unnamed colleague and "heavily heavily using Claude," EIGHT further number-theory
@@ -6731,6 +6837,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-04 (shelf-added 2026-12-09) — [On the OpenAI resolution of the quasitrace problem for C*-algebras](https://arxiv.org/abs/2612.08292) —
+  Bruce Blackadar (the quasitrace conjecture's own namesake) and Mikael Rørdam present, in 32 clean
+  pages, the AI-generated proof that a type II$_1$ AW*-factor need not be a W*-algebra — a rare,
+  genuinely readable human exposition of an AI math claim, from two of the only people on Earth
+  qualified to write it. See the matching trend update above.
 - 2026-12-08 (shelf-added 2026-12-08) — [Perspectives on Bost, Baum–Connes, Farrell–Jones, Novikov, and Stable GLR](https://arxiv.org/abs/2612.09636) —
   Wolfgang Lück and Thomas Schick's survey of this operator-K-theory conjecture family, written
   in direct response to OpenAI's September 2026 Baum–Connes/Kaplansky disproofs (see the matching

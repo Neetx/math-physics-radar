@@ -6432,3 +6432,67 @@ axis-1 pure math, not axis 2/3/4 physics), Axis 5 (Poincaré-Lean MathDB verific
 AxiomMath watch note) — axes 2/3/4 all under floor today, first occurrence (not yet a 3-consecutive-
 daily pattern; today's primary-feed/experiments-block sweep of those exact lanes was routine/empty,
 not skipped).
+
+## 2026-12-09 (daily)
+State recovery: repo started shallow; unshallowed via `git fetch --unshallow` first. Two new
+remote branches found on unshallow (`claude/modest-bohr-9415kc`, `claude/peaceful-faraday-n2ehd0`),
+both confirmed fully-merged ancestors of `main` via `git merge-base` — no recovery needed. Previous
+7 days' `radar:` commits (12-08 daily) have a report with an `Axes:` block. Primary sweep
+(`radar-source-sweep`): arXiv API title-triage hep-th/gr-qc/quant-ph/hep-ph/hep-ex/hep-lat/
+astro-ph.CO (~35-40 each, physics-axis priority given yesterday's axis 2/3/4 under-floor flag) +
+math.OA (Amendment-J-style full-abstract-equivalent off-axis-rotation pass, 30 entries — see
+Exploration below). CERN Courier, Fermilab, Simons Foundation, PRL, PRX, RMP, Quantum journal,
+INSPIRE-HEP (hep-th mostrecent), Nature Physics (healed via plain `WebFetch` on the feed URL, 8/8
+titles recovered, all routine condensed-matter/quantum-optics), SciPost (API reachable, routine),
+DESI (via `WebFetch`, routine, nothing beyond already-tracked Milky-Way-mass item), IceCube
+(category/news/feed, routine, "Week 48 at the Pole"), LZ publications page (routine background/
+calibration papers, nothing landmark) — all opened directly, all routine/degraded-as-expected
+(LIGO and CERN-home remain on their monthly-recheck downgrade, not due yet). AI-watch lane: icarm.io
+(`/feed`, routine, same already-tracked items), mathhelm.org (`/feed.atom`, MAJOR CAPTURE — see
+Ledger changes: a second independent exotic-four-sphere construction, t/405, and a below-bar abc
+effective-bound refinement, t/403), hexagonmath.org (physics/quant-ph/math-ph category feeds,
+~20-30 items each, title-triage only, routine — see `logs/results_catalog.md`), axiommath.ai
+(`research/blog`, the already-queued Collatz-density item's full write-up, no new claim), vals.ai
+(`/blogs`, a below-bar Lean-formalization item — see `logs/results_catalog.md`), agmai.org
+(reached, generic page, no new recommendation), cims.nyu.edu, yang-mills-group (unchanged since
+11-25), openai.com/research + `openai/math` `history.md` (both reached directly, confirms Dec 4 is
+still the latest release — nothing missed), anthropic.com/research (reached, generic team page).
+Community pulse (`radar-pulse`): Hacker News front page (no on-axis math/physics), MathOverflow
+feed (MAJOR CAPTURE — the Alpöge abc/Mochizuki comparison thread confirms the abc claim is STILL
+statements-only, no manuscript), Physics SE (routine), Mathstodon public timeline (routine, no
+filtering available, no on-axis content), Terence Tao's blog (MAJOR CAPTURE — "Anonymath.ai"
+source-discovery, see Ledger changes), Not Even Wrong/Woit (MAJOR CAPTURE — "The Singularity" post
+named the resolution-of-singularities claim, see Ledger changes), Gowers (no new post since 10-16),
+Kalai (no new post since 11-28), Baez (no new post since 11-29), Strassler (no new post since
+12-01), Backreaction (CAPTURE — "Did AI Just Solve Quantum Gravity?" led to the Chandrasekaran
+queue item), Scientific American not reached this session (flag for next daily), n-Category Café
+on its monthly-recheck downgrade (not due). Repo/release watch (`radar-repo-watch`): lean4
+(v4.37.0-rc2, 12-02, routine), rocq (unchanged at 9.3.0), mathlib4 (daily `master-*` tags
+continuing, routine), github.com/anthropics/formal-math (unchanged contents, routine),
+github.com/openai/math (checked via `history.md`, see above), github.com/google-research/
+google-research `cogentic_research_papers` (MAJOR CAPTURE — a new Dec 2 two-paper Cohen-Lenstra
+batch, 2nd sighting of this source, crosses the promotion bar — see Ledger changes and
+SOURCES.md). Exploration slot (`radar-explore`, OFF-AXIS ROTATION): math.OA (operator algebras) —
+30/30 fresh entries read via the arXiv API — 1 MAJOR on-axis catch despite the off-axis label
+("On the OpenAI resolution of the quasitrace problem for C*-algebras," Blackadar & Rørdam — a
+genuinely on-axis find surfaced through the off-axis rotation mechanism, exactly the kind of catch
+this rotation exists to make; routed to the existing OpenAI-Kaplansky trend, not queued as
+off-axis). Self-heal: none owed this session (no repeating degraded source beyond the standing
+monthly-cadence downgrades). Source-discovery: staged anonymath.ai, math.ias.edu/~bhatt, and
+daniellowengrub.com in SOURCES.md; incremented github.com/google-research/google-research to a
+2nd sighting (flagged for weekly promotion).
+`capture-leak` mechanical sweep (563 distinct arXiv ids checked, up from 561 — the 2 new ids this
+session, 2611.34924 and 2612.08292, were captured directly into queue/evidence in this same
+session): 563 ids checked / 0 leaks found beyond what this session itself captured.
+`observation_queue` now ~305 items (soft cap ~40, long-standing deliberate over-cap state per
+domain cadence, unchanged policy). Convergence check: no new ≥3-group cluster found. AXIS FLOOR:
+Axis 1 (6+ items: quasitrace capture, second exotic-4-sphere construction, Stewart-Yu abc
+refinement, Cogentic Cohen-Lenstra batch, VP≠VNP exposition note, resolution-of-singularities seed
+creation), Axis 2 (1 item — Chandrasekaran quantum-gravity queue item — FLOOR MET, closing
+yesterday's 1st-occurrence under-floor flag), Axis 3 (0 items routed today — UNDER FLOOR, 2nd
+occurrence; experiments block and hep-ph/hep-ex/astro-ph.CO sweeps were routine/empty, not
+skipped), Axis 4 (0 items — UNDER FLOOR, 2nd occurrence; quant-ph swept routine/empty, not
+skipped), Axis 5 (anonymath.ai source-discovery, vals.ai Smoktunowicz-formalization catalog note,
+Cogentic/google-research promotion flag) — axes 3/4 now at a 2nd consecutive under-floor
+occurrence (not yet the 3-consecutive-daily threshold that would require escalation, but the
+closest either has come since this metric was introduced; flag for the weekly).

@@ -2299,3 +2299,15 @@ Read only what a decision needs; this file is not part of a run's default read.
   title-triage only, nothing else landmark-shaped by title (survey/translation volumes — Gauss's
   collected works — fiscal-theory and ML-infrastructure items correctly off-axis). No referee/
   human-review signal disclosed on any item.
+- 2026-12-09 (daily) — hexagonmath.org BATCH PRODUCERS bundle (physics/quant-ph/math-ph category
+  feeds checked directly, ~20-30 items/feed, title-triage only, nothing opened in detail): nothing
+  landmark-shaped by title — routine AI-generated technical items (operator-algebra/quantum-
+  information/lattice-gravity papers: "Connes fusion and genus-zero sewing in the SU(2)₁₀–E₆
+  boundary model," "Two-dimensional locally causal dynamical triangulations...," "Explicit Quantum
+  Collision-Finding Constants..."). No referee/human-review signal disclosed on any item.
+- 2026-12-09 (daily) — vals.ai, "On our new Autoform-Hard benchmark, GPT-6.2 Astra produced a Lean
+  proof that no graded domain has Gelfand–Kirillov dimension strictly between 2 and 3" (2006
+  theorem of Agata Smoktunowicz, apparently never previously formalized) — a Lean FORMALIZATION of
+  an existing, already-published theorem, not a new mathematical result — axis-5 watch item, below
+  bar (formalization of known math, not new math). Blog index opened directly this session
+  (`vals.ai/blogs`).

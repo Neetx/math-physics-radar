@@ -685,7 +685,9 @@ cleared from this staging list.
   reconstruction). HELD below the ≥2-sighting bar each (1 sighting each); all three are active,
   fast-moving community-verification repos — re-check status each session while the GRH story is
   live.
-- github.com/google-research/google-research (`cogentic_research_papers` directory) — 1 — a
+- github.com/google-research/google-research (`cogentic_research_papers` directory) — 2 (2nd sighting
+  2026-12-09: a Dec 2 two-paper Cohen–Lenstra batch, see TRENDS.md `observation_queue`) — CROSSES
+  THE ≥2-SIGHTING PROMOTION BAR, flagged for the weekly to verify and promote — a
   same-day six-paper batch (2026-11-25: unconditional integer factorization, discrete logarithm,
   log-rank-conjecture improvement, edge reconstruction, bimatrix Nash, plus two earlier Oct30/
   Nov18/23 game-theory items) produced by "Cogentic," Google Research/DeepMind's multi-agent
@@ -737,6 +739,30 @@ cleared from this staging list.
 PROMOTED 2026-W49 (weekly): physicsandprompts.com (2 sightings, verified live via `WebFetch` this
 session → Primary feeds, AI-watch lane, DAILY tier) — see its entry above; cleared from this
 staging list.
+- anonymath.ai (an anonymous-byline-optional open archive for AI-generated math, a joint project of
+  IFML — the NSF AI Institute for Foundations of Machine Learning — per its own footer) — 1 —
+  announced via a 2026-12-08 guest post by Raghu Meka on Terence Tao's blog — first seen 2026-12-09
+  — a new axis-5 AI-watch-lane self-publication venue, structurally similar to proofatlas.ai/
+  hexagonmath.org but with anonymity as an explicit design feature (raising its own vetting-status
+  concerns per a reader comment on the announcement, unconfirmed this session: that its AI
+  verifier, "Astra," may retain submitted material). VERIFIED LIVE this session via plain `curl`
+  (200 OK; Amendment M index check done same session — its own "recent papers" listing opened,
+  all items small/technical, no landmark-tier claim yet). HELD below the ≥2-sighting bar (1
+  sighting); access via direct `curl -A "Mozilla/5.0"`, no feed found yet.
+- math.ias.edu/~bhatt (Bhargav Bhatt's personal IAS/Princeton page) — 1 — relayed, with János
+  Kollár, an anonymous claimed Lean proof of resolution of singularities in positive/mixed
+  characteristic (see TRENDS.md new seed trend) — first seen 2026-12-09 — a working mathematician's
+  own self-publication page, same off-arXiv-disclosure-lane pattern as cims.nyu.edu/alpo.ge, but
+  hosting a RELAYED (not self-produced) claim. VERIFIED LIVE this session via `tvly extract`
+  (direct `curl`/`WebFetch` both hit a Cloudflare JS challenge); Amendment M index check done same
+  session (`~bhatt/` top-level page is a standard CV/publications page, not a recurring
+  announcement venue). HELD below the ≥2-sighting bar (1 sighting; likely a one-off tied to this
+  specific claim, same class as the Sutherland GRH-verification page).
+- daniellowengrub.com (a technical blog, author "lowdanie") — 1 — an independent expository
+  walkthrough of the Anthropic/OpenAI VP≠VNP constructions, 2026-11-29 — first seen 2026-12-09 —
+  found via Peter Woit's blog; a credible independent-technical-commentary voice, same class as the
+  already-tracked wal.sh/medium.com/@AIchats AI-watch-lane-adjacent critical/expository sources.
+  VERIFIED LIVE this session via `WebFetch`. HELD below the ≥2-sighting bar (1 sighting).
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 
