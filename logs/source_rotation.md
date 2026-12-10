@@ -6496,3 +6496,114 @@ skipped), Axis 5 (anonymath.ai source-discovery, vals.ai Smoktunowicz-formalizat
 Cogentic/google-research promotion flag) — axes 3/4 now at a 2nd consecutive under-floor
 occurrence (not yet the 3-consecutive-daily threshold that would require escalation, but the
 closest either has come since this metric was introduced; flag for the weekly).
+
+### 2026-12-10 (daily)
+Shallow-clone check: repo started shallow this session, unshallowed via `git fetch --unshallow`
+before any orphaned-branch check; 2 historical remote branches found on unshallow
+(`claude/modest-bohr-9415kc`, `claude/peaceful-faraday-n2ehd0`), both confirmed fully-merged
+ancestors of `main` (same commit hashes already in `origin/main`'s own history, spanning
+2026-07-21 through 2026-08-07) — no recovery needed, just stale leftover session branches.
+Previous runs (12-04 through 12-09, incl. the 12-09 README follow-up commit) verified complete,
+all reports present with `Axes:` blocks. `tvly` CLI missing this session, reinstalled per
+AGENTS.md fallback. AXIS FLOOR PRIORITY: axes 3 and 4 were at a 2nd-consecutive under-floor
+occurrence as of yesterday's report, so today's triage started with physics-priority categories
+(hep-th/hep-ph/hep-ex/hep-lat/gr-qc/astro-ph.CO/quant-ph/cond-mat.str-el) ahead of the math
+category-rotation lap, plus math.AT (continuing the rotation pointer). Amendment J full-abstract
+pass: hep-ph (39 fresh entries since 2026-12-09, all read in full) — 1 KEY CATCH, "First evidence
+for a light axion-like particle in the CMB" (Srivastav–Khatri–Majumdar, arXiv:2612.14868, queued,
+axis 3). Also individually verified "First observation of the K+→μ+νμ+μ- decay" (NA62, hep-ex,
+SM-consistent, routine — not queued) and a quant-ph/math.CO cross-listed paper, "Entanglement-
+assisted Shannon capacity can be smaller than the Lovász theta function" (Yinan Li, 2612.15316,
+KEY CATCH closing today's axis-4 floor — queued with a flag to reconcile against a 2018
+asymptotic-spectrum paper that this session did not resolve). DAILY-tier primary feeds: CERN
+Courier (feed stale since Nov 13, standing), Fermilab (routine, incl. an AI/infra item not
+on-axis), Simons Foundation (routine, incl. a David Roe/LMFDB interview — axis-5-adjacent but not
+a result, not queued), PRL/PRX/RMP (routine, RMP's items are review colloquia not new results),
+Quantum journal (routine), SciPost API (healthy, routine), Nature Physics (empty-CDATA titles,
+standing degraded — not independently re-healed this session, time-budget). INSPIRE-HEP most-
+recent on hep-th/hep-ph/gr-qc (routine, all already-seen arXiv titles from the day before).
+Experiments block: DESI (routine, unchanged since its completed-survey announcement), IceCube
+`category/news/feed/` (routine, incl. a multi-messenger GW/neutrino search article — read in full,
+a methodology/non-detection piece, not queued), LZ publications page (routine, unchanged top item),
+CERN-home `/feed/` monthly re-test (due ~12-07, re-tested this session — STILL 404s, "Page not
+found," same standing WordPress-metadata-stale issue; no change to its monthly-cadence downgrade),
+LIGO (monthly re-test due ~12-21, not due). AI-watch lane: icarm.io/feed, mathhelm.org `feed.atom`
+(KEY FIND, see below), hexagonmath.org `/rss/all` (~50-item same-day batch, BATCH PRODUCERS —
+triaged for individually-significant items, remainder bundled; see `logs/results_catalog.md`),
+axiommath.ai/research/blog (routine — all already-tracked items: the Collatz positive-density
+refinement, the Fyodorov-Mirlin confirmation, the CFSG-corpus 30-theorem growth, all already on
+file), vals.ai/blogs (routine), agmai.org (routine, unchanged Oct 26 post), cims.nyu.edu (redirects
+to courant.nyu.edu, not independently re-checked — flag for next), github.com/openai/math
+`history.md` (routine, Dec 4 still latest, matches last session), anthropic.com/research +
+anthropic.com/science (routine, no new math/physics disclosure found this session beyond the
+already-tracked Nov 9 black-hole-preprints item), physicsandprompts.com (routine, a new Dec 9
+sociology/opinion post on astrophysicists' AI attitudes — not a primary result, not queued),
+anonymath.ai (routine, unchanged small/technical items) — all reached. mathhelm.org `feed.atom`
+surfaced a Dec 7 Lean-4 formalization detail (`existsExoticFourSphere`) for the already-tracked
+Alpöge/Anthropic exotic-four-sphere construction — cross-checked against TRENDS.md and found
+ALREADY captured in the existing evidence line (same manolesc/ExoticFourSphere repo, same Dec-7
+date); no new evidence line added, just confirms the existing capture was complete. Pulse
+(radar-pulse): Hacker News front page (Algolia API, 20 stories, all off-axis tech/security/AI-
+product news except one Elm-language PL-theory story, also off-axis — nothing on-topic),
+MathOverflow `/feeds` (30 live questions, routine research-level Q&A, nothing beyond already-
+tracked threads — incl. community discussion of the already-tracked exotic-S4 and Alpöge-RH
+stories), Physics Stack Exchange `/feeds` (routine homework-level, nothing on-axis), Mathstodon
+public timeline (general Mastodon firehose, no math-specific signal found this session — flag:
+this endpoint may need a narrower query/list going forward), r/math + r/Physics via `tvly search
+--include-domains reddit.com` (STILL the standing domain-wide block — returned only stale/
+irrelevant results, no live current threads recovered; degraded, unchanged), Tao/Woit/Gowers/
+Kalai/Baez/Strassler/Backreaction (all opened via RSS, all routine/already-tracked — Woit's "The
+Singularity" Dec 8 and Tao's "Anonymath.ai" Dec 8 both already captured in yesterday's session;
+Woit's Nov-22 "First Concrete Evidence for String Theory" re-confirmed (for the 4th+ time across
+sessions) as Woit being sarcastic about a vague, primary-less claim — correctly left uncaptured),
+Scientific American (search + `/math` front page opened — surfaced only month-old Alpöge-RH
+coverage, already thoroughly tracked on that trend). Repo/release watch (radar-repo-watch): lean4
+`releases.atom` via `tvly extract` (v4.37.0-rc2, unchanged), rocq (9.3.0, unchanged), mathlib4
+(`master-2026-12-08` daily tag, routine), github.com/anthropics/formal-math (not independently
+re-opened this session — flag), github.com/openai/math (see above), github.com/google-research/
+google-research `cogentic_research_papers` README (unchanged since Dec 2, still at 2 sightings,
+still flagged for weekly promotion), github.com/yang-mills-group (unchanged, re-confirmed via
+`tvly search`, no new assessment posted). Exploration slot (radar-explore, OFF-AXIS ROTATION):
+math.NA (numerical analysis, following math.OA on 12-09) — 50/50 fresh entries read via the
+arXiv API, significance-first; 0 off-axis catches (routine PDE-solver/finite-element/
+preconditioner papers throughout) — a genuine zero-yield read, logged per the routine's own
+allowance. DORMANCY PROBE (triggered by a full-ledger first_seen/last_evidence scan finding 15
+trends nominally 50-204 days quiet): corrected course mid-session after finding that MOST of the
+oldest-looking candidates (Erdős unit-distance, Erdős–Szemerédi sum-product, M23 Galois, Tutte's
+Snark, Banach-Ulam, Chvátal 1972) are BACKFILLED entries whose dormancy clock legitimately runs
+from `first_seen` (the ledger's own capture date, per the standing W42 precedent), not from the
+backlog artifact's own ancient date — re-scored the whole ledger by `first_seen` instead and found
+NONE actually cross the 60-day line yet (the nearest, several non-backfilled Oct-14/15/20 trends,
+sit at 51-58 days). Of the 4 trends independently probed in full (news/arXiv searches over each
+one's silent window) before this correction was found, 4/4 came back as CAPTURE FAILURES, not
+silence — GW231123 (two dueling lensing-interpretation papers, 2611.31389/2611.37154), the 3SUM/
+APSP trend (also caught a pre-existing header-sync BUG: its evidence list already held a
+2026-11-12 item that the `last_evidence` header field was never advanced to match — fixed), the
+hot-spots conjecture (a topically-adjacent but DISTINCT De Dios Pont–Hsu–Taylor hot-spots-RATIO
+conjecture resolution — queued separately, not appended to the existing trend), and Hochster's
+small Cohen-Macaulay trend (Anghel–Chindea's new lim-Cohen-Macaulay-sequence closure,
+arXiv:2611.41725). Zero trends moved to dormant today — a good outcome, not a gap: the probe
+caught 3 genuine evidence-append opportunities plus 1 real header bug that a raw day-count would
+have misfired into incorrect archival action; this validates the W42 precedent's own stated
+purpose. Self-heal: none owed this session (no NEW repeating-failure source beyond the standing,
+already-downgraded CERN-home/LIGO/SLMath/n-Category-Café monthly-cadence items). Source-discovery:
+no new untracked domain named this session (all captures today came from already-swept sources:
+arXiv, hexagonmath, mathhelm, Tech Times via the dormancy-probe search — the latter a one-off news
+mention, not a recurring venue, so not staged). `capture-leak` mechanical sweep: 572 distinct
+numeric ids now in TRENDS.md (up from 563 — the 9 new ids introduced this session were all
+captured directly into evidence/queue in this same session); continuing the standing spot-check-
+only practice (no separate full ~572-id re-sweep run this session, triage-for-cost, now 10+
+sessions — standing flag for the weekly to decide the cadence). `observation_queue` grows by ~4
+items this session (soft cap ~40, long-standing deliberate over-cap state per domain cadence,
+unchanged policy). Convergence check: no new ≥3-group cluster found. README.md and SUMMARY.md
+regenerated in the same commit. AXIS FLOOR: Axis 1 (4+ items: the Wang/Zhao short-odd-cycles/
+Turán-coefficient queue pair, the Pineda hot-spots-ratio queue item + study-shelf pick, the
+Cohen-Macaulay evidence append, the 3SUM header fix) — FLOOR MET; Axis 2 (0 items routed today —
+1st-occurrence under-floor; hep-th/gr-qc swept routine/empty, not skipped); Axis 3 (3 items: the
+axion-like-particle-CMB queue item, the GW231123 lensing-debate evidence append — 2 papers) —
+FLOOR MET, CLOSING the 2nd-consecutive-occurrence flag from yesterday's report; Axis 4 (1 item:
+the Lovász-theta-function/entanglement-capacity queue item) — FLOOR MET, CLOSING what would
+otherwise have been a 3rd-consecutive-occurrence escalation (quant-ph's 40 fresh entries were read
+past title-triage specifically because of this risk, which is what surfaced the catch); Axis 5
+(WATCH: lean4/mathlib4/rocq routine version-check, axiommath/hexagonmath growth already covered
+above, no new formalization milestone).

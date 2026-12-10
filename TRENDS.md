@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -952,7 +952,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   expert.
 
 ### Refutation of the 3SUM and APSP hypotheses (Alman–Vassilevska Williams, Claude-discovered)
-- stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-10-11
+- stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-11-12
 - what: axis-1/axis-5 DOMAIN-CADENCE LANDMARK (AI-discovered, human-confirmed, Lean-formalized): the
   first polynomial-factor improvements over the textbook running times for 3SUM and All-Pairs
   Shortest Paths (APSP) — two of fine-grained complexity theory's oldest, most-studied barriers
@@ -1013,6 +1013,12 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     (see evidence) confirms the headline result holds up to independent scrutiny (weaker exponents,
     different technique), answering part of the "watch for" above. last_evidence advances
     2026-10-05 → 2026-10-11.
+  - 2026-12-10 (daily, header-sync fix): the evidence list already held the 2026-11-12 hexagonmath
+    follow-on (which fine-grained lower bounds survive) but the header `last_evidence` field was
+    never advanced to match when that item was added in an earlier session — a ledger data-integrity
+    gap caught this session while running the DORMANCY PROBE (the stale header made this trend look
+    60+ days quiet by last_evidence alone). Corrected header `last_evidence` 2026-10-11 → 2026-11-12
+    to match the evidence list's own newest date; no change to stage/confidence, no new primary.
 
 ### Proof of the hyperkähler SYZ conjecture (Engel–Mauri)
 - stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-12-02
@@ -1657,7 +1663,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     hexagonmath `/rss/all` sweep.
 
 ### GW231123 — the most massive binary black-hole merger yet detected (LIGO–Virgo–KAGRA)
-- stage: seed | confidence: medium | first_seen: 2026-10-12 | last_evidence: 2026-10-08
+- stage: seed | confidence: medium | first_seen: 2026-10-12 | last_evidence: 2026-11-27
 - what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind detection), BACKFILLED — a coverage gap, not a
   new discovery: on 2023-11-23 LIGO detected GW231123, a binary black-hole merger with component
   masses ~137 and ~101 solar masses (both inside/above the pair-instability mass gap) and
@@ -1676,6 +1682,18 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     better explained by an eccentric, dynamically-assembled (hierarchical-merger) origin than a
     quasi-circular one — the follow-up analysis that surfaced this ledger's gap. Abstract + authors
     verified via arXiv API (2026-10-08 session).
+  - 2026-11-23 (v1) — https://arxiv.org/abs/2611.31389 — Liu, Wright, Heynen, Seo, Wong, Hegde,
+    Uronen, Narola, Van Den Broeck, Hendry, Li, Hannuksela, Janquart, "On the evidence of lensing
+    in GW231123": an independent group examines whether the event's waveform-model degeneracies
+    are better explained by gravitational lensing rather than high spin/eccentricity. Abstract +
+    authors verified via arXiv API this session; found via the daily's DORMANCY PROBE independent
+    news search.
+  - 2026-11-27 (v1) — https://arxiv.org/abs/2611.37154 — Cuceu, Bizouard, Christensen, "GW231123:
+    lensed, or just flexible?": a second, competing analysis comparing four precessing waveform
+    models with/without overlapping lensed images; finds lensing "collapses the evidence" relative
+    to the non-lensed interpretation (i.e. pushes AGAINST the lensing reading in 2611.31389) —
+    a genuine active scientific disagreement over this event's correct interpretation. Abstract +
+    authors verified via arXiv API this session; same DORMANCY PROBE search.
 - notes: 2026-10-12 (daily, seed creation from backfilled gap + today's queue item): the
   2026-10-08 queue entry flagging "GW231123 itself... not yet on this ledger" is RESOLVED by
   promoting both the original detection and the follow-up into this new trend (removed from the
@@ -1685,6 +1703,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-W43 recalibration (Amendment I version-history spot-check): 2507.08219 found silently
     revised to v2, updated 2025-11-10 (predates this trend's own creation by ~11 months — the
     published/final LVK paper, same title/result). Low materiality, no change to `last_evidence`.
+  - 2026-12-10 (daily, DORMANCY PROBE catch): this trend's silent window (last_evidence 2026-10-08
+    → today) was probed via an independent news/arXiv search over the window — found a CAPTURE
+    FAILURE, not silence: two dueling follow-up analyses (evidence above, 2611.31389 and 2611.37154)
+    debating whether GW231123's waveform-model degeneracies reflect gravitational lensing. Kept
+    stage `seed`/confidence `medium` (an active interpretive disagreement, not a resolved
+    formation-channel consensus — the "watch for" item above remains open). last_evidence advances
+    2026-10-08 → 2026-11-27.
 
 ### OpenAI's claimed proof of the quasi-Riemann Hypothesis (zero-free region ℜs>7/8)
 - stage: seed | confidence: medium | first_seen: 2026-10-13 | last_evidence: 2026-11-12
@@ -2359,7 +2384,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     unchanged (both newly-captured items predate 2026-10-21).
 
 ### Disproof of Hochster's small Cohen-Macaulay conjecture / negative resolution of the Eisenbud-Schreyer-Weyman Ulrich-bundle question
-- stage: seed | confidence: medium | first_seen: 2026-10-22 | last_evidence: 2026-10-21
+- stage: seed | confidence: medium | first_seen: 2026-10-22 | last_evidence: 2026-11-30
 - what: axis-1 DOMAIN-CADENCE LANDMARK, a multi-group convergence caught via a survey paper found in
   today's math.AG sweep. For a smooth complex projective surface Y with an ample, globally
   generated divisor H such that H²<σ(Y) (the signature), a September 2026 cluster of independent
@@ -2387,6 +2412,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     any dimension carrying no Ulrich bundles for some very ample line bundle": confirmed via
     abstract — using Anghel's dimension-2 examples, extends the obstruction to every $n\ge3$ plus
     further dimension-2 examples.
+  - 2026-11-30 (v1) — https://arxiv.org/abs/2611.41725 — Cristian Anghel, Filip Chindea, "Lim
+    Cohen-Macaulay sequences and section rings of surfaces": proves the section ring of (Y,H) (same
+    setup as above, with H²<K_Y²-8χ) admits no graded LIM Cohen-Macaulay sequence either — the
+    asymptotic substitute for small Cohen-Macaulay modules that Bhatt, Hochster and Ma had proposed
+    as a possible fallback — closing off that route (and, under an added bound, extends the
+    no-lim-sequence conclusion to the completion at the vertex). Abstract/authors verified via arXiv
+    API this session; found via the daily's DORMANCY PROBE independent news search (a Tech Times
+    article dated 2026-12-02 flagged it).
 - notes: 2026-10-22 (daily, seed creation): the underlying September results were never previously
   captured by this ledger (not found in any prior report/TRENDS.md grep) — a genuine, if delayed,
   capture via the survey's own citations rather than at original publication. Watch for: independent
@@ -2402,6 +2435,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     found silently revised to v3, updated 2026-09-10 — predates this trend's last_evidence
     (2026-10-21), same author/result, no new group, no last_evidence change. Anghel's two tracked
     preprints (2610.30027, 2609.02718) show no v-update. Not promoted.
+  - 2026-12-10 (daily, DORMANCY PROBE catch): this trend's silent window (last_evidence 2026-10-21
+    → today) was probed via an independent news search over the window — found a CAPTURE FAILURE:
+    Anghel (now with Chindea) closed off the "lim Cohen-Macaulay sequence" fallback route Bhatt/
+    Hochster/Ma had proposed (evidence above, 2611.41725). Kept stage `seed`/confidence `medium`
+    (same author extending his own prior result, not yet an independent second group on THIS
+    specific extension — though Lopez's earlier independent extension to arbitrary dimension still
+    stands). last_evidence advances 2026-10-21 → 2026-11-30.
 
 ### Resolution of the Gauss–Fourier conjecture (critical points of rational functions)
 - stage: seed | confidence: low | first_seen: 2026-10-23 | last_evidence: 2026-10-22
@@ -4660,6 +4700,47 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-09 — Yinan Li, "Entanglement-assisted Shannon capacity can be smaller than the Lovász
+  theta function" — https://arxiv.org/abs/2612.15316 — a single-author unrefereed preprint claims
+  to resolve, in the negative, whether the entanglement-assisted zero-error Shannon capacity
+  $\Theta_*(G)$ of every graph $G$ equals its Lovász theta function $\vartheta(G)$ — per the
+  abstract, "a long-standing open problem in quantum zero-error information theory" — via explicit
+  graphs (the McLaughlin graph, generalized-quadrangle point graphs) where a new upper bound $O(G)$
+  strictly beats $\vartheta(G)$. NOTE: a 2018 asymptotic-spectrum paper (Zuiddam, arXiv:1810.00744)
+  already argues quantum Shannon capacity and the Lovász theta function do not coincide in a
+  related framework; this session did NOT independently reconcile the two results' precise scope
+  (track, don't adjudicate — flag for an expert/future session). Flagged "unrefereed preprint —
+  claim" per the hard rules. Abstract/categories (quant-ph/math.CO) verified via arXiv API this
+  session. Axis 4.
+- 2026-12-09 — Amogh Srivastav, Rishi Khatri, Subhabrata Majumdar, "First evidence for a light
+  axion-like particle in the CMB" — https://arxiv.org/abs/2612.14868 — a single-group (3 authors)
+  unrefereed preprint interpreting an already-reported 3-4σ CMB temperature-decrement anomaly as
+  resonant conversion of CMB photons to a light ALP ($m_a\sim2.8$-$3.5\times10^{-14}$ eV); explains
+  the signal's impact-parameter and filament-density profile. Flagged "unrefereed preprint — claim"
+  per the hard rules: 3-4σ is below discovery threshold, single group, no independent confirmation
+  yet. Abstract/authors/categories (astro-ph.CO/hep-ph/hep-th) verified via arXiv API this session.
+  Axis 3.
+- 2026-12-04/03 — Yuanpei Wang, Xiamiao Zhao (hexagonmath, 2 same-day-adjacent items) —
+  https://hexagonmath.org/2612.00389v1 ("A Turán number with no asymptotic leading coefficient")
+  and https://hexagonmath.org/2612.00292v1 ("A counterexample to the Erdős–Simonovits conjecture on
+  short odd cycles") — distinct from the already-tracked Erdős–Simonovits RATIONAL EXPONENTS
+  landmark (a different conjecture by the same name-pair). Found via this session's DORMANCY PROBE
+  independent search for the rational-exponents trend; titles verified directly, abstracts not
+  independently rendered this session (hexagonmath's JS-rendered abstract field did not resolve via
+  `tvly extract` — titles/pages opened, PDF text not pulled). Below bar (single-submitter-pair,
+  unrefereed hexagonmath items). 2nd+ same-week item from this submitter pair — per-submitter
+  concentration flag. Axis 1.
+- 2026-12-07 — Santiago Pineda Montoya (hexagonmath), "Convex bodies saturate the hot spots ratio in
+  high dimensions" — https://hexagonmath.org/2612.00650v2 (PDF text read directly via `pdftotext`
+  this session) — proves a conjecture of De Dios Pont, Hsu and Taylor that the supremum of the
+  "hot spots ratio" ($\max_\Omega\psi/\max_{\partial\Omega}\psi$ for a first Neumann eigenfunction
+  $\psi$) over convex domains of $\mathbb{R}^D$ tends to $\sqrt{e}$ as $D\to\infty$ (previously only
+  known $C_D>1$ for large $D$); gives an explicit instance with ratio above 8/5. Topically adjacent
+  to, but a DISTINCT conjecture from, the already-tracked Atar–Burdzy starlike hot-spots
+  counterexample (that trend concerns interior-vs-boundary location of the extremum, not this
+  ratio); NOT appended there. Below bar (the De Dios Pont–Hsu–Taylor conjecture is not long-standing
+  ≥15 years). Found via this session's DORMANCY PROBE independent search for the hot-spots trend.
+  Axis 1.
 - 2026-11-25 — Venkatesa Chandrasekaran (Stanford), "An algebraic quantization of gravity from the
   null cone" — https://arxiv.org/abs/2611.34924 — a single-author, AI-assisted (GPT-6 Astra,
   ~400M tokens of compute per press coverage) claimed background-independent quantization of
@@ -6837,6 +6918,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-07 (shelf-added 2026-12-10) — [Convex bodies saturate the hot spots ratio in high dimensions](https://hexagonmath.org/2612.00650v2) —
+  Santiago Pineda Montoya resolves De Dios Pont–Hsu–Taylor's convex-domain hot-spots-ratio
+  conjecture outright, with an explicit construction exceeding ratio 8/5 — a clean, fully-worked
+  spectral-geometry result adjacent to (but distinct from) this ledger's tracked Atar–Burdzy
+  hot-spots counterexample; unrefereed hexagonmath preprint, PDF read directly this session.
 - 2026-12-04 (shelf-added 2026-12-09) — [On the OpenAI resolution of the quasitrace problem for C*-algebras](https://arxiv.org/abs/2612.08292) —
   Bruce Blackadar (the quasitrace conjecture's own namesake) and Mikael Rørdam present, in 32 clean
   pages, the AI-generated proof that a type II$_1$ AW*-factor need not be a W*-algebra — a rare,

@@ -1,6 +1,7 @@
-# Math-Physics Radar — 2026-12-09
+# Math-Physics Radar — 2026-12-10
 
-- **New trend** · [Anonymous resolution-of-singularities claim](TRENDS.md#anonymous-claimed-lean-proof-of-resolution-of-singularities-and-semistable-reduction-in-positive-and-mixed-characteristic-relayed-by-bhatt--kollr-unrefereed-preprint--claim) — ~4.5M lines of Lean relayed by Bhargav Bhatt and János Kollár, author anonymous (claim).
-- **New** · [On the OpenAI resolution of the quasitrace problem for C*-algebras](https://arxiv.org/abs/2612.08292) — Blackadar & Rørdam expose a fourth Kaplansky-conjecture disproof (→ [OpenAI's Kaplansky/Baum–Connes disproofs](TRENDS.md#openais-september-2026-disproofs-of-kaplanskys-zero-divisor-kadisonkaplansky-baumconnes-and-quasitrace-conjectures)).
-- **New** · [An exotic four-sphere from monopole equations](https://raw.githubusercontent.com/manolesc/ExoticFourSphere/main/README.md) — a second, independent construction via Alpöge/Claude (→ [OpenAI's exotic-four-sphere Poincaré claim](TRENDS.md#openais-claimed-disproof-of-the-smooth-4-dimensional-poincar-conjecture-exotic-four-spheres-unrefereed-preprint--claim)) (claim).
-- **New** · [An algebraic quantization of gravity from the null cone](https://arxiv.org/abs/2611.34924) — single-author, AI-assisted claimed quantization of vacuum general relativity (preprint).
+- **New** · [On the evidence of lensing in GW231123](https://arxiv.org/abs/2611.31389) — dueling analyses debate gravitational lensing vs. high spin (→ [GW231123](TRENDS.md#gw231123--the-most-massive-binary-black-hole-merger-yet-detected-ligovirgokagra)).
+- **New** · [Lim Cohen-Macaulay sequences and section rings of surfaces](https://arxiv.org/abs/2611.41725) — closes a proposed fallback route around Hochster's conjecture disproof (→ [Hochster's small Cohen-Macaulay disproof](TRENDS.md#disproof-of-hochsters-small-cohen-macaulay-conjecture--negative-resolution-of-the-eisenbud-schreyer-weyman-ulrich-bundle-question)).
+- **New** · [Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function](https://arxiv.org/abs/2612.15316) — a long-standing quantum zero-error information theory question resolved (claim).
+- **New** · [First evidence for a light axion-like particle in the CMB](https://arxiv.org/abs/2612.14868) — a 3-4σ CMB anomaly interpreted as an axion-like-particle signal (claim).
+- **Study pick** · [Convex bodies saturate the hot spots ratio in high dimensions](https://hexagonmath.org/2612.00650v2) — an explicit resolution of the De Dios Pont–Hsu–Taylor hot-spots-ratio conjecture.
