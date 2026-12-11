@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -3357,7 +3357,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Confidence held medium.
 
 ### Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)
-- stage: emerging | confidence: medium | first_seen: 2026-11-17 | last_evidence: 2026-11-17
+- stage: emerging | confidence: medium | first_seen: 2026-11-17 | last_evidence: 2026-12-10
 - what: axis-3 MULTI-GROUP DIRECTION trend (promoted via today's mandatory convergence check):
   ≥3 independent orgs/author groups now hold concrete artifacts converging on the same sub-theme
   — late-time cosmological evidence (currently ~3σ, NOT yet a 5σ discovery) that dark energy's
@@ -3371,6 +3371,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   EXTRAORDINARY-CLAIM CAUTION (hype-skepticism rule): consistently ~3σ across analyses, below the
   5σ discovery threshold, look-elsewhere effects apply; track the vetting, do not call it resolved.
 - evidence:
+  - 2026-12-10 — https://arxiv.org/abs/2612.15935 — García Escudero, Gluscevic, Bird, Newman, Rudie,
+    "Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-α Forest Likelihood": a SIXTH
+    independent line, testing the DDE response against the Lyman-α forest 1D flux power spectrum
+    (eBOSS DR14) rather than BAO — $ε<0.231$ (68%) / $ε<0.572$ (95%) for the DDE-response
+    amplitude; consistent with ΛCDM and the milder Pantheon+-motivated signal, but DISFAVORS the
+    strongest Union3-based signal. A genuine independent-channel vetting data point (narrows, does
+    not confirm, the strongest version of the claim). Abstract/authors verified via arXiv API this
+    session (found in today's full-abstract pass over the fresh hep-th/gr-qc/math-ph batch, which
+    also covers astro-ph.CO cross-lists).
   - 2026-11-16 (Quanta/Fermilab pointer, opened directly this session) — https://arxiv.org/abs/2605.27221
     — DES collaboration final-dataset results (combined with DESI + CMB): a ~3σ preference for an
     evolving-dark-energy fit over ΛCDM; the mismatch between CMB, matter-clumping, and supernova
@@ -3812,6 +3821,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     this session — none has a new post on this specifically). Navier-Stokes repo's un-rebuilt
     patch/certificate status still unchanged (not re-checked this session; chase next). No stage/
     confidence change (`seed`/`low`).
+  - 2026-12-11 (daily, vetting-status update): Gil Kalai's 2026-12-09 round-up post ("The
+    Sunflower Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other
+    Things," gilkalai.wordpress.com, opened directly this session) states explicitly that "as of
+    December 8, the authors' public repository states that the numerical certificate and its
+    interval-arithmetic verification have not been released," concluding "the announced unforced
+    breakthrough still awaits a complete public verification" — a THIRD-PARTY (Kalai, an
+    independent, credible combinatorics/convexity researcher, not a co-author) confirmation that
+    the certificate/hash gap flagged since 2026-11-23 still stands 18 days later, not yet a referee
+    outcome but the first non-author commentary located on this specific claim. No stage/confidence
+    change (`seed`/`low`); still watching for the certificate release or a third-party technical
+    review.
 
 ### Solution to the Banach-Ulam conjecture (1935) on invariant finitely-additive measures on compact metric spaces
 - stage: seed | confidence: medium | first_seen: 2026-11-23 | last_evidence: 2026-06-08
@@ -4696,10 +4716,82 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   named expert's assessment of the actual mathematical argument, and whether Kollár or Bhatt (or
   anyone else) issues a substantive follow-up beyond the relay.
 
+### Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰) — OpenAI, independently expounded
+- stage: seed | confidence: medium | first_seen: 2026-12-11 | last_evidence: 2026-12-08
+- what: axis-4 LANDMARK (BACKFILLED — a ~2.5-month-old capture gap, see notes): OpenAI's own
+  mathematical-results disclosure channel (`github.com/openai/math`, item #274) proves that
+  constant-depth quantum circuits with arbitrary one-qubit gates, unbounded-arity Toffoli gates and
+  polynomially many qubits cannot compute parity with any fixed positive worst-case advantage — a
+  resolution of Cristopher Moore's 1999 conjecture that PARITY $\notin$ QAC$^0$ (the quantum analog
+  of the classical AC$^0$/parity separation), a long-standing (27-year) open problem in quantum
+  circuit complexity, in the measured-output model. Independently and credibly ENGAGED: a
+  self-contained human exposition by three named academics (one, Francisca Vasconcelos, an
+  established quantum-complexity researcher with her own peer-reviewed-adjacent work on the same
+  circuit class) develops the proof's core ideas, extends it to quantum pseudorandomness/learning/
+  classical-simulation consequences, and situates it against "how close humans were" to the same
+  result — meeting the domain-cadence landmark bar's "independently engaged by experts" prong
+  despite the underlying OpenAI primary remaining unrefereed. Unrefereed-preprint caution applies
+  to the OpenAI primary itself; the exposition is independent academic work, not a referee report.
+- evidence:
+  - 2026-09-24 — https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf
+    (item #274, `CONTENTS.md`) — OpenAI, "Product-projection localization and the QAC0 parity lower
+    bound": proves constant-depth QAC$^0$ circuits (arbitrary 1-qubit + unbounded-arity Toffoli
+    gates, zero-initialized ancillas, single measured output qubit, unrestricted garbage) cannot
+    compute parity with fixed positive worst-case advantage, resolving Moore's parity conjecture in
+    the measured-output model; a companion same-day OpenAI paper ("Regular trajectories, pruning and
+    quantum parity") gives an independent proof of the same statement. README/`CONTENTS.md` opened
+    directly via `raw.githubusercontent.com` this session.
+  - 2026-12-08 (v1) — https://arxiv.org/abs/2612.13040 — Grier, Morris, Vasconcelos, "How OpenAI
+    Proved Parity $\notin$ QAC$^0$ and the State of Quantum Circuit Complexity": an independent,
+    self-contained human exposition and extension (quantum state preparation/learning,
+    pseudorandomness, classical simulation, lower bounds beyond QAC$^0$), including a "how close
+    were humans to the proof" retrospective against prior academic attempts. Abstract/authors
+    verified via arXiv API; full text spot-checked via `arxiv.org/pdf/2612.13040v1` this session.
+    Found via today's off-axis exploration-slot pass over cs.CC (a title-blind, category-blind miss
+    for the daily's math/physics category sweep, same class as the 3SUM/APSP trend's cs.DS/cs.CC
+    gap).
+- notes: 2026-12-11 (daily, seed creation): a genuine ~2.5-month capture gap — the OpenAI primary
+  (2026-09-24) predates this ledger's "OpenAI mass mathematical-results disclosure" collection
+  trend's own creation (2026-10-07) and was never individually surfaced from that batch producer's
+  372-result-family catalog (item #274 of 372; not named in `logs/results_catalog.md` or
+  elsewhere on this ledger prior to today — checked by id/title this session). Surfaced only via
+  today's cs.CC exploration slot catching the independent exposition paper, which is itself what
+  clears the landmark bar (the bare OpenAI primary alone, unrefereed and un-engaged, would not have).
+  Per the W42 precedent, this trend's own dormancy clock runs from `first_seen` (today), not from
+  the primary's September date. Axis 4 (quantum foundations/QI theory — complexity of quantum
+  systems, explicitly in scope; distinct from quantum-COMPUTING technology). Watch for: further
+  independent engagement/citations, a referee outcome on the OpenAI primary, or a found gap.
+  Also worth flagging for the weekly: cs.CC/cs.DS sit outside this ledger's swept math/physics
+  arXiv category set entirely and have now produced TWO landmark-tier misses this way (this trend;
+  the 3SUM/APSP trend, 2026-10-09) — consider whether cs.CC/cs.DS deserve a standing presence
+  rather than relying on the off-axis exploration rotation to eventually land on them.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-10-06 (found 2026-12-11, capture-gap backfill) — doubleAI (Double Agent, an Israeli
+  AI-for-science company; source-discovery candidate, staged below), "d-Regular Graphs of Girth
+  $(8/5)\log_{d-1}n$" — https://www.doubleai.com/papers/girth85.pdf — for every prime power $q$,
+  constructs an explicit infinite family of $(q^3+1)$-regular bipartite graphs with girth
+  $\ge(8/5)\log_{q^3}n-O(1)$, raising the explicit-construction coefficient from $4/3$
+  (Margulis; Lubotzky–Phillips–Sarnak, 1988 — unbeaten for 38 years) to $8/5$ — a genuine,
+  concrete improvement on a well-known extremal-graph-theory construction, with an accompanying
+  Lean formalization. ONE group only (below the ≥3-group DIRECTION bar) and not a named-conjecture
+  resolution (an explicit-construction coefficient, not a yes/no conjecture) — below this ledger's
+  seed bar on both prongs. Independent engagement found: Gil Kalai's 2026-12-09 round-up post
+  discusses it directly and credits it as real; The Register covered it 2026-10-19 (per `tvly
+  search` snippets, not independently opened this session). Primary PDF abstract verified via
+  `tvly search` snippet this session (not fully opened — flag for next session to read in full
+  and open The Register coverage directly). Axis 1. Found via today's community-pulse pass on
+  Gil Kalai's blog.
+- 2026-12-10 — Wang, Yan, "Counterexamples to a conjecture of Bouchet on the diameter of even
+  delta-matroids" — https://arxiv.org/abs/2612.16986 — constructs a connected loopless
+  counterexample of every even order $n\ge12$ to a diameter conjecture of Bouchet recorded by
+  Geelen in 1995 (~30 years old), also showing it is equivalent to a related min-max identity
+  question raised by Andersen–Bouchet–Jackson (1996). Below bar: old enough but no independent
+  engagement/celebrity found yet (just posted). Abstract/authors verified via arXiv API this
+  session (today's math.CO title-triage pass). Axis 1.
 - 2026-12-09 — Yinan Li, "Entanglement-assisted Shannon capacity can be smaller than the Lovász
   theta function" — https://arxiv.org/abs/2612.15316 — a single-author unrefereed preprint claims
   to resolve, in the negative, whether the entanglement-assisted zero-error Shannon capacity
@@ -6918,6 +7010,13 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-08 (shelf-added 2026-12-11) — [How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of
+  Quantum Circuit Complexity](https://arxiv.org/abs/2612.13040) — Grier, Morris, and Vasconcelos's
+  self-contained exposition of OpenAI's resolution of Cristopher Moore's 27-year-old parity/QAC$^0$
+  conjecture, with new consequences for quantum pseudorandomness and classical simulation and a
+  frank "how close were humans to the proof" retrospective — exactly the kind of independent
+  academic digestion of an AI math claim a frontier researcher in quantum complexity should read.
+  See the matching new seed trend above.
 - 2026-12-07 (shelf-added 2026-12-10) — [Convex bodies saturate the hot spots ratio in high dimensions](https://hexagonmath.org/2612.00650v2) —
   Santiago Pineda Montoya resolves De Dios Pont–Hsu–Taylor's convex-domain hot-spots-ratio
   conjecture outright, with an explicit construction exceeding ratio 8/5 — a clean, fully-worked

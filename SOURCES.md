@@ -758,6 +758,18 @@ staging list.
   session (`~bhatt/` top-level page is a standard CV/publications page, not a recurring
   announcement venue). HELD below the ≥2-sighting bar (1 sighting; likely a one-off tied to this
   specific claim, same class as the Sutherland GRH-verification page).
+- doubleai.com (doubleAI, an Israeli AI-for-science/mathematics company; AI system "Double Agent")
+  — 1 — "d-Regular Graphs of Girth $(8/5)\log_{d-1}n$" (doubleai.com/papers/girth85.pdf,
+  2026-10-06), an explicit-construction improvement on a 38-year-standing extremal-graph-theory
+  coefficient (Margulis; Lubotzky-Phillips-Sarnak 1988), with an accompanying Lean formalization —
+  first seen 2026-12-11 — discovered via Gil Kalai's blog (gilkalai.wordpress.com, 2026-12-09
+  round-up post), itself credited to independent coverage by The Register (2026-10-19, not
+  independently opened this session). Same self-publication-disclosure pattern as
+  openai.com/anthropic.com/vals.ai/axiommath.ai (AI-watch-lane PRIMARY). HELD below the ≥2-sighting
+  bar (1 sighting); access via direct `curl`/`tvly extract` on `doubleai.com` (verified live this
+  session, 200 OK) and `doubleai.com/research` (publications index); the paper itself
+  (`doubleai.com/papers/<slug>.pdf`) was only spot-checked via a `tvly search` snippet this
+  session, not fully opened — open directly on next sighting.
 - daniellowengrub.com (a technical blog, author "lowdanie") — 1 — an independent expository
   walkthrough of the Anthropic/OpenAI VP≠VNP constructions, 2026-11-29 — first seen 2026-12-09 —
   found via Peter Woit's blog; a credible independent-technical-commentary voice, same class as the

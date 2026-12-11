@@ -6607,3 +6607,72 @@ otherwise have been a 3rd-consecutive-occurrence escalation (quant-ph's 40 fresh
 past title-triage specifically because of this risk, which is what surfaced the catch); Axis 5
 (WATCH: lean4/mathlib4/rocq routine version-check, axiommath/hexagonmath growth already covered
 above, no new formalization milestone).
+
+2026-12-11 (daily): Primary sweep: arXiv hep-th/gr-qc/math-ph/hep-ph/hep-ex/hep-lat/cond-mat.str-el/
+cond-mat.supr-con/quant-ph/astro-ph.CO/astro-ph.HE (physics priority, addressing yesterday's axis-2
+1st-occurrence under-floor flag) + math.NT/CO/PR/RT/DS/LO/OA/OC (routine) + math.SG (category
+rotation, following math.AT 12-10) — all opened via the arXiv API. Amendment J full-abstract pass:
+hep-th (50/50 entries read in full, different category from yesterday's hep-ph) — the PRIYA-eBOSS
+Lyman-α dark-energy catch (see TRENDS.md) came from this pass's astro-ph.CO cross-list. CERN Courier,
+Fermilab, Simons (RSS), PRL/PRX/RMP, Nature Physics (STILL DEGRADED — empty-CDATA titles persist,
+no Googlebot-UA workaround attempted this session, standing), Quantum journal, SciPost (API, 25
+most-recent, routine), INSPIRE-HEP (hep-th most-recent, routine) — all opened. Experiments block:
+DESI, IceCube (category feed), LZ (not independently re-opened this session, flag) — routine; CERN-home
+MONTHLY re-test (due ~12-07, now 4 days overdue) — STILL 404 on `/feed/`, no fix found, re-test again
+~2027-01-07 per the standing downgrade decision, not re-flagged degraded. LIGO/n-Category-Café not yet
+due (next ~12-21). AI-watch lane: openai.com/research (tvly, routine marketing page) + github.com/openai/math
+history.md (unchanged since Dec 4) — routine; anthropic.com/research (routine, no new post) —
+routine; axiommath.ai/research/ (routine, same featured Collatz-density post as 12-02, already
+tracked) — routine; icarm.io/feed (routine, same 8 items as prior sessions) — routine; agmai.org
+(routine, same Oct-26 Yang-Mills statement) — routine; vals.ai/blogs (routine, no new post) —
+routine; mathhelm.org/feed.atom (routine, all already-tracked items) — routine; physicsandprompts.com
+(routine, same launch content) — routine; anonymath.ai (routine, small/technical items only, nothing
+landmark) — routine; cims.nyu.edu/~tristanb/ (reopened per yesterday's flag — routine, no new PDF
+beyond already-tracked Navier-Stokes blowup + statement). Pulse: Hacker News front page (zero on-axis
+yield, routine tech/general news day), MathOverflow/Physics SE feeds (routine), Mathstodon — tried a
+NARROWER `#math` hashtag-timeline query per yesterday's flag; still no research-level signal (a
+hectoc puzzle bot), closing that investigation with "tried, no improvement, revert to general
+timeline"; r/math+r/Physics (STILL the standing domain-wide reddit.com block, unchanged); Tao/Woit/
+Gowers/Kalai/Baez/Strassler/Backreaction (all opened via RSS) — Woit (no new post since Dec 8,
+routine), Gowers (no new post since Oct 16, routine), Baez (no new post since Nov 29, routine),
+Strassler (no new post since Dec 1, routine) — BUT Kalai's Dec 9 round-up post ("The Sunflower
+Conjecture, Matrix Multiplication, Factoring, Large-Girth Graphs, and a Million Other Things") was a
+MAJOR capture-leak catch: re-confirmed the Alpöge "15 conjectures" tweet remains undocumented (TOP
+priority chase item re-checked directly via `alpo.ge/statements_only.tar.gz` — unchanged, all 41
+Lean files still `sorry`-only, no new manuscript), surfaced the doubleAI girth-graph result (queued,
+source staged) and the Navier-Stokes certificate-still-not-released vetting update (see TRENDS.md),
+and confirmed several already-tracked items (sunflower/ω=9/4/factoring) add nothing new. Scientific
+American (search, routine, only month-old already-tracked coverage). Repo watch: lean4 releases.atom
+via `tvly extract` (v4.37.0-rc2, unchanged), rocq (9.3.0, unchanged, via `tvly search`), mathlib4
+(daily master-tag cadence, not individually re-verified this session), github.com/anthropics/
+formal-math (REOPENED per yesterday's flag — 6 projects listed, zeta23/3sum-apsp/eth/vp-vnp/lattices/
+isp-hilbert-spaces, all already tracked, no new project), github.com/openai/math (see above),
+github.com/yang-mills-group (unchanged, re-confirmed via `tvly search`, no new assessment),
+github.com/google-research/google-research (not re-checked this session; still flagged for weekly
+promotion, unchanged). Exploration slot (radar-explore, OFF-AXIS ROTATION): cs.CC (computational
+complexity, following math.NA on 12-10) — 39 fresh entries read via the arXiv API, significance-first
+— ONE major catch: "How OpenAI Proved Parity ∉ QAC0 and the State of Quantum Circuit Complexity"
+(arXiv:2612.13040), an independent human exposition of OpenAI's own Sept-24 resolution of Cristopher
+Moore's 1999 parity/QAC0 conjecture — a ~2.5-month capture gap, now a new seed trend (see TRENDS.md);
+same exploration pass also surfaced "Unconditional quantum advantage at the Razborov-Smolensky
+frontier" (incremental technical strengthening, below bar, not individually queued — time-budget).
+Self-heal: CERN-home monthly re-test done (see above, still broken, re-test deferred per standing
+decision); no other source crossed the heal-owed bar this session. Source-discovery: doubleai.com
+staged (SOURCES.md, 1 sighting, via the Kalai-blog catch above). `capture-leak` mechanical spot-check:
+572 distinct numeric ids in TRENDS.md (unchanged from yesterday's count before today's additions —
+today's 3 new ids captured directly into evidence/queue this session; no separate full re-sweep,
+continuing the standing triage-for-cost practice, now 11+ sessions — still flagged for the weekly to
+decide the cadence). `observation_queue` now ~305 items (soft cap ~40, long-standing deliberate
+over-cap state per domain cadence, unchanged policy). Convergence check: no new ≥3-group cluster
+found among queue items. README.md and SUMMARY.md regenerated in the same commit. AXIS FLOOR: Axis 1
+(pure mathematics): items routed — Bouchet delta-matroid counterexample (queue), doubleAI girth-graph
+result (queue + source staging), hexagonmath BATCH PRODUCERS bundle (catalog, 6 items individually
+triaged) — FLOOR MET. Axis 2 (theoretical & mathematical physics): 0 items routed on this axis's own
+sub-themes today despite the hep-th/gr-qc/math-ph full-abstract and title-triage passes finding
+nothing landmark-shaped — 2nd-CONSECUTIVE occurrence (after yesterday's 1st), escalating per the
+standing rule; hep-th/gr-qc/math-ph were swept routine/thorough, not skipped — flag for the weekly.
+Axis 3 (modern experimental/phenomenological physics): 1 item routed — the PRIYA-eBOSS dynamical-
+dark-energy evidence append — FLOOR MET. Axis 4 (quantum foundations/QI theory): 2 items routed — the
+new Parity∉QAC0 seed trend, continuing engagement with the already-queued Lovász-theta-function item
+(re-confirmed unresolved, not re-opened) — FLOOR MET, strongly. Axis 5 (WATCH): lean4/mathlib4/rocq
+routine version-check; axiommath/hexagonmath/vals.ai routine; no new formalization milestone.

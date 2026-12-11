@@ -2409,3 +2409,23 @@ coding) this week. No redirection needed.
   under the strict leading-date default as a result, despite prose implying a later real add
   date. Future adds should use the exact annotation format so a later weekly's prune doesn't have
   to guess.
+
+- 2026-12-11 (daily) — SECOND cs.CC/cs.DS title-blind, category-blind capture gap in two months: the
+  3SUM/APSP refutation (2026-10-09, caught via GitHub repo-watch, not the arXiv sweep) and today's
+  Parity∉QAC0 resolution (OpenAI, 2026-09-24, a ~2.5-month gap, caught only via today's off-axis
+  exploration-slot rotation landing on cs.CC and surfacing an independent exposition paper) both sit
+  in categories (cs.CC, cs.DS) entirely outside this ledger's swept math/physics arXiv category set —
+  neither the routine math-category rotation nor the physics categories would ever reach them
+  regardless of title keywords. Both misses were only closed by chance (a repo-watch side-effect once,
+  an off-axis-rotation side-effect once). Flagging for the weekly to decide whether cs.CC/cs.DS
+  deserve a standing (not rotation-dependent) presence in the daily sweep, given quantum/classical
+  complexity-theory landmarks keep landing there and this ledger's own axis 4 scope explicitly
+  includes "complexity of quantum systems."
+- 2026-12-11 (daily) — Axis 2 (theoretical & mathematical physics) under floor for a 2nd consecutive
+  daily (0 items routed, after yesterday's 1st occurrence) despite a full-abstract pass on hep-th
+  (different category from yesterday's hep-ph) plus routine title-triage on gr-qc/math-ph/hep-ph/
+  hep-ex/hep-lat finding nothing landmark-shaped — not a coverage skip, a genuine quiet stretch on
+  this axis's own sub-themes (the non-invertible-symmetries trend itself stayed quiet too). One more
+  consecutive occurrence crosses the routine's own 3-daily UNDER FLOOR threshold; flag for tomorrow's
+  run to prioritize axis 2 again and for the weekly to assess if this is domain-cadence-normal
+  quietness (AGENTS.md's physics-axes-are-lower-volume caveat) or real crowding-out.

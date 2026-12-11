@@ -2311,3 +2311,34 @@ Read only what a decision needs; this file is not part of a run's default read.
   an existing, already-published theorem, not a new mathematical result — axis-5 watch item, below
   bar (formalization of known math, not new math). Blog index opened directly this session
   (`vals.ai/blogs`).
+- 2026-12-11 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, 50-item batch covering
+  the Dec 9-11 gap; 6 items opened in detail, remainder title-triage only): "On Hartshorne's
+  complete intersection conjecture" (hexagonmath.org/2612.01201v1) — proves a special case (dim
+  $X\ge\max\{10000,3\operatorname{codim}X-2\}$ and a bounded invariant $b_X\le\log(\dim X)/6$) of
+  Hartshorne's ~1974 complete-intersection conjecture, not the general conjecture — below bar;
+  "The Hodge and Tate Conjectures for Motives of Type G₂ and E₈" (hexagonmath.org/2612.01151v1) —
+  proves the rational Hodge and generalized Hodge conjectures, plus (on a density-one parameter
+  set) the Tate conjecture, for specific tensor powers of two named exceptional motives (Yun's
+  $G_2$/$E_8$ local systems) — a genuine special-case advance on two Clay-Millennium-adjacent
+  conjectures, but NOT a resolution of either conjecture in general — below bar, but the most
+  significant item in today's batch by the fame of the conjectures involved; "A formal proof of
+  the Corrádi–Kátai conjecture under the generalized Riemann hypothesis"
+  (hexagonmath.org/2612.01196v1) — a collaborative Lean 4 proof of the binary Corrádi–Kátai
+  Liouville-correlation conjecture, CONDITIONAL on GRH for Dirichlet $L$-functions — below bar
+  (conditional, unrefereed); "A Machine-Checked Proof of Maxwell's Conjecture for Three Positive
+  Point Charges via Circumcircle Blow-Up and Deltoid Caustics" (hexagonmath.org/2612.01132v2) —
+  continues the already-catalogued Maxwell's-1873-conjecture disproof saga (n=4 Kintali 2026, n=5
+  Arathoon–Ball–Kvalheim 2026) with an n=3 case; below bar, same saga; "An irrationality measure
+  for Catalan's constant below 239" (hexagonmath.org/2612.01200v1) — refines OpenAI's own prior
+  determinant-based irrationality-measure proof for Catalan's constant; below bar, incremental;
+  "Counterexamples to Reed's partition conjecture for 3-free digraphs" (title-triage only, not
+  independently opened). Remainder of the batch (~44 items) title-triage only: notable titles
+  include "Frankl's conjecture at cube density 17/48" and "A computer-assisted lower bound of 151
+  sets for a counterexample to Frankl's conjecture" (computational/partial progress on the famous
+  1979 union-closed-sets conjecture, neither a resolution), "Effective and Uniform Generalized
+  André–Pink–Zannier in All Pure Shimura Varieties," "Effective Singular Moduli Equations and
+  Modular Zilber–Pink Hold in Every Dimension," "The Spectral Wegner Conjecture up to Spectral
+  Radius 3/sqrt(2)," "Skrzypek's maximal hyperplane conjecture is false," "The Grothendieck ring
+  of varieties is not reduced in characteristic zero," "Bombieri–Lang, Hypothesis K*, and Waring's
+  problem" (two versions, one "over number fields"). None independently opened/verified this
+  session beyond title; no referee/human-review signal disclosed on any item.

@@ -1,7 +1,7 @@
-# Math-Physics Radar — 2026-12-10
+# Math-Physics Radar — 2026-12-11
 
-- **New** · [On the evidence of lensing in GW231123](https://arxiv.org/abs/2611.31389) — dueling analyses debate gravitational lensing vs. high spin (→ [GW231123](TRENDS.md#gw231123--the-most-massive-binary-black-hole-merger-yet-detected-ligovirgokagra)).
-- **New** · [Lim Cohen-Macaulay sequences and section rings of surfaces](https://arxiv.org/abs/2611.41725) — closes a proposed fallback route around Hochster's conjecture disproof (→ [Hochster's small Cohen-Macaulay disproof](TRENDS.md#disproof-of-hochsters-small-cohen-macaulay-conjecture--negative-resolution-of-the-eisenbud-schreyer-weyman-ulrich-bundle-question)).
-- **New** · [Entanglement-assisted Shannon capacity can be smaller than the Lovász theta function](https://arxiv.org/abs/2612.15316) — a long-standing quantum zero-error information theory question resolved (claim).
-- **New** · [First evidence for a light axion-like particle in the CMB](https://arxiv.org/abs/2612.14868) — a 3-4σ CMB anomaly interpreted as an axion-like-particle signal (claim).
-- **Study pick** · [Convex bodies saturate the hot spots ratio in high dimensions](https://hexagonmath.org/2612.00650v2) — an explicit resolution of the De Dios Pont–Hsu–Taylor hot-spots-ratio conjecture.
+- **New trend** · [Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰)](TRENDS.md#resolution-of-moores-1999-parity-conjecture-parity--qac--openai-independently-expounded) — OpenAI's proof, independently expounded by three academics.
+- **New** · [Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-α Forest Likelihood](https://arxiv.org/abs/2612.15935) — narrows the strongest dynamical-dark-energy signal (→ [dynamical dark energy](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses)).
+- **New** · [Counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids](https://arxiv.org/abs/2612.16986) — a 30-year-old matroid-theory conjecture disproved (claim).
+- **New** · [d-Regular Graphs of Girth (8/5)log n](https://www.doubleai.com/papers/girth85.pdf) — first improvement in 38 years to an explicit extremal-graph-theory girth bound (claim).
+- **Study pick** · [How OpenAI Proved Parity ∉ QAC⁰ and the State of Quantum Circuit Complexity](https://arxiv.org/abs/2612.13040) — an independent exposition of the new trend above.
