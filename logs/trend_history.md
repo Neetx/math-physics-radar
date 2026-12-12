@@ -751,3 +751,29 @@ original 2026-10-07 creation note, a one-line pointer to this section, and the W
     opened directly this session. Intake-lane sources (Tao's blog); captured as evidence of
     continuing expert/community vetting discourse per the hard rules' "cite... expert commentary"
     allowance, not as new primary math results. last_evidence advances 2026-10-07 → 2026-10-10.
+
+## Non-invertible (categorical) symmetries in QFT (generalized global symmetries) — relocated 2026-12-12 (W50, Amendment L)
+
+Entries older than the most recent ~8 weekly cycles (W42 onward kept on TRENDS.md), moved
+verbatim/unaltered per Amendment L (per-trend size cap).
+
+  - 2026-W38 recalibration: HELD accelerating/high. last_evidence 2026-09-10 is 9 days old, nowhere
+    near the 60-day line. No 15th independent group or the still-outstanding explicit
+    lattice/continuum cross-citation surfaced across the week's dailies (09-14→09-18, each
+    keyword-sweeping fresh hep-th/hep-ph/gr-qc/math-ph/quant-ph/cond-mat batches and the SciPost
+    API — one adjacent fusion-category construction paper, 2609.15986, checked and correctly
+    excluded 09-16, now queued in its own right per this week's capture-leak fix above). Confidence
+    held at the ceiling — still the strongest of the four active trends by group count (fourteen)
+    and venue breadth. Not promoted to `mainstreaming`. Watch for a 15th group or the cross-citation.
+  - 2026-W40 recalibration: HELD accelerating/high. last_evidence 2026-09-10 is 23 days old, well
+    inside the 60-day window. No 15th independent group or the still-outstanding explicit
+    lattice/continuum cross-citation surfaced across the week's dailies (09-28→10-02; SciPost API
+    and fresh hep-th/hep-ph/gr-qc/math-ph/quant-ph/cond-mat batches both routine, nothing on this
+    sub-theme per the daily coverage log). Confidence held at the ceiling. Not promoted.
+  - 2026-W41 recalibration (Amendment I version-history spot-check): of the 7 tracked preprints,
+    THREE were found silently revised with no evidence-line annotation — 2608.24385 (Ahn-Bajnok-
+    Elek) to v2 updated 2026-09-29 (the latest actual date on file for this trend, postdating the
+    recorded last_evidence — last_evidence advanced 2026-09-28 → 2026-09-29 accordingly), 2609.03043
+    (Volpato) to v2 updated 2026-09-11, and 2609.11895 (Ohki-Uemura) to v2 updated 2026-09-25 (both
+    older than last_evidence, no date impact). All three are same-author/same-result revisions, not
+    new groups — no stage/confidence impact. No 15th independent group found. Not promoted.

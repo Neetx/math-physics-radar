@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -117,6 +117,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     group, no last_evidence change; folded into the evidence line for the record. The other seven
     tracked preprints show no v-update beyond what prior checks already found. Group count
     unchanged at 8; not promoted.
+  - 2026-W50 recalibration (Amendment I version-history spot-check, batch continuation of the
+    ~140-id W49 backlog): 2610.06969 (Kandasamy–Zhou–Segal) found silently revised to v2, updated
+    2026-12-08 — same author group/result, no new claim (abstract unchanged in substance). This
+    POSTDATES the trend's recorded last_evidence (2026-10-05) by two months, but a cosmetic
+    same-paper revision is not itself new evidence of continuing trend activity — NOT treated as a
+    capture failure and NOT used to reactivate this trend from `dormant` (that would reward a
+    version bump, not a new result); last_evidence left at 2026-10-05, stage held `dormant`. Logged
+    here so a future session does not double-count this id as a fresh catch.
   - 2026-W44 recalibration (Amendment G citation-chase, rotated to this trend's Bradač anchor,
     2605.28793, per the W42/W43 rotation precedent): a fresh Semantic Scholar "cited by" pass (14
     citing papers reviewed) surfaced a NINTH and TENTH independent group — Verbeken (2610.06081)
@@ -242,26 +250,8 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   refereed/community-refereed theoretical-physics output, not an AI-assisted claim). Watch for a 4th
   group, citations of the Bhardwaj et al. framework, and any connection to the separately-tracked
   deconfined-criticality queue thread (2607.00762 / 2607.01815).
-  - 2026-W38 recalibration: HELD accelerating/high. last_evidence 2026-09-10 is 9 days old, nowhere
-    near the 60-day line. No 15th independent group or the still-outstanding explicit
-    lattice/continuum cross-citation surfaced across the week's dailies (09-14→09-18, each
-    keyword-sweeping fresh hep-th/hep-ph/gr-qc/math-ph/quant-ph/cond-mat batches and the SciPost
-    API — one adjacent fusion-category construction paper, 2609.15986, checked and correctly
-    excluded 09-16, now queued in its own right per this week's capture-leak fix above). Confidence
-    held at the ceiling — still the strongest of the four active trends by group count (fourteen)
-    and venue breadth. Not promoted to `mainstreaming`. Watch for a 15th group or the cross-citation.
-  - 2026-W40 recalibration: HELD accelerating/high. last_evidence 2026-09-10 is 23 days old, well
-    inside the 60-day window. No 15th independent group or the still-outstanding explicit
-    lattice/continuum cross-citation surfaced across the week's dailies (09-28→10-02; SciPost API
-    and fresh hep-th/hep-ph/gr-qc/math-ph/quant-ph/cond-mat batches both routine, nothing on this
-    sub-theme per the daily coverage log). Confidence held at the ceiling. Not promoted.
-  - 2026-W41 recalibration (Amendment I version-history spot-check): of the 7 tracked preprints,
-    THREE were found silently revised with no evidence-line annotation — 2608.24385 (Ahn-Bajnok-
-    Elek) to v2 updated 2026-09-29 (the latest actual date on file for this trend, postdating the
-    recorded last_evidence — last_evidence advanced 2026-09-28 → 2026-09-29 accordingly), 2609.03043
-    (Volpato) to v2 updated 2026-09-11, and 2609.11895 (Ohki-Uemura) to v2 updated 2026-09-25 (both
-    older than last_evidence, no date impact). All three are same-author/same-result revisions, not
-    new groups — no stage/confidence impact. No 15th independent group found. Not promoted.
+  - 2026-W38 through W41 recalibration history RELOCATED to `logs/trend_history.md` 2026-12-12
+    (W50, Amendment L applied) — moved verbatim, unaltered; see that file for the full record.
   - 2026-W42 recalibration (Amendment G citation-chase, rotated to this trend per the W41 note):
     an INSPIRE-HEP citation chase on the trend's two foundational anchors (Bhardwaj–Gai–Huang–
     Inamura–Schäfer-Nameki–Tiwari–Warman, arXiv:2503.12699, the paper that triggered this trend's
@@ -1979,7 +1969,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Witten's note specifically.
 
 ### Proof of the Erdős–Simonovits rational exponents conjecture (Epoch AI model, human-verified)
-- stage: seed | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
+- stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
 - what: axis-1 DOMAIN-CADENCE LANDMARK. The rational exponents conjecture of Erdős and Simonovits
   (a decades-old question in extremal/Turán graph theory: for every rational $r\in[1,2]$ there is a
   graph $H$ with $\mathrm{ex}(n,H)=\Theta(n^r)$) is resolved in a proof CLAIMED BY EPOCH AI — a
@@ -2008,6 +1998,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   disclosure page (not yet opened directly this session, 404 on a guessed path), independent referee
   commentary, and whether this becomes a recurring disclosure channel alongside openai.com/
   anthropic.com (promotion bar: 2 sightings).
+  - 2026-12-12 (weekly, W50, DORMANCY PROBE — hit exactly 60 days quiet by last_evidence): probed
+    this trend's own channel (`tvly search` on "rational exponents conjecture Erdős Simonovits
+    proof", math.CO-adjacent; and `tvly extract` on Epoch AI's own FrontierMath Erdős benchmark
+    page, `epoch.ai/benchmarks/frontiermath-erdos` — now independently opened for the first time,
+    closing the standing SOURCES.md flag). The benchmark page (own "last updated" date: 2026-10-29)
+    confirms 17/68 problems solved program-wide but shows no new activity specific to this
+    conjecture beyond the already-tracked 2610.18713 write-up; no referee outcome, no further
+    independent commentary found. A genuinely empty probe → STAGE MOVED to `dormant` per the
+    domain-cadence 60-day threshold. Confidence held `medium`.
 
 ### Disproof of the Erdős unit-distance conjecture (OpenAI model, human-verified by Alon et al.)
 - stage: seed | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-20
@@ -2078,7 +2077,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     so a future session does not mechanically misfire an archive action on the raw day-count.
 
 ### First detection of the rotational kinematic Sunyaev–Zel'dovich effect (Goldstein–Hill)
-- stage: seed | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
+- stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
 - what: axis-3 DOMAIN-CADENCE LANDMARK — a clean, ordinary peer-reviewed first-of-kind detection, NO
   AI involvement and no hype-skepticism caveat. Goldstein & Hill report the first robust evidence for
   the rotational kinematic Sunyaev–Zel'dovich (rkSZ) effect: a dipolar CMB anisotropy from Thomson
@@ -2094,6 +2093,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   title-visible, no coverage gap). Watch for follow-up measurements on additional cluster samples
   (statistical significance / sample-size growth) and any connection to existing intracluster-gas-
   dynamics or cluster-cosmology trends.
+  - 2026-12-12 (weekly, W50, DORMANCY PROBE — hit exactly 60 days quiet by last_evidence): probed
+    this trend's own channel (`tvly search` on "rotational kinematic Sunyaev-Zel'dovich rkSZ
+    Goldstein Hill follow-up") — no follow-up measurement or citation on the ROTATIONAL variant
+    specifically found (results returned were on the unrelated, already-established ordinary
+    kinematic-SZ literature). A genuinely empty probe → STAGE MOVED to `dormant` per the
+    domain-cadence 60-day threshold; this is a clean, already-published first-of-kind detection
+    with nothing further to vet, not a capture failure. Confidence held `medium`.
 
 ### The spacetime Penrose conjecture (mathematical general relativity)
 - stage: seed | confidence: medium | first_seen: 2026-10-15 | last_evidence: 2026-10-14
@@ -3914,6 +3920,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   independent engagement already on record (an extension plus an independent re-proof, not just
   one). First_seen 2026-11-24 is this ledger's capture date; last_evidence 2026-09-23 is the
   newest primary's own date (backfill precedent, as for this session's other capture-leak catches).
+  - 2026-W50 recalibration (Amendment I version-history spot-check): 2609.28404 (Ellis–Filmus–
+    Friedgut) found silently revised to v3, updated 2026-10-22 — same authors/result, no new
+    independent-engagement signal beyond what's already on file; last_evidence advances
+    2026-09-23 → 2026-10-22 (the latest dated activity now on file for this trend). No
+    stage/confidence change (`seed`/`high`).
 
 ### Claimed proof that VP ≠ VNP over every field (Anthropic-internal Claude research model; hexagonmath, unrefereed)
 - stage: seed | confidence: low | first_seen: 2026-11-24 | last_evidence: 2026-11-24
@@ -4780,11 +4791,16 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   Lean formalization. ONE group only (below the ≥3-group DIRECTION bar) and not a named-conjecture
   resolution (an explicit-construction coefficient, not a yes/no conjecture) — below this ledger's
   seed bar on both prongs. Independent engagement found: Gil Kalai's 2026-12-09 round-up post
-  discusses it directly and credits it as real; The Register covered it 2026-10-19 (per `tvly
-  search` snippets, not independently opened this session). Primary PDF abstract verified via
-  `tvly search` snippet this session (not fully opened — flag for next session to read in full
-  and open The Register coverage directly). Axis 1. Found via today's community-pulse pass on
-  Gil Kalai's blog.
+  discusses it directly and credits it as real. Primary PDF now opened and read IN FULL this
+  session (`curl`+`pdftotext`, 2026-12-12 weekly) — confirms the abstract/construction exactly as
+  recorded, no further detail changes the below-bar classification. **CORRECTION (2026-12-12
+  weekly): the "Register covered it 2026-10-19" attribution was WRONG — directly checked this
+  session (`tvly search`, site-filtered to theregister.com); the Register's only 2026-10-19
+  doubleAI piece is about an unrelated product ("Maxwell," a code-execution/optimization model),
+  not this graph-theory result. No Register (or other independent press) coverage of the girth
+  result itself was found. Independent engagement rests on Gil Kalai's blog alone — downgrade the
+  "first operational citation" to just the Kalai pointer; still below-bar.** Axis 1. Found via
+  today's community-pulse pass on Gil Kalai's blog.
 - 2026-12-10 — Wang, Yan, "Counterexamples to a conjecture of Bouchet on the diameter of even
   delta-matroids" — https://arxiv.org/abs/2612.16986 — constructs a connected loopless
   counterexample of every even order $n\ge12$ to a diameter conjecture of Bouchet recorded by
@@ -7740,50 +7756,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   — proves Kohayakawa's 1991 conjecture on the growth rate of maximum induced paths in a
   Kneser-graph-related bipartite construction, a ~35-year-old named conjecture in extremal
   combinatorics. Unrefereed single-author preprint — PROVISIONAL, track the vetting outcome.
-- 2026-08-13 — [Observation of Time-Domain Braiding of Non-Abelian Anyons at ν=5/2 State (Alkalay, Park, Oh, Hong, Lee, Tiwari, Senapati, Umansky, Heiblum, Sim), arXiv:2608.12897](https://arxiv.org/abs/2608.12897)
-  — the first experimental evidence of non-Abelian anyon braiding, via a time-domain
-  partition-noise signature in the ν=5/2 fractional quantum Hall state (axis 3, condensed
-  matter). Abstract + authors verified via arXiv API this session (v1 2026-08-13).
-  EXTRAORDINARY-CLAIM CAUTION: a first-of-kind claim in a system with a history of contested
-  results — PROVISIONAL pending independent replication — but worth knowing as a long-sought
-  signature directly relevant to topological quantum computing, from a leading group
-  (Weizmann/Heiblum + KAIST).
-- 2026-08-13 — [A solution to Banach's isometric conjecture (Lu, Yang), arXiv:2608.13536](https://arxiv.org/abs/2608.13536)
-  — completes Banach's 1932 conjecture (a Banach space with all n-dimensional subspaces
-  mutually isometric must be Hilbert) for every remaining odd n, joining Gromov's 1967
-  even-n resolution to close the real case entirely (axis 1, math.FA). Abstract + authors
-  verified via arXiv API this session (v1 2026-08-13). Unrefereed but completes a ~94-year-old
-  classical conjecture building on established prior work — worth knowing as a clean
-  closure of a foundational question in Banach-space geometry.
-- 2026-08-12 (v1 2023-05-08; now published Annals of Mathematics 2025, Quanta feature
-  2026-08-12, surfaced this session) — [Fractal uncertainty in higher dimensions (Alex Cohen), arXiv:2305.05022](https://arxiv.org/abs/2305.05022)
-  — extends the Bourgain–Dyatlov fractal uncertainty principle to all higher dimensions,
-  resolving an extension problem open since a 2016 workshop, now published in the field's top
-  journal (axis 1/2, math.CA / quantum-chaos interface). Abstract + Quanta feature opened this
-  session. No caveats — refereed mathematics; a clean example of the math↔physics-interface
-  results this radar tracks, and originally the author's PhD thesis (MIT), earning him an NYU
-  assistant professorship at 25.
-- 2026-08-10 — [More Than Two Thirds of the Zeros of the Riemann Zeta Function Lie on the Critical Line (Claude / Anthropic)](https://www.anthropic.com/research/riemann-zeta)
-  — an unreleased Anthropic research model unconditionally raises the known lower bound on the
-  proportion of zeta zeros that are simple and on the critical line from ~41.6% to ~67.25%
-  (axis 1, math.NT), by a linear-algebraic reading of Baluyot–Goldston–Suriajaya–Turnage-
-  Butterbaugh's pair-correlation work plus Bombieri (2000). Official research page + paper PDF
-  opened via `tvly extract` this session (paper dated 2026-08-10). HEAVY CAVEATS (hype-skepticism
-  + AI-watch rules): off-arXiv, unrefereed, an extraordinary jump over a decades-slow record —
-  PROVISIONAL; worth knowing for the scale of the claimed jump and the unusually well-matched
-  informal review (Brian Conrey and Dan Goldston, named specialists in exactly this subfield) plus
-  an accompanying Lean formalization, not as confirmed mathematics.
-- 2026-08-10 — [A proof of the cyclotomic conjecture and the non-existence of almost Moore digraphs (Kaur, Kumar), arXiv:2608.08997](https://arxiv.org/abs/2608.08997)
-  — resolves Gimbert's 1999 cyclotomic conjecture, closing the associated ~45-year-old
-  non-existence question for almost Moore digraphs in the directed degree-diameter problem
-  (axis 1, math.CO/NT). Abstract + authors verified via arXiv API this session (v1 2026-08-10).
-  A clean resolution of a classical, well-known open problem in extremal/algebraic graph theory.
-- 2026-08-07 — [Modularity of Higher Theta Series III: Proof of the Modularity Conjecture (Feng, Yun, Zhang), arXiv:2608.07173](https://arxiv.org/abs/2608.07173)
-  — proves the Modularity Conjecture for higher theta series on moduli stacks of Hermitian
-  shtukas, capping a numbered series by leaders of the arithmetic Gan–Gross–Prasad / relative-
-  Langlands program (axis 1, math.NT/AG). Abstract + authors verified via arXiv API this session
-  (v1 2026-08-07).
-
 ## calibration
 
 Append-only self-evaluation log MOVED to `logs/calibration.md` (see `radar-self-eval`).
