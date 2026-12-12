@@ -179,6 +179,14 @@ every run.
   only when it clears this radar's trend/seed bar on its own merits (AGENTS.md). Per run, triage
   at most 5 of a producer's new items individually — most significant first — and record the rest
   as one bundled line in the catalog.
+  **Amendment S (applied 2026-W50 — proposed W49, motivated by the hexagonmath producer sitting
+  flagged-but-undecided for a full 6 weeks, W43 through W49, before a weekly finally created its
+  collection trend):** the SAME run that notices a producer crossing the collection-trend volume
+  bar (≥10/7 days) creates that collection trend immediately — daily or weekly, whichever run
+  notices the crossing — rather than merely flagging it for a future weekly to decide. A daily run
+  is not barred from creating a collection trend; this is routine bookkeeping (recording an
+  already-crossed volume threshold), not a judgment call reserved for the weekly's own stage/
+  demotion authority.
   **Per-submitter concentration note (applied 2026-W47 — proposed W45/46, motivated by one
   hexagonmath submitter group producing six same-day full-resolution claims, then recurring
   again the following week):** this is distinct from the venue-level BATCH PRODUCERS volume
