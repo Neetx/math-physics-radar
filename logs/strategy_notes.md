@@ -2429,3 +2429,26 @@ coding) this week. No redirection needed.
   consecutive occurrence crosses the routine's own 3-daily UNDER FLOOR threshold; flag for tomorrow's
   run to prioritize axis 2 again and for the weekly to assess if this is domain-cadence-normal
   quietness (AGENTS.md's physics-axes-are-lower-volume caveat) or real crowding-out.
+- 2026-12-12 (weekly, W50) — COVERAGE CHECK: diffed every "swept every run" entry in SOURCES.md
+  (Primary feeds Phase 1, incl. nested sub-blocks — Experiments, AI-watch lane) against this week's
+  4 daily `logs/source_rotation.md` lines (12-08 through 12-11) — every listed source appears as
+  opened or `degraded` at least once this week; 0 missing-all-week sources found. WEEKLY-SWEPT tier
+  (IHES/SLMath/MPIM/Fields/Newton) was NOT separately re-swept for 2 consecutive weeklies (W48,
+  W49) — closed this session (see report): all live, routine, no landmark; SLMath's `/news` path
+  still 404s, consistent with the standing W45 heal-or-remove downgrade (targeted search only).
+- 2026-12-12 (weekly, W50) — AXIS FLOOR: axes 2 (theoretical/mathematical physics) and 4 (quantum
+  foundations/QI) both fell under half their fair share of routed items for a THIRD consecutive
+  week (W48, W49, W50); axis 3 (experimental physics) cleared this week, breaking its own 2-week
+  streak. Diagnosis beyond "watch again": axis 1's tally includes hexagonmath BATCH PRODUCER
+  triage volume, which now has its own dedicated collection trend (created W49) — double-counting
+  it toward axis 1's fair-share denominator mechanically raises the bar every other axis must
+  clear. Proposed as Amendment T (cooling period, review W51) rather than escalated outright this
+  week, per the domain-cadence caution against treating this field's natural physics/math
+  imbalance as a pure routing failure — but this is a real, partly methodological signal, not only
+  a volume one, and should not sit for a 4th week without a decision.
+- 2026-12-12 (weekly, W50) — cs.CC/cs.DS standing-presence question (flagged by the 2026-12-11
+  daily, two landmark misses in under 2 months — the 3SUM/APSP refutation and the Parity∉QAC0
+  resolution, both caught only by side-effect of repo-watch/off-axis-rotation rather than the
+  routine's own swept category set): proposed as Amendment U (cooling period, review W51) rather
+  than applied immediately — a scope-set change to the daily category rotation deserves the
+  standard cooling period, not a same-session decision.
