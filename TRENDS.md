@@ -3694,6 +3694,21 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   independent human mathematicians' own correctness verdicts (all are AI-assisted audit/
   reconstruction tooling); watch item (1) (a human-digested account) remains open for the Alpöge
   side. Not a stage change.
+  - 2026-12-12 (weekly, W50 — closes the longest-standing Amendment M backlog item, leanprover.zulipchat.com
+    / Ravi Vakil's "Math 216" blog, both flagged since 2026-11-23 and never independently opened):
+    (a) leanprover.zulipchat.com is JS-rendered and unreadable without an account — a `tvly search`
+    on its own content instead surfaced that the OFFICIAL `leanprover-community` GitHub org has,
+    since 2026-11-25, taken over maintaining `github.com/leanprover-community/riemann-hypothesis` —
+    "a community-led effort to clean up and maintain" the Lean formalization, now a "highly condensed"
+    rewrite based on a copy of `lsernau/grh-lean`, with the original Alpöge-era progress preserved on
+    a separate `alpoge` branch. Opened directly via `raw.githubusercontent.com` this session (README,
+    both `main`/`master`). This is a genuine upgrade in independent engagement — the official Lean
+    community organization, not just individual community mirrors, is now stewarding the artifact —
+    though it is maintenance/cleanup, not a new correctness verdict; no stage/confidence change.
+    (b) Ravi Vakil's blog is confirmed to be `math216.wordpress.com` (not a guessed URL) — opened
+    directly via `curl`/its own RSS feed this session; its newest post remains the already-tracked
+    "Hurried Announcement: Alessandro Masullo GRH" (2026-11-20/21), nothing newer. Both sources now
+    verified live and staged in SOURCES.md.
 
 ### AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)
 - stage: seed | confidence: medium | first_seen: 2026-12-03 | last_evidence: 2026-12-04

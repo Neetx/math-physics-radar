@@ -380,6 +380,17 @@ diff) but catches release tags. Retest direct `releases.atom` occasionally.
   distinct from the anthropic.com/research disclosure-blog channel above; source-discovery
   promotion after 2 tracked artifacts (the percolation-conjecture Lean formalization 2026-09-04,
   then github.com/anthropics/fermats-last-theorem, the full FLT-proof Lean codebase).
+- github.com/google-research/google-research (`cogentic_research_papers` directory — Google
+  Research/DeepMind's multi-agent theorem-proving orchestrator "Cogentic," arXiv:2609.40324) —
+  **[promoted 2026-W50 weekly; verified live via `raw.githubusercontent.com` fetch on the
+  directory's own `README.md` this session (200 OK, full dated paper listing through the 2026-12-02
+  Cohen-Lenstra batch) — cleared the ≥2-sighting bar staged 2026-11-26 (the 2026-11-25 six-paper
+  batch, then the 2026-12-02 two-paper Cohen-Lenstra batch, both already queued/evidenced in
+  TRENDS.md)]** — a FOURTH AI-lab math-disclosure channel (after OpenAI/Anthropic/Epoch AI), same
+  repo-hosted self-publication pattern as github.com/openai/github.com/anthropics; the directory's
+  own `README.md` IS its index (no separate "what's new" page); access via direct
+  `raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/README.md`
+  for the dated listing, then `.../<paper_dir>/paper.pdf` for individual PDFs; no feed.
 - github.com/openai (OpenAI's GitHub org for released math artifacts) — **[promoted 2026-10-10 (W41
   weekly); verified live via `tvly extract` this session (200 OK) — cleared the ≥2-sighting bar
   (the `math` repo's 722-manuscript release, 2026-10-06; its own `history.md` changelog recording
@@ -651,14 +662,14 @@ cleared from this staging list.
   `WebFetch` this session (README = index). Companion repo github.com/mcoiculescu/EulerBlowupPublic
   (the matching unforced-Euler Lean formalization) NOT independently opened this session (named only
   via Tao's blog post) — open directly next session. HELD below the ≥2-sighting bar.
-- leanprover.zulipchat.com (the Lean community Zulip, GRH-verification channel/topic) and Ravi
-  Vakil's "Math 216" blog (Stanford) — each named only via a secondary source this session (the
-  hexagonmath reader's-guide cluster and John Baez's blog post respectively, NOT independently
-  opened) — first seen 2026-11-23 — flagged for next session to open directly and complete the
-  Amendment M index check before treating either as a swept source; both are plausible high-signal
-  venues for the ongoing RH/GRH and Euler/Navier-Stokes story. STILL NOT OPENED 2026-12-03 (now
-  several sessions running, incl. 11-24) — open directly next session, do not let this slip
-  further; this is now the longest-standing Amendment M backlog item on this list.
+CLOSED 2026-12-12 (W50 weekly — closes the longest-standing Amendment M backlog item, open since
+2026-11-23): leanprover.zulipchat.com is JS-rendered/unreadable without an account from this
+session's tools — no feed, no static fallback found; HELD as a named-but-unsweepable venue, not
+promoted (access method genuinely unavailable, not merely unverified). Ravi Vakil's "Math 216"
+blog is now VERIFIED LIVE at `math216.wordpress.com` (both the page and its `/feed/` RSS return
+200 via plain `curl -A "Mozilla/5.0"`) — PROMOTED into the Curated digests/pointer-blog list below
+(1 sighting: the already-tracked Masullo-GRH announcement is its newest post; a working mathematician's
+teaching/announcement blog, same class as Tao/Woit/Baez, access via `/feed/`).
 - leanprover-community.github.io/blog — 1 — "Lean verification of the Riemann Hypothesis"
   (2026-11-21), a joint Lean FRO + Mathlib Initiative certification statement — first seen
   2026-11-24 — found via the Baez/Masullo post while chasing the GRH story; VERIFIED LIVE via
@@ -685,19 +696,10 @@ cleared from this staging list.
   reconstruction). HELD below the ≥2-sighting bar each (1 sighting each); all three are active,
   fast-moving community-verification repos — re-check status each session while the GRH story is
   live.
-- github.com/google-research/google-research (`cogentic_research_papers` directory) — 2 (2nd sighting
-  2026-12-09: a Dec 2 two-paper Cohen–Lenstra batch, see TRENDS.md `observation_queue`) — CROSSES
-  THE ≥2-SIGHTING PROMOTION BAR, flagged for the weekly to verify and promote — a
-  same-day six-paper batch (2026-11-25: unconditional integer factorization, discrete logarithm,
-  log-rank-conjecture improvement, edge reconstruction, bimatrix Nash, plus two earlier Oct30/
-  Nov18/23 game-theory items) produced by "Cogentic," Google Research/DeepMind's multi-agent
-  theorem-proving orchestrator (arXiv:2609.40324) — first seen 2026-11-26 — a FOURTH AI-lab
-  math-disclosure channel (after OpenAI/Anthropic/Epoch AI), same self-publication-disclosure
-  pattern as `github.com/openai`/`github.com/anthropics`. Verified live via `WebFetch` on the
-  directory README this session (lists all papers with dates/links); Amendment M index check done
-  same session (the README IS the index — no separate "what's new" page to open). HELD below the
-  ≥2-sighting bar (1 sighting, today); no feed, access via direct
-  `raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/<dir>/paper.pdf`.
+PROMOTED 2026-W50 (weekly): github.com/google-research/google-research (2 sightings — 2026-11-25
+six-paper batch, 2026-12-02 two-paper Cohen-Lenstra batch — verified live via
+`raw.githubusercontent.com` this session → GitHub watch, Watched repositories) — see its entry
+above; cleared from this staging list.
 - crypto.sjtu.edu.cn (Shanghai Jiao Tong University cryptography group) — 1 — "The KeyBreak
   Cryptanalysis Agent" (Qi Wang, Zhian Qian, Changhao Yuan, Juanru Li, Xiaogang Zhou, Shi Bai, Yu
   Yu — SJTU/East China Normal University/China Telecom Quantum Information Technology Group; base
@@ -804,6 +806,7 @@ Reddit (`.rss` Atom; when a sub 429s it is rate-limit not death — retry or `tv
   original disclosure. Agent grows this list; every entry logged opened or `degraded:<reason>`.)
 - Quanta Magazine — https://www.quantamagazine.org/feed/ **[verified 2026-07-02; RSS]** — the gold-standard math/physics research digest; ALWAYS follow to the named paper and cite the paper, never Quanta itself
 - Terry Tao — "What's new" — https://terrytao.wordpress.com/feed/ **[verified 2026-07-02; RSS]** — a working mathematician's research/exposition blog; follow to the arXiv/paper
+- Ravi Vakil — "Math 216: Foundations of Algebraic Geometry" — https://math216.wordpress.com/feed/ **[promoted 2026-W50 weekly; verified live via plain `curl -A "Mozilla/5.0"` this session (200 OK, both the page and `/feed/`) — closes the longest-standing Amendment M backlog item (named only via secondary sources since 2026-11-23, never independently opened until now)]** — a working mathematician's (Stanford) teaching/exposition blog, same class as Tao/Woit; newest post is the already-tracked Alessandro Masullo GRH-attempt announcement (2026-11-20/21) — follow to the arXiv/paper
 - Not Even Wrong (Columbia) — https://www.math.columbia.edu/~woit/wordpress/?feed=rss2 **[verified 2026-07-02; RSS. Connection failures (HTTP 000) recurring but non-consecutive (2026-10-20, 2026-10-22) — `tvly extract` on the same feed URL reliably recovers the blog's index/top-post content each time; use that fallback first rather than retrying direct `curl`.]** — math/physics (esp. HEP / string theory) commentary; intake → follow to the primary
 - The n-Category Café — https://golem.ph.utexas.edu/category/ **[verified 2026-07-02; HTML → `tvly
   extract`. HEALED 2026-08-21: plain `curl -A "Mozilla/5.0"` returns HTTP 200 with full post-title

@@ -798,3 +798,66 @@ trend volume bar should get its collection trend created the SAME weekly that no
 crossing, not merely flagged for a future weekly to decide — motivated by this retrospective's
 hexagonmath finding (6 weeks of "flagged, not decided" limbo). Regression check: no amendment
 applied in the last two weeks (Q, R) has regressed — no rollback.
+- 2026-12-12 — W50: queue holds at 308 (soft cap ~40, deliberate domain-cadence over-cap, live/
+  settled split last fully re-derived at W39/W40 and still holds) — 60+-day cohort (18 items, below
+  the ~100 Amendment-P sampling threshold) read in full: 0 dropped, 1 corrected in place (doubleAI
+  girth-graph item's wrong "Register coverage" attribution, fixed this session). `study_shelf`
+  120-day prune: 151→145 (6 pruned, no valid Amendment-O annotation, verbatim-preserved in this
+  week's report). evidence +0 new primaries; moves 2 (both dormancy: Erdős–Simonovits rational
+  exponents conjecture proof, rkSZ first-detection — both empty DORMANCY PROBEs at exactly 60 days)
+  · Amendment L: Non-invertible-symmetries relocated (18→8 kept entries); Yang-Mills/Ramsey/quasi-RH
+  re-measured, none eligible (Yang-Mills' 18 are all within 8 cycles — too young to relocate despite
+  the raw count; Ramsey now at 11, quasi-RH at exactly 15, neither over the trigger) · Amendment I:
+  backlog CLEARED — all 144 trend-evidence arXiv ids checked in one batch (vs. the partial 50/190 at
+  W49), closing the standing carryover; 2 material folds (Chvátal's 1972 conjecture last_evidence
+  09-23→10-22; a deliberate non-reactivation on the dormant Ramsey trend for a cosmetic Dec-08
+  revision) · exploration/off-axis: n/a this weekly (daily's duty) · coverage: WEEKLY-SWEPT tier
+  (IHES/SLMath/MPIM/Fields/Newton) actually re-swept this session (closing the W48+W49 "not
+  separately live-re-swept" 2-session gap) — all live, routine, no new landmark; DAILY tier's 4
+  dailies this week all named every source explicitly (0 coverage-log gap found) · routing-leak 0 ·
+  capture-leak: 575 distinct ids in TRENDS.md; phrase-pattern scan ("queued"/"adjacent"/"not yet
+  captured"/etc. co-occurring with an id) found 0 candidates; a naive date-line regex over-flagged
+  300 formatting-variance false positives, 3 spot-checked and confirmed already-tracked — 0 genuine
+  leaks · source-discovery: github.com/google-research/google-research PROMOTED (2 sightings,
+  verified live) → GitHub watch; Ravi Vakil's Math 216 blog PROMOTED (verified live, closes the
+  longest-standing Amendment M backlog item, open since 2026-11-23) → Curated digests; the official
+  `leanprover-community/riemann-hypothesis` repo takeover (since 2026-11-25) found and folded into
+  the Alpöge-GRH trend's notes; leanprover.zulipchat.com itself HELD (JS-rendered, genuinely
+  unsweepable with this session's tools, not merely unverified) · Amendment G older-paper
+  citation-chase: INSPIRE-HEP `sort=mostcited&q=de 2026-08-01->2026-09-12` (20 reviewed) — confirms
+  this pass's own precision rather than finding anything new: all 20 are the SAME already-tracked
+  LZ-248-keV-event theoretical-interpretation cascade (15 further individual interpretation papers
+  beyond the 2 already queued), correctly held below bar as routine comparison papers on an
+  already-tracked anomaly, not individually queued (same precedent as W48's identical finding on
+  this exact cluster) · annual-prize laureate checklist: all 5 tracked 2026 laureates confirmed
+  present (cheap presence check) — 0 gap · AXIS FLOOR (this week's 4 dailies, 12-08→12-11): axis 1
+  ≈19 (7+6+4+2) · axis 2 = 1 · axis 3 = 4 · axis 4 = 3 · axis 5 crossover-only — fair share ≈6.75,
+  half ≈3.4; axis 2 (1 < 3.4) and axis 4 (3 < 3.4) are BOTH under half their fair share for a THIRD
+  consecutive week (W48, W49, W50); axis 3 clears this week (4 ≥ 3.4), breaking ITS 2-week streak.
+  Diagnosis (not just "watch again"): axis 1's count includes hexagonmath BATCH PRODUCER triage
+  volume, which already has its own dedicated collection-trend bucket (created W49) — counting it a
+  second time toward axis 1's fair-share tally inflates axis 1 and mechanically raises the bar
+  every other axis must clear, independent of their own real output. Proposed as Amendment T below
+  (cooling period) rather than escalated outright, consistent with the domain-cadence caution, but
+  this is the 3rd-week check the W49 report flagged itself for, and the signal is now a METHOD
+  artifact as much as a volume one. Tunnel-vision check: NOT all evidence landed on pre-existing
+  trends this week (2 dormancy moves + housekeeping, but the week's dailies themselves carried 3 new
+  seed trends) — no anchoring warning. Monthly retrospective not due (`date +%d`=12 > 7; M13 due
+  first run of January).
+
+Self-amendment: Amendment S (proposed W49: a BATCH PRODUCER crossing the collection-trend volume
+bar gets its collection trend created the SAME weekly that notices the crossing) APPLIED this
+session — cooling period elapsed, no curator veto found in `logs/strategy_notes.md`, signal
+unchanged (the underlying hexagonmath 6-week-limbo precedent still stands, nothing has
+contradicted the fix) — added to `routines/weekly.md` §2 Amendment L and the batch-producer
+decision point in `routines/daily.md`. New proposals (cooling period, review W51): (T) EXCLUDE a
+batch producer's own triage-count from its home axis's AXIS-FLOOR fair-share tally once that
+producer has its own collection trend (counted there instead) — motivated by this week's
+diagnosis that axis 1's hexagonmath volume is mechanically raising the bar for axes 2/3/4's
+under-half-share calibration signal, now in its 3rd consecutive week for axes 2 and 4. (U) give
+cs.CC/cs.DS a STANDING (non-rotation-dependent) presence in the daily primary sweep — motivated by
+TWO landmark misses in under 2 months (the 3SUM/APSP refutation, caught only via repo-watch; the
+Parity∉QAC0 resolution, caught only via an off-axis exploration-slot side-effect) in categories
+entirely outside this ledger's swept math/physics arXiv set, flagged by the 2026-12-11 daily for
+this weekly to decide. Regression check: no amendment applied in the last two weeks (R, S) has
+regressed — no rollback.
