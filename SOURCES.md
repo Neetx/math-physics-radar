@@ -341,6 +341,14 @@ the gap is obvious once `hep-lat` was noticed next to it. Listings `https://arxi
 - AMS Notices & Bulletin — https://www.ams.org/journals/notices/ **[verified 2026-07-02; HTML → `tvly extract`]** — surveys / "what's big in math" expository pieces (great for spotting a field-shaping result) — **[WEEKLY-SWEPT tier. CORRECTED 2026-10-03 (W40 weekly): the `/journals/notices/` path now redirects to a generic AMS nav page with no current-issue content (both `tvly extract` and plain `curl` confirmed this session) — the actual current-issue content lives at `https://www.ams.org/notices` (no `/journals/` segment); `tvly extract` on that URL returns the live current-issue article list cleanly. Prefer `ams.org/notices` going forward. DEGRADED 2026-10-31 (W44 weekly): both `WebFetch` and plain `curl -A "Mozilla/5.0"` now 403 on `ams.org/notices`; `tvly` quota-exhausted this session, no fallback available — not independently swept this session, flag for W45.]**
 - Forum of Mathematics (Pi / Sigma) — https://www.cambridge.org/core/journals/forum-of-mathematics-pi **[verified 2026-07-02; HTML → `tvly extract`]** — open-access top-tier math — **[WEEKLY-SWEPT tier. DEGRADED 2026-09-12/09-19 (W37/W38 weeklies, `tvly extract` "Temporary Disruption"). HEALED 2026-09-26 (W39 weekly, `tvly` unavailable this session — account-quota exhaustion, see strategy_notes): plain `WebFetch` on the journal-listing URL returned the current Volume 14 article list cleanly, no disruption page — prefer `WebFetch` first going forward, `tvly extract`/`tvly search` as fallback if `WebFetch` ever fails. NOTE: the listing gives no per-article publication dates, so a "what's new since last week" check still requires opening individual article URLs or cross-checking arXiv IDs already tracked.]**
 - **[candidate]** Inventiones Mathematicae, JAMS, Acta Mathematica, Communications in Mathematical Physics, JHEP (open-access hep-th; also on arXiv/INSPIRE), PRD, PRB, PRResearch, Nature/Science research articles — verify feeds/ToC on first sweep; most pure-math journals lack clean RSS → `tvly extract` the current issue.
+- Zenodo (zenodo.org, CERN-hosted open-science preprint/data repository) — **[promoted 2026-12-14
+  (daily); verified live via `tvly extract` this session on the triggering record (an independent
+  Lean compilation of OpenAI's abc-conjecture theorem) — cleared the ≥2-sighting bar (Fauzan's
+  ζ(5)-irrational claim 2026-09-25; Prizmic's abc-derivatives record 2026-12-14)]** — an off-arXiv,
+  no-endorsement-gate self-publication venue, same AI-disclosure-lane/independent-verification
+  pattern as proofatlas.ai/preprints.org; access via direct `zenodo.org/records/<id>` (plain
+  `WebFetch`/`tvly extract`), no feed found, no "what's new" index located yet (flag for next
+  session: check for a community/search-based browse route).
 
 ## GitHub watch (Phase 5 — repos, profiles, and fork trees)
 
@@ -501,12 +509,10 @@ reports, no recurrence): proofsandprompts.com, anima-ai.org, preprints.org, zeno
   daily's strategy_notes entry but not yet appended here until this weekly — corrected). HELD
   below the ≥2 bar (1 sighting); access via direct URL (the blog post links the manuscript PDF)
   or `tvly search "anima-ai.org <topic>"`.
-- zenodo.org (CERN-hosted open-science preprint repository) — 1 — Aabir Fauzan, "$\zeta(5)$ is
-  irrational" (DOI 10.5281/zenodo.22826418, 2026-09-17) — first seen 2026-09-25 — discovered via a
-  MathOverflow question chase; an off-arXiv self-publication venue (no endorsement gate), same
-  AI-disclosure-lane pattern as proofatlas.ai/preprints.org — direct record URL
-  (`zenodo.org/records/<id>`) opens cleanly via plain `WebFetch`, no feed found. HELD below the ≥2
-  bar (1 sighting).
+PROMOTED 2026-12-14 (daily): zenodo.org (2 sightings — Fauzan's ζ(5)-irrational claim 2026-09-25;
+Mark Prizmic's independent Lean compilation of OpenAI's abc-conjecture theorem, 2026-12-14 —
+verified live via `tvly extract` this session, record opened and read in full) → Research /
+publication venues, DAILY tier — see its entry there; cleared from this staging list.
 - peakmath.org (number-theory-focused commentary/pointer blog) — 1 — "Number theory breakthroughs
   at the dawn of a new era" (covering the Fauzan ζ(5) claim), first seen 2026-09-25 — discovered via
   WebSearch while chasing the ζ(5) claim; access via direct URL, no feed found yet (check on next
@@ -771,12 +777,41 @@ staging list.
   bar (1 sighting); access via direct `curl`/`tvly extract` on `doubleai.com` (verified live this
   session, 200 OK) and `doubleai.com/research` (publications index); the paper itself
   (`doubleai.com/papers/<slug>.pdf`) was only spot-checked via a `tvly search` snippet this
-  session, not fully opened — open directly on next sighting.
+  session, not fully opened — open directly on next sighting. **AMENDMENT M INDEX CHECK CLOSED
+  2026-12-14 (daily): `doubleai.com/research` opened directly via `tvly extract` this session — 19
+  releases listed, all off-axis AI/chip/software items (e.g. the Nov 2026 "Maxwell" GB300-speed
+  post, confirming the W50 weekly's finding that this "Maxwell" is an unrelated product, not The
+  Register's coverage subject); no further on-axis item beyond the already-tracked girth85 paper.
+  Still HELD below the ≥2-sighting bar (1 sighting).**
 - daniellowengrub.com (a technical blog, author "lowdanie") — 1 — an independent expository
   walkthrough of the Anthropic/OpenAI VP≠VNP constructions, 2026-11-29 — first seen 2026-12-09 —
   found via Peter Woit's blog; a credible independent-technical-commentary voice, same class as the
   already-tracked wal.sh/medium.com/@AIchats AI-watch-lane-adjacent critical/expository sources.
   VERIFIED LIVE this session via `WebFetch`. HELD below the ≥2-sighting bar (1 sighting).
+- markprizmic1-source (GitHub user; `github.com/markprizmic1-source/erdos373-lean`,
+  `oeis-conjecture-proofs`) — 1 — independently compiled OpenAI's exact Lean abc-conjecture theorem
+  (commit `0a7d702`) and composed it with prior work to derive unconditional Lean proofs of several
+  Erdős problems, the Fermat–Catalan/Pillai/weak-Hall conjectures and more (Zenodo record
+  25135074) — first seen 2026-12-14 — found while verifying the OpenAI abc-conjecture claim; a
+  genuine third-party independent-verification/use signal for the AI-watch-lane producers, same
+  class as the Deicyde/riemann-hypothesis and mccorvie/riemann-masullo community-verification repos
+  already tracked. VERIFIED LIVE this session via `tvly extract` on the Zenodo record (full
+  description read). HELD below the ≥2-sighting bar (1 sighting); access via the Zenodo record or
+  directly on GitHub, no feed.
+- cairn-commons.com (a status-tracking site for open-problem progress, e.g. "The inverse Galois
+  problem over Q: status as of December 2026") — 1 — used to corroborate/add detail (Magma
+  certification) to the already-tracked M23-Galois-group landmark — first seen 2026-12-14 — found
+  via a `tvly search` dormancy probe on that trend; a candidate axis-1 independent-tracking source,
+  same class as MathDB/the Palomar Registry/mathcommunity.github.io. VERIFIED LIVE this session via
+  `tvly search` snippet (not yet independently opened as a full page). HELD below the ≥2-sighting
+  bar (1 sighting); no feed checked yet.
+- functor.network (an individual mathematician's exposition platform; this entry's author, Bogdan
+  Grechuk, University of Leicester) — 1 — "Hadwiger's Conjecture: False but Almost True" (2026-11-03),
+  an independent synthesis of the Norin–Steiner Linear Hadwiger proof and OpenAI's original-Hadwiger
+  disproof — first seen 2026-12-14 — found via a `tvly search` dormancy probe on the Linear Hadwiger
+  trend; closed a genuine capture gap (see TRENDS.md). VERIFIED LIVE this session via `tvly extract`
+  (substantive, well-sourced exposition, not AI-generated or SEO content). HELD below the
+  ≥2-sighting bar (1 sighting); no feed checked yet, access via direct URL.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

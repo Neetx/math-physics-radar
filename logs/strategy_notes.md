@@ -2452,3 +2452,21 @@ coding) this week. No redirection needed.
   routine's own swept category set): proposed as Amendment U (cooling period, review W51) rather
   than applied immediately — a scope-set change to the daily category rotation deserves the
   standard cooling period, not a same-session decision.
+
+- 2026-12-14 (daily) — STANDING CHASE ITEM RESOLVED: the "Alpöge 15 conjectures" tweet
+  (`alpo.ge/statements_only.tar.gz`), re-checked every session since late November and always
+  found to be 41 `sorry`-only Lean files with no manuscript, is now explained by OpenAI's own
+  Dec-12 `history.md` entry: Alpöge's Dec 7 tweet shared formal problem STATEMENTS (deliberately,
+  for other labs/models to attempt), not a withheld proof — OpenAI explicitly credits using them
+  as the prompt for its own Dec 11/12 abc/Schanuel/Leopoldt/extended-RH batch. This ENDS the
+  standing daily re-check of that tarball as a "did OpenAI withhold a manuscript" question; the
+  tarball's own status (statements only, by design) is now understood, not a mystery. If a future
+  session wants to keep watching alpo.ge for a DIFFERENT reason (e.g. Alpöge's own further
+  progress), it should say so explicitly rather than inheriting this now-closed rationale.
+- 2026-12-14 (daily) — Axis 2 (theoretical & mathematical physics) at a 1st-occurrence under-floor
+  reading today (0 items on the axis's own physics sub-themes, despite a full math-ph
+  Amendment-J pass plus hep-th/gr-qc/hep-ph/hep-ex/hep-lat/cond-mat.str-el/astro-ph.CO title-triage)
+  — genuinely quiet on physics specifically, while axis 1 had an exceptionally heavy day (the
+  OpenAI Dec-12 number-theory batch). Flagging for the weekly to fold into its Amendment T
+  deliberation (axis 1's hexagonmath/batch-producer volume mechanically raising the bar other axes
+  must clear) rather than treating today in isolation as a new signal.

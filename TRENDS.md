@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-12
+Last updated: 2026-12-14
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -888,7 +888,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     graph construction specifically.
 
 ### Proof of the Linear Hadwiger Conjecture (Norin–Steiner, GPT-6 Astra-assisted)
-- stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-10-16
+- stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-11-03
 - what: claims a full proof of the LINEAR Hadwiger conjecture — there exists a constant C such that
   every K_t-minor-free graph is Ct-colorable — the asymptotic/linear form of Hadwiger's 1943
   conjecture that has been a central target of structural graph theory for decades (the strongest
@@ -915,6 +915,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     their own order-$10^{100}$ constant to the explicit bound $\chi(G)\le 1{,}118{,}430\cdot
     \mathrm{had}(G)$. Independent expert engagement with the proof's substance (not merely a
     citation) — abstract/author/dates verified via direct arXiv fetch this session.
+  - 2026-11-03 — https://functor.network/user/3333/entry/2047 — Bogdan Grechuk, "Hadwiger's
+    Conjecture: False but Almost True": an independent expository synthesis explicitly tying this
+    proof together with the already-tracked OpenAI disproof of the ORIGINAL (exact) Hadwiger
+    conjecture — "the two results complement each other beautifully: although Hadwiger's conjecture
+    is false, it is true up to a constant factor." Opened directly via `tvly extract` this session
+    (found via today's dormancy-probe search); a previously-uncaptured independent-expert-engagement
+    item, same class as David Wood's refinement above.
 - notes: 2026-10-06 (daily, seed creation): caught in today's full math.CO RSS sweep (same-day v1,
   2 days old). Promoted straight to seed per the Hopf-problem/S⁶ (Alpöge–Claude) and ζ(5)/Lehmer
   precedents — a named, credentialed mathematician (here, the field's own leading expert on this
@@ -940,6 +947,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   independent re-derivation or a human-digested correctness read of the GPT-6 Astra argument
   itself — still no referee report or explicit "I checked this and it's correct" from an outside
   expert.
+- notes: 2026-12-14 (daily, DORMANCY PROBE — 59 days quiet by last_evidence, one day short of the
+  60-day line): probed via `tvly search` on "Linear Hadwiger conjecture Norin Steiner referee review
+  December 2026" — a second CAPTURE FAILURE found, same pattern as the Dec-3 probe: Bogdan Grechuk's
+  Nov-3 expository synthesis (evidence above) had never been captured. last_evidence advances
+  2026-10-16 → 2026-11-03, so NOT dormant (42 days quiet from the corrected date). Confidence held
+  `medium` — still no referee report or from-scratch independent re-derivation, only expository
+  engagement with the conclusion.
 
 ### Refutation of the 3SUM and APSP hypotheses (Alman–Vassilevska Williams, Claude-discovered)
 - stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-11-12
@@ -1510,6 +1524,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     the BATCH PRODUCERS "promoted when it later clears the bar" rule. No last_evidence change
     (these are the SAME Oct-6/ongoing disclosure batch, not new intake to this collection trend
     itself).
+  - 2026-12-14 (daily): a MAJOR Dec 12 batch (twelve manuscripts, three new families #382/#383/#384;
+    repo grows 736→748 manuscripts, 376→379 families, per `history.md` and cross-confirmed via
+    several independent news reports of the same commit) — FOUR more famous conjectures promoted
+    straight out to their own seed trends given each independently clears the landmark bar: the abc
+    conjecture, Vojta's conjecture/strong Bombieri–Lang (family 383), and the Schanuel/Leopoldt/
+    Mumford–Tate cluster (family 382) — see new trends below. The fourth, OpenAI's "extended Riemann
+    hypothesis for Dedekind zeta functions" (family 384), is instead folded as EVIDENCE into the
+    existing Alpöge RH/GRH trend (same subject matter, a second independent approach, not a separate
+    claim) rather than given its own block. No last_evidence change for THIS collection trend (the
+    individual promotions carry their own dates).
 
 ### Resolution of Serre's intersection-multiplicity positivity conjecture, including ramified mixed characteristic (OpenAI; independent simplification by Linquan Ma)
 - stage: seed | confidence: low | first_seen: 2026-12-01 | last_evidence: 2026-11-24
@@ -2102,7 +2126,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     with nothing further to vet, not a capture failure. Confidence held `medium`.
 
 ### The spacetime Penrose conjecture (mathematical general relativity)
-- stage: seed | confidence: medium | first_seen: 2026-10-15 | last_evidence: 2026-10-14
+- stage: dormant | confidence: medium | first_seen: 2026-10-15 | last_evidence: 2026-10-14
 - what: axis-2 DOMAIN-CADENCE LANDMARK with a vetting-status dimension: the GENERAL (non-time-
   symmetric) spacetime Penrose inequality — a ~50-year-old conjecture of Roger Penrose's, open
   since the Riemannian (time-symmetric) case was settled by Huisken–Ilmanen (2001) and Bray (2001)
@@ -2148,9 +2172,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   human engagement (the same promotion-to-own-seed pattern already used for the quasi-Riemann-
   Hypothesis result-family); whether the two treatments' overlap region (maximally parameterized
   data) is found to agree.
+  - 2026-12-14 (daily, DORMANCY PROBE — 60 days quiet by first_seen/last_evidence alike): probed the
+    trend's own channels — a routine gr-qc/math.DG arXiv title-triage this session (nothing new on
+    either the Bray et al. or OpenAI #260 claims) plus a `tvly search` on "spacetime Penrose
+    inequality Bray Dolmen Khuri Schmidt" — found only the original paper itself and MathDB's own
+    tracking page (`mathdb.com/p/406482/penrose-conjecture`), which states plainly: "This is
+    substantial progress, but it does not settle the unrestricted conjecture; the preprint's result
+    remains unverified here" — confirming, not updating, the status quo. Genuinely empty probe →
+    STAGE MOVED to `dormant`. Confidence held `medium`.
 
 ### A starlike counterexample to the hot spots conjecture (Atar–Burdzy)
-- stage: seed | confidence: medium | first_seen: 2026-10-15 | last_evidence: 2026-10-14
+- stage: dormant | confidence: medium | first_seen: 2026-10-15 | last_evidence: 2026-10-14
 - what: axis-1 DOMAIN-CADENCE LANDMARK (spectral geometry / PDE): a significant strengthening of
   the known refutation of Rauch's "hot spots" conjecture (that the hottest/coldest point of a
   generic insulated body, at late times, lies on the boundary). The conjecture's original
@@ -2168,6 +2200,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   (title-visible, "counterexample to the hot spots conjecture" keyword match). Unrefereed preprint;
   standard caution, same tier as the Drézet–Ballico-Ellia entry above (explicit construction, not
   AI-assisted). Also on `study_shelf`. Watch for independent confirmation/citation.
+  - 2026-12-14 (daily, DORMANCY PROBE — 60 days quiet): probed the trend's own channel — a routine
+    math.AP arXiv title-triage this session plus a `tvly search` on "hot spots conjecture Atar
+    Burdzy starlike counterexample citation" — returned only mirrors of the original paper itself
+    (arxiv.org/html, ar5iv), no citing follow-up found. Genuinely empty probe → STAGE MOVED to
+    `dormant`. Confidence held `medium`.
 
 ### M23 realized as a Galois group over Q, completing the inverse Galois problem for sporadic groups (Huang–Jackson–Lee–Poonen–Pries–Zhang)
 - stage: seed | confidence: high | first_seen: 2026-10-16 | last_evidence: 2026-08-09
@@ -2205,6 +2242,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     since this is also a BACKFILLED landmark (first_seen 2026-10-16, 1 day ago) — the dormancy
     clock runs from first_seen, not from the backlog artifact's own date, consistent with how this
     ledger treats every backfilled-landmark trend.
+  - 2026-12-14 (daily, DORMANCY PROBE — 59 days quiet by first_seen, one day short of the 60-day
+    line): probed via `tvly search` on "Mathieu group M23 Galois group over Q Poonen follow-up" —
+    found a new independent tracking page, `cairn-commons.com/problems/inverse-galois-problem`
+    ("The inverse Galois problem over Q: status as of December 2026"), opened directly this session:
+    confirms the Aug 2026 result and adds a verification detail not previously on file — the
+    explicit degree-23 polynomial and regular M23-extension were "certified with Magma" (a computer
+    algebra system). Minor corroborating detail, not new mathematical content; not yet a dormancy
+    case (59, not 60+, days) so stage held at `seed`/`high`. `cairn-commons.com` staged in
+    SOURCES.md as a candidate axis-1 status-tracking source (1 sighting).
 
 ### First evidence that X(2370) is dominantly a glueball (BESIII Collaboration)
 - stage: dormant | confidence: medium | first_seen: 2026-10-17 | last_evidence: 2026-09-01
@@ -2614,7 +2660,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     press/governance reaction above. last_evidence advances 2026-10-26 → 2026-10-27.
 
 ### OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion
-- stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-11-25
+- stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-12-09
 - what: axis-2/3 EXTRAORDINARY-CLAIM, the single highest-magnitude item this ledger has ever logged
   if confirmed: Yang–Mills existence and mass gap is one of the seven Clay Millennium Prize Problems
   (claymath.org). OpenAI's Oct 26 publication, "Working with academic communities to build
@@ -2697,15 +2743,6 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     open rather than via closed shepherding committees. Confirms mass gap and a rigorous Standard
     Model reduction remain unestablished — corroborates the assessment PDF's own scope, independent
     secondary confirmation of the primary document.
-  - 2026-11-15 (v1) — https://hexagonmath.org/2611.00492v1 — Zeng Chunping, "From Four-Dimensional
-    Wilson Lattice Gauge Theory to Quantum Yang–Mills Theory: Construction with Proofs from
-    Certified Assumptions, and the Record of Its Independent Validation": a third-party compilation
-    explicitly built on the Oct 28 OpenAI Lean submission and the shepherding committee's
-    validation; states a positive mass gap, uniqueness of the infinite-volume limit, uniqueness of
-    the mixed-theory vacuum, and order-by-order OPE agreement with perturbation theory are "not
-    proved" — consistent with the assessment PDF. EXTREME caution (hexagonmath page: "mix of
-    human-written and AI-generated text," "Human understanding: some parts," no DOI, beta venue).
-    Opened directly via `WebFetch` this session.
   - 2026-10-27 (document itself; found/opened 2026-11-04) — https://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf
     — the shepherding committee's OWN statement (Douglas, Gross [chair], Jaffe, Klebanov, Nekrasov),
     hosted at KITP (an already-tracked institute); downloaded and read directly via `pdftotext` this
@@ -2758,6 +2795,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     disagreement over the committee's embargo-before-release policy. Companion assessment/material
     PDFs at github.com/yang-mills-group/{YM,QCD,chiral}. Downloaded and read directly via
     `pdftotext` this session.
+  - 2026-12-09 — https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
+    — Charlie Wood, Quanta Magazine (opened directly via `tvly extract` this session): a long,
+    balanced, named-expert-sourced account distinct from Woit's critical tone. Kasia Rejzner
+    (University of York): "These are appropriate mathematical foundations for describing the world
+    ... That's what we've been missing." Antti Kupiainen (Helsinki), on the OpenAI/Anthropic
+    constructions following OpenAI's Oct sigma-model solution: "I think most people believe
+    [Yang-Mills] is something that will be done now." Roland Bauerschmidt (Bonn, already cited
+    above): "The last few months have been pretty disruptive." Explicitly states NEITHER
+    construction solves the full Millennium problem, consistent with the committee's own assessment
+    — independent, more measured expert engagement with the CORE pure-YM weak-existence result,
+    complementing (not contradicting) Woit's harsher read of the QCD/SM-completion add-ons.
 - notes: DROPPED 2026-11-16 (evidence-cap rotation, oldest/least-central): the committee's
   2026-11-03 governance document (RULES AND PROCEDURES PDF) — process/conflict-of-interest detail,
   superseded now the substantive Nov 9-10 release it anticipated has landed (see evidence above).
@@ -2856,6 +2904,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     weak-existence result itself stands, now committee-stress-tested. Chase next session: any
     community reaction once the newly-released QCD/chiral assessment PDFs are read in full (only
     Woit's summary was read this session).
+  - 2026-12-14 (daily): a BALANCING independent-expert source added — Quanta Magazine's Dec 9
+    feature (Charlie Wood, see evidence above), with on-record quotes from Kasia Rejzner, Antti
+    Kupiainen, and Roland Bauerschmidt, gives a more measured take on the core pure-YM result than
+    Woit's "publicity stunt"/"fraudulent" framing — both now on file, letting a reader weigh the
+    full range of informed opinion. Evidence-cap rotation: DROPPED the 2026-11-15 Zeng Chunping
+    (hexagonmath) compilation, superseded by this same author's own 2026-11-17 revision
+    (2611.00543v1, still evidenced above). last_evidence advances 2026-11-25 → 2026-12-09 (Quanta's
+    publication date). No stage/confidence change — the vetting picture remains "pure-YM
+    weak-existence stress-tested and standing; QCD/chiral Standard-Model-completion claims
+    expert-disputed and effectively discredited by the committee's own 'highly incomplete'
+    assessments plus Woit's direct rebuttal."
 
 ### Resolution of the Erdős–Nicolas–Sárközy conjecture (admissible-set counting)
 - stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-11-19
@@ -3512,7 +3571,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   engagement found yet.
 
 ### Alpöge's claimed Lean-formalized proof of the Riemann Hypothesis and GRH for Dirichlet L-functions (Claude-assisted)
-- stage: seed | confidence: medium | first_seen: 2026-11-23 | last_evidence: 2026-11-25
+- stage: seed | confidence: medium | first_seen: 2026-11-23 | last_evidence: 2026-12-14
 - what: axis-1 LANDMARK CLAIM, the single largest-magnitude claim this ledger has ever tracked.
   Levent Alpöge (Harvard Society of Fellows; also affiliated with Anthropic) states he has,
   "working with Claude," discovered a Lean-4-formalized proof that $L(s,\chi)\neq0$ for
@@ -3612,6 +3671,29 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     standard axioms, Apache-2.0/Anthropic-PBC-copyrighted. Opened directly this session (caught via
     Hacker News front page, 371 points). README states "passed machine checks only," no
     mathematician review yet — a re-formalization artifact, NOT an independent second method.
+  - 2026-12-11/12 — https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md
+    — a SECOND, INDEPENDENT organization's claim on the EXTENDED form Alpöge himself had explicitly
+    flagged as "not yet done" (his Nov 20 note covers only Dirichlet L-functions): OpenAI claims the
+    extended Riemann hypothesis for EVERY number field's Dedekind zeta function (which subsumes the
+    classical RH and Alpöge's Dirichlet-L-function GRH as special cases), with an accompanying Lean
+    formalization reusing the same "arithmetic tensor geometry" (ATG) library as its abc-conjecture
+    claim below (306 shared declarations, per hexagonmath's independent reading). OpenAI's own
+    `history.md` (opened directly this session) states explicitly: "on December 7, 2026, Levent
+    Alpöge announced that he and a colleague had used Claude to obtain results on several of the
+    problems treated here... by sharing their formal problem statements in Lean
+    (https://alpo.ge/statements_only.tar.gz). We wanted to share our own approach" — confirming the
+    standing "Alpöge's 15 conjectures" tweet this ledger has re-checked every session since late
+    November (repeatedly finding only `sorry`-only Lean STATEMENTS, never a manuscript) was always a
+    set of formal problem statements shared for OTHER labs/models to attack, not a withheld proof;
+    this explains that recurring null result and should END the standing daily re-check. README
+    opened directly via `raw.githubusercontent.com` this session. UNREFEREED, day 1-2 of this
+    specific sub-claim — same maximum hype-skepticism caution as the rest of this trend.
+  - 2026-12-14 — https://mathhelm.org (feed.atom opened directly this session) — three new,
+    same-day discussion threads specifically on this Dec-12 OpenAI batch ("The extended Riemann
+    hypothesis for Dedekind zeta functions," "Diophantine problems," "Arithmetic tensor geometry,
+    periods and transcendence," plus "OpenAI's 'arithmetic tensor geometry' and adelic curves") —
+    genuine, real-name research-mathematician engagement beginning within a day of release, same
+    forum (chaired by Xinyi Yuan) already tracked above for the Alpöge claim.
 - notes: 2026-11-23 (daily, seed creation): MAXIMUM hype-skepticism caution, by far the largest
   claim this radar tracks — but also an unusually STRONG verification signal for an unrefereed
   claim this fresh (an independent, named, credible expert's own multi-kernel Lean check, within
@@ -3709,6 +3791,146 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     directly via `curl`/its own RSS feed this session; its newest post remains the already-tracked
     "Hurried Announcement: Alessandro Masullo GRH" (2026-11-20/21), nothing newer. Both sources now
     verified live and staged in SOURCES.md.
+  - 2026-12-14 (daily): MAJOR development — a SECOND, independent organization (OpenAI) has entered
+    this story with its own extended-RH claim (Dedekind zeta functions, every number field; see
+    evidence above), released 2026-12-11/12 and explicitly credited to Alpöge's Dec 7 tweet sharing
+    Lean problem STATEMENTS (not proofs) for families 383/384 — which retroactively explains the
+    "Alpöge 15 conjectures" null result this ledger has re-checked every session since late
+    November (the tarball was always statements-only, by design, for other labs to attempt). ENDING
+    the standing daily re-check of `alpo.ge/statements_only.tar.gz` as a result. OpenAI's claim is a
+    DISTINCT, more general statement (all number fields, not just Dirichlet L-functions) proved by a
+    different method (arithmetic tensor geometry / periods, not the Langlands-program approach Tao
+    flagged for Alpöge's proof) — not a confirmation or refutation of Alpöge's own claim, but a
+    second independent line of attack on the same family of problems, with its own Lean
+    formalization and already drawing same-day mathhelm.org engagement. `last_evidence` advances
+    2026-11-25 → 2026-12-14. Not a stage/confidence change for THIS trend (Alpöge's own claim's
+    vetting status is unchanged); OpenAI's claim is also evidenced on new seed trends below
+    (abc conjecture; Schanuel/Leopoldt/Mumford-Tate family) since it independently clears this
+    ledger's landmark bar on its own merits.
+
+### OpenAI's claimed proof of the abc conjecture (with Lean formalization; family 383)
+- stage: seed | confidence: medium | first_seen: 2026-12-14 | last_evidence: 2026-12-14
+- what: axis-1 LANDMARK CLAIM. The abc conjecture (Masser–Oesterlé 1985; for coprime positive
+  integers $a+b=c$, $c\le K_\epsilon\,\mathrm{rad}(abc)^{1+\epsilon}$ for every $\epsilon>0$) is one
+  of the most famous open problems in number theory — 40+ years old, the subject of the Mochizuki
+  "IUT" controversy, celebrated far beyond its own subfield. OpenAI's internal model claims an
+  EXPLICIT, effective proof: $c\le\max\{\mathrm{tow}_6(10^{15}N),\mathrm{rad}(abc)^{1+\epsilon}\}$
+  (an explicit, if astronomically large, tower-of-exponentials constant), via an "effective
+  truncated Vojta inequality" (see the companion trend below) plus a SEPARATE, independent direct
+  proof bounding the number of dyadic log-height intervals containing exceptional triples; also
+  proves abc unconditionally over every fixed number field. Released with an accompanying Lean 4
+  formalization (per independent hexagonmath reporting, re-checked by Lean's kernel and an
+  independent kernel) sharing 306 declarations with OpenAI's companion extended-RH Lean library
+  (same "arithmetic tensor geometry" framework). SAME-DAY independent engagement found: (1)
+  hexagonmath's Tokuhiro Eto published a detailed independent reading/rebuild of the Lean proof
+  (below); (2) an independent researcher (Mark Prizmic) independently compiled OpenAI's exact Lean
+  abc theorem (commit `0a7d702`) and composed it with his own prior work to derive unconditional
+  Lean proofs of several Erdős problems (#935, #367, #137, #977), the Fermat–Catalan and Pillai
+  conjectures, the weak Hall conjecture, and more — a genuine third-party verification/use signal,
+  though he states explicitly "OpenAI's proof has not been reviewed by human mathematicians."
+  MAXIMUM unrefereed-preprint + AI-disclosure-lane caution — this is day 1-2 of a claim that, if it
+  held up, would be one of the most significant number-theory results in decades; track the
+  vetting outcome, not the claim.
+- evidence:
+  - 2026-12-11 — https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+    — the 82-page manuscript, opened and read directly this session (`raw.githubusercontent.com` +
+    `pdftotext`): Theorem A (effective abc, explicit tower-of-exponentials constant) and a separate
+    Theorem D (direct proof via dyadic-interval counting); cites Masser/Oesterlé's original 1985
+    conjecture correctly; uses the companion Vojta-inequality paper's numerical specialization.
+  - 2026-12-12 — https://github.com/openai/math/blob/main/history.md — OpenAI's own changelog
+    (opened directly this session): the Dec 12 entry groups this under "Diophantine problems"
+    (family 383, with the companion Vojta/Bombieri–Lang and effective Zilber–Pink papers), growing
+    the repo from 736 to 748 manuscripts (376→379 families).
+  - 2026-12-14 (same-day) — https://hexagonmath.org/2612.01760 — Tokuhiro Eto, "Reading OpenAI's
+    Proof of the abc Conjecture: Arithmetic Tensor Geometry and the Interplay of Addition and
+    Multiplication" — opened directly this session: an independent explanatory reading of the proof
+    via the Mason–Stothers-theorem analogy, reports "our own rebuild of the formal proof and its
+    re-checking by Lean's kernel and an independent kernel," and gives an explicit low-degree
+    example (not in OpenAI's paper) exceeding the classical one-third barrier.
+  - 2026-12-13 — https://zenodo.org/records/25135074 — Mark Prizmic, "Erdős Problem #373 and other
+    abc consequences proved unconditionally in Lean via OpenAI's abc theorem..." — opened directly
+    this session (Zenodo, CERN-hosted): independently compiles OpenAI's Lean abc module (Lean
+    v4.34.1, Mathlib `d13f23b7`) and derives further unconditional Lean proofs; explicitly flags
+    "OpenAI's proof has not been reviewed by human mathematicians" and "produced with the
+    assistance of Claude (Anthropic); not refereed."
+- notes: 2026-12-14 (daily, seed creation): part of OpenAI's Dec 12 twelve-manuscript batch (see the
+  mass-disclosure collection trend's notes); promoted to its own seed given the abc conjecture's
+  fame independently clears this ledger's landmark bar (long-standing, celebrated far beyond its own
+  subfield) regardless of the batch-producer routing default. Watch for: a human mathematician's own
+  correctness read of the argument (distinct from the Lean-kernel-compiles signal); whether the
+  explicit constant or the Vojta-inequality machinery draws expert scrutiny; whether this interacts
+  with Mochizuki's IUT program or draws comment from number theorists who have weighed in on that
+  controversy.
+
+### OpenAI's claimed proof of Vojta's conjecture and strong Bombieri–Lang for points of bounded degree (family 383)
+- stage: seed | confidence: medium | first_seen: 2026-12-14 | last_evidence: 2026-12-14
+- what: axis-1 LANDMARK CLAIM, companion to the abc-conjecture trend above (same family 383,
+  same Dec-11/12 OpenAI batch). Vojta's conjecture (generalizing the abc conjecture to points of
+  bounded degree on varieties) and the (strong) Bombieri–Lang conjecture (finiteness/non-density of
+  rational points on varieties of general type) are both decades-old, celebrated open problems in
+  Diophantine geometry. OpenAI claims an effective truncated Vojta inequality (explicit exceptional
+  set + additive constant for points of bounded degree; a single geometric exceptional locus for
+  log-general-type pairs), with applications including STRONG Bombieri–Lang over finitely generated
+  characteristic-zero fields — the abc-conjecture proof above specializes this machinery to integer
+  triples. MAXIMUM unrefereed-preprint caution, same tier as the abc trend.
+- evidence:
+  - 2026-12-11 — https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/README.md
+    — opened directly this session (`raw.githubusercontent.com`): states the result and its
+    specialization to the abc conjecture (see companion trend).
+  - 2026-12-11 — https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/README.md
+    — same family 383; opened directly this session — an effective form of Zilber–Pink for mixed
+    Shimura varieties, adjacent to (but distinct from) this ledger's already-catalogued Tangli
+    Ge/hexagonmath Zilber–Pink-for-algebraic-tori claim (`logs/results_catalog.md`).
+- notes: 2026-12-14 (daily, seed creation): held as its own trend rather than folded into the
+  abc-conjecture trend because Vojta's conjecture/Bombieri–Lang are independently famous,
+  long-standing named conjectures in their own right, not merely abc's proof machinery. Watch for
+  independent expert engagement (this is a more technical, less broadly-known claim than abc itself,
+  so may take longer to draw outside scrutiny).
+
+### OpenAI's claimed resolution of Schanuel's, Leopoldt's, and the Mumford–Tate conjectures via "arithmetic tensor geometry" (family 382)
+- stage: seed | confidence: medium | first_seen: 2026-12-14 | last_evidence: 2026-12-14
+- what: axis-1 LANDMARK CLAIM cluster, part of the same Dec-11/12 OpenAI batch as the abc-conjecture
+  trend above (same Lean library, "arithmetic tensor geometry," ATG — built on OpenAI's Nov-24
+  "Euclidean geometry of tensors" complexity-theory work, now turned toward transcendence theory).
+  Bundles several independently famous, long-standing (40-65+ year-old) conjectures proved by one
+  coherent new technique: SCHANUEL'S CONJECTURE (Lang, 1960s — if $z_1,\dots,z_s\in\mathbb C$ are
+  $\mathbb Q$-linearly independent, $\mathrm{trdeg}_{\mathbb Q}\mathbb Q(z_1,\dots,z_s,e^{z_1}
+  ,\dots,e^{z_s})\ge s$; implies $e,\pi,\log\pi,e^\pi,\pi^e$ algebraically independent) and its
+  p-adic analogue; LEOPOLDT'S CONJECTURE (1962, on the $p$-adic regulator rank of units) and the
+  related Gross–Kuz'min conjecture, for EVERY number field and prime; the MUMFORD–TATE CONJECTURE
+  for abelian varieties over number fields (1960s, relating $\ell$-adic monodromy to the
+  Mumford–Tate group); and algebraic independence of odd zeta values. Each of these is
+  textbook-famous in its own subfield and clears this ledger's ≥15-year-and-celebrated landmark bar
+  independently of the batch producer's own volume. The Leopoldt/Gross–Kuz'min manuscript's
+  introduction explicitly traces the mathematical lineage (Waldschmidt 1981, Kuz'min, Calegari–Mazur
+  "weak p-adic Schanuel conjecture") — a well-grounded, not fabricated, problem history.
+  MAXIMUM unrefereed-preprint + AI-disclosure-lane caution, same tier as the abc-conjecture trend;
+  these are UNREFEREED CLAIMS, not resolved conjectures, until independently checked.
+- evidence:
+  - 2026-12-11 — https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md
+    — opened directly this session (`raw.githubusercontent.com`): states the full conjecture and its
+    consequence for $e,\pi$; proof via periods-as-path-integrals and the companion "orbit estimate
+    for periods" manuscript.
+  - 2026-12-08 (per the manuscript's own internal date; released in the Dec-11/12 batch) —
+    https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf
+    — the 83-page manuscript, opened and read directly this session (`pdftotext`): abstract proves
+    algebraic independence of rationally-independent $p$-adic logarithms of algebraic numbers (the
+    "weak $p$-adic Schanuel conjecture" of Kuz'min/Calegari–Mazur), deducing both named rank
+    conjectures for every number field and prime, plus Gross's $p$-adic $L$-function formulas for
+    totally odd Artin representations.
+  - 2026-12-11 — https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/README.md
+    — opened directly this session: claims the connected $\ell$-adic monodromy group equals the
+    Mumford–Tate group (after scalar extension) for every prime $\ell$, for abelian varieties over
+    number fields, via interpolation at Hecke points.
+- notes: 2026-12-14 (daily, seed creation): one trend for the whole "family 382" cluster (one
+  coherent proof technique, one manuscript family) rather than one trend per conjecture, to avoid
+  the kind of trend-count bloat the W46 superseded-bar correction explicitly warned against; the
+  p-adic Schanuel conjecture and algebraic-independence-of-odd-zeta-values manuscripts (same family,
+  evidence cap reached) are logged in `logs/results_catalog.md` under this same release. Watch for:
+  independent expert commentary (Schanuel's and Leopoldt's conjectures are famous enough that
+  transcendence-theory/algebraic-number-theory specialists are likely to weigh in quickly); whether
+  any gap is found in the "periods as path integrals" technique common to this whole family and the
+  abc-conjecture/extended-RH claims.
 
 ### AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)
 - stage: seed | confidence: medium | first_seen: 2026-12-03 | last_evidence: 2026-12-04
@@ -4796,6 +5018,53 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-11 — Ilkyoo Choi, Kamil Sieniawski, "A proof of the Chen–Lih–Wu conjecture on equitable
+  coloring" — https://arxiv.org/abs/2612.18726 — proves Chen–Lih–Wu's 1994 conjecture (equitable
+  $k$-coloring of connected max-degree-$k$ graphs, with only $K_{k+1}$/$K_{k,k}$ exceptions) and,
+  as a corollary, Meyer's 1973 "Equitable Coloring Conjecture" (an analogue of Brooks' theorem for
+  equitable colorings, well known within graph-coloring theory) — a genuinely old (53-year),
+  recognized named conjecture, FLAGGED as a strong candidate for landmark promotion once
+  independent expert commentary appears (3 days old at fetch time, no engagement found yet — not
+  "celebrated" beyond its own subfield on the record so far, so held below bar per the strict W50
+  landmark-bar correction rather than seeded pre-emptively). Human-authored, no AI-disclosure
+  caveat. Abstract/authors verified via arXiv API this session (today's math.CO/graph-theory
+  conjecture-keyword sweep). Axis 1.
+- 2026-12-09 — Nikolay Moshchevitin, "Disproof of the inhomogeneous version of Littlewood
+  conjecture" — https://arxiv.org/abs/2612.15829 — constructs explicit $\alpha_1,\alpha_2,\eta_1,
+  \eta_2$ disproving the inhomogeneous Littlewood conjecture (a variant of the still-open, famous
+  1930s Littlewood conjecture in Diophantine approximation). Single-author unrefereed preprint by a
+  respected Diophantine-approximation researcher; below bar (the disproved variant is not itself
+  famous/old enough on its own, though adjacent to a celebrated parent problem). Abstract/authors
+  verified via arXiv API this session. Axis 1.
+- 2026-12-11 — Jianfeng Hou, Caiyun Hu, Hezhi Wang, "A Proof of the Kézdy–Snevily Conjecture" —
+  https://arxiv.org/abs/2612.18393 — resolves a 1990s combinatorial conjecture on complete
+  mappings/transversals of $\mathbb Z_n$ (Kézdy–Snevily). Below bar: recognized within additive
+  combinatorics but no independent-engagement/celebrity signal found yet. Abstract/authors verified
+  via arXiv API this session. Axis 1.
+- 2026-12-11 — Hiroshi Ando, Isaac Goldbring, "A counterexample to the ultrapower bicommutant
+  conjecture" — https://arxiv.org/abs/2612.18868 — answers, in the negative, a question of Connes
+  and Takesaki (popularized by Sorin Popa) on whether $B_{\mathcal U}(M)=M$ forces a II$_1$ factor
+  $M$ to be amenable; constructs a nonamenable counterexample group. Notable provenance (Connes is
+  a Fields Medalist) but a technical operator-algebras question, not independently engaged yet —
+  held below bar. Abstract/authors verified via arXiv API this session. Axis 1.
+- 2026-12-14 (hexagonmath, same-day) — JustARandomGuy, "A Proposed Proof of the Morton–Silverman
+  Uniform Boundedness Conjecture in All Dimensions" — https://hexagonmath.org/2612.01840 — a
+  TENTATIVE ("proposed") deduction of the 1994 Morton–Silverman conjecture (arithmetic dynamics)
+  from OpenAI's abc-conjecture machinery (see new seed trend above) plus an unverified "virtual
+  nilpotence theorem of Jiang and Li." Doubly provisional (depends on two separate unrefereed
+  claims); below bar. Found via today's hexagonmath `/rss/all` sweep. Axis 1.
+- 2026-12-10 — "Prior Entanglement Cannot Enhance Logarithmic-Negativity Generation" —
+  https://arxiv.org/abs/2612.17726 — proves prior shared entanglement cannot enhance the
+  log-negativity entangling capacity of any finite-dimensional bipartite unitary, resolving a 2010
+  conjecture of Campbell. Human-authored, no AI caveat; below bar (16-year-old conjecture, not yet
+  independently engaged/celebrated). Abstract verified via arXiv API this session (today's math-ph
+  full-abstract Amendment J pass). Axis 4 — closes today's axis-4 floor.
+- 2026-12-14 (hexagonmath batch, below-bar, not individually evidenced — BATCH PRODUCERS catalog
+  pointer) — today's `/rss/all` 50-item same-day batch triaged by title/abstract; the abc-conjecture
+  independent reading (Tokuhiro Eto) and the Morton–Silverman item above were individually
+  triaged; remainder (incl. "Translation symmetry breaking in a gas of hard spheres in dimensions
+  8/24," "A Proposed Proof of..." variants, "Arithmeticity and transcendence of Calabi–Yau
+  threefold attractors") bundled to `logs/results_catalog.md` under the hexagonmath producer line.
 - 2026-10-06 (found 2026-12-11, capture-gap backfill) — doubleAI (Double Agent, an Israeli
   AI-for-science company; source-discovery candidate, staged below), "d-Regular Graphs of Girth
   $(8/5)\log_{d-1}n$" — https://www.doubleai.com/papers/girth85.pdf — for every prime power $q$,
@@ -7041,6 +7310,21 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-14 — [Reading OpenAI's Proof of the abc Conjecture: Arithmetic Tensor Geometry and the
+  Interplay of Addition and Multiplication](https://hexagonmath.org/2612.01760) — Tokuhiro Eto's
+  same-day independent reading of OpenAI's claimed abc-conjecture proof, explaining its "arithmetic
+  tensor geometry" method via the Mason–Stothers-theorem analogy, giving an explicit low-degree
+  example that already exceeds the classical one-third barrier, and reporting an independent
+  rebuild/re-check of the Lean formalization by a second kernel — exactly the kind of close,
+  substantive independent engagement a frontier number theorist should read while this claim is
+  fresh. See the matching new seed trend above.
+- 2026-12-09 — [AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium
+  Problem](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/)
+  — Charlie Wood's Quanta feature on the OpenAI/Anthropic Yang–Mills constructions, with on-record
+  assessments from Kasia Rejzner, Antti Kupiainen, and Roland Bauerschmidt — the single best
+  general-audience-but-technically-careful synthesis of where the Yang–Mills Millennium-problem
+  story actually stands, complementing the sharper critical readings already tracked on the
+  matching trend above.
 - 2026-12-08 (shelf-added 2026-12-11) — [How OpenAI Proved Parity $\notin$ QAC$^0$ and the State of
   Quantum Circuit Complexity](https://arxiv.org/abs/2612.13040) — Grier, Morris, and Vasconcelos's
   self-contained exposition of OpenAI's resolution of Cristopher Moore's 27-year-old parity/QAC$^0$

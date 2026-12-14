@@ -2342,3 +2342,33 @@ Read only what a decision needs; this file is not part of a run's default read.
   of varieties is not reduced in characteristic zero," "Bombieri–Lang, Hypothesis K*, and Waring's
   problem" (two versions, one "over number fields"). None independently opened/verified this
   session beyond title; no referee/human-review signal disclosed on any item.
+- 2026-12-14 (daily) — hexagonmath.org BATCH PRODUCERS bundle (`/rss/all`, 50-item same-day batch,
+  2026-12-14): two items individually triaged above/on the observation_queue (Tokuhiro Eto's
+  independent reading of OpenAI's abc-conjecture Lean proof, promoted as evidence on the new abc
+  seed trend; "A Proposed Proof of the Morton–Silverman Uniform Boundedness Conjecture in All
+  Dimensions," queued below-bar). Remainder title-triage only: "Three Translation-Invariant
+  Colorings Force Selectivity," "All equality cases of the Alexandrov–Fenchel inequality for
+  arbitrary compact convex bodies," "Exact Scaling, Complex-Analyticity Phase Transition, and
+  Global Periodic Realization of Multispecies Coexistence," "Arithmeticity and transcendence of
+  Calabi–Yau threefold attractors," "Translation symmetry breaking in a gas of hard spheres in
+  dimension 8" and "...dimension 24," "Squarefree values and prime divisors of Frobenius traces of
+  non-CM elliptic curves," "The lattice of rainbow bases in a matroid...," "RATIONAL DISTANCES AND
+  CURVES IN ARBITRARY DIMENSION," "Common colourings of two matroids when one is paving," "Three
+  signed cylinder differences for the Syracuse distribution" (Collatz-adjacent), "When Removable
+  Bases Form a Matroid," "A sharp logarithmic window threshold for prescribed Beurling zeros,"
+  "Individual first landings and joint passage times for the Collatz map," "Graphic counterexamples
+  to Chow's rectangular basis conjecture up to width n-2," rainbow-tree/graceful-tree cluster (4
+  items), "Rota's basis conjecture for three repeated bases," "A genus-zero obstruction for a
+  marked polynomial Pell equation over Q(i)," "Easy liberations of the full reflection group,"
+  "Undecidability of positive quantum capacity," "Distribution and Fluctuations of One-Omission
+  Representations in an Equation of Erdős and Graham," "Deterministic finding of the least prime in
+  an arithmetic progression in time 2^O(b/sqrt(log b))," "Nonpolyhedrality and undecidability for
+  tropical homomorphism density profiles," "No five-reflective complex analytic planar billiards,
+  and Ivrii's conjecture for period five," "Integer Programming in Deterministic 2^O(n) Time,"
+  "Thirty illuminating directions for centrally symmetric convex bodies in dimension four," "Small
+  prime summands in binary Goldbach representations," "Worst cost ratio and sharp price of anarchy
+  for atomic splittable routing...," "Gaussian Cuts for Finite Group Codes and a Sixteen-Party
+  Separation," "Two strict local maxima at the second stability switch for symmetric decagons," and
+  further items not individually read. None independently opened/verified this session beyond
+  title/abstract snippet shown in the RSS feed; no referee/human-review signal disclosed on any
+  item.
