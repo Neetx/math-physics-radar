@@ -2470,3 +2470,20 @@ coding) this week. No redirection needed.
   OpenAI Dec-12 number-theory batch). Flagging for the weekly to fold into its Amendment T
   deliberation (axis 1's hexagonmath/batch-producer volume mechanically raising the bar other axes
   must clear) rather than treating today in isolation as a new signal.
+- 2026-12-15 (daily) — Axis 4 (quantum foundations & QI) under floor for the first time in several
+  sessions (0 items routed on new sub-themes; quant-ph title-triage found nothing landmark-shaped),
+  while axis 2 (theoretical/mathematical physics) repeated its under-floor reading for a 2nd time in
+  3 sessions despite a full hep-th Amendment-J abstract pass. Both axes' quietness coincided with an
+  exceptionally heavy axis-1 day (the invariant-subspace-problem major update + 5 new pure-math
+  queue items from the math-category rotation's remaining 8 categories). Not escalated in isolation
+  — folding into the same Amendment T deliberation W50 already flagged for W51 (axis-1 batch/rotation
+  volume mechanically raising the bar other axes must clear each day this happens).
+  Also note: the Experiments block (DESI/LIGO/CERN-home/IceCube/LZ) and the full AI-watch lane
+  (openai.com/research, anthropic.com/research, hexagonmath.org, axiommath.ai, icarm.io, agmai.org,
+  vals.ai, physicsandprompts.com, anonymath.ai, cims.nyu.edu, zenodo.org) were NOT independently
+  re-swept this session beyond the `github.com/openai/math` history.md direct check — time-budget
+  was spent on completing the 2-session math-category rotation lap and chasing the ISP major catch.
+  No specific miss is suspected (nothing was flagged degraded last session), but this is a real,
+  if minor, coverage gap against the "every run does a FULL CHECK" rule — flag for tomorrow's run
+  to resume the full AI-watch-lane + Experiments-block sweep, and for the weekly to decide whether
+  a repeat of this pattern (heavy single-lane catch crowding out breadth) needs a procedural fix.

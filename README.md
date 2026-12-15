@@ -1,14 +1,13 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-96-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-315-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--14-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-96-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-321-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--15-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-12, weekly recalibration):** OpenAI released a Dec-12 batch claiming the abc conjecture, Schanuel's and Leopoldt's conjectures, and a second independent extended-Riemann-hypothesis approach; two domain-cadence landmarks went quiet after empty dormancy probes; two others survived a probe via a newly-found capture fix.
-- **Four new landmark claims**: OpenAI's Dec-12 batch claims proofs of [the abc conjecture](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) (with [an independent Lean re-check](https://hexagonmath.org/2612.01760)), [Vojta's conjecture/strong Bombieri–Lang](TRENDS.md#openais-claimed-proof-of-vojtas-conjecture-and-strong-bombierilang-for-points-of-bounded-degree-family-383), and [Schanuel's, Leopoldt's, and the Mumford–Tate conjectures](TRENDS.md#openais-claimed-resolution-of-schanuels-leopoldts-and-the-mumfordtate-conjectures-via-arithmetic-tensor-geometry-family-382) via a new "arithmetic tensor geometry" method; a fourth claim (the extended Riemann hypothesis for Dedekind zeta functions) was folded into the existing [Alpöge RH/GRH trend](TRENDS.md#alpges-claimed-lean-formalized-proof-of-the-riemann-hypothesis-and-grh-for-dirichlet-l-functions-claude-assisted) as a second independent approach — explicitly traced to Alpöge's own Dec-7 tweet sharing Lean problem statements.
-- **Yang–Mills vetting, both sides now on file**: [Quanta's balanced Dec-9 feature](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) (named-expert quotes) was added to the [Yang–Mills trend](TRENDS.md#openais-claimed-proof-of-yangmills-existence-and-a-qcdstandard-model-completion) alongside the shepherding committee's own harsher assessment.
-- **Dormancy**: [the spacetime Penrose conjecture](TRENDS.md#the-spacetime-penrose-conjecture-mathematical-general-relativity) and [the hot-spots-ratio starlike counterexample](TRENDS.md#a-starlike-counterexample-to-the-hot-spots-conjecture-atarburdzy) both moved to `dormant` after empty 60-day probes.
-- **Capture fixes**: a dormancy probe on [the Linear Hadwiger Conjecture](TRENDS.md#proof-of-the-linear-hadwiger-conjecture-norinsteiner-gpt-6-astra-assisted) trend found a previously-uncaptured independent exposition, advancing its evidence and keeping it active.
+**Since last scan (2026-12-15):** Terence Tao published his own technical exposition of the claimed invariant-subspace-problem counterexample, the strongest independent-engagement signal that ~90-year-old landmark claim has received; a new AI-assisted counterexample to Jacobson's 1956 ring-theory conjecture and four other conjecture-counterexample papers were queued for watching.
+- **Invariant subspace problem — major independent engagement**: [Terence Tao](https://arxiv.org/abs/2612.21477) wrote his own 35-page exposition of the claimed [ℓ² invariant-subspace-problem counterexample](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof), after a Dec-7 video working through it — the strongest expert-engagement signal this landmark claim has had; a third independent paper ([Badea–Calderaro–Noor–Viana Reis](https://arxiv.org/abs/2612.15738)) also builds on the construction. Held at `medium` confidence — track, don't adjudicate.
+- **New queue items**: a counterexample to [Jacobson's 1956 conjecture](TRENDS.md#observation_queue) (ring theory, AI-assisted, named human co-authors), a proof of [Bartnik's cosmological splitting conjecture](TRENDS.md#observation_queue), and counterexamples to Rognes' connectivity, Moore's, and Barratt's conjectures (algebraic topology/K-theory) — all below the landmark bar for now, watching for expert engagement.
+- **Study pick**: [Tao's invariant-subspace-problem exposition](https://arxiv.org/abs/2612.21477) added to the study shelf.
 
 ## Trends
 
@@ -24,11 +23,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [OpenAI's claimed proof of the abc conjecture (with Lean formalization; family 383)](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) | 🌱 seed | [2026-12-14](https://hexagonmath.org/2612.01760) |
 | [OpenAI's claimed proof of Vojta's conjecture and strong Bombieri–Lang for points of bounded degree (family 383)](TRENDS.md#openais-claimed-proof-of-vojtas-conjecture-and-strong-bombierilang-for-points-of-bounded-degree-family-383) | 🌱 seed | [2026-12-14](https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/README.md) |
 | [OpenAI's claimed resolution of Schanuel's, Leopoldt's, and the Mumford–Tate conjectures via "arithmetic tensor geometry" (family 382)](TRENDS.md#openais-claimed-resolution-of-schanuels-leopoldts-and-the-mumfordtate-conjectures-via-arithmetic-tensor-geometry-family-382) | 🌱 seed | [2026-12-14](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md) |
+| [AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof) | 🌱 seed | [2026-12-14](https://arxiv.org/abs/2612.21477) |
 | [OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion](TRENDS.md#openais-claimed-proof-of-yangmills-existence-and-a-qcdstandard-model-completion) | 🌱 seed | [2026-12-09](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) |
 | [Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰) — OpenAI, independently expounded](TRENDS.md#resolution-of-moores-1999-parity-conjecture-parity--qac--openai-independently-expounded) | 🌱 seed | [2026-12-08](https://arxiv.org/abs/2612.13040) |
 | [OpenAI's claimed disproof of the smooth 4-dimensional Poincaré conjecture (exotic four-spheres, unrefereed preprint — claim)](TRENDS.md#openais-claimed-disproof-of-the-smooth-4-dimensional-poincar-conjecture-exotic-four-spheres-unrefereed-preprint--claim) | 🌱 seed | [2026-12-07](https://raw.githubusercontent.com/manolesc/ExoticFourSphere/main/README.md) |
 | [Anonymous claimed Lean proof of resolution of singularities and semistable reduction in positive and mixed characteristic (relayed by Bhatt & Kollár; unrefereed preprint — claim)](TRENDS.md#anonymous-claimed-lean-proof-of-resolution-of-singularities-and-semistable-reduction-in-positive-and-mixed-characteristic-relayed-by-bhatt--kollr-unrefereed-preprint--claim) | 🌱 seed | [2026-12-06](https://www.math.ias.edu/~bhatt/resolutions/) |
-| [AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof) | 🌱 seed | [2026-12-04](https://arxiv.org/abs/2612.05976) |
 | [First measurements of quantum entanglement between Z bosons in Higgs decays (ATLAS + CMS)](TRENDS.md#first-measurements-of-quantum-entanglement-between-z-bosons-in-higgs-decays-atlas--cms) | 🌱 seed | [2026-12-04](https://arxiv.org/abs/2603.26463) |
 | [hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)](TRENDS.md#hexagonmathorgs-sustained-ai-generated-mathematics-disclosure-stream-batch-producers-collection) | 🌱 seed | [2026-12-04](https://hexagonmath.org/rss/all) |
 | [OpenAI's September 2026 disproofs of Kaplansky's zero-divisor, Kadison–Kaplansky, Baum–Connes, and quasitrace conjectures](TRENDS.md#openais-september-2026-disproofs-of-kaplanskys-zero-divisor-kadisonkaplansky-baumconnes-and-quasitrace-conjectures) | 🌱 seed | [2026-12-04](https://arxiv.org/abs/2612.08292) |
@@ -116,6 +115,12 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 ## Worth studying
 
 
+- 2026-12-14 (shelf-added 2026-12-15) — [A motivated explanation of the negative solution to the
+  invariant subspace problem](https://arxiv.org/abs/2612.21477) — Terence Tao's own technical
+  exposition of the claimed Hilbert-space invariant-subspace-problem counterexample (originally
+  posted by Anthropic, 2026-12-03), walking through the intuition and strategic choices behind the
+  construction; the strongest independent-engagement signal this ~90-year-old landmark claim has
+  received so far.
 - 2026-12-14 — [Reading OpenAI's Proof of the abc Conjecture: Arithmetic Tensor Geometry and the
   Interplay of Addition and Multiplication](https://hexagonmath.org/2612.01760) — Tokuhiro Eto's
   same-day independent reading of OpenAI's claimed abc-conjecture proof, explaining its "arithmetic
@@ -864,12 +869,12 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- [MathHelm](https://mathhelm.org) opened three new same-day discussion threads on OpenAI's Dec-12 number-theory batch (the extended RH, Diophantine problems, and arithmetic tensor geometry families).
-- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) covered the same OpenAI batch same-day ("The Singularity").
-- [Gil Kalai's blog](https://gilkalai.wordpress.com/), [Terence Tao's blog](https://terrytao.wordpress.com/), [Gowers's Weblog](https://gowers.wordpress.com/), [John Baez's Azimuth](https://johncarlosbaez.wordpress.com/), and [Of Particular Significance](https://profmattstrassler.com/) had no new on-axis posts this run.
-- [MathOverflow](https://mathoverflow.net/) and [Physics Stack Exchange](https://physics.stackexchange.com/) had no new primaries beyond what is already captured this run.
+- [Terence Tao's blog](https://terrytao.wordpress.com/) links his own Dec-7 video and Dec-14 arXiv exposition of the invariant-subspace-problem counterexample; no other new on-axis post this run.
+- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) and [MathHelm](https://mathhelm.org) had no new on-axis items beyond what is already captured this run.
+- [Gil Kalai's blog](https://gilkalai.wordpress.com/), [Gowers's Weblog](https://gowers.wordpress.com/), [John Baez's Azimuth](https://johncarlosbaez.wordpress.com/), and [Of Particular Significance](https://profmattstrassler.com/) had no new on-axis posts this run.
+- Hacker News's front page, [MathOverflow](https://mathoverflow.net/), and [Physics Stack Exchange](https://physics.stackexchange.com/) had no new on-axis primaries this run.
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [315 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-14](reports/2026-12-14.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [321 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-15](reports/2026-12-15.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

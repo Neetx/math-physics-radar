@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -3933,7 +3933,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   abc-conjecture/extended-RH claims.
 
 ### AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)
-- stage: seed | confidence: medium | first_seen: 2026-12-03 | last_evidence: 2026-12-04
+- stage: seed | confidence: medium | first_seen: 2026-12-03 | last_evidence: 2026-12-14
 - what: axis-1 LANDMARK CLAIM: the invariant subspace problem for (separable, infinite-dimensional)
   Hilbert space — whether every bounded operator on $\ell^2$ has a nontrivial closed invariant
   subspace — is one of operator theory's oldest and most famous open problems (studied since the
@@ -3967,6 +3967,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     subspaces to universal approximation in optimization": a second, independent math.FA paper
     citing and using "a finite block from the recent construction of Claude (Anthropic)." Opened
     directly via the arXiv API this session.
+  - 2026-12-09 — https://arxiv.org/abs/2612.15738 — Badea, Calderaro, Noor, Viana Reis, "Invariant
+    convex sets for operators without non-trivial invariant subspaces": a THIRD independent
+    math.FA paper, reformulating the invariant-subspace problem via convex sets and explicitly
+    building quasinilpotent operators "with no non-trivial closed invariant subspace" from the
+    coupled-block construction. Opened directly via the arXiv API this session (math.FA
+    category-rotation title-triage).
+  - 2026-12-14 — https://arxiv.org/abs/2612.21477 — Terence Tao, "A motivated explanation of the
+    negative solution to the invariant subspace problem" (35pp): a Fields-medalist's own technical
+    exposition of the construction, "focused on the intuition and the strategic choices behind
+    the construction" — opened directly via the arXiv API this session (math.FA category-rotation
+    title-triage); Tao also posted a YouTube video "Reading the negative answer to the invariant
+    subspace problem" on 2026-12-07 (not itself citable — not a primary source — but corroborates
+    the timeline of his engagement, checked via his blog's post list this session).
 - notes: 2026-12-03 (daily, seed creation): caught in today's hexagonmath batch sweep (BATCH
   PRODUCERS individual pick, most significant of today's ~50-item batch). Clears the landmark bar
   structurally (a 80-90-year-old, famous-beyond-subfield open problem) but held at confidence
@@ -3986,6 +3999,24 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Neville's 2023 claimed proof of the opposite conclusion, and Anthropic's own research-disclosure
   channel still has not posted this officially. Track-don't-adjudicate stands; watch items (1) and
   (3) from yesterday remain open.
+- notes: 2026-12-15 (daily): MAJOR independent-engagement escalation, watch item (2) from the
+  2026-12-03 note now materializing at the strongest level this ledger tracks: a THIRD independent
+  math.FA paper (Badea–Calderaro–Noor–Viana Reis, 12-09) builds further constructions directly on
+  the "no non-trivial closed invariant subspace" operator, and — the bigger signal — Terence Tao
+  (Fields Medal 2006) personally engaged with the construction closely enough to record a YouTube
+  working-through (12-07) and then write his own 35-page technical exposition arXiv paper (12-14)
+  explaining its "intuition and strategic choices." An exposition paper by a mathematician of
+  Tao's stature, written after working through the construction in detail, is about as strong an
+  "independently engaged by experts" signal as this domain produces short of a formal referee
+  report — but Tao's paper explains the construction, it does not state he has verified every
+  step or that it resolves the Neville-2023 contradiction, so this stays track-don't-adjudicate:
+  HELD at confidence `medium` rather than raised to `high` (the hard-rule bar for `high` is ≥2
+  independent sources that CORROBORATE correctness, not merely engage with/reuse the technique;
+  none of the four independent groups so far has stated the full ℓ² counterexample is verified
+  correct, and the unaddressed contradiction with Neville's 2023 claimed proof of the OPPOSITE
+  conclusion remains open). Flag for the weekly: if Tao's exposition stands unretracted for another
+  week with no correctness objection raised, that is the "sustained multi-week confirmation" the
+  hard rule's other `high`-confidence path asks for.
 
 ### Unforced finite-time blowup claimed for 3D incompressible Euler and Navier–Stokes (Alpöge–Buckmaster–Coiculescu; a direct Clay Millennium Problem claim)
 - stage: seed | confidence: low | first_seen: 2026-11-23 | last_evidence: 2026-11-23
@@ -5018,6 +5049,41 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-11 — Jason Fang, Jason Bell, "A counterexample to Jacobson's conjecture" —
+  https://arxiv.org/abs/2612.17947 — constructs a left-and-right noetherian complex algebra whose
+  Jacobson radical has nonzero intersection of its powers, disproving Jacobson's 1956 conjecture (a
+  70-year-old, recognized ring-theory open problem). "The construction and proof were discovered by
+  Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra" — a
+  cross-vendor AI-assisted construction with named human co-authors (Bell is an established ring
+  theorist). Opened directly via the arXiv API this session (math.RA category-rotation
+  title-triage). Below the landmark bar for now (long-standing but not yet shown to be celebrated
+  beyond ring theory, and no independent expert engagement yet — posted 4 days ago) — watch for
+  commentary/promotion.
+- 2026-12-13 — Minguzzi, Ohanyan, Takahashi, "Proof of Bartnik's cosmological splitting conjecture"
+  — https://arxiv.org/abs/2612.21104 — proves Bartnik's conjecture that a globally hyperbolic
+  spacetime with compact Cauchy hypersurfaces, timelike geodesically complete and satisfying the
+  timelike convergence condition, splits isometrically as a line times a compact Riemannian
+  manifold — a long-standing mathematical-GR splitting-theorem problem, same genre as this ledger's
+  already-tracked (now dormant) spacetime Penrose conjecture. Opened directly via the arXiv API
+  this session (gr-qc title-triage). Below the landmark bar for now (fresh, 2 days old, no outside
+  engagement found yet) — watch for commentary/promotion.
+- 2026-12-10 — Brück, Miller, Piterman, "Counterexamples to Rognes' connectivity conjecture" —
+  https://arxiv.org/abs/2612.16744 — disproves a 1990s John Rognes algebraic-K-theory conjecture
+  (common-basis-complex connectivity) for 15 Euclidean rings of integers of quadratic number
+  fields, with new nonzero high-dimensional rational-cohomology classes for special linear groups
+  as a corollary. Opened directly via the arXiv API this session (math.KT/math.AT category-rotation
+  title-triage). Below the landmark bar (technical K-theory result, not shown to be celebrated
+  beyond its subfield, named authors are the discoverers not independent engagers).
+- 2026-12-13 — Huang, Wu, Yang, "Counterexamples to Moore's conjecture at every prime" —
+  https://arxiv.org/abs/2612.21217 — constructs, for every prime $p$, a finite complex
+  disproving Moore's conjecture on exponents of homotopy groups. Opened directly via the arXiv API
+  this session (math.AT category-rotation title-triage). Below the landmark bar (age/fame not yet
+  established, no independent engagement).
+- 2026-12-12 — Ionin, Kuzminskiy, Mikhailov, Semidetnov, "A counterexample to Barratt's conjecture"
+  — https://arxiv.org/abs/2612.20276 — disproves Michael Barratt's exponent conjecture in stable
+  homotopy theory via an explicit smash-product construction. Opened directly via the arXiv API
+  this session (math.AT category-rotation title-triage). Below the landmark bar (age/fame not yet
+  established, no independent engagement).
 - 2026-12-11 — Ilkyoo Choi, Kamil Sieniawski, "A proof of the Chen–Lih–Wu conjecture on equitable
   coloring" — https://arxiv.org/abs/2612.18726 — proves Chen–Lih–Wu's 1994 conjecture (equitable
   $k$-coloring of connected max-degree-$k$ graphs, with only $K_{k+1}$/$K_{k,k}$ exceptions) and,
@@ -7310,6 +7376,12 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-14 (shelf-added 2026-12-15) — [A motivated explanation of the negative solution to the
+  invariant subspace problem](https://arxiv.org/abs/2612.21477) — Terence Tao's own technical
+  exposition of the
+  claimed Hilbert-space invariant-subspace-problem counterexample (originally posted by Anthropic,
+  2026-12-03), walking through the intuition and strategic choices behind the construction; the
+  strongest independent-engagement signal this ~90-year-old landmark claim has received so far.
 - 2026-12-14 — [Reading OpenAI's Proof of the abc Conjecture: Arithmetic Tensor Geometry and the
   Interplay of Addition and Multiplication](https://hexagonmath.org/2612.01760) — Tokuhiro Eto's
   same-day independent reading of OpenAI's claimed abc-conjecture proof, explaining its "arithmetic

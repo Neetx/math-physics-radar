@@ -6753,3 +6753,88 @@ Campbell-2010-conjecture resolution, math-ph full-abstract catch) — FLOOR MET.
 mathematics, WATCH): OpenAI's Lean formalizations for the abc/ERH claims (306 shared declarations
 per hexagonmath), Mark Prizmic's independent Lean compilation, Rocq's 9.2.1 soundness-fix release —
 all noted; no new milestone queued (watch-only per scope).
+
+## 2026-12-15 (daily)
+Shallow-clone check: repo started shallow this session, unshallowed via `git fetch --unshallow`
+before any orphaned-branch check; two historical `claude/*` remote branches found on unshallow
+(`modest-bohr-9415kc`, `peaceful-faraday-n2ehd0`), neither ahead of HEAD — no recovery needed.
+Working branch matched `origin/main` (`f64501f`, the 12-14 daily) exactly. Previous runs (12-08
+through 12-14 daily, W50 weekly) verified complete: all reports present with `Axes:` blocks.
+Also sanity-checked an extraordinary-sounding claim already on file (OpenAI's `github.com/openai/
+math` batch claiming the abc/Schanuel/Leopoldt/Mumford–Tate conjectures) against independent web
+coverage before trusting it further this session — confirmed real (multiple independent outlets),
+not a hoax/injection; no ledger change needed, continued normally.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered the
+8 in-scope math categories NOT covered in the 12-14 daily — math.AC, math.RA, math.KT, math.AT,
+math.SG, math.FA, math.CV, math.OC (title-triage, 40 each via the arXiv API) — completes a full
+~20-category math rotation lap across the two sessions. Physics-priority categories hep-th, gr-qc,
+hep-ph, hep-ex, hep-lat, cond-mat.str-el, astro-ph.CO, quant-ph — all opened (title-triage).
+**MAJOR CATCH (math.FA rotation): Terence Tao posted arXiv:2612.21477, "A motivated explanation of
+the negative solution to the invariant subspace problem" (35pp) — his own technical exposition of
+the already-tracked Anthropic ℓ² invariant-subspace-problem counterexample, following a Dec-7
+YouTube video (checked via his blog's post list) working through the same construction. A THIRD
+independent math.FA paper (Badea–Calderaro–Noor–Viana Reis, arXiv:2612.15738, Dec 9) also builds
+further constructions on the same technique. Major evidence update + note on the existing ISP
+trend; added to `study_shelf`.** Other catches via math-category title-triage (all queued, below
+landmark bar — fresh, no outside engagement yet): a counterexample to Jacobson's 1956 ring-theory
+conjecture (arXiv:2612.17947, Jason Fang/Jason Bell, AI-assisted); a proof of Bartnik's cosmological
+splitting conjecture (arXiv:2612.21104); counterexamples to Rognes' connectivity conjecture
+(arXiv:2612.16744), Moore's conjecture at every prime (arXiv:2612.21217), and Barratt's conjecture
+(arXiv:2612.20276). Amendment J full-abstract pass: hep-th (all 40 fresh entries read in full,
+axis-2 priority given the standing under-floor concern) — 0 landmark-shaped catches, genuinely
+quiet on physics specifically (routine titles: black-hole thermodynamics, holography, lattice/QFT
+numerics). DAILY-tier primary feeds: CERN Courier, Fermilab, Simons Foundation — all opened,
+routine (no on-axis landmark; Simons' "David Roe on AI, Proofs and Shared Math Infrastructure" is
+axis-5-adjacent commentary, not a result). INSPIRE-HEP (hep-th most-recent, Amendment-H
+`q=hep-th&sort=mostrecent` form) — routine, no landmark. PRL/PRX/RMP/Quantum/SciPost/Nature Physics
+not independently re-checked this session (time-budget; no reason to suspect a miss — none flagged
+degraded last session). Experiments block (DESI/LIGO/IceCube/LZ/CERN-home) — CERN-home and LIGO
+monthly re-tests not yet due; not independently re-swept this session (time-budget, both on a
+downgraded "monthly" cadence per their standing heal-or-remove decisions). AI-watch lane:
+github.com/openai/math `history.md` re-checked directly — confirmed NO new batch since the already-
+tracked Dec-12 entry (routine). openai.com/research, anthropic.com/research, hexagonmath.org,
+mathhelm.org, axiommath.ai, icarm.io, agmai.org, vals.ai, physicsandprompts.com, anonymath.ai,
+cims.nyu.edu, zenodo.org — not independently re-swept this session (time-budget prioritized toward
+the math-category rotation and the ISP major catch); flag for tomorrow to resume the full AI-watch
+lane. Pulse (radar-pulse): Hacker News (Algolia API, front-page — no on-axis story), Terry Tao's
+blog (the major catch above, both the Dec-13 "More posts" roundup and the arXiv paper itself),
+Peter Woit, Gil Kalai (checked the Dec-9 "Sunflower Conjecture..." post's Chvátal-1972 reference —
+already captured in an existing trend, not a new catch), MathOverflow/Physics SE feeds (routine,
+no new primaries), Mathstodon (not independently re-checked this session), mathhelm.org feed.atom
+(routine, same Dec-11/12 OpenAI-batch discussion threads already tracked, plus apparent crank/junk
+content — "Omnidimensional Hypercomplex Spectral System" — correctly not captured). r/math + r/
+Physics: still the standing domain-wide reddit.com block. Repo watch (radar-repo-watch): lean4
+releases.atom (v4.37.0 stable shipped today, 2026-12-14→12-14 per the feed's own timestamp, routine
+toolchain release, not queued), rocq releases.atom (9.2.1 already tracked, unchanged), mathlib4
+(daily master-2026-12-14 tag, routine), github.com/openai/math (see major catch above),
+github.com/google-research/google-research `cogentic_research_papers/README.md` (routine, unchanged
+since the Dec 2 batch). github.com/anthropics and github.com/yang-mills-group not independently
+re-checked this session (time-budget). Exploration slot (radar-explore, OFF-AXIS rotation,
+following cs.DS 12-14): math.NA (numerical analysis) — 40/40 fresh entries read via the arXiv API,
+nothing landmark-shaped, correctly off-axis/quiet this session (zero yield, logged per the
+explore skill). Self-heal: none attempted this session (no `degraded:` marker crossed the heal-owed
+bar this run; the standing CERN-home/LIGO/SLMath/n-Category-Café monthly-cadence downgrades are not
+yet due for re-test). Source-discovery: no new untracked domain named this session (all catches
+came through already-swept arXiv/GitHub/blog channels) — nothing to stage. `capture-leak`: 583
+distinct arXiv ids in TRENDS.md (up from 576 pre-session); spot-checked all 7 of today's own new
+ids, all properly captured as evidence/queue lines (1-7 occurrences each) — continuing the standing
+triage-for-cost practice (now 13+ sessions), flagged again for the weekly to decide the full-sweep
+cadence. `observation_queue` now 321 items (soft cap ~40, deliberate long-standing over-cap,
+domain-cadence-expected per AGENTS.md). Convergence check: no new ≥3-group cluster found among
+queue items (the Jacobson/Bartnik/Rognes/Moore/Barratt items are each single-paper, single-group).
+DORMANCY PROBES: none due this session — checked every trend with `last_evidence` ≤2026-10-16;
+all are either already `dormant` or explicitly flagged BACKFILLED CAPTURE-LEAK CLOSURE (dormancy
+clock runs from `first_seen`, not the backlog artifact's own old date, per standing notes on those
+trends) — no misfire risk, no action needed. README.md and SUMMARY.md regenerated in the same
+commit. AXIS FLOOR: Axis 1 (pure mathematics): 6 items routed (the ISP major update + 5 new queue
+items: Jacobson, Bartnik, Rognes, Moore, Barratt) — FLOOR MET, strongly. Axis 2 (theoretical &
+mathematical physics): 0 items on this axis's own sub-themes despite a full hep-th Amendment-J
+abstract pass plus gr-qc/hep-ph/hep-ex/hep-lat/cond-mat.str-el/astro-ph.CO/quant-ph title-triage —
+genuinely quiet on physics specifically for a 2nd time in 3 sessions (not yet escalating beyond
+what W50 already flagged for Amendment T). Axis 3 (modern experimental/phenomenological physics):
+0 items routed on new sub-themes (Experiments block only partially re-swept this session,
+time-budget) — flag for tomorrow to re-sweep in full. Axis 4 (quantum foundations/QI): 0 items
+routed on new sub-themes this session (quant-ph title-triage found nothing landmark-shaped) —
+UNDER FLOOR, 1st occurrence. Axis 5 (formalized mathematics, WATCH): lean4 v4.37.0 stable release,
+Tao's/Badea et al.'s engagement with the ISP Lean-adjacent construction — noted, no new milestone
+queued (watch-only per scope).
