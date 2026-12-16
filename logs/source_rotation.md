@@ -6838,3 +6838,77 @@ routed on new sub-themes this session (quant-ph title-triage found nothing landm
 UNDER FLOOR, 1st occurrence. Axis 5 (formalized mathematics, WATCH): lean4 v4.37.0 stable release,
 Tao's/Badea et al.'s engagement with the ISP Lean-adjacent construction — noted, no new milestone
 queued (watch-only per scope).
+
+## 2026-12-16 (daily)
+Shallow-clone check: repo started shallow this session, unshallowed via `git fetch --unshallow`
+before any orphaned-branch check; two historical `claude/*` remote branches found on unshallow
+(`modest-bohr-9415kc`, `peaceful-faraday-n2ehd0`), neither ahead of HEAD — no recovery needed.
+Working branch matched `origin/main` (`3e015a1`, the 12-15 daily) exactly. Previous runs (12-09
+through 12-15 daily, W50 weekly) verified complete: all reports present with `Axes:` blocks.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered 8 fresh
+math categories not covered 12-14/12-15 — math.DG, math.GT, math.PR, math.RT, math.LO, math.OA,
+math.DS, math.CA (title-triage, 40 each via the arXiv API) — starts a new ~20-category lap.
+Physics-priority categories hep-th, gr-qc, hep-ph, hep-ex, hep-lat, cond-mat.str-el, astro-ph.CO,
+quant-ph — all opened (title-triage, 40 each). **MAJOR CATCHES (math.GT/AT rotation): Whitehead's
+1941 asphericity conjecture proved (arXiv:2612.22493, Bartholdi–Ionin–Kuzminskiy–Mikhailov) and the
+Casacuberta-Dicks conjecture resolved the next day building on it (arXiv:2612.25001, Sadofschi
+Costa, Lean 4 formalized) — new seed trend.** **MAJOR CATCH (math.LO rotation): Sacks's Embedding
+Conjecture (1963) shown independent of ZFC, end-to-end Lean 4 formalized (arXiv:2612.23456,
+Srinivasan) — new seed trend.** **MAJOR CATCH (gr-qc title-triage): a second, fully independent
+proof of Bartnik's cosmological splitting conjecture (arXiv:2612.23930, Akdemir, optical/Jang's-
+equation method) — promotes yesterday's queued Minguzzi–Ohanyan–Takahashi proof (2612.21104) to a
+seed trend; also found GWTC-6.0 (arXiv:2612.23563, 100 new O4c candidates, 490 total, incl. the
+2nd-loudest GW signal to date) — queued below bar.** Amendment J full-abstract pass: hep-th (all
+40 fresh entries, continuing axis-2 priority) — 0 landmark-shaped catches beyond Bartnik above
+(routine black-hole/holography/lattice titles). DAILY-tier primary feeds: CERN Courier, Fermilab,
+Simons Foundation — all opened, routine. Experiments block (DESI, IceCube, LZ) — all opened
+directly this session (resuming yesterday's flagged partial sweep), nothing new on-axis beyond
+GWTC-6.0 above; LIGO/CERN-home still on their downgraded monthly-recheck cadence (not yet due).
+AI-watch lane — resumed in full this session (yesterday's flagged partial sweep): openai.com/
+research math history.md (the Beal's-conjecture/Erdős-Mollin-Walsh Dec-14 batch, family 385 — new
+seed trend for Beal's conjecture, below-bar companions noted in the parent collection trend),
+anthropics/formal-math README (unchanged, 7 Lean projects), hexagonmath.org `/rss/all` (routine,
+discusses the Beal's-conjecture batch), icarm.io/feed (unchanged since Oct 12), axiommath.ai/
+research (**MAJOR CATCH: "A 50-Year Tangle in Topology Is Resolved" — Kitchloo's stable Adams
+conjecture resolution, Lean-certified by AxiomMath's AxiomProver — new seed trend; also "Collatz:
+The Long Way Home", a Lean-verified partial-progress post, below bar, not queued**), vals.ai/blogs
+(routine, AI-benchmarking content, off-scope), physicsandprompts.com (routine governance/survey
+posts, below bar), mathhelm.org/feed.atom (routine, same Beal's-conjecture discussion). cims.nyu.edu,
+agmai.org, zenodo.org not independently re-checked this session (time-budget; no reason to suspect
+a miss). Repo watch (radar-repo-watch): lean4 releases.atom (v4.37.0 stable, 2026-12-15 — WebFetch,
+GitHub proxy-scoping blocks direct `curl`), mathlib4 (v4.37.0 tag + daily master-2026-12-15 tag),
+rocq (9.3.1, 2026-12-15, routine bug-fix release). Pulse (radar-pulse): Hacker News (Algolia API,
+front page — no on-axis story), Terence Tao's blog (governance/commentary posts only — anonymath.ai,
+hiring pieces — no new math result), Peter Woit, Gil Kalai (both routine, nothing beyond
+already-tracked). MathOverflow/Physics SE feeds, Mathstodon not independently re-checked this
+session (time-budget). r/math + r/Physics: still the standing domain-wide reddit.com block.
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.NA 12-15): cs.DS (continuing the
+Amendment-U-flagged complexity-theory watch) — 40/40 fresh entries read via the arXiv API, nothing
+landmark-shaped, correctly off-axis/quiet this session. Self-heal: none attempted this session (no
+`degraded:` marker crossed the heal-owed bar). Source-discovery: no new untracked domain named this
+session (today's primaries came from already-swept arXiv/AxiomMath/OpenAI-GitHub channels).
+DORMANCY PROBES (3 trends at/past the 60-day first_seen line): M23-Galois (61d) — empty probe
+(only SEO/aggregator hits) → moved to `dormant`. Erdős unit-distance disproof (63d) — CAPTURE
+FAILURE resolved (Will Sawin's own same-day improvement, 2605.20579, never evidenced) → kept
+`seed`, last_evidence unchanged at the backfill date. Erdős-Szemerédi sum-product disproof (63d) —
+empty probe (one candidate, Garaev-Konyagin 2611.38975, judged off-theme) → moved to `dormant`.
+`capture-leak`: 595 distinct arXiv ids in TRENDS.md (up from 583 pre-session); spot-checked all 7
+of today's own new ids (2612.22493, 2612.25001, 2612.23456, 2612.21104, 2612.23930, 2605.20579,
+2612.23563), all properly captured as evidence/queue lines — continuing the standing
+triage-for-cost practice (now 14+ sessions). `observation_queue` now 321 items (soft cap ~40,
+deliberate long-standing over-cap, domain-cadence-expected per AGENTS.md; net unchanged — 1 item
+promoted out [Bartnik], 1 new item in [GWTC-6.0]). Convergence check: no new ≥3-group cluster found
+among queue items. README.md and SUMMARY.md regenerated in the same commit. AXIS FLOOR: Axis 1
+(pure mathematics): 5 new seed trends (Whitehead/Casacuberta-Dicks, Sacks's Embedding Conjecture,
+Stable Adams Conjecture, Beal's conjecture) — FLOOR MET, strongly. Axis 2 (theoretical &
+mathematical physics): 1 item routed (Bartnik's cosmological splitting conjecture, gr-qc/
+mathematical GR) — FLOOR MET, breaking a 2-session under-floor streak (12-14, 12-15). Axis 3
+(modern experimental/phenomenological physics): 1 item routed (GWTC-6.0, queued) — FLOOR MET;
+Experiments block fully re-swept this session (closing yesterday's flagged partial sweep). Axis 4
+(quantum foundations/QI): 0 items routed on new sub-themes (quant-ph title-triage found nothing
+landmark-shaped) — UNDER FLOOR, 2nd CONSECUTIVE occurrence (crosses the standing flag from
+yesterday's report; see today's report for the explicit weekly flag). Axis 5 (formalized
+mathematics, WATCH): lean4 v4.37.0/rocq 9.3.1 routine releases; THREE of today's five new trends
+carry independent Lean formalizations (Casacuberta-Dicks, Sacks's Embedding Conjecture, Stable
+Adams Conjecture) — noted, no new milestone queued beyond the trends themselves (watch-only per
+scope).

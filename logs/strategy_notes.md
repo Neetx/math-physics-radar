@@ -2487,3 +2487,23 @@ coding) this week. No redirection needed.
   if minor, coverage gap against the "every run does a FULL CHECK" rule — flag for tomorrow's run
   to resume the full AI-watch-lane + Experiments-block sweep, and for the weekly to decide whether
   a repeat of this pattern (heavy single-lane catch crowding out breadth) needs a procedural fix.
+- 2026-12-16 (daily) — Axis 4 (quantum foundations & QI) under floor for a 2ND CONSECUTIVE daily
+  (0 items routed both 12-15 and 12-16, despite full quant-ph title-triage both days) — crosses the
+  threshold the 12-15 daily explicitly flagged ("a 2nd consecutive axis-4 occurrence should be
+  flagged explicitly for the weekly"). Flagging now for W51: two sessions running, quant-ph's fresh
+  batches have contained nothing landmark-shaped on quantum foundations/information-as-physics
+  specifically (routine quantum-channel-capacity/entanglement-distillation papers) while axis 1 had
+  two exceptionally heavy days (5 new seed trends today alone). Likely the same axis-1-volume-
+  raises-the-bar pattern W50 already flagged under Amendment T, but axis 4 specifically has now
+  independently crossed its own 2-consecutive-occurrence threshold — worth the weekly's explicit
+  attention rather than folding silently into Amendment T's broader deliberation.
+- 2026-12-16 (daily) — Three DORMANCY PROBES resolved this session (M23-Galois, Erdős unit-distance
+  disproof, Erdős-Szemerédi sum-product disproof — all backfilled landmarks whose dormancy clock
+  runs from first_seen, all hit 61-63 days today). Two genuinely empty (M23-Galois,
+  Erdős-Szemerédi sum-product → both moved to `dormant`); one a capture failure (Erdős
+  unit-distance: Will Sawin's own same-day improvement, arXiv:2605.20579, had never been given its
+  own evidence line — captured, trend kept active). Noting for the record: this is now a recurring
+  pattern on the May-2026-dated AI-disclosure-wave backfills specifically (several of this radar's
+  backfilled trends cluster around the same Apr/May 2026 OpenAI "Ten Advances"-era wave) — worth a
+  future weekly checking whether the whole cluster should be probed together rather than
+  one-at-a-time as each happens to cross its own 60-day first_seen line.

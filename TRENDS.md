@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -8,6 +8,185 @@ Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concrete artifact.
 
 ## Active trends
+
+### Resolution of Whitehead's 1941 asphericity conjecture (and the consequent Casacuberta-Dicks conjecture)
+- stage: seed | confidence: medium | first_seen: 2026-12-16 | last_evidence: 2026-12-15
+- what: axis-1 DOMAIN-CADENCE LANDMARK — one of algebraic topology's oldest and most famous open
+  problems, J.H.C. Whitehead's 1941 asphericity conjecture (every connected subcomplex of an
+  aspherical 2-complex is itself aspherical), is PROVED outright by Bartholdi, Ionin, Kuzminskiy,
+  and Mikhailov via the solvability of nonsingular systems of equations over arbitrary groups. One
+  day later, Ivan Sadofschi Costa completes the related Casacuberta–Dicks conjecture (1992;
+  independently also posed by Aschbacher–Segev) — every finite-group action on a contractible
+  2-dimensional complex has a fixed point — explicitly USING the newly-proved Whitehead result as
+  one of three ingredients, with a Lean 4 formalization of the full argument. 85 years old and
+  genuinely celebrated beyond its own subfield (has its own Wikipedia page, a staple of standard
+  algebraic-topology courses, long listed among the most famous unsolved problems in low-dimensional
+  topology/combinatorial group theory) — clears the landmark bar outright; the near-immediate,
+  Lean-formalized Casacuberta–Dicks closure is a strong independent-engagement signal on top of
+  that. Unrefereed preprints — standard caution, though Bartholdi and Mikhailov are established,
+  credentialed group theorists/topologists (no AI-assistance disclosed in either abstract).
+- evidence:
+  - 2026-12-14 — https://arxiv.org/abs/2612.22493 — Bartholdi, Ionin, Kuzminskiy, Mikhailov, "On
+    the Whitehead asphericity conjecture": proves every map from a finite connected 2-complex with
+    vanishing first rational homology to a subcomplex of a contractible 2-complex is nullhomotopic,
+    resolving the conjecture. Abstract verified via arXiv API this session.
+  - 2026-12-15 — https://arxiv.org/abs/2612.25001 — Ivan Sadofschi Costa, "The Casacuberta-Dicks
+    conjecture": completes the proof that every finite-group action on a contractible 2-complex has
+    a fixed point, explicitly citing "Whitehead's asphericity conjecture, which was recently proved
+    by Bartholdi, Ionin, Kuzminskiy and Mikhailov" as one of three ingredients; Lean 4 formalization
+    at github.com/isadofschi/casacuberta-dicks. Abstract verified via arXiv API this session.
+- notes: 2026-12-16 (daily, seed creation): caught via today's fresh math.GT/math.AT
+  category-rotation title-triage batch (both titles directly name their conjectures). Genuinely one
+  of the oldest, most famous named open problems this ledger has tracked. The Casacuberta–Dicks
+  closure one day later, explicitly built on and Lean-verifying its logical dependence on the
+  Whitehead result, is the kind of rapid independent engagement the hype-skepticism rule looks for
+  even pre-referee. Watch for: a referee outcome on either paper, and any correctness objection
+  (none found this session).
+
+### Sacks's Embedding Conjecture shown independent of ZFC (Srinivasan; Lean 4 formalized)
+- stage: seed | confidence: medium | first_seen: 2026-12-16 | last_evidence: 2026-12-14
+- what: axis-1/axis-5 DOMAIN-CADENCE LANDMARK. Sacks's embedding conjecture (Gerald Sacks, 1963,
+  one of six founding conjectures in his book *Degrees of Unsolvability* — the only one of the six
+  that remained open) — every locally countable partial order of size at most the continuum embeds
+  into the Turing degrees — is shown to be INDEPENDENT of ZFC (via Sacks forcing), even restricted
+  to height three, assuming ZFC is consistent; the paper also proves unconditionally (in ZFC) a
+  positive embedding result for partial orders of cardinality at most the dominating number. The
+  independence proof is given an end-to-end Lean 4 formalization with no extra axioms — axis-5
+  overlap, a strong single-author vetting signal (same genre as this ledger's Lehmer/Verhoeff and
+  ζ(5)/Firsching precedents). 63 years old, explicitly framed (per openlogicproblems.com's "Open
+  Problems in Mathematical Logic" #21, checked via `tvly search` this session, not treated as a
+  primary) as the last of Sacks's own six still open — clears the long-standing prong; the Lean
+  formalization substitutes for independent-expert engagement under this ledger's existing
+  single-author-plus-formalization precedent. Unrefereed preprint — standard caution; single
+  author, no outside engagement yet.
+- evidence:
+  - 2026-12-14 — https://arxiv.org/abs/2612.23456 — Keshav Srinivasan, "Sacks's Embedding
+    Conjecture is independent of ZFC": proves independence (even at height three) via Sacks
+    forcing, with an end-to-end Lean formalization (no extra axioms), plus an unconditional ZFC
+    embedding result for partial orders of cardinality at most the dominating number. Abstract
+    verified via arXiv API this session.
+- notes: 2026-12-16 (daily, seed creation): caught via today's fresh math.LO category-rotation
+  title-triage batch. Watch for: referee/community reaction from computability-theory specialists,
+  and independent re-verification of the Lean proof.
+
+### Proof of Bartnik's cosmological splitting conjecture (1988) — two independent approaches within days
+- stage: seed | confidence: medium | first_seen: 2026-12-16 | last_evidence: 2026-12-15
+- what: axis-2 DOMAIN-CADENCE LANDMARK, PROMOTED from `observation_queue` (queued 2026-12-15, below
+  bar at one group) now that a SECOND, fully independent proof has appeared via a completely
+  different method within two days. Robert Bartnik's 1988 cosmological splitting conjecture (a
+  rigidity statement for the cosmological Hawking–Penrose singularity theorem: a globally
+  hyperbolic spacetime with compact Cauchy hypersurfaces, timelike geodesically complete,
+  satisfying the timelike convergence condition, splits isometrically as a line times a compact
+  Riemannian manifold) is proved by Minguzzi, Ohanyan, and Takahashi via a Cauchy-Busemann-function/
+  null-splitting argument; two days later Afiny Akdemir gives an entirely independent proof, in
+  arbitrary finite spatial dimension, via an "optical" reformulation of Jang's equation. VETTING
+  CONTEXT: lead co-author Ohanyan had previously posted and WITHDRAWN an earlier claim of the same
+  resolution (arXiv:2606.03873) — the Dec-13 paper is a corrected, expanded, co-authored version,
+  not a first attempt; this history argues for caution even with the new independent corroboration.
+  38 years old — clears long-standing; genuinely independently engaged (two distinct authors/
+  methods within days) — clears the second landmark prong too. Unrefereed preprints — standard
+  caution.
+- evidence:
+  - 2026-12-13 — https://arxiv.org/abs/2612.21104 — Minguzzi, Ohanyan, Takahashi, "Proof of
+    Bartnik's cosmological splitting conjecture": via a focusing theorem for null fronts without
+    null completeness and a variant of Galloway's null splitting theorem. Abstract + authors
+    verified via arXiv API this session.
+  - 2026-12-15 — https://arxiv.org/abs/2612.23930 — Afiny Akdemir, "Optical Resolution of
+    Bartnik's Cosmological Splitting Conjecture": an independent proof in arbitrary finite spatial
+    dimension via an optical formulation of Jang's equation. Abstract verified via arXiv API this
+    session.
+- notes: 2026-12-16 (daily, PROMOTION from queue): the queue item created 2026-12-15 (below bar at
+  one group) is promoted today after Akdemir's fully independent, differently-methoded proof
+  appeared — the convergence bar (an independent second group + artifact) is met within 2 days of
+  the first claim. CONTEXT found via a direct search on Ohanyan's name this session: his own
+  earlier 2026-06 claim of this exact result (arXiv:2606.03873) was withdrawn — the current
+  Minguzzi-Ohanyan-Takahashi paper supersedes it with co-authors and a different null-splitting
+  route; flagged for caution, not held against the new paper mechanically. A prior CONDITIONAL
+  structural result toward this conjecture by the same E. Minguzzi (arXiv:2610.17092, 2026-10-12,
+  already on `observation_queue`) is the direct precursor to this resolution — left in the queue as
+  historical record, cross-referenced there. Watch for: referee/community reaction, and any
+  correctness objection given the withdrawn-prior-attempt history.
+
+### Resolution of the (p-local) stable Adams conjecture (Kitchloo; Lean-certified by AxiomMath)
+- stage: seed | confidence: medium | first_seen: 2026-12-16 | last_evidence: 2026-12-10
+- what: axis-1/axis-5 DOMAIN-CADENCE LANDMARK, closing a 45+-year error saga. Frank Adams posed the
+  Adams conjecture in 1963; Quillen and Sullivan proved the ordinary (unstable) form around 1970.
+  The STABLE form proved far harder: Seymour's 1977 proof was withdrawn, Friedlander's 1977/1980
+  proof stood for ~40 years until a referee found the symmetry it relied on does not preserve
+  orientation; a 2022 Bhattacharya-Kitchloo *Annals of Mathematics* repair attempt was itself
+  retracted in 2025 after Friedlander found further gaps. Nitu Kitchloo (Johns Hopkins) now proves
+  the p-local stable Adams conjecture (for any two distinct primes p, q) in a self-contained paper
+  explicitly correcting "the sequelae of incorrect results" in both the Friedlander and
+  Bhattacharya-Kitchloo literature. INDEPENDENT VETTING SIGNAL, the strongest on this ledger for a
+  human-authored (non-AI) proof: the paper was Lean-certified by AxiomProver (AxiomMath's AI
+  system, directed by Ken Ono and Dean Cureton) — ~7,871 files, ~1.17M lines, built largely from
+  scratch (spectra, Γ-spaces, étale homotopy types, the Picard spectrum were all missing from
+  Mathlib), flagging 8 real issues (7 unstated hypotheses + 1 small fix) in Kitchloo's own
+  manuscript before passing on Lean's three standard axioms; Kitchloo independently rebuilt and
+  verified the Lean build himself on an ordinary laptop (35,299 steps, ~3h26m). 63 years old (from
+  Adams's 1963 conjecture; the stable form itself ~49 years old from Seymour/Friedlander 1977) and
+  genuinely celebrated (one of algebraic topology's most famous results, tightly linked to K-theory
+  and the image-of-J; its 40-year stable-form error history is itself well documented in the
+  literature) — clears the landmark bar; the AxiomMath Lean audit (an independent group finding and
+  the author fixing real gaps, not a rubber stamp) is a materially stronger vetting signal than a
+  self-formalization.
+- evidence:
+  - 2026-12-10 — https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf
+    — Nitu Kitchloo, "The p-local stable Adams conjecture": proves the conjecture for any two
+    distinct primes p, q via graded topological/algebraic permutative categories and the fracture
+    square; corrects errors in Friedlander [F] and Bhattacharya–Kitchloo [BhK]. PDF opened directly
+    and read (`pdftotext`) this session; confirms "This version has been Lean certified by Axiom
+    Math" in its own abstract.
+  - 2026-12 (undated on the page, accessed 2026-12-16) — https://axiommath.ai/research/a-50-year-tangle-in-topology-is-resolved/
+    — AxiomMath's own announcement: AxiomProver's independent Lean 4 formalization (~7,871 files,
+    ~1.17M lines), flagging 7 unstated hypotheses + 1 small fix in Kitchloo's manuscript, Kitchloo's
+    own independent laptop rebuild (35,299 steps, ~3h26m, Lean's 3 standard axioms only). Opened
+    directly via `WebFetch` this session.
+- notes: 2026-12-16 (daily, seed creation): caught via the AxiomMath blog sweep (AI-watch lane),
+  which named the underlying Kitchloo manuscript without a direct link — located via the author's
+  own JHU institutional page (predictable path, same access pattern as the cims.nyu.edu/Buckmaster
+  precedent). Older background (Friedlander's own 2023/2026 papers on the stable Adams conjecture,
+  arXiv:2310.14425 and arXiv:2608.23797, and the 2018 Bhattacharya-Kitchloo erratum,
+  arXiv:1803.11014) are NOT independently re-opened this session (time-budget) — cross-referenced
+  for context only. Watch for: a referee outcome on Kitchloo's paper, and whether Friedlander
+  himself comments on this version.
+
+### OpenAI's claimed proof of Beal's conjecture (with a new proof of Fermat's Last Theorem, and the Erdős–Mollin–Walsh conjecture)
+- stage: seed | confidence: low | first_seen: 2026-12-16 | last_evidence: 2026-12-14
+- what: axis-1 AI-WATCH-LANE claim, part of the already-tracked OpenAI mass-disclosure collection
+  trend's Dec-14 batch (family 385, 4 manuscripts), promoted to its own seed trend given Beal's
+  conjecture's exceptional public and professional fame — Andrew Beal's 1993 conjecture (if
+  A^x+B^y=C^z with A,B,C,x,y,z positive integers and x,y,z>2, then A,B,C share a common prime
+  factor) carries a long-standing $1 million (originally $5,000, raised repeatedly) prize
+  administered by the American Mathematical Society, making it one of the most widely publicized
+  open conjectures in number theory. OpenAI's internal model claims a proof via a further extension
+  of its "arithmetic tensor geometry" framework (the same machinery behind the already-tracked
+  abc/Vojta/Schanuel-Leopoldt-Mumford-Tate Dec-12 batch), stated to give a NEW proof of Fermat's
+  Last Theorem as a corollary, and to separately settle the Erdős–Mollin–Walsh conjecture on three
+  consecutive powerful integers (posed 1993). HEAVIEST hype-skepticism caution — wholly
+  AI-generated, unrefereed, zero independent human engagement yet (2 days old), and this is now the
+  SECOND of OpenAI's "arithmetic tensor geometry" claims (after abc/Vojta/Schanuel) to target an
+  extremely famous problem in rapid succession — track the vetting outcome, not the mathematics.
+- evidence:
+  - 2026-12-14 — https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+    — OpenAI, "Beal's conjecture and primes of order three" (family 385): claims a full proof of
+    Beal's conjecture via arithmetic tensor geometry, stated to give a new proof of Fermat's Last
+    Theorem as a corollary. Confirmed via `history.md`'s Dec-14 entry (opened directly via
+    `raw.githubusercontent.com` this session); the manuscript PDF itself not separately opened this
+    session (time-budget).
+  - 2026-12-14 — https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf
+    — OpenAI, "The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions" (family 385):
+    claims a resolution of the 1993 Erdős–Mollin–Walsh conjecture via the same framework, with
+    applications to the positive Nagell–Ljunggren equation and the signed Catalan equation over the
+    rationals. Confirmed via `history.md`'s Dec-14 entry this session.
+- notes: 2026-12-16 (daily, seed creation/promotion): caught via today's `github.com/openai/math`
+  `history.md` re-check (AI-watch lane). Per the precedent set 2026-12-14/15 for the abc/Vojta/
+  Schanuel-Leopoldt-Mumford-Tate Dec-12 batch, an individually famous named conjecture inside a
+  batch producer's disclosure is promoted straight to its own seed trend rather than left in the
+  parent collection trend's prose; the two companion manuscripts in the same family (Simultaneous
+  adelic comparison; Absolute spectral height inequalities) are narrower/technical and remain
+  folded into the parent OpenAI mass-disclosure trend, not separately queued. Watch for: ANY
+  independent expert engagement, a referee outcome, or a correctness objection.
 
 ### Ramsey-number lower-bound breakthroughs (extremal combinatorics)
 - stage: dormant | confidence: medium | first_seen: 2026-07-03 | last_evidence: 2026-10-05
@@ -2059,6 +2238,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Unit Distances": the original AI-generated construction; title/abstract verified via `tvly
     search` this session (original announcement: "An OpenAI model has disproved a central conjecture
     in discrete geometry," openai.com).
+  - 2026-05-20 — https://arxiv.org/abs/2605.20579 — Will Sawin, "An explicit lower bound for the
+    unit distance problem": an independent, same-day human improvement giving an explicit δ=0.014
+    (at least n^1.014 unit-distance pairs) — a further author beyond the 9-person "Remarks" digest
+    above, engaging with and sharpening the construction's own quantitative content. Abstract +
+    author verified via arXiv API this session.
 - notes: 2026-10-14 (daily, seed creation, CAPTURE-LEAK CLOSURE): both primaries pre-date this
   session by ~5 months; backfilled now per the capture-leak reconciliation rule (a primary named in
   another trend's notes-prose without its own evidence/queue line). Directly upstream of the next new
@@ -2072,9 +2256,18 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     created/backfilled trend's dormancy clock runs from when THIS LEDGER started tracking it, not
     from the backlog artifact's own date — NOT a dormancy case. This note exists so a future session
     does not mechanically read the raw day-count and misfire an archive action.
+  - 2026-12-16 (daily, DORMANCY PROBE, capture failure resolved — NOT dormant): first_seen hits 63
+    days today (dormancy clock = first_seen for this BACKFILLED landmark). Probed via `tvly search`
+    and a direct arXiv author search (Sawin, Naslund) — found a genuine capture failure: Will
+    Sawin's own same-day improvement (evidence above, 2605.20579) had never been given its own
+    evidence line. A secondary (non-primary) source also names a further, later improvement by Eric
+    Naslund to exponent 1.043 (~October 2026, said to be mostly Lean-checked) — NOT located on
+    arXiv or elsewhere this session (no URL invented per the hard rule); flagged as a chase item for
+    a future session. The Sawin capture is enough to keep this trend active — NOT moved to
+    `dormant`. Stage held `seed`/medium.
 
 ### Disproof of the Erdős–Szemerédi sum-product conjecture (Bloom–Sawin–Schildkraut–Zhelezov)
-- stage: seed | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-27
+- stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-27
 - what: axis-1 DOMAIN-CADENCE LANDMARK, BACKFILLED CAPTURE-LEAK CLOSURE, HUMAN-AUTHORED (no AI
   involvement, no hype-skepticism caveat needed). The sum-product conjecture (Erdős–Szemerédi) —
   that for any finite $A\subset\mathbb{R}$, $\max(|A+A|,|AA|)$ must be close to $|A|^2$ — is
@@ -2099,6 +2292,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     dormancy clock for this BACKFILLED landmark runs from first_seen (2026-10-14, 3 days ago), not
     from the raw `last_evidence` (2026-05-27, nominally 143 days old) — NOT a dormancy case. Logged
     so a future session does not mechanically misfire an archive action on the raw day-count.
+  - 2026-12-16 (daily, DORMANCY PROBE → dormant): first_seen hits 63 days today, crossing the
+    60-day line. Probed via `tvly search` and a direct arXiv abstract search for "sum-product
+    conjecture" + Erdős — the only candidate follow-up found (Garaev–Konyagin, "Few sums of many
+    products," arXiv:2611.38975, 2026-11-28) addresses a related but distinct sumset-growth
+    question, not this trend's own "what is the optimal exponent" open question, and does not cite
+    or engage the Bloom–Sawin–Schildkraut–Zhelezov disproof — judged off-theme, not folded in as
+    evidence. Genuinely empty probe for this trend's own sub-theme → moved to `dormant`. Re-check at
+    the 120-day archive line (~2027-02-13) or sooner if a genuine follow-up on the optimal exponent
+    appears.
 
 ### First detection of the rotational kinematic Sunyaev–Zel'dovich effect (Goldstein–Hill)
 - stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
@@ -2207,7 +2409,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     `dormant`. Confidence held `medium`.
 
 ### M23 realized as a Galois group over Q, completing the inverse Galois problem for sporadic groups (Huang–Jackson–Lee–Poonen–Pries–Zhang)
-- stage: seed | confidence: high | first_seen: 2026-10-16 | last_evidence: 2026-08-09
+- stage: dormant | confidence: high | first_seen: 2026-10-16 | last_evidence: 2026-08-09
 - what: axis-1 DOMAIN-CADENCE LANDMARK, BACKFILLED CAPTURE-LEAK CLOSURE (same class as the GW231123
   and Abel Prize backfills) — completes a ~40-year program: 25 of the 26 sporadic finite simple
   groups were realized as Galois groups over ℚ by the late 1980s via rigidity methods (Thompson,
@@ -2251,6 +2453,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     algebra system). Minor corroborating detail, not new mathematical content; not yet a dormancy
     case (59, not 60+, days) so stage held at `seed`/`high`. `cairn-commons.com` staged in
     SOURCES.md as a candidate axis-1 status-tracking source (1 sighting).
+  - 2026-12-16 (daily, DORMANCY PROBE → dormant): first_seen hits 61 days today, crossing the
+    60-day domain-cadence line (dormancy clock runs from first_seen for this BACKFILLED landmark,
+    per the standing precedent). Probed via `tvly search "Mathieu group M23 Galois group over Q
+    inverse Galois problem Poonen"` — only SEO/aggregator hits (yaycoolstuff.com, isitsolved.com,
+    handwiki.org), none a primary or independent-expert engagement; per the hard rules these do not
+    count as evidence or as breaking the probe's emptiness. Genuinely empty probe → moved to
+    `dormant`. Re-check at the 120-day archive line (~2027-02-13) or sooner if independent
+    verification/citation of the M23 construction appears.
 
 ### First evidence that X(2370) is dominantly a glueball (BESIII Collaboration)
 - stage: dormant | confidence: medium | first_seen: 2026-10-17 | last_evidence: 2026-09-01
@@ -5049,6 +5259,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-15 — LIGO-Virgo-KAGRA Collaboration, "GWTC-6.0: Observations Up to the End of the Fourth
+  LIGO-Virgo-KAGRA Observing Run" — https://arxiv.org/abs/2612.23563 — the catalog's sixth release:
+  100 new compact-binary-coalescence candidates (O4c, through 2025-11-18), 67 with detailed source
+  properties, bringing the cumulative GWTC total to 490 transients with $p_\mathrm{astro}\ge0.5$.
+  Includes GW250207_115645 (SNR 68.9), the SECOND LOUDEST gravitational-wave signal observed to
+  date. Companion papers same batch: "GWTC-6: Constraints on the Cosmic Expansion Rate and Modified
+  Gravitational-Wave Propagation" and an Open Data release. Abstract + authors verified via arXiv
+  API this session (gr-qc fresh-batch triage). Below the landmark bar for now (a periodic catalog
+  update, not itself first-of-kind — the already-tracked GW231123/GWTC-5.0 entries cover the
+  "most massive"/record-setting individual events) — watch for whether GW250207_115645 or any
+  other O4c candidate draws its own dedicated follow-up analysis the way GW231123 did.
 - 2026-12-11 — Jason Fang, Jason Bell, "A counterexample to Jacobson's conjecture" —
   https://arxiv.org/abs/2612.17947 — constructs a left-and-right noetherian complex algebra whose
   Jacobson radical has nonzero intersection of its powers, disproving Jacobson's 1956 conjecture (a
@@ -5059,14 +5280,6 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   title-triage). Below the landmark bar for now (long-standing but not yet shown to be celebrated
   beyond ring theory, and no independent expert engagement yet — posted 4 days ago) — watch for
   commentary/promotion.
-- 2026-12-13 — Minguzzi, Ohanyan, Takahashi, "Proof of Bartnik's cosmological splitting conjecture"
-  — https://arxiv.org/abs/2612.21104 — proves Bartnik's conjecture that a globally hyperbolic
-  spacetime with compact Cauchy hypersurfaces, timelike geodesically complete and satisfying the
-  timelike convergence condition, splits isometrically as a line times a compact Riemannian
-  manifold — a long-standing mathematical-GR splitting-theorem problem, same genre as this ledger's
-  already-tracked (now dormant) spacetime Penrose conjecture. Opened directly via the arXiv API
-  this session (gr-qc title-triage). Below the landmark bar for now (fresh, 2 days old, no outside
-  engagement found yet) — watch for commentary/promotion.
 - 2026-12-10 — Brück, Miller, Piterman, "Counterexamples to Rognes' connectivity conjecture" —
   https://arxiv.org/abs/2612.16744 — disproves a 1990s John Rognes algebraic-K-theory conjecture
   (common-basis-complex connectivity) for 15 Euclidean rings of integers of quadratic number
@@ -5841,7 +6054,9 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   conjecture for timelike-complete spacetimes satisfying the timelike convergence condition: shows
   any counterexample must contain a specific causally-convex "cosmological wall" structure; not a
   resolution. Axis 2/3 (gr-qc). Abstract + author verified via direct arXiv page fetch this
-  session.
+  session. SUPERSEDED 2026-12-16: the same E. Minguzzi (with Ohanyan, Takahashi) posted a full
+  resolution 2026-12-13, now promoted to its own seed trend ("Proof of Bartnik's cosmological
+  splitting conjecture") — this precursor item kept here as historical record, not duplicated.
 - 2026-11-19 — Xiyu Hu, "A One-Sided Liouville Theorem and a Critical Sparse-Support Inverse
   Theorem for Discrete Harmonic Functions" — https://arxiv.org/abs/2611.25952 — answers an open
   question of Buhovsky, Logunov, Malinnikova, and Sodin (Duke Math. J. 171 (2022), Remark 1.4): a
@@ -7376,6 +7591,15 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-10 (shelf-added 2026-12-16) — [The p-local stable Adams conjecture](https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf) —
+  Nitu Kitchloo closes a 63-year-old, 45-year-error-ridden saga (Adams 1963; Seymour's proof
+  withdrawn; Friedlander's 1980 proof flawed; a 2022 Annals repair retracted 2025); independently
+  Lean-certified by AxiomMath's AxiomProver, which built the needed theory from scratch and caught
+  8 real issues in the manuscript before passing.
+- 2026-12-14 (shelf-added 2026-12-16) — [On the Whitehead asphericity conjecture](https://arxiv.org/abs/2612.22493) —
+  Bartholdi, Ionin, Kuzminskiy, and Mikhailov resolve one of algebraic topology's oldest and most
+  famous open problems (Whitehead, 1941); a day later Sadofschi Costa's Lean-formalized resolution
+  of the Casacuberta–Dicks conjecture builds directly on it.
 - 2026-12-14 (shelf-added 2026-12-15) — [A motivated explanation of the negative solution to the
   invariant subspace problem](https://arxiv.org/abs/2612.21477) — Terence Tao's own technical
   exposition of the
