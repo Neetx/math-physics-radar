@@ -1,7 +1,8 @@
-# Math-Physics Radar — 2026-12-16
+# Math-Physics Radar — 2026-12-17
 
-- **New trend** · [Whitehead's asphericity conjecture](TRENDS.md#resolution-of-whiteheads-1941-asphericity-conjecture-and-the-consequent-casacuberta-dicks-conjecture) — Whitehead's 1941 conjecture proved; Casacuberta–Dicks conjecture resolved a day later.
-- **New trend** · [Stable Adams conjecture](TRENDS.md#resolution-of-the-p-local-stable-adams-conjecture-kitchloo-lean-certified-by-axiommath) — Kitchloo proves it, closing a 45-year error history; Lean-certified by AxiomMath.
-- **New trend** · [Sacks's Embedding Conjecture](TRENDS.md#sackss-embedding-conjecture-shown-independent-of-zfc-srinivasan-lean-4-formalized) — shown independent of ZFC, with an end-to-end Lean formalization.
-- **New trend** · [Bartnik's cosmological splitting conjecture](TRENDS.md#proof-of-bartniks-cosmological-splitting-conjecture-1988--two-independent-approaches-within-days) — proved by two independent groups within two days.
-- **New trend** · [OpenAI's Beal's conjecture claim](TRENDS.md#openais-claimed-proof-of-beals-conjecture-with-a-new-proof-of-fermats-last-theorem-and-the-erdsmollinwalsh-conjecture) — claims a proof, plus a new Fermat's Last Theorem proof (claim).
+- **New trend** · [Alpöge–Claude arithmetic-geometry cluster](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) — 41 Lean theorems (abc, Vojta, Zilber–Pink, effective Mordell...) now proved and independently verified, but the released Lean source was found obfuscated (claim).
+- **Stage** · [OpenAI's abc conjecture claim](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) confidence medium → high — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/): an independent multi-kernel Lean audit confirms every checked theorem.
+- **New trend** · [A claimed proof of the Twin Prime Conjecture](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) — a single-author preprint claims full resolution (claim).
+- **New trend** · [Brocard–Ramanujan conjecture](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398) — a 150-year-old problem resolved with a complete Lean 4 proof.
+- **New trend** · [A new bright trans-Neptunian dwarf-planet candidate](TRENDS.md#a-new-bright-trans-neptunian-dwarf-planet-candidate-tess-tno-2-independently-found-by-an-mit-team-and-by-a-claude-assisted-search) — found independently by an MIT team and a Claude-assisted archival search.
+- **Study pick** · [Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture](https://arxiv.org/abs/2612.24357) — Akbulut, Akhmedov & Yildiz build new mathematics directly on the Alpöge–Claude construction.

@@ -2372,3 +2372,35 @@ Read only what a decision needs; this file is not part of a run's default read.
   further items not individually read. None independently opened/verified this session beyond
   title/abstract snippet shown in the RSS feed; no referee/human-review signal disclosed on any
   item.
+
+## 2026-12-17 — hexagonmath.org daily batch (BATCH PRODUCERS)
+~40-item same-day `/rss/all` batch (hexagon ids ≈2612.03090–2612.03219), triaged by title/
+abstract. Four items individually picked for `observation_queue` (balanced colouring conjecture of
+Erdős and Gyárfás; Banach-space norm-attaining-operators question; Heisenberg-manifold/Wang's
+d-domination question; the mean-curvature-flow tangent-flow-uniqueness claim — see
+`observation_queue`), none promoted to a trend. Remainder bundled here without individual read:
+"Directed Shortest Paths and Minimum-Cost Arborescences with Integer Weights in O(m log log log n)
+Time," "Spectral Height Bounds for Goormaghtigh's Conjecture and Powerful Repunits," "Tight Space
+Bounds for Realizability Testing under Ticketed Unlearning," "A geometric formula for suprema of
+decoupled Gaussian chaoses," "Word Probabilities and Joint Distributions on Finite Groups,"
+"Explicit Complete Classification of Rational Preperiodic Points of z^d+c and Tower-Free Spectral
+Height Bounds," "False-name splitting in weighted voting games: the Gafni–Lavi–Tennenholtz
+conjecture...," "Noise Testing and Binary PAC Learning under Arbitrary Families of Marginals," "Easy
+categories for the quantum mathematician," "An improved cubic centering-gap bound for symmetric
+decagons," "Arbitrarily Large Strong Sibling Families of Finite p-Groups," "Entropy tensorisation
+from random restrictions," "Spectral Height Bounds for Kummer Shifts: Brocard's Problem, Erdős
+Problems #936 and #977, and Powerful Neighbours," "Primes With One Omitted Digit In Base Nine,"
+"Tuza's Conjecture for Split Graphs," "Bundle caps and exceptional goods in envy-free allocation up
+to any good," "The log-periodic correction for matrix corona inverses," "Dimensions of Varieties of
+Plane Keller Maps," "Scalar Split-Potential Dual Sonin-Polya Theory...," "Structural obstructions to
+Latin-square Gram matrices...," "Quasilocal boundary charges from open-chain transfer matrices,"
+"Exact Direct-Sum Defects... for the Planar Cut-Rank Integral on the Regular Hexagon," "Twenty-two
+illuminating directions for centrally symmetric convex bodies in R^4," "Peaceable Queens on Even
+Squares," "The Cost of a Missing Stable Pair," "Linear independence of Lambert sums over power
+classes," "Periodic packets and channel counts in the Witt transfer for effective abc," "Sparse
+Halves of Graphs Homomorphic to the Clebsch Graph," "An improved upper bound on the packing density
+of regular tetrahedra," "The Binyamini–Novikov Conjecture on the Modular j-Function," "Deterministic
+recovery of a stabilizer state from its label code," "The Ptolemaic and CAT(0) edge sums of the
+line graph of the Petersen graph are 64/3," "Finite Homomorphism Tests for Group Extensions...,"
+"Pivot Gray Codes for Spanning Trees," "Unbounded Distance Degradation in Fixed-Degree Covers of
+Bivariate Bicycle Quantum Codes." None independently opened/verified this session beyond title.

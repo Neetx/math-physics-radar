@@ -2507,3 +2507,32 @@ coding) this week. No redirection needed.
   backfilled trends cluster around the same Apr/May 2026 OpenAI "Ten Advances"-era wave) — worth a
   future weekly checking whether the whole cluster should be probed together rather than
   one-at-a-time as each happens to cross its own 60-day first_seen line.
+- 2026-12-17 (daily) — Axis 2 (theoretical & mathematical physics) under floor for the first time in
+  several sessions (0 items routed on new sub-themes; hep-th/gr-qc title-triage found nothing
+  landmark-shaped), while axis 1 had an exceptionally heavy day (3 new seed trends plus two
+  confidence-raising updates on existing major claims, driven by the Alpöge/Anthropic arithmetic-
+  geometry story breaking). Not escalated — a single under-floor occurrence following several
+  consecutive met floors, consistent with AGENTS.md's domain-cadence note that a heavy single-axis
+  day can mechanically crowd out others; watch for a 2nd consecutive occurrence.
+- 2026-12-17 (daily) — Today's central development: Levent Alpöge's (Anthropic) 2026-12-07
+  statements-only tarball (41 Lean theorem statements, all `sorry`, covering the abc conjecture,
+  Vojta's conjecture, Zilber-Pink, effective Mordell/Faltings/Roth/Shafarevich/Subspace, Szpiro,
+  Serre uniformity, extended RH, among others) turned out NOT to stay statements-only — full Lean
+  proofs for all 41 were released 2026-12-12, independently verified (all checks pass, standard
+  axioms only) by Andrew Sutherland (MIT), but the released Lean source was found to have every
+  identifier systematically replaced with meaningless codes, drawing a pointed AGMAI statement
+  (2026-12-15) and Hacker-News-amplified community criticism. This directly contradicts the
+  2026-12-14 daily's own "ending the standing daily re-check" conclusion that the tarball was
+  "always statements-only, by design" — that conclusion was correct as of 12-14 but became stale
+  within 48 hours; worth the weekly considering whether a standing instruction to re-check a
+  "settled" AI-disclosure conclusion after some interval (not just when a new lane surfaces it) is
+  warranted, since this was caught only via an incidental community-pulse chase (a Peter Woit blog
+  comment → Baez's blog → the Sutherland verification pages), not a routine re-check of the Alpöge
+  trend itself.
+- 2026-12-17 (daily) — Two AI-watch-lane sources showed access friction this session worth a
+  closer look if it recurs: axiommath.ai/research's index-listing fetch returned empty (1st
+  occurrence, not yet heal-owed); icarm.io/feed returned several items (Leiden Declaration
+  endorsement, a Milestones workshop, a Quanta mention, a Zulip-home item, a JMM-2026 reminder) that
+  were not individually dated/verified against the feed's own pubDates this session (time-budget) —
+  flag for next session to confirm whether these are genuinely new or a stale re-fetch artifact
+  before treating any of them as a fresh catch.

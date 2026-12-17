@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -8,6 +8,89 @@ Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concrete artifact.
 
 ## Active trends
+
+### Alpöge–anonymous–Claude's arithmetic-geometry proof cluster: abc, Vojta, Zilber–Pink, effective Mordell/Faltings/Roth/Shafarevich/Subspace, Szpiro, Serre uniformity, extended RH (41 statements, now Lean-proved; obfuscated-code controversy)
+- stage: seed | confidence: medium | first_seen: 2026-12-17 | last_evidence: 2026-12-16
+- what: axis-1 LANDMARK CLUSTER, the largest-magnitude development yet on this ledger's standing
+  Alpöge/Anthropic/Claude thread. On 2026-12-07 Levent Alpöge (Anthropic/Harvard) tweeted, "a couple
+  days after GRH," that he and an anonymous colleague had obtained 41 further results "heavily
+  heavily using Claude" — headlined by the ABC CONJECTURE (Masser–Oesterlé, 1985) and Vojta's
+  conjecture — but released only bare Lean theorem STATEMENTS (`statements_only.tar.gz`, every proof
+  body `sorry`), already tracked on the companion RH/GRH trend and `observation_queue`. This trend
+  records what has happened SINCE: on 2026-12-12 (the same week OpenAI released its own, independent
+  abc/Vojta/Schanuel cluster — see those trends below) Alpöge's team released 14 tarballs of ACTUAL
+  Lean PROOFS for all 41 statements, via GitHub. Andrew Sutherland (MIT — the same independent
+  verifier who audited the RH/GRH claim) ran the full comparator/multi-kernel protocol on EVERY
+  statement: all 41 published statements (59 theorems across 56 proof files, 100,327 modules,
+  14,579,190 lines of Lean on top of Mathlib) PASS all eight checks (two kernel-comparator pairs,
+  Lean's default and paranoid kernels, nanoda, con-leche, con-ron, lake comparator) plus full
+  whole-closure kernel replays by both Lean's own kernel and lean4lean — every target depends only
+  on Lean's three standard axioms. The 41 statements include, beyond the abc conjecture itself:
+  Vojta's conjecture (as `BombieriLangConjecture`/`UniformBombieriLang`), the Zilber–Pink conjecture
+  (`ZilberPinkConjecture`/`ZilberPinkHeights`), EFFECTIVE forms of Mordell's conjecture/Faltings'
+  theorem, Roth's theorem, the Shafarevich conjecture, and the Subspace theorem, the Szpiro
+  conjecture (sharp and ordinary forms), Serre's uniformity question for Galois representations on
+  elliptic curves, the extended Riemann hypothesis, the Erdős–Szemerédi sum-product-type bound,
+  the Fueter–Pólya conjecture, the torsion conjecture for elliptic curves, and the Lang–Silverman
+  height conjecture — collectively one of the largest, most famous single batches of number-theory/
+  arithmetic-geometry conjectures this ledger has ever logged, independently Lean-kernel-verified in
+  one pass. MAJOR INTEGRITY CONTROVERSY, not a correctness finding: the Lean source Alpöge's team
+  released was found to have every identifier systematically replaced by meaningless codes (e.g. a
+  central structure literally named `v746865 extends w058570`; file names like `P/M32461.lean`) —
+  reported on the Lean Zulip by Sutherland himself and amplified via Hacker News ("Anthropic releases
+  intentionally obfuscated Lean proofs for claimed statements," ~27 points). Sutherland's own team
+  produced a "readable edition" (manually/AI-assisted renaming 2,193 declarations, 282,317 total
+  codes) to make the verification humanly navigable at all. Alpöge's own public response (on X) was
+  widely read as evasive/non-responsive to the obfuscation question. AGMAI (the IAS advisory group,
+  already tracked) issued a pointed Dec 15 statement, "On Transparency and Accountability for Results
+  Obtained with Internal Models," calling the obfuscation and the general announce-on-social-media/
+  withhold-then-release pattern "basic standards of scientific communication" failures, and called on
+  Anthropic to release unobfuscated Lean source, a natural-language account, and model/prompt/resource
+  details — none of which exist publicly as of this session. HEAVIEST hype-skepticism caution:
+  despite the strong Lean-kernel-pass signal (the same evidentiary class this ledger weighs heavily
+  for the RH/GRH claim), there is STILL no human-digested account of why any of these 41 proofs work,
+  no independent check that the formal STATEMENTS faithfully capture the informal conjectures, and now
+  an unexplained, criticized obfuscation practice that itself raises provenance/trust questions
+  distinct from mathematical correctness.
+- evidence:
+  - 2026-12-07 — https://alpo.ge/statements_only.tar.gz — Alpöge's original X-announced tarball: 41
+    Lean files, every proof `sorry`, statements only. Already evidenced on the companion RH/GRH
+    trend; re-cited here as this cluster's own point of origin.
+  - 2026-12-12 (tarballs received; found via this session's community-pulse chase) —
+    https://github.com/AndrewVSutherland/alpoge-anon-claude — Sutherland's "readable edition"
+    repository: the original 14 tarballs (`original/`) alongside a de-obfuscated, renamed edition
+    (`projects/`) of all 15 Lean projects. Opened directly via `curl`/`WebFetch` this session.
+  - 2026-12-16 (page "last updated 2026-12-16 16:08 UTC") —
+    https://math.mit.edu/~drew/alpoge-anon-claude/ — Sutherland's own verification-status page:
+    states plainly "All checks have finished," all 41 published statements proved and passing all
+    eight checks plus full kernel replays; documents the obfuscation (identifier/file renaming) and
+    the de-obfuscation work needed to make the source navigable. Opened and read directly this
+    session.
+  - 2026-12-15 — https://agmai.org (section "On Transparency and Accountability for Results Obtained
+    with Internal Models") — AGMAI's statement, naming Anthropic specifically, describing the
+    informal-social-media announcement, the withheld-then-obfuscated-release pattern, and making
+    four concrete recommendations (unobfuscated Lean source; a natural-language account; model/
+    prompt/resource disclosure; future results accompanied by proofs in scholarly repositories).
+    Opened directly via `curl`/`WebFetch` this session.
+  - 2026-12-14 (Hacker News discussion, ~27 points, 20 comments; found via community pulse) —
+    https://news.ycombinator.com/item?id=50897003 ("Anthropic releases intentionally obfuscated Lean
+    proofs for claimed statements") — community discussion quoting the Lean Zulip thread verbatim
+    (the `v746865`/`w058570`-style renamed identifiers) and Alpöge's own X reply; intake-level
+    corroboration of the obfuscation finding, not itself a primary (the primary is Sutherland's page
+    and repo above). Opened directly via `tvly extract` this session.
+- notes: 2026-12-17 (daily, seed creation): this closes out, in dramatic fashion, the "ending the
+  standing daily re-check" note the 2026-12-14 daily attached to the RH/GRH trend (which had
+  concluded the Dec 7 tarball was "always statements-only, by design") — the statements did NOT stay
+  statements-only; full proofs materialized five days later, apparently in a rush to respond to
+  OpenAI's own Dec 11/12 abc/Vojta/Schanuel release (see those trends below), and arrived obfuscated.
+  Held at `seed`/`medium` (not `high`): the verification signal here is as strong as this ledger's
+  RH/GRH precedent (full multi-kernel pass, standard-axioms-only), which earned that trend a bump to
+  medium confidence on the same grounds — but the fresh, unresolved obfuscation controversy and the
+  continued total absence of a human-readable proof narrative keep this well short of `high`. Watch
+  for: whether Anthropic responds to AGMAI's four recommendations; any human mathematician's own
+  digested account of ANY of the 41 proofs; and whether the "statement-faithfulness" question (does
+  the Lean statement actually say what the paper claims) gets an institutional answer the way the
+  Lean FRO/Mathlib Initiative supplied for RH.
 
 ### Resolution of Whitehead's 1941 asphericity conjecture (and the consequent Casacuberta-Dicks conjecture)
 - stage: seed | confidence: medium | first_seen: 2026-12-16 | last_evidence: 2026-12-15
@@ -4019,7 +4102,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     ledger's landmark bar on its own merits.
 
 ### OpenAI's claimed proof of the abc conjecture (with Lean formalization; family 383)
-- stage: seed | confidence: medium | first_seen: 2026-12-14 | last_evidence: 2026-12-14
+- stage: seed | confidence: high | first_seen: 2026-12-14 | last_evidence: 2026-12-15
 - what: axis-1 LANDMARK CLAIM. The abc conjecture (Masser–Oesterlé 1985; for coprime positive
   integers $a+b=c$, $c\le K_\epsilon\,\mathrm{rad}(abc)^{1+\epsilon}$ for every $\epsilon>0$) is one
   of the most famous open problems in number theory — 40+ years old, the subject of the Mochizuki
@@ -4063,6 +4146,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     v4.34.1, Mathlib `d13f23b7`) and derives further unconditional Lean proofs; explicitly flags
     "OpenAI's proof has not been reviewed by human mathematicians" and "produced with the
     assistance of Claude (Anthropic); not refereed."
+  - 2026-12-15 (page "last updated 2026-12-15 14:23 UTC") — https://math.mit.edu/~drew/abc/ —
+    Andrew Sutherland's (MIT) independent multi-kernel comparator verification: all four named
+    challenges (`ClassicalABC`, `EffectiveABC`, `SharpHigherABC`, `MinimalFourTermException`) PASS
+    every check; `#print axioms` confirms all 11 theorems depend only on the three standard axioms.
+    Opened and read directly this session.
 - notes: 2026-12-14 (daily, seed creation): part of OpenAI's Dec 12 twelve-manuscript batch (see the
   mass-disclosure collection trend's notes); promoted to its own seed given the abc conjecture's
   fame independently clears this ledger's landmark bar (long-standing, celebrated far beyond its own
@@ -4071,6 +4159,22 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   explicit constant or the Vojta-inequality machinery draws expert scrutiny; whether this interacts
   with Mochizuki's IUT program or draws comment from number theorists who have weighed in on that
   controversy.
+- notes: 2026-12-17 (daily, CONFIDENCE RAISED medium→high — independent third-party verification):
+  Andrew Sutherland (MIT — the same credible independent verifier who audited the Alpöge RH/GRH
+  claim) ran the full multi-kernel comparator protocol directly on OpenAI's own `openai/math`
+  repository (commit `d8a83e95f278`): all four named challenges (`ClassicalABC`, `EffectiveABC`,
+  `SharpHigherABC`, `MinimalFourTermException`) PASS every check — sandboxed build, kernel replay
+  (Lean's own and lean4lean), and `#print axioms` confirms all 11 theorems depend only on
+  `propext`/`Classical.choice`/`Quot.sound` — per
+  https://math.mit.edu/~drew/abc/ (page "last updated 2026-12-15 14:23 UTC," opened and read
+  directly this session). This is a materially stronger, independent-of-OpenAI verification signal
+  than Tokuhiro Eto's exposition alone (already evidenced): a named, credible outside expert's own
+  from-scratch kernel audit, the same class of signal that raised the RH/GRH trend's own confidence.
+  Still held short of a full human-digested correctness read of the mathematics (the page itself
+  notes "whether the statements say what the papers claim is a separate question, not settled by
+  these checks") — but satisfies this ledger's "≥2 independent authoritative sources... on concrete
+  artifacts" confidence-to-high bar when combined with Eto's reading. last_evidence advances
+  2026-12-14 → 2026-12-15.
 
 ### OpenAI's claimed proof of Vojta's conjecture and strong Bombieri–Lang for points of bounded degree (family 383)
 - stage: seed | confidence: medium | first_seen: 2026-12-14 | last_evidence: 2026-12-14
@@ -4132,6 +4236,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     — opened directly this session: claims the connected $\ell$-adic monodromy group equals the
     Mumford–Tate group (after scalar extension) for every prime $\ell$, for abelian varieties over
     number fields, via interpolation at Hecke points.
+- notes: 2026-12-17 (daily, independent verification of the Schanuel sub-claim): Andrew Sutherland
+  (MIT) ran the full multi-kernel comparator protocol directly on `openai/math`'s Schanuel-family
+  challenges (`Schanuel`, `SchanuelDiscrepancies`, `AlgebraicIndependenceEPi`,
+  `AlgebraicIndependenceExpPi`, `TranscendentalExpExp`, `ExponentialPowers`, `FourExponentials`,
+  `ComplexFourExponentials`, `ComplexLogarithms`): every check that completed PASSES (one check did
+  not complete within a resource limit — not a failure — per the page itself), on 5,993 modules /
+  1.41M lines. Per https://math.mit.edu/~drew/schanuel/ (page "last updated 2026-12-14 01:05 UTC"),
+  opened and read directly this session. This is a strong, credible-third-party verification signal
+  for the SCHANUEL sub-claim specifically — the same evidentiary class already used to raise the
+  companion abc-conjecture trend's confidence to `high` — but Sutherland's page scope does not cover
+  the Leopoldt/Gross–Kuz'min or Mumford–Tate sub-claims, which remain unverified by any outside party;
+  confidence held at `medium` for the trend as a whole given that asymmetry. Watch for: a Sutherland-
+  style independent check specifically on the Leopoldt/Mumford–Tate manuscripts.
 - notes: 2026-12-14 (daily, seed creation): one trend for the whole "family 382" cluster (one
   coherent proof technique, one manuscript family) rather than one trend per conjecture, to avoid
   the kind of trend-count bloat the W46 superseded-bar correction explicitly warned against; the
@@ -5049,6 +5166,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     individually promoted out ("Alien Hodge Motives I-IV"; a Mason-Elliott/Smith/Stahl-Nuttall/
     Gonchar-Chudnovskies four-conjecture paper; the Shareshian-Wachs chessboard-complex conjecture
     proof), remainder bundled in `logs/results_catalog.md`.
+  - 2026-12-17 — https://hexagonmath.org/rss/all — a ~40-item same-day batch (hexagon ids
+    ≈2612.03090–2612.03219); 4 items individually queued (the balanced colouring conjecture of
+    Erdős and Gyárfás; a Banach-space norm-attaining-operators question; a Heisenberg-manifold/
+    Wang's-question result; a mean-curvature-flow tangent-flow-uniqueness claim — see
+    `observation_queue`), none promoted to a trend; remainder bundled in `logs/results_catalog.md`.
 - notes: 2026-12-05 (weekly, W49, seed creation): creates the standing BATCH PRODUCERS collection
   trend for hexagonmath.org, closing a decision flagged every daily this week (11-30 through
   12-04) and already standing unresolved from the W48 report — the source has sustained ~45-50
@@ -5118,7 +5240,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   batch holds any further uncaptured prongs (not fully re-swept this session).
 
 ### OpenAI's claimed disproof of the smooth 4-dimensional Poincaré conjecture (exotic four-spheres, unrefereed preprint — claim)
-- stage: seed | confidence: low | first_seen: 2026-12-08 | last_evidence: 2026-12-07
+- stage: seed | confidence: medium | first_seen: 2026-12-08 | last_evidence: 2026-12-13
 - what: axis-1 LANDMARK CLAIM, HEAVY HYPE-SKEPTICISM CAUTION. The smooth 4-dimensional Poincaré
   conjecture — whether every smooth homotopy 4-sphere is diffeomorphic to the standard $S^4$ — is
   the LAST open case of the Poincaré-conjecture family (Perelman settled the smooth 3D case 2002-03,
@@ -5142,6 +5264,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-12-04 — https://github.com/openai/math/blob/main/lean/OAI/Geometry/SmoothPoincare.lean — OpenAI's own Lean formalization of `smooth_dimension_four_false`, via a separate nonabelian-monopole/Yamabe-invariant argument (not the Khovanov-homology route); file opened and read directly this session — a completed proof term (not `sorry`), but OpenAI-internal, not independently rebuilt.
   - 2026-12-04 — https://github.com/openai/math/blob/main/lean/ComparatorChallenges/SmoothPoincare.lean — the companion independent-verification "Comparator Challenge" stub for the identical statement: opened and read directly this session, body is `sorry` (UNPROVEN/unverified by the independent-challenge track as of this session) — the concrete evidence that no outside Lean check has yet landed.
   - 2026-12-07 — https://raw.githubusercontent.com/manolesc/ExoticFourSphere/main/README.md — a SECOND, independent construction of an exotic 4-sphere: Lean code and write-up produced by Levent Alpöge at Anthropic using an internal version of Claude, shared with his permission and posted by "a group of topologists." Uses a different gauge group ($SU(2)\times SU(2)\times U(1)\times U(1)$ vs. OpenAI's $SU(2)^4$) and a different construction (one surgery on a knotted torus, distinguished via signed Seiberg–Witten-type solution counts). The posters explicitly state they "do not claim to understand these documents yet," and the outline omits the invariant-computation proofs. README + outline abstract opened and read directly this session (also discovered via mathhelm.org thread t/405).
+  - 2026-12-13 (v1) — https://arxiv.org/abs/2612.24357 — Akbulut, Akhmedov, Yildiz, "Absolutely
+    Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture": builds new exotic-
+    4-manifold structure directly atop the stated hypotheses of "the construction of Alpöge-Claude"
+    (quoted verbatim) — the first named, senior-expert engagement with either side of this trend.
+    Abstract + authors verified via direct arXiv API fetch this session.
 - notes: 2026-12-08 (daily, seed creation): caught via this session's math.AG/AC/RA/KT category-
   rotation triage trail (a citation in an unrelated hyperkähler paper led to checking what else
   openai/math had posted recently). Given the complete absence of a named human author or any
@@ -5152,6 +5279,25 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   publicly engaging with the Khovanov-homology or monopole arguments, and whether the claim survives
   scrutiny at all — a gap here would not be surprising given the total absence of human review so
   far.
+- notes: 2026-12-17 (daily, CONFIDENCE RAISED low→medium — first genuine named-expert engagement):
+  Selman Akbulut (Michigan State — one of the most senior, established researchers in exotic
+  smooth 4-manifold topology; the "Akbulut cork" bears his name), with Anar Akhmedov and Eylem
+  Zeliha Yildiz, posted "Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré
+  Conjecture" (https://arxiv.org/abs/2612.24357, v1 2026-12-13, opened and read directly via the
+  arXiv API this session — found in today's math.SG category-rotation title-triage): the paper's own
+  abstract states explicitly "[u]nder the geometric and analytic hypotheses specified for the
+  construction of Alpöge-Claude, we can prescribe exactly which powers give spheres admitting no
+  metric of nonnegative scalar curvature" — a credentialed, senior human topologist constructing
+  NEW mathematics directly on top of (not merely commenting on) the Alpöge-Claude side of this
+  trend's two competing constructions. This is the first engagement by a named expert with an actual
+  track record in exactly this subfield, materially stronger than the "do not claim to understand
+  these documents yet" caveat the manolesc/ExoticFourSphere posters themselves attached — though it
+  still does not constitute a correctness verdict on the base Alpöge-Claude construction (the paper
+  builds additional structure ASSUMING the stated hypotheses, not independently re-deriving them).
+  Confidence raised `low`→`medium` on this basis; still short of `high` (no referee outcome, no
+  explicit "I have checked this and it holds" statement, and OpenAI's own competing Khovanov-
+  homology/monopole route remains completely unengaged by any named human). last_evidence advances
+  2026-12-07 → 2026-12-13.
 - notes: 2026-12-09 (daily, two-construction convergence, no stage/confidence change): a SECOND,
   methodologically independent construction surfaced (Alpöge/Anthropic-Claude, evidence above),
   via a different gauge group and surgery than OpenAI's. This is the same "two-lab convergence"
@@ -5255,10 +5401,196 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   the 3SUM/APSP trend, 2026-10-09) — consider whether cs.CC/cs.DS deserve a standing presence
   rather than relying on the off-axis exploration rotation to eventually land on them.
 
+### A new bright trans-Neptunian dwarf-planet candidate (TESS TNO-2), independently found by an MIT team and by a Claude-assisted search
+- stage: seed | confidence: medium | first_seen: 2026-12-17 | last_evidence: 2026-12-08
+- what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind detection in a decade): the brightest new
+  trans-Neptunian object found in over ten years, independently discovered TWICE within days by
+  unrelated methods. An MIT-led team (Te Han et al.) searched eight years of TESS exoplanet-survey
+  images and reported eleven new TNOs plus eight candidates, including one ("TESS TNO-2") first
+  detected in a December 2019 TESS field. Separately, Nolan Koblischke (a University of Toronto
+  astrophysics PhD student with no prior TNO-search experience) directed Claude (Fable 5.2) to search
+  public archival telescope data for Planet Nine; in under five hours Claude wrote its own
+  shift-and-stack detection pipeline, tested 25,000 possible orbital paths per sky patch, and
+  surfaced the same object independently in TESS (2022/2023), Zwicky Transient Facility, and
+  Pan-STARRS (2010–2014) imagery — a purely archival, AI-assisted re-discovery, confirmed further via
+  a targeted Subaru-telescope follow-up (arranged with specialists Matt Holman and Mario Jurić, who
+  had separately found a related large TNO, 2026 ED138, via Vera Rubin Observatory data). The
+  object is estimated at 700–900 km across (roughly a third of Pluto's diameter); Koblischke's
+  independent measurements improved the MIT team's own orbit fit fourfold, leading to his inclusion
+  as a co-author. A clean, non-AI-attributed discovery (the TESS survey itself) independently
+  corroborated by an AI-assisted archival search — the AI-watch angle (axis-5) is the METHOD, not
+  the astronomical result itself, which is this radar's beat.
+- evidence:
+  - 2026-11-13 — https://arxiv.org/abs/2611.18452 — Han, Audenaert, Shporer, Muthukrishna, Ricker,
+    "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS": the MIT team's own
+    discovery paper, naming TESS TNO-2 among eleven new TNOs from an eight-year TESS image search.
+    Abstract + authors verified via direct arXiv API fetch this session.
+  - 2026-10-28 — https://arxiv.org/abs/2610.38693 — Holman, Jurić, Napier, Kurlander, Heinze,
+    "2026 ED138: A Large Trans-Neptunian Object in Early Rubin Observatory Data, and How Many More
+    May Remain": the companion Vera Rubin Observatory discovery (the brightest TNO found in over a
+    decade, per the Anthropic account below), independently establishing the context for the
+    archival follow-up that led to the Claude-assisted re-discovery. Abstract + authors verified via
+    direct arXiv API fetch this session.
+  - 2026-12-08 — https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data —
+    Anthropic's own account (Nolan Koblischke, "Using Claude to find a new dwarf planet candidate in
+    public telescope data"): describes the Claude-directed archival search, the independent
+    convergence with the MIT team's TESS TNO-2, the Subaru confirmation, and Koblischke's resulting
+    co-authorship on the Han et al. paper. Opened and read directly via `WebFetch` this session
+    (found via today's anthropic.com/research AI-watch-lane sweep).
+- notes: 2026-12-17 (daily, seed creation): caught via today's full AI-watch-lane re-sweep of
+  anthropic.com/research (routine re-check that surfaced a genuinely new, dated post, not
+  previously on this ledger). A legitimate axis-3 astronomical landmark — the brightest new TNO in a
+  decade, found independently twice — with a notable axis-5 human-AI-collaboration angle (a
+  domain-outsider PhD student directing Claude to an archival re-discovery, independently
+  corroborating a professional survey team's own find). Confidence `medium` (peer-reviewed-grade
+  collaboration survey result, not yet a fully settled orbit/classification, and Koblischke's
+  own contribution has not been separately published outside the joint paper as of this session).
+  Watch for: the final joint paper's publication status, and whether official minor-planet
+  designation/naming follows via the Minor Planet Center.
+
+### A claimed proof of the Twin Prime Conjecture (unrefereed preprint — claim, EXTREME caution)
+- stage: seed | confidence: low | first_seen: 2026-12-17 | last_evidence: 2026-12-15
+- what: axis-1 EXTRAORDINARY-CLAIM (same tier as the abc/RH-magnitude items on this ledger). The
+  Twin Prime Conjecture — infinitely many primes $p$ with $p+2$ also prime — is one of the oldest
+  and most famous open problems in number theory (de Polignac 1849; a textbook staple, the subject
+  of Zhang's 2013 bounded-gaps breakthrough and the Polymath8/Maynard-Tao sieve program, but never
+  fully resolved). A single-author preprint claims a full, unconditional resolution via a dense,
+  highly technical "unified sieve-theoretic, spectral, and cohomological framework" combining Chen's
+  double sieve, Bombieri–Friedlander–Iwaniec and Bombieri–Vinogradov inputs, and a self-described
+  "five-paper Kloosterman–monodromy series" of the author's own prior (unverified this session) work.
+  MAXIMUM hype-skepticism caution: the abstract's density of named classical techniques strung
+  together with no visible independent track record, and the self-referential citation to an
+  unverified "five-paper series," are exactly the structural red flags this ledger's hard rules ask
+  to be weighed before any credibility is extended — no corroborating context on the author was
+  found this session. Flag "unrefereed preprint — claim"; track the vetting outcome only.
+- evidence:
+  - 2026-12-15 (v1) — https://arxiv.org/abs/2612.25640 — Hamed Ebadi, "On the Proof of the Twin
+    Prime Conjecture." Abstract + author verified via direct arXiv API fetch this session (math.NT
+    category-rotation title-triage, "Twin Prime Conjecture" keyword hit).
+- notes: 2026-12-17 (daily, seed creation): caught via today's math.NT category-rotation sweep.
+  Seeded under the domain-cadence landmark bar (a 175-year-old, maximally celebrated conjecture)
+  despite zero independent engagement and a provenance profile that warrants the heaviest caution on
+  this ledger's own spectrum — the hard rules do not permit silently dropping a claim of this
+  magnitude from the record, only flagging it correctly. Watch for: any response from analytic
+  number theorists (Maynard, Tao, Polymath-adjacent specialists), a found gap, or a withdrawal.
+
+### A Lean-formalized proof of the Brocard–Ramanujan conjecture (Erdős Problem #398)
+- stage: seed | confidence: medium | first_seen: 2026-12-17 | last_evidence: 2026-12-16
+- what: axis-1/5 DOMAIN-CADENCE LANDMARK (formalized mathematics): the Brocard–Ramanujan problem
+  (posed by Brocard in 1876 and independently by Ramanujan in 1913 — now Erdős Problem #398, ~150
+  years old) asks for all solutions of $n!+1=m^2$; it has long been known/conjectured that
+  $n\in\{4,5,7\}$ are the only ones, but a full proof (not merely strong computational/heuristic
+  evidence) had not previously appeared. This preprint gives an unconditional, machine-checked Lean
+  4 proof: a degree-six cyclic spectral height inequality applied twice, in opposite orientations,
+  to the coprime factors $(m-1)/2$ and $(m+1)/2$, forces $n<10^6$ via elementary bounds, with a
+  modular certificate checked inside the Lean kernel excluding every $8\le n<10^6$. Depends only on
+  Lean's three standard axioms. Single author, unrefereed-preprint caution applies to the human-
+  written proof narrative even though the Lean artifact itself is machine-checked (the ζ(5)/Lehmer
+  precedent on this ledger).
+- evidence:
+  - 2026-12-16 (v1) — https://arxiv.org/abs/2612.26449 — Florent Tariolle, "A Lean Proof of the
+    Brocard-Ramanujan Conjecture." Abstract + author verified via direct arXiv API fetch this
+    session (math.NT category-rotation title-triage).
+- notes: 2026-12-17 (daily, seed creation): caught via today's math.NT sweep. A genuinely old
+  (150-year), textbook-named conjecture resolved with a complete Lean formalization — clears the
+  domain-cadence landmark bar on long-standing grounds, with the Lean artifact as a positive
+  (self-)vetting signal per the ζ(5)/Lehmer/Verhoeff precedent. Watch for: the Lean repository
+  itself opened and independently rebuilt, and any number-theory community reaction.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-16 — Correia, Faisal, "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power
+  Breaks Entanglement for All PPT Channels" — https://arxiv.org/abs/2612.27195 — extends
+  Christandl's PPT-squared-conjecture disproof (k=2, previously disproven) to every $k$: for each
+  $k$, a PPT channel preserving entanglement for $k$ iterations but breaking it on the next.
+  Axis 4. Below bar (the PPT$^2$ conjecture itself is ~15 years old but not independently confirmed
+  celebrated beyond quantum-information theory this session). Abstract + authors verified via direct
+  arXiv API fetch this session (quant-ph category-rotation title-triage).
+- 2026-12-15 — Jansma, "The monotonicity conjecture for multi-party entanglement is false" —
+  https://arxiv.org/abs/2612.25622 — disproves the conjectured monotonicity of multi-entropy (a
+  Rényi-entropy generalization) under merging parties, via an explicit four-qubit counterexample
+  family. Axis 4. Below bar (recent-vintage conjecture, single author, no corroboration yet).
+  Abstract + author verified via direct arXiv API fetch this session.
+- 2026-12-16 — Xu, "A conjecture of Erdős on products of terms in arithmetic progression" —
+  https://arxiv.org/abs/2612.26206 — proves an Erdős conjecture that the product of sufficiently
+  many consecutive terms of a primitive arithmetic progression is never a perfect power, plus an
+  effective inverse-sieve generalization. Axis 1. Below bar (a genuine Erdős conjecture but age/
+  fame-beyond-subfield not independently confirmed this session; related to, but distinct from, the
+  already-known Erdős–Selfridge theorem for consecutive integers). Abstract + author verified via
+  direct arXiv API fetch this session (math.NT title-triage).
+- 2026-12-16 — Di, Peng, "A proof of Snevily's rearrangement conjecture" —
+  https://arxiv.org/abs/2612.26628 — fully resolves Snevily's 1999 conjecture (Amer. Math. Monthly)
+  on rearrangements of sequences in $\mathbb Z_n$ avoiding repeated sums, extending the
+  Kézdy–Snevily partial case. Axis 1. Below bar (27 years old, not yet independently engaged/shown
+  celebrated beyond additive combinatorics). Abstract + authors verified via direct arXiv API fetch
+  this session (math.CO title-triage).
+- 2026-12-16 (axis-1/5 AI-watch) — Winkler, "A Proof of the Flexible Atom Conjecture" —
+  https://arxiv.org/abs/2612.27020 — proves Maddux's 1994 conjecture on finite representability of
+  integral relation algebras with a flexible atom, adapting a GPT-6.2-Sol/ChatGPT-6.3-Astra
+  construction (Lean-formalized). Below bar (32 years old, specialist relation-algebra subfield,
+  not shown celebrated beyond it). Abstract + author verified via direct arXiv API fetch this
+  session (math.RA title-triage).
+- 2026-12-14 — Ionin, Kuzminskiy, Mikhailov, Semidetnov, "A counterexample to Moore's conjecture" —
+  https://arxiv.org/abs/2612.21622 — a SECOND, independent disproof of Moore's conjecture on
+  homotopy-group exponents (same conjecture as the already-queued 2026-12-13 Huang–Wu–Yang
+  counterexample, arXiv:2612.21217) via a different six-cell complex construction. Notably, three
+  of these four authors (Ionin, Kuzminskiy, Mikhailov) are the SAME author cluster already tracked
+  on this ledger's Whitehead-asphericity-conjecture seed trend. Two independent groups now
+  disproving the same conjecture within two days is a convergence data point to watch (not yet the
+  ≥3-group DIRECTION bar). Axis 1. Abstract + authors verified via direct arXiv API fetch this
+  session (math.AT title-triage).
+- 2026-12-13 (hexagonmath, BATCH PRODUCERS individual pick, EXTREME caution — "None of this
+  contribution has been checked and understood by any human") — Howe, Huffman, Kohlmeyer, Kruer
+  (same author cluster already tracked via the Erdős-maximum-term-problem seed trend),
+  "The balanced colouring conjecture of Erdős and Gyárfás" — https://hexagonmath.org/2612.03219v1 —
+  claims a full resolution: every $r$-colouring of $K_{r^2+1}$ ($r\ge3$) admits $r+1$ vertices on
+  which a colour is absent. Below bar pending independent engagement (per-submitter concentration
+  flag: this cluster's output already has two seed trends on this ledger). Axis 1. Page opened
+  directly via `curl` this session (hexagonmath `/rss/all` daily batch sweep).
+- 2026-12-16 (hexagonmath, AI-assisted, "some parts checked by a human") — Xiang, "An
+  infinite-dimensional real Banach space on which every operator attains its norm" —
+  https://hexagonmath.org/2612.03189v1 — answers a question of Khatskevich, Ostrovskii and Shulman
+  by constructing a renormed Banach space on which every bounded operator attains its norm. Axis 1.
+  Below bar (specific named question's age/fame not independently confirmed this session). Page
+  opened directly via `curl` this session.
+- 2026-12-16 (hexagonmath, AI-generated, "none checked by any human") — Peng, "Mapping degrees to
+  the Heisenberg manifold and undecidability of three-manifold domination" —
+  https://hexagonmath.org/2612.03117v1 — answers Wang's question on $d$-domination for hyperbolic
+  3-manifolds, showing the degree sets realized are exactly the computably-enumerable subsets of
+  $\mathbb Z$ closed under squares, with degree-$d$-occurrence undecidable (c.e.-complete) for every
+  $d>0$. Axis 1. Below bar (age/fame of "Wang's question" not independently confirmed this
+  session). Page opened directly via `curl` this session.
+- 2026-12-16 (hexagonmath, AI-generated, EXTREME caution — same submitter already tracked via the
+  Smale's-mean-value-conjecture seed trend, "none checked by any human") — Dave Goel, "Tangent
+  Flows Are Unique at All Singular Times in Surface Mean Curvature Flow" —
+  https://hexagonmath.org/2612.03106v1 — claims to settle "the backward part of the tangent-flow
+  uniqueness conjecture" for mean curvature flow of embedded surfaces in $\mathbb R^3$, without
+  assuming the round cylinder is the only cylindrical-end shrinker. A genuinely significant
+  geometric-analysis open problem (tied to the Colding–Minicozzi uniqueness-of-blowup program) if
+  correct, held below the seed bar given the author's prior track record on this ledger and the
+  total absence of human checking disclosed on the page itself — flag for promotion if independent
+  engagement appears. Axis 1. Page opened directly via `curl` this session.
+- 2026-12-14 (AI-assisted, human-disclosed) — Shibata, "A strictly convex $C^2$ energy hypersurface
+  in $\mathbb{R}^4$ without elliptic Reeb orbits" — https://arxiv.org/abs/2612.21436 — disproves a
+  longstanding conjecture that every compact strictly convex $C^2$ hypersurface in $\mathbb R^4$
+  carries at least one elliptic closed Reeb orbit, via a hyperbolic-orbits-only construction.
+  Author's own disclosure: "almost all of the mathematical ideas and proofs... were provided by
+  ChatGPT6 Astra (OpenAI)." Axis 1/2 (symplectic geometry/Hamiltonian dynamics). Below bar (single
+  author, brand-new, age of the specific conjecture not independently confirmed this session) —
+  flag for promotion if independent engagement appears given the genuine significance of the
+  underlying open problem. Abstract + author verified via direct arXiv API fetch this session
+  (math.SG/DS/GT category-rotation title-triage).
+- 2026-12-13 (unverified, found via a Peter Woit blog-comment pointer, NOT independently opened
+  this session) — a commenter on Woit's "First Concrete Evidence for String Theory" post reports
+  "somebody has supposedly found a gap in Kirti Joshi's proof of the abc conjecture at corollary
+  9.11.1.1," pointing to https://github.com/Ember-Institute/KirtiJoshi-abc — a THIRD claimed proof
+  of the abc conjecture (distinct from both OpenAI's and Alpöge-Anthropic's, already tracked above)
+  by Kirti Joshi, not previously on this ledger at all. Neither the original Joshi claim nor the
+  reported gap has been independently verified this session (a blog comment, not a primary) — chase
+  next session: locate Joshi's own abc-conjecture preprint directly and assess independently before
+  any ledger action.
 - 2026-12-15 — LIGO-Virgo-KAGRA Collaboration, "GWTC-6.0: Observations Up to the End of the Fourth
   LIGO-Virgo-KAGRA Observing Run" — https://arxiv.org/abs/2612.23563 — the catalog's sixth release:
   100 new compact-binary-coalescence candidates (O4c, through 2025-11-18), 67 with detailed source
@@ -7591,6 +7923,15 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-15 (shelf-added 2026-12-17) — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/) —
+  Andrew Sutherland's (MIT) independent multi-kernel Lean verification of OpenAI's abc-conjecture
+  proof: all four named challenges pass every check, on standard axioms only — the single clearest
+  piece of outside verification yet on the busiest, most contested claim-cluster this ledger tracks.
+- 2026-12-13 (shelf-added 2026-12-17) — [Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture](https://arxiv.org/abs/2612.24357) —
+  Selman Akbulut, Anar Akhmedov, and Eylem Zeliha Yildiz build genuinely new exotic-4-manifold
+  mathematics directly atop the Alpöge–Claude exotic-four-sphere construction — the first
+  engagement by a senior, track-recorded expert in exactly this subfield with either side of this
+  ledger's smooth-4D-Poincaré-disproof story.
 - 2026-12-10 (shelf-added 2026-12-16) — [The p-local stable Adams conjecture](https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf) —
   Nitu Kitchloo closes a 63-year-old, 45-year-error-ridden saga (Adams 1963; Seymour's proof
   withdrawn; Friedlander's 1980 proof flawed; a 2022 Annals repair retracted 2025); independently

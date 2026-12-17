@@ -6912,3 +6912,86 @@ mathematics, WATCH): lean4 v4.37.0/rocq 9.3.1 routine releases; THREE of today's
 carry independent Lean formalizations (Casacuberta-Dicks, Sacks's Embedding Conjecture, Stable
 Adams Conjecture) — noted, no new milestone queued beyond the trends themselves (watch-only per
 scope).
+
+## 2026-12-17 (daily)
+Not shallow this session (local HEAD matched `origin/main` at 945ea97, the 12-16 daily, exactly;
+`git fetch --unshallow` run anyway per the standing Amendment, confirmed not-shallow after). No
+orphaned branches found beyond the two already-known historical ones (`modest-bohr-9415kc`,
+`peaceful-faraday-n2ehd0`), both already ancestors of main. Previous runs (12-10 through 12-16
+daily) verified complete, all reports present with `Axes:` blocks.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered the 12
+remaining math categories of the current ~20-category lap (started 12-16 with DG/GT/PR/RT/LO/OA/
+DS/CA) — math.NT, math.CO, math.OC, math.AG, math.AC, math.RA, math.KT, math.AT, math.SG, math.AP,
+math.FA, math.CV — completing this lap (all 20 in-scope math categories now swept since 12-16).
+Physics-priority categories hep-th, gr-qc, hep-ph, hep-ex, hep-lat, cond-mat.str-el, astro-ph.CO,
+quant-ph — all opened (title-triage, 40 each via the arXiv API), nothing landmark-shaped (routine
+batches; axis 2/3 genuinely quiet today). **MAJOR CATCH (math.SG/GT title-triage): Akbulut, Akhmedov,
+Yildiz's exotic-Stein-domains paper explicitly engages the Alpöge-Claude exotic-four-sphere
+construction — first senior-expert engagement with that side of the smooth-4D-Poincaré-disproof
+trend, confidence raised low→medium.** **MAJOR CATCH (math.NT title-triage, two items): "On the Proof
+of the Twin Prime Conjecture" (Ebadi, EXTREME caution — new seed) and "A Lean Proof of the
+Brocard-Ramanujan Conjecture" (Tariolle — new seed).** DAILY-tier primary feeds: CERN Courier
+(stale, same Nov-13 batch as prior sessions — no new item), Fermilab, Simons Foundation — all
+opened, routine. Experiments block: DESI (routine, Milky Way-mass post already tracked), IceCube
+(routine station-life/NSF-award items, nothing scientific), LZ publications page (routine, a new
+untitled/no-arXiv "Skin Detector System" technical paper, below bar) — all opened directly.
+LIGO/CERN-home still on their downgraded monthly-recheck cadence (not yet due).
+**AI-watch lane — MAJOR DEVELOPMENT:** openai.com/research history.md (no new entry beyond the
+already-tracked Nov-24 batch); anthropic.com/research (**MAJOR CATCH: "Using Claude to find a new
+dwarf planet candidate in public telescope data" (Dec 8 post) — a genuine axis-3 landmark, new seed
+trend, found via a routine re-sweep of the full /research/ index**); hexagonmath.org `/rss/all`
+(~40-item batch, 4 items individually queued, remainder bundled in `logs/results_catalog.md`);
+icarm.io/feed (several new-looking items re-surfaced on re-fetch — Leiden Declaration endorsement,
+Milestones workshop, Quanta mention, Zulip-home item, JMM-2026 — not independently dated/verified
+this session, time-budget; flag for next session to re-check against the feed's own pubDates rather
+than assume all-new); axiommath.ai/research (index listing fetch returned empty this session — a
+possible access regression, re-test next session before flagging degraded); mathhelm.org/feed.atom
+(routine, same already-tracked Dec-12 OpenAI batch discussion); vals.ai/blogs (routine AI-benchmark
+content, off-scope); physicsandprompts.com (landing page only, newsfeed section not independently
+opened this session — chase next session); agmai.org (**MAJOR CATCH: a new Dec-15 statement, "On
+Transparency and Accountability for Results Obtained with Internal Models," naming Anthropic's
+RH/GRH and arithmetic-geometry claims specifically — evidenced on the new Alpöge-arithmetic-geometry
+trend**); cims.nyu.edu, zenodo.org not independently re-checked this session (time-budget).
+**Community pulse (radar-pulse) — the day's central finding:** a routine Peter Woit blog check
+("First Concrete Evidence for String Theory," a one-line satirical post, not itself evidence) led via
+a blog comment to Terence Tao's blog (nothing newer than 12-15, already tracked) and John Baez's
+blog ("New Number Theory Results," 12-13, opened directly — revealed Andrew Sutherland's independent
+Lean-kernel verification of BOTH OpenAI's abc-conjecture proof and its Schanuel-conjecture family,
+at https://math.mit.edu/~drew/abc/ and https://math.mit.edu/~drew/schanuel/ respectively — evidenced
+on those trends, abc confidence raised medium→high); Gil Kalai's blog (nothing newer than 12-16, an
+announcement post, already checked); Hacker News front page (nothing on-axis beyond the already-
+investigated-and-dismissed-as-off-topic "I don't want your goddamn Claude output" post; separately,
+this session's community-pulse chase surfaced the Hacker News discussion of "Anthropic releases
+intentionally obfuscated Lean proofs for claimed statements," directly tied to the new
+Alpöge-arithmetic-geometry trend). Reddit: still the standing domain-wide block (not re-tested this
+session; no fallback attempted, time-budget).
+Repo watch (radar-repo-watch): not independently re-checked this session (time-budget; lean4/
+mathlib4/rocq were checked 12-16, no reason to suspect a miss one day later) — flag for next session
+to resume.
+Exploration slot (radar-explore, OFF-AXIS rotation, following cs.DS/cs.CC recently): math.NA — 40/40
+fresh entries read via the arXiv API, nothing landmark-shaped, correctly off-axis/quiet this session.
+Self-heal: axiommath.ai/research's empty-listing fetch this session is a 1st occurrence (not yet
+heal-owed); no other `degraded:` marker crossed the heal-owed bar.
+Source-discovery: no new untracked domain named this session beyond those already staged.
+DORMANCY PROBES: none due today (nearest trends — the Erdős-Szemerédi-sunflower and weak-magnetism
+seeds, first_seen 2026-10-20 — sit at 58 days, 2 short of the 60-day line; checked, not probed).
+Convergence check: Moore's-conjecture disproof now has TWO independent groups (Huang-Wu-Yang,
+2612.21217; Ionin-Kuzminskiy-Mikhailov-Semidetnov, 2612.21622) — below the ≥3-group bar, flagged in
+both queue lines for the next session/weekly to watch.
+`capture-leak`: 611 distinct arXiv ids in TRENDS.md (up from 595 pre-session); spot-checked all ~12
+of today's own new ids (2612.25640, 2612.26449, 2612.24357, 2611.18452, 2610.38693, 2612.27195,
+2612.25622, 2612.26206, 2612.26628, 2612.27020, 2612.21622, 2612.21436), all properly captured as
+evidence/queue lines — continuing the standing triage-for-cost practice. `observation_queue` now
+~332 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-expected per AGENTS.md).
+README.md and SUMMARY.md regenerated in the same commit. AXIS FLOOR: Axis 1 (pure mathematics): 3 new
+seed trends (Twin Prime Conjecture claim, Brocard-Ramanujan, Alpöge-arithmetic-geometry cluster) plus
+the Poincaré-4D and abc/Schanuel confidence raises — FLOOR MET, strongly. Axis 2 (theoretical &
+mathematical physics): 0 items routed on new sub-themes (hep-th/gr-qc title-triage found nothing
+landmark-shaped) — UNDER FLOOR, 1st occurrence after a run of met floors; domain-cadence quiet
+period, not treated as a failure. Axis 3 (modern experimental/phenomenological physics): 1 new seed
+trend (the TESS TNO-2/2026 ED138 dwarf-planet-candidate discovery) — FLOOR MET. Axis 4 (quantum
+foundations & QI): 2 items routed to the queue (PPT^k-conjecture disproof; multi-party-entanglement
+monotonicity disproof), neither clearing the landmark bar — FLOOR MET (routed, even if below-bar).
+Axis 5 (formalized mathematics, WATCH): the Alpöge-arithmetic-geometry cluster and the Brocard-
+Ramanujan Lean proof are both substantial axis-5 events; noted within their own axis-1 trend homes
+per this ledger's standard dual-axis practice.

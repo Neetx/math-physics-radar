@@ -1,18 +1,18 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-101-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-321-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--16-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-105-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-332-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--17-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-16):** four new landmark conjecture-resolutions surfaced in one day, two of them closing multi-decade error sagas.
-- **Whitehead's 1941 asphericity conjecture resolved**: [Bartholdi, Ionin, Kuzminskiy & Mikhailov](https://arxiv.org/abs/2612.22493) prove one of algebraic topology's oldest named open problems; a day later [Sadofschi Costa's Lean-formalized resolution of the Casacuberta–Dicks conjecture](TRENDS.md#resolution-of-whiteheads-1941-asphericity-conjecture-and-the-consequent-casacuberta-dicks-conjecture) builds directly on it.
-- **A 45-year error saga in algebraic topology closes**: [Nitu Kitchloo proves the stable Adams conjecture](https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf) (Adams 1963; Seymour withdrawn; Friedlander flawed; a 2022 *Annals* repair retracted 2025) — [independently Lean-certified by AxiomMath](TRENDS.md#resolution-of-the-p-local-stable-adams-conjecture-kitchloo-lean-certified-by-axiommath), which caught 8 real issues before passing.
-- **Two more landmarks**: [Sacks's 1963 Embedding Conjecture](https://arxiv.org/abs/2612.23456) is shown independent of ZFC (Lean-formalized); [Bartnik's cosmological splitting conjecture](TRENDS.md#proof-of-bartniks-cosmological-splitting-conjecture-1988--two-independent-approaches-within-days) now has two fully independent proofs within two days.
-- **Heaviest-caution claim**: OpenAI's internal model claims a [proof of Beal's conjecture](TRENDS.md#openais-claimed-proof-of-beals-conjecture-with-a-new-proof-of-fermats-last-theorem-and-the-erdsmollinwalsh-conjecture) — a M-prize problem — plus a new proof of Fermat's Last Theorem as a corollary; wholly AI-generated, unrefereed, zero independent engagement yet.
+**Since last scan (2026-12-17):** the Alpöge/Anthropic arithmetic-geometry story broke wide open, and an independent verifier audited OpenAI's biggest rival claim.
+- **Alpöge's "statements-only" tweet turned into 41 fully-proved, independently-verified Lean theorems** — [abc, Vojta, Zilber–Pink, effective Mordell/Faltings/Roth, Szpiro and more](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) — but the released Lean source was found deliberately obfuscated, drawing [a pointed AGMAI transparency statement](https://agmai.org).
+- **OpenAI's abc-conjecture proof gets a credible outside audit**: [Andrew Sutherland (MIT) independently Lean-kernel-verifies](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) every challenge, raising confidence to `high`.
+- **First senior-expert engagement with the exotic-4-sphere/Poincaré story**: [Akbulut, Akhmedov & Yildiz](https://arxiv.org/abs/2612.24357) build new mathematics directly on the Alpöge–Claude construction.
+- **New landmark claims**: [a claimed proof of the Twin Prime Conjecture](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) (EXTREME caution) and [a Lean-formalized proof of the 150-year-old Brocard–Ramanujan conjecture](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398); separately, [a new bright trans-Neptunian dwarf-planet candidate](TRENDS.md#a-new-bright-trans-neptunian-dwarf-planet-candidate-tess-tno-2-independently-found-by-an-mit-team-and-by-a-claude-assisted-search) was found independently twice.
 
 ## Trends
 
-🌱 84 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
+🌱 88 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -20,6 +20,9 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) | 📈 emerging | [2026-12-10](https://arxiv.org/abs/2612.15935) |
 | [Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)](TRENDS.md#resolution-of-the-komls--beck-fiala-discrepancy-conjectures-ai-discovered-human-confirmed) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.03427) |
 | [A candidate nonperturbative lattice definition of the Standard Model (Craig, chiral fermions)](TRENDS.md#a-candidate-nonperturbative-lattice-definition-of-the-standard-model-craig-chiral-fermions) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.05051) |
+| [Alpöge–anonymous–Claude's arithmetic-geometry proof cluster (abc, Vojta, Zilber–Pink, effective Mordell...)](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) | 🌱 seed | [2026-12-16](https://math.mit.edu/~drew/alpoge-anon-claude/) |
+| [A Lean-formalized proof of the Brocard–Ramanujan conjecture (Erdős Problem #398)](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398) | 🌱 seed | [2026-12-16](https://arxiv.org/abs/2612.26449) |
+| [A claimed proof of the Twin Prime Conjecture (unrefereed preprint — claim, EXTREME caution)](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) | 🌱 seed | [2026-12-15](https://arxiv.org/abs/2612.25640) |
 | [Resolution of Whitehead's 1941 asphericity conjecture (and the consequent Casacuberta-Dicks conjecture)](TRENDS.md#resolution-of-whiteheads-1941-asphericity-conjecture-and-the-consequent-casacuberta-dicks-conjecture) | 🌱 seed | [2026-12-15](https://arxiv.org/abs/2612.25001) |
 | [Proof of Bartnik's cosmological splitting conjecture (1988) — two independent approaches within days](TRENDS.md#proof-of-bartniks-cosmological-splitting-conjecture-1988--two-independent-approaches-within-days) | 🌱 seed | [2026-12-15](https://arxiv.org/abs/2612.23930) |
 | [Sacks's Embedding Conjecture shown independent of ZFC (Srinivasan; Lean 4 formalized)](TRENDS.md#sackss-embedding-conjecture-shown-independent-of-zfc-srinivasan-lean-4-formalized) | 🌱 seed | [2026-12-14](https://arxiv.org/abs/2612.23456) |
@@ -30,9 +33,10 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [OpenAI's claimed resolution of Schanuel's, Leopoldt's, and the Mumford–Tate conjectures via "arithmetic tensor geometry" (family 382)](TRENDS.md#openais-claimed-resolution-of-schanuels-leopoldts-and-the-mumfordtate-conjectures-via-arithmetic-tensor-geometry-family-382) | 🌱 seed | [2026-12-14](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/README.md) |
 | [AI-claimed counterexample to the invariant subspace problem on ℓ² (Anthropic; unrefereed, contradicts Neville's 2023 claimed proof)](TRENDS.md#ai-claimed-counterexample-to-the-invariant-subspace-problem-on--anthropic-unrefereed-contradicts-nevilles-2023-claimed-proof) | 🌱 seed | [2026-12-14](https://arxiv.org/abs/2612.21477) |
 | [Resolution of the (p-local) stable Adams conjecture (Kitchloo; Lean-certified by AxiomMath)](TRENDS.md#resolution-of-the-p-local-stable-adams-conjecture-kitchloo-lean-certified-by-axiommath) | 🌱 seed | [2026-12-10](https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf) |
+| [OpenAI's claimed disproof of the smooth 4-dimensional Poincaré conjecture (exotic four-spheres, unrefereed preprint — claim)](TRENDS.md#openais-claimed-disproof-of-the-smooth-4-dimensional-poincar-conjecture-exotic-four-spheres-unrefereed-preprint--claim) | 🌱 seed | [2026-12-13](https://arxiv.org/abs/2612.24357) |
 | [OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion](TRENDS.md#openais-claimed-proof-of-yangmills-existence-and-a-qcdstandard-model-completion) | 🌱 seed | [2026-12-09](https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/) |
+| [A new bright trans-Neptunian dwarf-planet candidate (TESS TNO-2)](TRENDS.md#a-new-bright-trans-neptunian-dwarf-planet-candidate-tess-tno-2-independently-found-by-an-mit-team-and-by-a-claude-assisted-search) | 🌱 seed | [2026-12-08](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) |
 | [Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰) — OpenAI, independently expounded](TRENDS.md#resolution-of-moores-1999-parity-conjecture-parity--qac--openai-independently-expounded) | 🌱 seed | [2026-12-08](https://arxiv.org/abs/2612.13040) |
-| [OpenAI's claimed disproof of the smooth 4-dimensional Poincaré conjecture (exotic four-spheres, unrefereed preprint — claim)](TRENDS.md#openais-claimed-disproof-of-the-smooth-4-dimensional-poincar-conjecture-exotic-four-spheres-unrefereed-preprint--claim) | 🌱 seed | [2026-12-07](https://raw.githubusercontent.com/manolesc/ExoticFourSphere/main/README.md) |
 | [Anonymous claimed Lean proof of resolution of singularities and semistable reduction in positive and mixed characteristic (relayed by Bhatt & Kollár; unrefereed preprint — claim)](TRENDS.md#anonymous-claimed-lean-proof-of-resolution-of-singularities-and-semistable-reduction-in-positive-and-mixed-characteristic-relayed-by-bhatt--kollr-unrefereed-preprint--claim) | 🌱 seed | [2026-12-06](https://www.math.ias.edu/~bhatt/resolutions/) |
 | [First measurements of quantum entanglement between Z bosons in Higgs decays (ATLAS + CMS)](TRENDS.md#first-measurements-of-quantum-entanglement-between-z-bosons-in-higgs-decays-atlas--cms) | 🌱 seed | [2026-12-04](https://arxiv.org/abs/2603.26463) |
 | [hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)](TRENDS.md#hexagonmathorgs-sustained-ai-generated-mathematics-disclosure-stream-batch-producers-collection) | 🌱 seed | [2026-12-04](https://hexagonmath.org/rss/all) |
@@ -121,6 +125,15 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 ## Worth studying
 
 
+- 2026-12-15 (shelf-added 2026-12-17) — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/) —
+  Andrew Sutherland's (MIT) independent multi-kernel Lean verification of OpenAI's abc-conjecture
+  proof: all four named challenges pass every check, on standard axioms only — the single clearest
+  piece of outside verification yet on the busiest, most contested claim-cluster this ledger tracks.
+- 2026-12-13 (shelf-added 2026-12-17) — [Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture](https://arxiv.org/abs/2612.24357) —
+  Selman Akbulut, Anar Akhmedov, and Eylem Zeliha Yildiz build genuinely new exotic-4-manifold
+  mathematics directly atop the Alpöge–Claude exotic-four-sphere construction — the first
+  engagement by a senior, track-recorded expert in exactly this subfield with either side of this
+  ledger's smooth-4D-Poincaré-disproof story.
 - 2026-12-10 (shelf-added 2026-12-16) — [The p-local stable Adams conjecture](https://www.math.jhu.edu/~nitu/papers/2026-Kitchloo-The-p-local-stable-Adams-conjecture.pdf) —
   Nitu Kitchloo closes a 63-year-old, 45-year-error-ridden saga (Adams 1963; Seymour's proof
   withdrawn; Friedlander's 1980 proof flawed; a 2022 Annals repair retracted 2025); independently
@@ -884,12 +897,12 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- [Terence Tao's blog](https://terrytao.wordpress.com/) had governance/commentary posts (anonymath.ai, hiring/AI-in-mathematics pieces) but no new on-axis math result beyond what is already captured.
-- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/), [Gil Kalai's blog](https://gilkalai.wordpress.com/), and [MathHelm](https://mathhelm.org) carried routine/already-tracked discussion (incl. the Dec-14 OpenAI batch) — no new primaries this run.
-- Hacker News's front page had no new on-axis math/physics story this run.
-- [AxiomMath's research blog](https://axiommath.ai/research/) is where today's Stable Adams Conjecture landmark surfaced — a reminder the AI-watch lane is also a backstop against title-blind misses in the ordinary arXiv sweep.
+- [John Baez's blog](https://johncarlosbaez.wordpress.com/) is where today's Sutherland-verification story on OpenAI's abc/Schanuel claims surfaced — a reminder the digest-blog lane is also a backstop against findings that never reach the primary sources directly.
+- A [Hacker News discussion](https://news.ycombinator.com/item?id=50897003) carried the first reports of Anthropic's obfuscated Lean release; [Terence Tao's blog](https://terrytao.wordpress.com/) and [Gil Kalai's blog](https://gilkalai.wordpress.com/) had no new on-axis post beyond what is already captured.
+- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) had only a one-line satirical post this run — not itself evidence, but its comment thread pointed toward a third, unverified abc-conjecture claim now flagged for next session's chase.
+- [Anthropic's research blog](https://www.anthropic.com/research) is where today's new dwarf-planet-candidate discovery surfaced — another reminder the AI-watch lane doubles as a backstop against misses in the ordinary sweep.
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [321 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-16](reports/2026-12-16.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [332 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-17](reports/2026-12-17.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
