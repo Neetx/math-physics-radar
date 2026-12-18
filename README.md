@@ -1,18 +1,17 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-105-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-332-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--17-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-107-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-338-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--18-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-17):** the Alpöge/Anthropic arithmetic-geometry story broke wide open, and an independent verifier audited OpenAI's biggest rival claim.
-- **Alpöge's "statements-only" tweet turned into 41 fully-proved, independently-verified Lean theorems** — [abc, Vojta, Zilber–Pink, effective Mordell/Faltings/Roth, Szpiro and more](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) — but the released Lean source was found deliberately obfuscated, drawing [a pointed AGMAI transparency statement](https://agmai.org).
-- **OpenAI's abc-conjecture proof gets a credible outside audit**: [Andrew Sutherland (MIT) independently Lean-kernel-verifies](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) every challenge, raising confidence to `high`.
-- **First senior-expert engagement with the exotic-4-sphere/Poincaré story**: [Akbulut, Akhmedov & Yildiz](https://arxiv.org/abs/2612.24357) build new mathematics directly on the Alpöge–Claude construction.
-- **New landmark claims**: [a claimed proof of the Twin Prime Conjecture](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) (EXTREME caution) and [a Lean-formalized proof of the 150-year-old Brocard–Ramanujan conjecture](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398); separately, [a new bright trans-Neptunian dwarf-planet candidate](TRENDS.md#a-new-bright-trans-neptunian-dwarf-planet-candidate-tess-tno-2-independently-found-by-an-mit-team-and-by-a-claude-assisted-search) was found independently twice.
+**Since last scan (2026-12-18):** two new landmark resolutions in pure mathematics, both from today's arXiv category rotation.
+- **The full Dynamical André–Oort conjecture (Baker–DeMarco, 2011) is proved**: [Ji–Xie's "A proof of DAO"](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) resolves, in one preprint, a 15-year-old bridge between complex and arithmetic dynamics.
+- **The Klingenberg–Sakai conjecture (c. 1980s injectivity-radius pinching) falls to two independent constructions within a day**: [Ge–Jiang–Qian–Tuschmann](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) and [Alattar–Corro–Harvey](https://arxiv.org/abs/2612.27612) both exhibit collapsing $\delta$-pinched metrics on $S^2\times S^3$.
+- Below-bar catches queued: [Miller's conjecture](https://arxiv.org/abs/2612.28259) on o-minimal open cores, a [counterexample to the Ramsey expansion conjecture](https://arxiv.org/abs/2612.28215), and a [theoretical QED resolution](https://arxiv.org/abs/2612.29281) of the helium ionization-energy anomaly.
 
 ## Trends
 
-🌱 88 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
+🌱 92 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -20,6 +19,8 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) | 📈 emerging | [2026-12-10](https://arxiv.org/abs/2612.15935) |
 | [Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)](TRENDS.md#resolution-of-the-komls--beck-fiala-discrepancy-conjectures-ai-discovered-human-confirmed) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.03427) |
 | [A candidate nonperturbative lattice definition of the Standard Model (Craig, chiral fermions)](TRENDS.md#a-candidate-nonperturbative-lattice-definition-of-the-standard-model-craig-chiral-fermions) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.05051) |
+| [Disproof of the Klingenberg–Sakai conjecture (two independent constructions)](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) | 🌱 seed | [2026-12-17](https://arxiv.org/abs/2612.28939) |
+| [Proof of the full Dynamical André–Oort conjecture (Baker–DeMarco, 2011)](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) | 🌱 seed | [2026-12-17](https://arxiv.org/abs/2612.28537) |
 | [Alpöge–anonymous–Claude's arithmetic-geometry proof cluster (abc, Vojta, Zilber–Pink, effective Mordell...)](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) | 🌱 seed | [2026-12-16](https://math.mit.edu/~drew/alpoge-anon-claude/) |
 | [A Lean-formalized proof of the Brocard–Ramanujan conjecture (Erdős Problem #398)](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398) | 🌱 seed | [2026-12-16](https://arxiv.org/abs/2612.26449) |
 | [A claimed proof of the Twin Prime Conjecture (unrefereed preprint — claim, EXTREME caution)](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) | 🌱 seed | [2026-12-15](https://arxiv.org/abs/2612.25640) |
@@ -897,12 +898,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- [John Baez's blog](https://johncarlosbaez.wordpress.com/) is where today's Sutherland-verification story on OpenAI's abc/Schanuel claims surfaced — a reminder the digest-blog lane is also a backstop against findings that never reach the primary sources directly.
-- A [Hacker News discussion](https://news.ycombinator.com/item?id=50897003) carried the first reports of Anthropic's obfuscated Lean release; [Terence Tao's blog](https://terrytao.wordpress.com/) and [Gil Kalai's blog](https://gilkalai.wordpress.com/) had no new on-axis post beyond what is already captured.
-- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) had only a one-line satirical post this run — not itself evidence, but its comment thread pointed toward a third, unverified abc-conjecture claim now flagged for next session's chase.
-- [Anthropic's research blog](https://www.anthropic.com/research) is where today's new dwarf-planet-candidate discovery surfaced — another reminder the AI-watch lane doubles as a backstop against misses in the ordinary sweep.
+- [Anthropic's research blog](https://www.anthropic.com/research) published a new biology-only "Claude Conjectures" disclosure today (547 points on Hacker News) — correctly out of this radar's math/physics scope, not routed.
+- [Physics & Prompts](https://physicsandprompts.com) carries a skeptical commentary piece questioning AI-agent "planet discoveries" from large public sky surveys — general commentary, not tied to a specific tracked claim.
+- [Terence Tao's blog](https://terrytao.wordpress.com/), [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/), [John Baez's blog](https://johncarlosbaez.wordpress.com/), and [Gil Kalai's blog](https://gilkalai.wordpress.com/) had no new on-axis post beyond what is already captured this run.
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [332 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-17](reports/2026-12-17.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [338 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-18](reports/2026-12-18.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

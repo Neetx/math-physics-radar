@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -5497,6 +5497,59 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   (self-)vetting signal per the ζ(5)/Lehmer/Verhoeff precedent. Watch for: the Lean repository
   itself opened and independently rebuilt, and any number-theory community reaction.
 
+### Proof of the full Dynamical André–Oort conjecture (Baker–DeMarco, 2011)
+- stage: seed | confidence: medium | first_seen: 2026-12-18 | last_evidence: 2026-12-17
+- what: axis-1 DOMAIN-CADENCE LANDMARK (pure mathematics, arithmetic dynamics): the Dynamical
+  André-Oort conjecture (DAO), proposed by Matthew Baker and Laura DeMarco in 2011 as a dynamical
+  analogue of the classical André-Oort conjecture (itself a landmark resolved by Tsimerman et al.
+  2014), asks for the classification of subvarieties of moduli spaces of rational maps containing
+  a Zariski-dense set of postcritically-finite (PCF) points. 15 years old, independently engaged by
+  many groups proving special cases over that period (Baker-DeMarco themselves, Ghioca-Hsia-Tucker,
+  DeMarco-Wang-Ye, and others), described as "a bridge between Complex Dynamics and Arithmetic
+  Dynamics." This preprint proves the FULL conjecture for arbitrary algebraic families of split
+  rational maps, via a new relative ergodic theory, a higher-dimensional renormalization procedure,
+  and arithmetic equidistribution — also resolving the relative dynamical Manin-Mumford and
+  Bogomolov conjectures (DeMarco-Mavraki) in the same setting. Unrefereed preprint — claim.
+- evidence:
+  - 2026-12-17 — https://arxiv.org/abs/2612.28537 — Zhuchao Ji, Junyi Xie, "A proof of DAO." Abstract
+    + authors verified via direct arXiv API fetch this session (math.DS category-rotation
+    title-triage); conjecture's 2011 origin and 15-year engagement history corroborated via
+    independent survey/slide sources (Favre, Ghioca et al.) this session.
+- notes: 2026-12-18 (daily, seed creation): caught via today's math.DS title-triage (cryptic title
+  "A proof of DAO" decoded by fetching the abstract). Clears the domain-cadence landmark bar on
+  long-standing (15-year) + independently-engaged grounds, same class as other named-conjecture
+  resolutions on this ledger. Hype-skepticism caveat: single preprint, not yet refereed or
+  independently checked by other dynamicists — watch for expert commentary (Baker, DeMarco
+  themselves, or the broader arithmetic-dynamics community).
+
+### Disproof of the Klingenberg–Sakai conjecture (injectivity-radius pinching, c. 1980) — two independent constructions
+- stage: seed | confidence: medium | first_seen: 2026-12-18 | last_evidence: 2026-12-17
+- what: axis-1 DOMAIN-CADENCE LANDMARK (pure mathematics, Riemannian geometry): the Klingenberg-Sakai
+  conjecture asks whether, for a closed simply-connected manifold $M$ and $\delta>0$, there is a
+  constant $i_0(M,\delta)>0$ bounding the injectivity radius from below for every metric with
+  $0<\delta\le\mathrm{Sec}(g)\le1$. A classical (decades-old, Klingenberg's own injectivity-radius
+  estimates date to the 1960s-70s) open problem in comparison/pinching geometry, independently
+  engaged for decades (Petrunin-Rong-Tuschmann's "Collapsing vs. positive pinching," Fang-Rong, and
+  others proving partial/bounded cases). TWO independent groups, within a day of each other, now
+  construct counterexamples on $S^2\times S^3$: sequences of uniformly $\delta$-pinched,
+  diameter-bounded metrics whose injectivity radius nonetheless collapses to zero.
+- evidence:
+  - 2026-12-17 — https://arxiv.org/abs/2612.28939 — Jian Ge, Zuohai Jiang, Chao Qian, Wilderich
+    Tuschmann, "A counterexample to the Klingenberg-Sakai conjecture." Abstract + authors verified
+    via direct arXiv API fetch this session (math.DG category-rotation title-triage). Tuschmann is
+    also a co-author of the standing "Collapsing vs. positive pinching" partial-case literature on
+    this exact conjecture, per independent-engagement corroboration this session.
+  - 2026-12-16 — https://arxiv.org/abs/2612.27612 — Mohammad Alattar, Diego Corro, John Harvey,
+    "The Klingenberg-Sakai conjecture and uniform positive pinching on $S^2\times S^3$." Abstract +
+    authors verified via direct arXiv API fetch this session (same math.DG sweep) — an independent,
+    differently-constructed counterexample one day earlier, same ambient manifold.
+- notes: 2026-12-18 (daily, seed creation): caught via today's math.DG title-triage. Two independent
+  groups disproving the same decades-old named conjecture within 24 hours clears the domain-cadence
+  landmark bar (long-standing + independently engaged) decisively; below the ≥3-group DIRECTION bar
+  but a landmark on its own merits. Watch for: a third independent treatment (would also satisfy the
+  multi-group convergence bar), and commentary from the comparison-geometry community
+  (Petrunin/Rong/Tuschmann circle).
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
@@ -7906,6 +7959,45 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   Dec 2 19:15 UTC -> Dec 3 05:15 UTC) triaged by title; one item individually promoted to a new seed
   trend (the invariant-subspace-problem counterexample, above) and four more individually queued
   (above); the rest bundled to `logs/results_catalog.md` under the hexagonmath producer line.
+- 2026-12-17 — Hieronymi, Walsberg, "A proof of Miller's conjecture" — https://arxiv.org/abs/2612.28259
+  — proves the Miller conjecture on first-order expansions of the real field (open core satisfies a
+  maximal generalization of o-minimality when the expansion does not define the integers), answering
+  a question of Hieronymi and Miller. Axis-1. Below bar: a specific technical conjecture in
+  model-theoretic tameness, age/fame not independently corroborated this session (the broader
+  open-core research program traces to Miller-Speissegger 1999, but this exact named conjecture's
+  own posing date is unclear). Abstract + authors verified via direct arXiv API fetch this session
+  (math.LO full-abstract Amendment J pass).
+- 2026-12-17 — Bodirsky, Hubička, Konečný, "A counterexample to the Ramsey expansion conjecture" —
+  https://arxiv.org/abs/2612.28215 — constructs a relational finitely bounded strong amalgamation
+  class with no precompact Ramsey expansion, disproving the (finite) Ramsey expansion conjecture
+  posed by Nguyen Van Thé (~2013, structural Ramsey theory). Axis-1. Below bar: ~13 years old, short
+  of the 15-year domain-cadence floor, and a specialized model-theory/combinatorics sub-area without
+  independent expert engagement confirmed this session. Abstract + authors verified via direct arXiv
+  API fetch this session (math.LO full-abstract Amendment J pass).
+- 2026-12-16 — Paolini, "A solution to the Haar measure problem" — https://arxiv.org/abs/2612.27021
+  — resolves a cardinal-invariant question (posed by Przeździecki-Szewczak-Tsaban 2017) about the
+  Haar Measure Problem. Axis-1. Below bar: the named problem is only ~9 years old. Abstract + author
+  verified via direct arXiv API fetch this session (math.LO full-abstract Amendment J pass).
+- 2026-12-17 — "A half-integer power of the fine-structure constant resolves the helium
+  ionization-energy anomaly" — https://arxiv.org/abs/2612.29281 — a theoretical QED calculation
+  (order $m\alpha^{15/2}$ two-photon-exchange contribution) that closes a 9-sigma gap between measured
+  and predicted $2\,^3S_1$ ionization energies in $^4$He/$^3$He, previously prompting proposals of new
+  electron-electron forces. Axis-3 (phenomenological physics, anomaly resolution) — below bar: a
+  theory-side calculation, not an independent new measurement/confirmation; not yet reviewed by the
+  precision-QED community this session. Abstract verified via direct arXiv API fetch this session
+  (hep-ph category-rotation title-triage).
+- 2026-12-18 — AxiomMath, "Enumerative Combinatorics, Formalized in Lean" — axiommath.ai/research/ —
+  a Lean formalization of the main text of both volumes of Richard Stanley's "Enumerative
+  Combinatorics." Axis-5 (formalized mathematics, WATCH) — below bar: a formalization of an existing
+  textbook, not a new result. Verified live via `tvly extract` on `axiommath.ai/research/` this
+  session (the direct-`curl`/`WebFetch` JS-shell-only failure persists a 2nd consecutive occurrence,
+  now heal-owed — `tvly extract` is the confirmed working method, recorded in SOURCES.md).
+- 2026-12-18 — Vals AI (Autoform-Hard benchmark), GPT-6.2 Astra produced a Lean proof that no graded
+  domain has Gelfand-Kirillov dimension strictly between 2 and 3 — a 2006 theorem of Agata
+  Smoktunowicz, apparently never previously formalized — vals.ai/blogs. Axis-5 (formalized
+  mathematics, WATCH) — below bar: formalization of an existing (20-year-old) theorem, not a new
+  result; AI-benchmark self-disclosure, unrefereed. Verified via `tvly extract` on `vals.ai/blogs`
+  this session.
 
 ## source_rotation
 

@@ -1,8 +1,4 @@
-# Math-Physics Radar — 2026-12-17
+# Math-Physics Radar — 2026-12-18
 
-- **New trend** · [Alpöge–Claude arithmetic-geometry cluster](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) — 41 Lean theorems (abc, Vojta, Zilber–Pink, effective Mordell...) now proved and independently verified, but the released Lean source was found obfuscated (claim).
-- **Stage** · [OpenAI's abc conjecture claim](TRENDS.md#openais-claimed-proof-of-the-abc-conjecture-with-lean-formalization-family-383) confidence medium → high — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/): an independent multi-kernel Lean audit confirms every checked theorem.
-- **New trend** · [A claimed proof of the Twin Prime Conjecture](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) — a single-author preprint claims full resolution (claim).
-- **New trend** · [Brocard–Ramanujan conjecture](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398) — a 150-year-old problem resolved with a complete Lean 4 proof.
-- **New trend** · [A new bright trans-Neptunian dwarf-planet candidate](TRENDS.md#a-new-bright-trans-neptunian-dwarf-planet-candidate-tess-tno-2-independently-found-by-an-mit-team-and-by-a-claude-assisted-search) — found independently by an MIT team and a Claude-assisted archival search.
-- **Study pick** · [Absolutely Exotic Stein Domains and the Smooth Four-Dimensional Poincaré Conjecture](https://arxiv.org/abs/2612.24357) — Akbulut, Akhmedov & Yildiz build new mathematics directly on the Alpöge–Claude construction.
+- **New trend** · [Proof of the full Dynamical André–Oort conjecture](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) — Ji–Xie prove the 15-year-old Baker–DeMarco conjecture in full (preprint).
+- **New trend** · [Disproof of the Klingenberg–Sakai conjecture](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) — two independent groups construct collapsing counterexamples on $S^2\times S^3$ within a day of each other.

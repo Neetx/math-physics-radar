@@ -6995,3 +6995,103 @@ monotonicity disproof), neither clearing the landmark bar — FLOOR MET (routed,
 Axis 5 (formalized mathematics, WATCH): the Alpöge-arithmetic-geometry cluster and the Brocard-
 Ramanujan Lean proof are both substantial axis-5 events; noted within their own axis-1 trend homes
 per this ledger's standard dual-axis practice.
+
+## 2026-12-18 (daily)
+State recovery: shallow clone detected this session (`git rev-parse --is-shallow-repository`
+returned true) — `git fetch --unshallow` run per the standing Amendment, confirmed not-shallow
+after (surfaced two additional historical session branches, `modest-bohr-9415kc` and
+`peaceful-faraday-n2ehd0`, already known ancestors of main; no orphaned `radar:` commits found).
+Previous runs (12-10 through 12-17 daily, plus the W50 weekly checkpoints) verified complete, all
+reports present with `Axes:` blocks.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered math.DG,
+math.GT, math.PR, math.RT, math.LO, math.OA, math.DS, math.CA (title-triage, 30 each via the API) —
+starts a new ~20-category lap (following the 12-16/12-17 lap's completion). Physics-priority
+categories hep-th, gr-qc, hep-ph, hep-ex, hep-lat, cond-mat.str-el, astro-ph.CO, quant-ph — all
+opened (title-triage, 40 each via the arXiv API), nothing landmark-shaped (routine batches; axis 2
+genuinely quiet again today, 2nd consecutive occurrence — see strategy_notes). Amendment J
+full-abstract pass: math.LO (30/30 fresh entries read in full) — surfaced three below-bar items
+(Miller's conjecture, Ramsey expansion conjecture counterexample, Haar measure problem solution; all
+queued) but no landmark on that specific category. **MAJOR CATCHES (math.DS/math.DG rotation):
+Ji-Xie's "A proof of DAO" (the full Dynamical André-Oort conjecture, Baker-DeMarco 2011, 15 years
+old) — new seed trend; TWO independent disproofs of the Klingenberg-Sakai conjecture (c.1980s
+injectivity-radius pinching) within a day of each other (Ge-Jiang-Qian-Tuschmann 12-17;
+Alattar-Corro-Harvey 12-16) — new seed trend.** A below-bar hep-ph catch: a theoretical QED
+calculation resolving the 9-sigma helium ionization-energy anomaly (queued, axis 3). DAILY-tier
+primary feeds: CERN Courier, Fermilab, Simons Foundation — all opened, routine (no new on-axis
+item). Experiments block: DESI, IceCube — routine (opened directly, nothing new); LIGO/CERN-home
+still on their downgraded monthly-recheck cadence (not yet due — next due ~2026-12-21/12-07
+respectively).
+**AI-watch lane:** openai.com/research (tvly extract returns only the generic marketing landing
+page, no dated post list — a recurring access limitation, not yet a fresh degradation since the
+GitHub-side `openai/math` history.md remains the working alternate access path); `github.com/openai/
+math` history.md (opened via `raw.githubusercontent.com`, HEAD not tail — confirms no new entry
+since the already-tracked Dec 14 Beal's-conjecture/Erdős-Mollin-Walsh batch); anthropic.com/research
+(tvly extract, full post list read — the Nov 4 black-hole-physics post and Dec 8 dwarf-planet post
+both already tracked; all other listed posts this session are AI-safety/economics/biology content,
+correctly off-axis, including a new Dec-18-dated biology-only "Claude Conjectures" disclosure
+explicitly out of this radar's math/physics scope, not routed); hexagonmath.org `/rss/all` (~14-item
+batch, none individually landmark-shaped by title, bundled to `logs/results_catalog.md`); icarm.io/
+feed (same item list as 12-17, re-confirmed not newly dated — the Leiden/Milestones/Quanta/Zulip/JMM
+items remain the feed's standing backlog, not fresh); axiommath.ai/research (`WebFetch`/`curl` still
+return only a JS shell — 2nd consecutive occurrence, now HEAL-OWED; `tvly extract` on the same URL
+is the confirmed working heal, recorded in SOURCES.md — surfaced one below-bar item, a Stanley
+"Enumerative Combinatorics" Lean formalization, queued); mathhelm.org/feed.atom (routine, same
+already-tracked items); vals.ai/blogs (one below-bar axis-5 item queued — a 2006 Smoktunowicz
+theorem newly Lean-formalized on the Autoform-Hard benchmark); physicsandprompts.com (newsfeed
+section opened directly this session, closing the 12-17 flag — workshop-announcement items only,
+all off-axis/routine; the site's own Articles section includes a skeptical "No, Your Agent Did Not
+Find a Planet" post, noted but not evidenced, general commentary not tied to a specific tracked
+claim); agmai.org (re-opened, same Dec-15 transparency statement already tracked, no new statement);
+cims.nyu.edu/~tristanb/ (opened, 302-redirect followed, same already-tracked September-release
+statement, nothing new); zenodo.org not independently re-checked this session (time-budget).
+**Community pulse (radar-pulse):** Terence Tao (nothing newer than the already-tracked ISP post);
+Peter Woit (nothing newer than the Dec 8 "The Singularity" post, already predating last session,
+confirmed via full dated RSS read this session — the 12-17 "First Concrete Evidence for String
+Theory" catch was itself a backfill of a Nov 22-dated post); John Baez (nothing newer than the
+already-tracked Dec 13 number-theory post); Gil Kalai (a personal event-announcement post only,
+off-axis); Gowers (nothing newer than the already-tracked Leiden Declaration commentary); Hacker
+News front page (one large, explicitly off-axis item — Anthropic's "Claude Conjectures" biology
+disclosure, 547 points — correctly not routed, biology is out of scope); MathOverflow `/feeds`
+(opened, nothing landmark-shaped); Physics SE `/feeds` (opened, nothing landmark-shaped); Mathstodon
+public timeline (opened, no on-axis content, dominated by off-topic/political content this session);
+Reddit (r/math `.rss` re-tested, still 403 — standing domain-wide block, not re-escalated, no
+fallback attempted this session beyond the direct retest).
+Repo watch (radar-repo-watch): lean4/mathlib4/rocq `releases.atom` still 403 under this session's
+GitHub proxy-scoping (standing); `tvly search`/`tvly extract` fallback used per SOURCES.md —
+lean4 unchanged at v4.36.0 (Nov 16), mathlib4 advanced to v4.37.0-rc2 (routine toolchain versioning,
+no named theorem, not queued), Rocq search returned a stale cached 9.3.0 hit (unchanged). Yang-Mills
+shepherding committee's `yang-mills-group/submissions` index re-opened — unchanged since the already-
+tracked Nov 25 update, nothing new. `google-research/google-research` cogentic_research_papers
+README re-opened — unchanged since the already-tracked Dec 2 Cohen-Lenstra batch, nothing new.
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.NA 12-17): math.OC (optimization)
+— 40/40 fresh entries read via the arXiv API, nothing landmark-shaped, correctly off-axis/quiet this
+session.
+Self-heal: axiommath.ai/research's JS-shell-only failure crossed the heal-owed bar this session (2nd
+consecutive occurrence, 12-17/12-18) — HEALED: `tvly extract` on the same URL returns full rendered
+post content (confirmed this session, see AI-watch-lane note above); recorded in SOURCES.md.
+Source-discovery: no new untracked domain named this session beyond those already staged or swept.
+DORMANCY PROBES: none due today — the Erdős-Szemerédi-sunflower and weak-magnetism seeds
+(first_seen 2026-10-20) sit at 59 days, 1 short of the 60-day line; due tomorrow's run.
+Convergence check: Moore's-conjecture-on-homotopy-exponents disproof re-checked — still exactly TWO
+independent groups (Huang-Wu-Yang 2612.21217; Ionin-Kuzminskiy-Mikhailov-Semidetnov 2612.21622), no
+third independent treatment found this session (targeted search) — below the ≥3-group bar, flag
+persists for a future session/weekly.
+`capture-leak`: 7 new ids checked / 7 confirmed captured, 0 leaks (today's own new ids:
+2612.28259, 2612.28215, 2612.27021, 2612.29281, 2612.28537, 2612.28939, 2612.27612) — continuing the
+standing triage-for-cost practice. Full-file mechanical count: 618 unique arXiv ids (up from 611
+pre-session). `observation_queue` now ~339 items (soft cap ~40, deliberate long-standing over-cap,
+domain-cadence-expected per AGENTS.md).
+README.md and SUMMARY.md regenerated in the same commit. AXIS FLOOR: Axis 1 (pure mathematics): 2
+new seed trends (the Dynamical André-Oort conjecture resolution; the Klingenberg-Sakai conjecture
+disproof) plus three below-bar queue items (Miller's conjecture, Ramsey expansion conjecture,
+Haar measure problem) — FLOOR MET, strongly. Axis 2 (theoretical & mathematical physics): 0 items
+routed on new sub-themes (hep-th/gr-qc title-triage found nothing landmark-shaped) — UNDER FLOOR,
+2nd consecutive occurrence (12-17, 12-18) — flagged in strategy_notes for the weekly per the
+standing 2-consecutive-occurrence threshold. Axis 3 (modern experimental/phenomenological physics):
+1 below-bar queue item (the helium ionization-energy anomaly resolution) — FLOOR MET (routed, even
+if below-bar). Axis 4 (quantum foundations & QI): 0 items routed on new sub-themes this session
+(quant-ph title-triage found nothing landmark-shaped) — UNDER FLOOR, 1st occurrence after several met
+floors; domain-cadence quiet period, not escalated in isolation. Axis 5 (formalized mathematics,
+WATCH): two below-bar items queued (AxiomMath's Stanley Enumerative Combinatorics formalization;
+vals.ai's Smoktunowicz-theorem formalization) plus the Klingenberg-Sakai/DAO axis-1 seeds' own
+unrefereed-preprint status noted within their own trend homes.
