@@ -82,6 +82,15 @@ distinction governs what you DO with a hit, not whether you CHECK it.
   not just title-filtering — log which category got the full-abstract pass in
   `logs/source_rotation.md` alongside the title-triage categories. This is a bounded addition
   (one category/run), not a full-abstract read of every category every day.**
+  **Amendment U (applied 2026-W51 — proposed W50, motivated by TWO landmark misses in under 2
+  months entirely outside this ledger's swept math/physics arXiv category set — the 3SUM/APSP
+  refutation, caught only via repo-watch; Moore's parity conjecture (Parity∉QAC⁰), caught only via
+  an off-axis exploration-slot side-effect — both in `cs.CC`/`cs.DS`, categories axis 4's own scope
+  ("complexity of quantum systems") sits adjacent to): give `cs.CC` and `cs.DS` a STANDING
+  (non-rotation-dependent) title-triage presence in every run's primary-feed sweep, alongside the
+  physics-priority categories, rather than relying on the exploration slot to eventually land on
+  them. Log both categories' fresh-batch triage in `logs/source_rotation.md` every run, same as the
+  physics-priority set.**
 - **Community pulse (every run, intake only)** — `radar-pulse`: iterate the social/curator
   lists; multi-channel earthquake check; feeds `observation_queue` unverified + the pulse
   note. Never evidence; never name individuals.
