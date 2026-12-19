@@ -70,6 +70,15 @@ items and record it in the calibration line (`axes: 1 n · 2 n · …`). Resolve
 (real silence → note it; crowding-out → probe the axis's venues and capture what was missed). An
 axis below half its fair share (1 / number of axes) for 2 consecutive weeks is a calibration signal
 for an amendment — this is the metric that makes attention balance amendable.
+**Amendment T (applied 2026-W51 — proposed W50, motivated by axes 2 and 4 falling under half their
+fair share for 3 consecutive weeks (W48-W50) while axis 1's own tally mechanically inflated the bar
+every other axis had to clear): EXCLUDE a BATCH PRODUCER's own individually-triaged items from its
+home axis's fair-share tally once that producer has its own collection trend (its volume is counted
+there — the collection trend's own evidence/catalog size — instead of toward the axis's routed-item
+count). Compute the fair-share denominator from the REMAINING (non-batch-producer) routed items
+only, so a heavy hexagonmath/OpenAI-disclosure day does not mechanically raise the bar axes 2-5 must
+clear. Cooling period elapsed, no curator veto in `logs/strategy_notes.md`, signal persisted into
+W51 (axis 2 under floor again 12-17/12-18; axis 4 under floor 12-15/12-16/12-18) — applied.**
 
 ## 3. Clean the observation queue
 **Amendment P (applied 2026-W47 — proposed W46, motivated by the W39 queue-burndown session
