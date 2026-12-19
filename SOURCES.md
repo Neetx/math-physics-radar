@@ -788,6 +788,14 @@ staging list.
   found via Peter Woit's blog; a credible independent-technical-commentary voice, same class as the
   already-tracked wal.sh/medium.com/@AIchats AI-watch-lane-adjacent critical/expository sources.
   VERIFIED LIVE this session via `WebFetch`. HELD below the ≥2-sighting bar (1 sighting).
+PROMOTED 2026-12-19 (W51 weekly): functor.network (Bogdan Grechuk's exposition platform; 2
+sightings — "Hadwiger's Conjecture: False but Almost True," 2026-11-03, first seen 2026-12-14; "The
+Erdős–Szemerédi Sunflower Conjecture Is Proved," 2026-11-09, found this session via the sunflower
+trend's own DORMANCY PROBE — see TRENDS.md) → Curated digests + explainer/aggregator blogs
+(a single-author, verified-identity expert-exposition pointer source, same class as Tao/Kalai/Woit's
+blogs rather than a curator/aggregator proper; swept for named-trend dormancy probes and when a
+pointer surfaces one, not blanket-fetched every run — no feed located, access via direct URL on a
+per-trend basis). Cleared from this staging list.
 - markprizmic1-source (GitHub user; `github.com/markprizmic1-source/erdos373-lean`,
   `oeis-conjecture-proofs`) — 1 — independently compiled OpenAI's exact Lean abc-conjecture theorem
   (commit `0a7d702`) and composed it with prior work to derive unconditional Lean proofs of several
@@ -796,22 +804,16 @@ staging list.
   genuine third-party independent-verification/use signal for the AI-watch-lane producers, same
   class as the Deicyde/riemann-hypothesis and mccorvie/riemann-masullo community-verification repos
   already tracked. VERIFIED LIVE this session via `tvly extract` on the Zenodo record (full
-  description read). HELD below the ≥2-sighting bar (1 sighting); access via the Zenodo record or
-  directly on GitHub, no feed.
+  description read). HELD below the ≥2-sighting bar (1 sighting, re-checked this weekly against the
+  week's reports, no recurrence); access via the Zenodo record or directly on GitHub, no feed.
 - cairn-commons.com (a status-tracking site for open-problem progress, e.g. "The inverse Galois
   problem over Q: status as of December 2026") — 1 — used to corroborate/add detail (Magma
   certification) to the already-tracked M23-Galois-group landmark — first seen 2026-12-14 — found
   via a `tvly search` dormancy probe on that trend; a candidate axis-1 independent-tracking source,
   same class as MathDB/the Palomar Registry/mathcommunity.github.io. VERIFIED LIVE this session via
   `tvly search` snippet (not yet independently opened as a full page). HELD below the ≥2-sighting
-  bar (1 sighting); no feed checked yet.
-- functor.network (an individual mathematician's exposition platform; this entry's author, Bogdan
-  Grechuk, University of Leicester) — 1 — "Hadwiger's Conjecture: False but Almost True" (2026-11-03),
-  an independent synthesis of the Norin–Steiner Linear Hadwiger proof and OpenAI's original-Hadwiger
-  disproof — first seen 2026-12-14 — found via a `tvly search` dormancy probe on the Linear Hadwiger
-  trend; closed a genuine capture gap (see TRENDS.md). VERIFIED LIVE this session via `tvly extract`
-  (substantive, well-sourced exposition, not AI-generated or SEO content). HELD below the
-  ≥2-sighting bar (1 sighting); no feed checked yet, access via direct URL.
+  bar (1 sighting, re-checked this weekly against the week's reports, no recurrence); no feed
+  checked yet.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

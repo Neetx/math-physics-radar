@@ -1,17 +1,17 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-107-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-338-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--18-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-107-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-339-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--19-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-18):** two new landmark resolutions in pure mathematics, both from today's arXiv category rotation.
-- **The full Dynamical André–Oort conjecture (Baker–DeMarco, 2011) is proved**: [Ji–Xie's "A proof of DAO"](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) resolves, in one preprint, a 15-year-old bridge between complex and arithmetic dynamics.
-- **The Klingenberg–Sakai conjecture (c. 1980s injectivity-radius pinching) falls to two independent constructions within a day**: [Ge–Jiang–Qian–Tuschmann](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) and [Alattar–Corro–Harvey](https://arxiv.org/abs/2612.27612) both exhibit collapsing $\delta$-pinched metrics on $S^2\times S^3$.
-- Below-bar catches queued: [Miller's conjecture](https://arxiv.org/abs/2612.28259) on o-minimal open cores, a [counterexample to the Ramsey expansion conjecture](https://arxiv.org/abs/2612.28215), and a [theoretical QED resolution](https://arxiv.org/abs/2612.29281) of the helium ionization-energy anomaly.
+**Since last scan (2026-12-19, weekly recalibration):** two dormancy-probe captures and a source-registry addition, not a new result wave.
+- **Two trends crossing the 60-day quiet line turned out to be capture failures, not silence**: the [Erdős–Szemerédi sunflower conjecture](TRENDS.md#proof-of-the-erdsszemerdi-sunflower-conjecture-bucihelee) proof gained [Bogdan Grechuk's independent exposition](https://functor.network/user/3333/entry/2059) (and a correction — the paper's own AI-use statement credits ChatGPT 6 Astra Pro), and [first observation of weak magnetism in neutron decay](TRENDS.md#first-observation-of-weak-magnetism-in-neutron-decay-camarasa-domenegonzlez-alonsonovoa-brunet) gained an [independent follow-up calculation](https://arxiv.org/abs/2611.12801) (Gerald Miller) — both stay `seed`.
+- A citation-chase pass surfaced one new below-bar catch: [JUNO's neutrino-mass-ordering indication](https://arxiv.org/abs/2609.37895) (2.1σ, world-leading oscillation-parameter precision) — queued, not yet a landmark.
+- `study_shelf` pruned 152→144 (8 items past the 120-day cutoff, preserved in [this week's report](reports/weekly/2026-W51.md)); [functor.network](https://functor.network) promoted to the source registry.
 
 ## Trends
 
-🌱 92 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
+🌱 90 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -90,6 +90,8 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Disproof of the Erdős–Mahler conjecture (1939) on irrationality-exponent continued fractions (Marques)](TRENDS.md#disproof-of-the-erdsmahler-conjecture-1939-on-irrationality-exponent-continued-fractions-marques) | 🌱 seed | [2026-11-10](https://arxiv.org/abs/2611.13604) |
 | [Proof of Gromov's conjecture on nilpotent groups (integrable measure equivalence)](TRENDS.md#proof-of-gromovs-conjecture-on-nilpotent-groups-integrable-measure-equivalence) | 🌱 seed | [2026-11-09](https://arxiv.org/abs/2611.12009) |
 | [A proof of the Erdős–Herzog–Piranian lemniscate conjecture (univalent polynomials)](TRENDS.md#a-proof-of-the-erdsherzogpiranian-lemniscate-conjecture-univalent-polynomials) | 🌱 seed | [2026-11-09](https://arxiv.org/abs/2611.12830) |
+| [Proof of the Erdős–Szemerédi sunflower conjecture (Bucić–He–Lee)](TRENDS.md#proof-of-the-erdsszemerdi-sunflower-conjecture-bucihelee) | 🌱 seed | [2026-11-09](https://functor.network/user/3333/entry/2059) |
+| [First observation of weak magnetism in neutron decay (Camarasa-Domene–González-Alonso–Novoa-Brunet)](TRENDS.md#first-observation-of-weak-magnetism-in-neutron-decay-camarasa-domenegonzlez-alonsonovoa-brunet) | 🌱 seed | [2026-11-09](https://arxiv.org/abs/2611.12801) |
 | [Resolution of the Δ-primitive-squares conjecture (Erdős–Rosenfeld factor-difference sets)](TRENDS.md#resolution-of-the--primitive-squares-conjecture-erdsrosenfeld-factor-difference-sets) | 🌱 seed | [2026-11-08](https://arxiv.org/abs/2611.11574) |
 | [A proof of the Aaronson-Ambainis conjecture (quantum query complexity)](TRENDS.md#a-proof-of-the-aaronson-ambainis-conjecture-quantum-query-complexity) | 🌱 seed | [2026-11-06](https://arxiv.org/abs/2611.09773) |
 | [Resolution of the Harary–Hill conjecture (crossing number of $K_n$): OpenAI claim + independent human exposition (Balko)](TRENDS.md#resolution-of-the-hararyhill-conjecture-crossing-number-of-kn-openai-claim--independent-human-exposition-balko) | 🌱 seed | [2026-11-05](https://github.com/openai/math) |
@@ -103,8 +105,6 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Resolution of the Propeller Conjecture (Khot–Naor 2008): OpenAI claim + independent human simplification (Heilman)](TRENDS.md#resolution-of-the-propeller-conjecture-khotnaor-2008-openai-claim--independent-human-simplification-heilman) | 🌱 seed | [2026-10-23](https://arxiv.org/abs/2610.32158) |
 | [Resolution of the Gauss–Fourier conjecture (critical points of rational functions)](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) | 🌱 seed | [2026-10-22](https://arxiv.org/abs/2610.30620) |
 | [AI-claimed resolution of the percolation-criticality conjecture (Benjamini–Schramm; Claude and OpenAI, independently)](TRENDS.md#ai-claimed-resolution-of-the-percolation-criticality-conjecture-benjaminischramm-claude-and-openai-independently) | 🌱 seed | [2026-10-21](https://arxiv.org/abs/2610.30063) |
-| [Proof of the Erdős–Szemerédi sunflower conjecture (Bucić–He–Lee)](TRENDS.md#proof-of-the-erdsszemerdi-sunflower-conjecture-bucihelee) | 🌱 seed | [2026-10-19](https://arxiv.org/abs/2610.26686) |
-| [First observation of weak magnetism in neutron decay (Camarasa-Domene–González-Alonso–Novoa-Brunet)](TRENDS.md#first-observation-of-weak-magnetism-in-neutron-decay-camarasa-domenegonzlez-alonsonovoa-brunet) | 🌱 seed | [2026-10-19](https://arxiv.org/abs/2610.26792) |
 | [Proof of Chvátal's 1972 conjecture on intersecting families in ideals (Chang–Liu–Liu, extended by Keevash, re-proved by Ellis–Filmus–Friedgut)](TRENDS.md#proof-of-chvtals-1972-conjecture-on-intersecting-families-in-ideals-changliuliu-extended-by-keevash-re-proved-by-ellisfilmusfriedgut) | 🌱 seed | [2026-09-23](https://arxiv.org/abs/2609.28404) |
 | [Proof of Tutte's Snark Conjecture (1966) — and a new proof of the Four Color Theorem](TRENDS.md#proof-of-tuttes-snark-conjecture-1966--and-a-new-proof-of-the-four-color-theorem) | 🌱 seed | [2026-08-24](https://arxiv.org/abs/2608.22870) |
 | [Solution to the Banach-Ulam conjecture (1935) on invariant finitely-additive measures on compact metric spaces](TRENDS.md#solution-to-the-banach-ulam-conjecture-1935-on-invariant-finitely-additive-measures-on-compact-metric-spaces) | 🌱 seed | [2026-06-08](https://arxiv.org/abs/2606.09783) |
@@ -795,61 +795,16 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
   — the first search for ultraheavy dark matter using a milligram-scale ferromagnet magnetically
   levitated in a superconducting trap, a first-of-kind detection technique (axis 3, dark-matter
   detection). Abstract + authors verified via arXiv API this session.
-- 2026-08-20 — [Existence of a Periodic Orbit for Billiards in Polygons (Giovanni Forni)](https://arxiv.org/abs/2606.10102)
-  — resolves one of Katok's "Five Most Resistant Problems in Dynamics": every finite polygon's
-  billiard flow has a periodic orbit, closing the general (irrational-angle) case left open since
-  the rational-angle case was settled ~50 years ago.
-- 2026-08-20 — [Mathematics in the age of AI (Terence Tao)](https://arxiv.org/abs/2608.16753)
-  — a 2026 ICM-lecture essay on how the mathematical community's goals and values should shape its
-  response to AI tools capable of research-level mathematics; direct reflection from a leading
-  voice on this ledger's standing AI-assisted-math-wave watch area (axis 5).
-- 2026-08-19 — [Palomar — a registry of Lean verified mathematics (Tao et al.)](https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/)
-  — a new Lean-FRO/ICARM-incubated registry for auditing Lean-verified mathematics claims
-  (typechecking, no axiom-cheats, semantic match to the informal statement), with a scientific
-  advisory board including Tao, Avigad, Ballard, Kra, Vakil and Venkatesh — direct infrastructure
-  for the AI-generated-proof wave this ledger has tracked all summer (axis 5). Surfaced via
-  Hacker News, blog post opened via `tvly extract` this session (post dated 2026-08-18).
 - 2026-08-19 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [Thompson's Conjecture for Finite Simple Groups of Lie Type over Small Fields (Liao, Wang, Zhang), arXiv:2608.17891](https://arxiv.org/abs/2608.17891)
   — completes the proof of J. G. Thompson's conjecture in full, by settling the remaining case of
   finite simple groups of Lie type over fields of order ≤8 (axis 1, finite group theory). Abstract
   + authors verified via arXiv API this session (v1 2026-08-18). Unrefereed preprint — standard
   caution.
-- 2026-08-19 (v1 2026-08-18) — [A Complete Classification of Complex Hadamard Matrices of Order Six (Cárdenes Wuttig, Tindall), arXiv:2608.18053](https://arxiv.org/abs/2608.18053)
-  — completes a decades-open classification problem in quantum information / matrix analysis:
-  order six was the first dimension where continuous families of complex Hadamard matrices
-  coexist with an isolated solution (axis 4). Abstract + authors verified via arXiv API this
-  session. Unrefereed preprint — standard caution.
-- 2026-08-18 (v1 2026-07-22; capture-leak catch, chased via Hacker News this session) — [Lightest $0^{-+}$ Glueball as Dominant Constituent of $X(2370)$ (BESIII Collaboration), arXiv:2607.20366](https://arxiv.org/abs/2607.20366)
-  — the strongest evidence to date, from 10 billion $J/\psi$ events at BESIII, that the light
-  hadron $X(2370)$ is dominated by a glueball — a particle made purely of gluons, sought since the
-  1970s (axis 3, hadron/QCD physics). Abstract verified via arXiv API this session; widely
-  corroborated by Nature News, Science and Ars Technica coverage this week ("an experimental
-  triumph" — Colin Morningstar, CMU). Not yet a "single smoking gun" per outside commentary
-  (Bruce Yabsley, U. Sydney) — a landmark, near-consensus first-of-kind result worth knowing, with
-  the community's own caution about definitiveness intact.
 - 2026-08-18 (shelf-added 2026-09-12, W37 weekly queue-cleanup, published Phys. Rev. Lett. 137, 086501) — [Discovery of Berezinskii-Kosterlitz-Thouless Correlations in the Quantum Kagome Compound Cs2Cu3SnF12 (Grbić, Jakovac, Kupčić, Tanaka, Horvatić)](http://link.aps.org/doi/10.1103/bm42-z87g)
   — $^{63,65}$Cu NQR below $T_N=20\,$K finds signatures of Berezinskii-Kosterlitz-Thouless
   correlations in this quantum kagome antiferromagnet, a first-of-kind observation in this
   compound (axis 3, condensed-matter physics). Abstract/authors/date verified via the APS PRL RSS
   feed this session. Peer-reviewed.
-- 2026-08-18 (v1 2026-08-15) — [Prüfer $2$-group and Milnor's Conjecture on Fundamental Groups (Wu, Yan), arXiv:2608.15505](https://arxiv.org/abs/2608.15505)
-  — completes the disproof of Milnor's 1968 conjecture (fundamental groups of complete
-  nonnegative-Ricci manifolds are finitely generated) in the two dimensions (4 and 5) left open
-  since Bruè–Naber–Semola's 2023 counterexamples in dimensions $\ge6$ (axis 1, Riemannian
-  geometry). Abstract + authors verified via arXiv API this session; prior open/closed status
-  corroborated via Wikipedia and the original 2023 arXiv listing, both opened this session. A
-  58-year-old classical conjecture now fully resolved across every dimension (true $n\le3$, false
-  $n\ge4$) — unrefereed but a clean, checkable capstone to a well-documented multi-paper program.
-- 2026-08-17 — [Reducibility of linear representations, free ideals, and Kippenhahn's conjecture (Stessin, Yang), arXiv:2608.14194](https://arxiv.org/abs/2608.14194)
-  — a complete resolution of Kippenhahn's conjecture (1951) on repeated factors in the
-  characteristic polynomial of Hermitian-matrix pencils, a 75-year-old problem in matrix/operator
-  theory (axis 1). Abstract verified via arXiv API this session (v1 2026-08-14); the conjecture's
-  age and standing corroborated via `tvly search`. Unrefereed preprint — standard caution.
-- 2026-08-17 — [A counterexample to Kusner's conjecture on equilateral sets (Chalmers), arXiv:2608.14013](https://arxiv.org/abs/2608.14013)
-  — disproves Kusner's 1983 conjecture on the maximum size of equilateral sets in $\ell_p^n$
-  spaces via an explicit 58-point construction in $\mathbb{R}^{56}$, the first such counterexample
-  for any finite $p\ge2$ (axis 1, convex/functional analysis). Abstract verified via arXiv API
-  this session (v1 2026-08-14). Unrefereed preprint — standard caution.
 - 2026-08-17 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [A counterexample to the Albertson-Berman conjecture about induced forests in planar graphs (Makarov), arXiv:2608.13964](https://arxiv.org/abs/2608.13964)
   — an independent, non-AI 39-vertex counterexample to the Albertson-Berman conjecture (open since
   1979) on induced forests in planar graphs, a 46-year-old named conjecture independently refuted
@@ -905,4 +860,4 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [338 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-18](reports/2026-12-18.md)) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [339 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-18](reports/2026-12-18.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

@@ -2549,3 +2549,22 @@ coding) this week. No redirection needed.
   hypothesis that this ledger's current single-session, no-subagent triage budget is genuinely
   stretched thin on days when axis 1 produces multiple seed-worthy catches, not a sign that physics
   itself has gone quiet.
+- 2026-12-19 (weekly, W51) — Amendments T and U both APPLIED (see `logs/calibration.md` for the
+  full motivation/signal check); added to `routines/weekly.md` §2 and `routines/daily.md`'s
+  primary-feed-sweep step respectively. CURATOR-FACING DIAGNOSTIC: Amendment T's batch-producer
+  exclusion did NOT close the axis-2/3/4 under-floor pattern this week — this week's axis-1 size
+  came from a genuine run of 9 pure-math landmark trends, not hexagonmath/batch-producer
+  double-counting, so axis 2 (theoretical & mathematical physics) in particular has now read under
+  half its fair share more weeks than not since W48 with no amendment tried so far closing the
+  gap. This is flagged for the curator rather than auto-amended again: a further AXIS FLOOR
+  amendment without a clearer mechanism (e.g. a physics-specific exploration-slot floor, or
+  accepting this as the domain's genuine math/physics volume ratio per AGENTS.md's own
+  domain-cadence caution) risks chasing a ratio that may simply reflect where AI-assisted/human
+  landmark results are currently concentrated, not a coverage failure.
+- 2026-12-19 (weekly, W51) — functor.network PROMOTED to SOURCES.md → Curated digests (2
+  sightings: Bogdan Grechuk's independent expositions of the Linear Hadwiger and Erdős–Szemerédi
+  sunflower-conjecture proofs, the latter found via this session's own DORMANCY PROBE on the
+  sunflower trend — see TRENDS.md). A genuine capture-leak correction also landed on that same
+  trend: the paper's own "Statement on the use of AI" (read directly from the PDF this session)
+  discloses ChatGPT 6 Astra Pro found the proof of Theorem 2 — contradicting the trend's creation
+  note's "no AI-assistance disclosed" — corrected in place.

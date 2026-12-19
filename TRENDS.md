@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -1589,88 +1589,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   claim from this release would be the single biggest story this radar could register, bigger even
   than the already-tracked OpenAI Navier-Stokes claim) — chase this daily until a vetting signal
   appears.
-  - 2026-10-13 (daily): community-reaction wave CONTINUES on Tao's blog beyond the Huiberts post
-    above — "Additional recent pieces on math and AI" (2026-10-12) rounds up seven further
-    opinion pieces (Kevin Buzzard, Alexander Gamburd, Harald Helfgott, Gil Kalai, Asaf Karaglia,
-    Matilde Marcolli, Fenner Stanley Tanswell — named only in aggregate per the social-channel
-    no-individual-naming-beyond-a-bare-URL norm, not individually opened this session); a guest
-    post by Kate Stange and Edmund Harriss, "Illustration beyond Proof" (2026-10-11), takes the
-    debate into mathematical-illustration practice rather than proof per se; Woit's "Slopocalypse"
-    (2026-10-06, Not Even Wrong) is the same critique in the physics-commentary lane. None names a
-    new on-axis primary result (all discourse ABOUT the disclosure event, already evidenced above)
-    — logged as continued vetting-status/community-governance signal, not new evidence lines, to
-    avoid note bloat. SEPARATELY: result-family #003 (the quasi-Riemann-hypothesis claim, named
-    only in this trend's `what` text since creation) is PROMOTED today to its own seed trend —
-    see "OpenAI's claimed proof of the quasi-Riemann Hypothesis" above — closing a self-inflicted
-    capture-leak (a primary named only in prose, never given a discrete evidence/queue line) now
-    that independent human engagement (a MathOverflow collaborative-verification proposal)
-    specifically on that result-family has appeared, fulfilling note (b)'s standing flag that
-    individual results inside this bundle may need their own trend entries.
-  - [Amendment L relocation, 2026-12-05 (W49 weekly): the 2026-10-08 through 2026-10-12 dated
-    entries (AHM/Quanta vetting-status catches, the AGMAI statement, OpenAI's first self-reported
-    withdrawal, and the Tao/Hales community-governance posts) moved VERBATIM, unaltered, to
-    `logs/trend_history.md` § "OpenAI's mass mathematical-results disclosure" — now older than the
-    most recent ~8 weekly cycles. See that log for the full text.]
-  - 2026-10-15 (daily): TWO closures. (a) The 4-to-1 Games Conjecture primary flagged
-    "not located" since the 2026-10-08 report (Quanta's profile of Dor Minzer's human race against
-    this disclosure's Unique-Games-adjacent claim) is now LOCATED: Fei, Minzer, Wang, "On the
-    Hardness of 4-to-1 Games with Perfect Completeness" (https://arxiv.org/abs/2610.12378, v1
-    2026-10-14), confirming Khot's 4-to-1 Games Conjecture (CCC 2002) with PERFECT completeness —
-    stronger than the prior best (Dinur–Khot–Kindler–Minzer–Safra's almost-perfect-completeness
-    result). Found via today's exploration-slot pass over cs.CC (the paper crosses cs.CC, outside
-    this ledger's swept math/physics category set, so this was also a category-blind-miss catch,
-    closed). Own queue line added (below) alongside this note per capture discipline. (b) Result-
-    family #260 ("Spacetime Penrose inequalities…", OpenAI's own CONTENTS.md, dated 2026-10-05) is
-    identified as this disclosure's claimed treatment of the general spacetime Penrose conjecture —
-    see the new "spacetime Penrose conjecture" seed trend above, created this session after an
-    independent human paper (Bray–Dolmen–Khuri–Schmidt) explicitly engaged with this exact claim.
-    last_evidence advances 2026-10-10 → 2026-10-14 (the Penrose-family primary's own dated artifact).
-  - 2026-W42 recalibration (RECONCILIATION, resolving the standing flag from this trend's own
-    2026-10-07 creation note): HOLD at `seed` — the scale-as-landmark reasoning stands, now
-    reinforced rather than merely asserted. Since creation, this disclosure has produced exactly
-    the kind of independent-engagement and vetting-outcome signal the "Ten Advances" precedent
-    (held at queue pending those) was waiting for: (a) a genuine, if self-reported, vetting
-    OUTCOME — OpenAI's own 2026-10-07 withdrawal of 3 manuscripts including a claimed Hodge-
-    conjecture case; (b) an individual result-family (#003, the quasi-RH claim) drawing
-    independent human engagement specific enough to spin off its own seed trend (2026-10-13); (c)
-    a second result-family (#260, spacetime Penrose) likewise spinning off after an independent
-    human paper engaged with the identical claim (2026-10-15); (d) organized community-governance
-    reaction naming this disclosure specifically (AHM's statement, AGMAI's statement, Tao's "Math
-    2.0," Huiberts' "This is normal bad work"). This is a stronger evidentiary position than Ten
-    Advances had when it was held at queue. Not promoted beyond `seed` (no referee outcome on the
-    bulk of the 719 remaining manuscripts; this is still a disclosure-event trend, not a verified-
-    results trend) and not demoted to queue. Standing watch (the BSD-case claim specifically)
-    unchanged.
-  - 2026-10-22 (daily): TWO more individually-engaged result-families, same pattern as #003
-    (quasi-RH) and #260 (spacetime Penrose) above — a credentialed mathematician's own exposition
-    of the NAGATA CONJECTURE claim (Tevelev, 2610.30050) and a community-flagged correctness caveat
-    on the BORSUK'S-PROBLEM claim (Damásdi, via Kalai's blog) — see evidence above. Neither rises to
-    its own seed trend (unlike #003/#260, no NEW independent primary artifact exists yet for either
-    — Tevelev's note is exposition of the existing claim, and Damásdi's caveat is a blog comment,
-    not a paper); both folded in here instead. last_evidence advances 2026-10-14 → 2026-10-21. Watch
-    continues for the BSD-case claim and for whether either of today's two items draws a fuller
-    independent write-up.
-  - 2026-10-23 (daily): THREE more individually-engaged items, found via today's full-abstract pass
-    over math.SG (post-mortem) and the math category-rotation batch (exposition + a self-admitted
-    partial result). (a) — THE FIRST CONCRETE TECHNICAL POST-MORTEM on the 2026-10-07 Hodge-
-    conjecture withdrawal: an unsigned/unidentified-author note, "Rigidity, flexibility, and a sign
-    error" (https://arxiv.org/abs/2610.30976, math.SG, 2026-10-22) states plainly "[t]he documents
-    [OAI26a, OAI26b, OAI26c] claimed to prove cases of the Hodge conjecture via homological mirror
-    symmetry, before being withdrawn by OpenAI. We discuss the source of the error (but do not
-    analyse the rest of the argument)" — the first technical (not merely process/governance)
-    engagement with WHY the withdrawn manuscripts failed, beyond OpenAI's own self-reported
-    changelog. Author identity not independently confirmed this session (not named in the abstract
-    itself). Abstract opened via arXiv API this session; not added as a separate evidence line
-    (cap already at 10 after today's Barnette addition) — cited here, URL is the citable primary.
-    (b) Zhentao Li's Barnette's-conjecture exposition (above) — see evidence. (c) BELOW-BAR, not
-    added as evidence: el Houcein el Abdalaoui, "OpenAI partially disproves Littlewood's 1961
-    $L^\alpha$-flat theorem" (https://arxiv.org/abs/2610.30797, 2026-10-22) — the author's own
-    abstract calls OpenAI's counterexample "only a limited refutation, as such sequences fail to
-    satisfy an implicit assumption of Littlewood's theorem" — a self-admitted partial/qualified
-    result, routed to `observation_queue` instead (cross-referenced to this trend) rather than
-    consuming an evidence slot. last_evidence unchanged at 2026-10-21 (Barnette's exposition is
-    dated the same day; the sign-error post-mortem (2610.30976) is dated 2026-10-22 but was not
-    given its own evidence line — see above).
+  - [Amendment L relocation, 2026-12-19 (W51 weekly): the 2026-10-13 through 2026-10-23 dated
+    entries (continuing the 2026-12-05/W49 relocation of the 2026-10-08 through 2026-10-12
+    entries) moved VERBATIM, unaltered, to `logs/trend_history.md` § "OpenAI's mass
+    mathematical-results disclosure" — now older than the most recent ~8 weekly cycles. See
+    that log for the full text of both relocations.]
   - 2026-10-26 (daily): COMMUNITY-GOVERNANCE continuation. (a) AGMAI published a new statement,
     "Disadvantages of Designating Mathematicians for AI Output Releases" (agmai.org, dated
     2026-10-25; also a guest post on Terence Tao's blog,
@@ -2608,7 +2531,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     third-party response to the molecular-interpretation challenge whenever next revisited.
 
 ### Proof of the Erdős–Szemerédi sunflower conjecture (Bucić–He–Lee)
-- stage: seed | confidence: medium | first_seen: 2026-10-20 | last_evidence: 2026-10-19
+- stage: seed | confidence: medium | first_seen: 2026-10-20 | last_evidence: 2026-11-09
 - what: axis-1 DOMAIN-CADENCE LANDMARK, found via today's math category-rotation batch. Erdős and
   Szemerédi conjectured in the 1970s that any collection of subsets of $[n]$ avoiding a $k$-sunflower
   has size at most $c_k^n$ for some $c_k<2$; the $k=3$ case followed from Croot-Lev-Pach and
@@ -2616,17 +2539,33 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   same celebrated polynomial-method machinery behind the Naslund-Sawin sunflower-lemma improvement.
   This paper proves the FULL conjecture for every $k\ge3$. Matija Bucić (Princeton) is a leading
   extremal/probabilistic combinatorialist; a clean, complete resolution of a famous 50-year-old
-  Erdős problem, not an incremental bound.
+  Erdős problem, not an incremental bound. CORRECTION (W51): the paper's own "Statement on the use
+  of AI" (read directly from the PDF this session) discloses that the proof of its Theorem 2 was
+  found by ChatGPT 6 Astra Pro, prompted to generalize the $k=3$ slice-rank argument — contradicting
+  this trend's creation-note claim of "no AI-assistance disclosed." The authors verified all results
+  and take full responsibility; a Lean 4.35 formalization is referenced as forthcoming on a "Palomar
+  repository" (axis-5 watch).
 - evidence:
   - 2026-10-19 (v1) — https://arxiv.org/abs/2610.26686 — Bucić, He, Lee, "Proof of the
-    Erdős-Szemerédi sunflower conjecture": abstract + authors verified via arXiv API this session.
-- notes: 2026-10-20 (daily, seed creation): unrefereed preprint, standard caution — but a
-  multi-author, well-credentialed resolution of a classical named conjecture directly building on
-  an already-celebrated technique (cap-set/polynomial method); no AI-assistance disclosed. Watch
-  for: referee outcome, community reaction (this is squarely the kind of result Quanta covers).
+    Erdős-Szemerédi sunflower conjecture": abstract + authors verified via arXiv API this session;
+    full PDF read this session (AI-use statement, see above).
+  - 2026-11-09 — https://functor.network/user/3333/entry/2059 — Bogdan Grechuk's independent
+    technical exposition of the proof ("The Erdős–Szemerédi Sunflower Conjecture Is Proved"):
+    explains the vector-sunflower/polynomial-method argument in detail. Opened and read in full via
+    `tvly extract` this session — independent expert engagement, not the authors.
+- notes: 2026-10-20 (daily, seed creation): unrefereed preprint, standard caution — a multi-author,
+  well-credentialed resolution of a classical named conjecture directly building on an
+  already-celebrated technique (cap-set/polynomial method). Watch for: referee outcome, community
+  reaction (this is squarely the kind of result Quanta covers).
+  - 2026-12-19 (weekly, W51, DORMANCY PROBE — 61 days quiet, first crossing of the 60-day line):
+    arXiv version history checked (still v1, no revision). `tvly search` on the paper's own title
+    found a genuine capture failure, not silence: Bogdan Grechuk's independent exposition
+    (2026-11-09, evidence above) and the paper's own AI-use statement (read directly from the PDF,
+    not previously opened) had never been captured. `last_evidence` advanced 10-19→11-09. Kept
+    `seed`/medium — NOT moved to `dormant`.
 
 ### First observation of weak magnetism in neutron decay (Camarasa-Domene–González-Alonso–Novoa-Brunet)
-- stage: seed | confidence: medium | first_seen: 2026-10-20 | last_evidence: 2026-10-19
+- stage: seed | confidence: medium | first_seen: 2026-10-20 | last_evidence: 2026-11-09
 - what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind), found via today's physics category-rotation
   batch. Weak magnetism — a hallmark prediction of Gell-Mann's conserved-vector-current (CVC)
   hypothesis — had never been directly observed in the decay of the free neutron because the usual
@@ -2641,11 +2580,22 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-10-19 (v1) — https://arxiv.org/abs/2610.26792 — Camarasa-Domene, González-Alonso,
     Novoa-Brunet, "First observation of weak magnetism in neutron decay": abstract + authors
     verified via arXiv API this session.
+  - 2026-11-09 — https://arxiv.org/abs/2611.12801 — Gerald A. Miller (U. Washington), "Isospin
+    violation and the neutron weak magnetic moment": an independent follow-up calculation
+    (constituent quark models) bounding isospin-violation/electromagnetic corrections to the
+    measured $g_M$ at ≲1% — found via an INSPIRE-HEP citation search on this trend's own record
+    (1 citing paper) this session; abstract/author/date verified via arXiv API.
 - notes: 2026-10-20 (daily, seed creation): unrefereed preprint, standard caution, but a
   phenomenological/statistical result building transparently on public neutron-decay data (no
   AI-assistance, no extraordinary-claim-scale jump) — lower epistemic risk than a from-scratch
   single-result claim. Watch for: referee outcome, and whether the significance holds up as new
   neutron-lifetime/asymmetry measurements arrive.
+  - 2026-12-19 (weekly, W51, DORMANCY PROBE — 61 days quiet, first crossing of the 60-day line):
+    arXiv version history checked (still v1). A `tvly search` on the paper's title found only
+    echo/repost channels (no independent commentary) — but an INSPIRE-HEP citation check on this
+    trend's own INSPIRE record (a channel this trend's evidence lives on, hep-ph/nucl-th) surfaced
+    one genuine independent citing paper (Miller, evidence above), a capture failure, not silence.
+    `last_evidence` advanced 10-19→11-09. Kept `seed`/medium — NOT moved to `dormant`.
 
 ### AI-claimed resolution of the percolation-criticality conjecture (Benjamini–Schramm; Claude and OpenAI, independently)
 - stage: seed | confidence: medium | first_seen: 2026-09-04 (promoted from `observation_queue` 2026-10-22) | last_evidence: 2026-10-21
@@ -5554,6 +5504,17 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-09-29 (found 2026-12-19 via this weekly's Amendment G INSPIRE-HEP citation-chase pass,
+  `sort=mostcited&q=de 2026-09-15->2026-10-15`) — JUNO Collaboration, "Measurement of Neutrino
+  Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering" —
+  https://arxiv.org/abs/2609.37895 — world-leading ~1% precision on the atmospheric mass-splitting
+  $\Delta m^2_{31}$ and improved solar-parameter measurements (207.2 live days, 8,294 inverse
+  beta-decay candidates); combined with long-baseline accelerator constraints, favors NORMAL mass
+  ordering at only 2.1σ (one-sided, worst-case over CP phase; Bayes factor 10.18). Axis 3. Below
+  bar: a precision re-measurement of already-known parameters, not a first-of-kind detection, and
+  the mass-ordering indication itself is far short of a discovery-level significance — exactly the
+  hard rule's "an N-sigma bump is not a discovery until the community confirms" case. Abstract +
+  collaboration verified via direct arXiv API fetch this session.
 - 2026-12-16 — Correia, Faisal, "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power
   Breaks Entanglement for All PPT Channels" — https://arxiv.org/abs/2612.27195 — extends
   Christandl's PPT-squared-conjecture disproof (k=2, previously disproven) to every $k$: for each
@@ -7210,6 +7171,15 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
     concluded competition's results are a plausible near-term catch): chase
     `competition.sair.foundation` directly next session for the Lean Kernel Challenge's own results
     page.
+  - 2026-12-19 (weekly, W51, aging review): chased as instructed. `competition.sair.foundation`'s
+    own competitions index (opened directly this session) no longer lists the Lean Kernel Challenge
+    at all (only IGP24, the Modular Arithmetic Challenge, and the Equational-Theories Distillation
+    Challenge Stages 1-2) — the challenge's own GitHub repo
+    (`github.com/SAIRcompetition/lean-kernel-challenge`, opened directly) still describes submission/
+    scoring mechanics but surfaces no winners/leaderboard results page in what was fetched. Genuinely
+    inconclusive, not a confirmed "no outcome yet" — re-dated again; still worth one more chase of the
+    repo's own `results/` path or a direct SAIR blog check next session before treating this as
+    settled/abandoned.
 - 2026-11-19 (daily, VETTING-STATUS DEVELOPMENT) — Zhen Lei, Xiao Ren, "Finite-Time Blowup for
   Navier-Stokes with Smooth Forcing, Part I" — https://arxiv.org/abs/2609.35406 — found via a new
   source this session, MathHelm (research-mathematician forum, staged in SOURCES.md): an
@@ -8684,61 +8654,16 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   — the first search for ultraheavy dark matter using a milligram-scale ferromagnet magnetically
   levitated in a superconducting trap, a first-of-kind detection technique (axis 3, dark-matter
   detection). Abstract + authors verified via arXiv API this session.
-- 2026-08-20 — [Existence of a Periodic Orbit for Billiards in Polygons (Giovanni Forni)](https://arxiv.org/abs/2606.10102)
-  — resolves one of Katok's "Five Most Resistant Problems in Dynamics": every finite polygon's
-  billiard flow has a periodic orbit, closing the general (irrational-angle) case left open since
-  the rational-angle case was settled ~50 years ago.
-- 2026-08-20 — [Mathematics in the age of AI (Terence Tao)](https://arxiv.org/abs/2608.16753)
-  — a 2026 ICM-lecture essay on how the mathematical community's goals and values should shape its
-  response to AI tools capable of research-level mathematics; direct reflection from a leading
-  voice on this ledger's standing AI-assisted-math-wave watch area (axis 5).
-- 2026-08-19 — [Palomar — a registry of Lean verified mathematics (Tao et al.)](https://terrytao.wordpress.com/2026/08/18/palomar-a-registry-of-lean-verified-mathematics/)
-  — a new Lean-FRO/ICARM-incubated registry for auditing Lean-verified mathematics claims
-  (typechecking, no axiom-cheats, semantic match to the informal statement), with a scientific
-  advisory board including Tao, Avigad, Ballard, Kra, Vakil and Venkatesh — direct infrastructure
-  for the AI-generated-proof wave this ledger has tracked all summer (axis 5). Surfaced via
-  Hacker News, blog post opened via `tvly extract` this session (post dated 2026-08-18).
 - 2026-08-19 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [Thompson's Conjecture for Finite Simple Groups of Lie Type over Small Fields (Liao, Wang, Zhang), arXiv:2608.17891](https://arxiv.org/abs/2608.17891)
   — completes the proof of J. G. Thompson's conjecture in full, by settling the remaining case of
   finite simple groups of Lie type over fields of order ≤8 (axis 1, finite group theory). Abstract
   + authors verified via arXiv API this session (v1 2026-08-18). Unrefereed preprint — standard
   caution.
-- 2026-08-19 (v1 2026-08-18) — [A Complete Classification of Complex Hadamard Matrices of Order Six (Cárdenes Wuttig, Tindall), arXiv:2608.18053](https://arxiv.org/abs/2608.18053)
-  — completes a decades-open classification problem in quantum information / matrix analysis:
-  order six was the first dimension where continuous families of complex Hadamard matrices
-  coexist with an isolated solution (axis 4). Abstract + authors verified via arXiv API this
-  session. Unrefereed preprint — standard caution.
-- 2026-08-18 (v1 2026-07-22; capture-leak catch, chased via Hacker News this session) — [Lightest $0^{-+}$ Glueball as Dominant Constituent of $X(2370)$ (BESIII Collaboration), arXiv:2607.20366](https://arxiv.org/abs/2607.20366)
-  — the strongest evidence to date, from 10 billion $J/\psi$ events at BESIII, that the light
-  hadron $X(2370)$ is dominated by a glueball — a particle made purely of gluons, sought since the
-  1970s (axis 3, hadron/QCD physics). Abstract verified via arXiv API this session; widely
-  corroborated by Nature News, Science and Ars Technica coverage this week ("an experimental
-  triumph" — Colin Morningstar, CMU). Not yet a "single smoking gun" per outside commentary
-  (Bruce Yabsley, U. Sydney) — a landmark, near-consensus first-of-kind result worth knowing, with
-  the community's own caution about definitiveness intact.
 - 2026-08-18 (shelf-added 2026-09-12, W37 weekly queue-cleanup, published Phys. Rev. Lett. 137, 086501) — [Discovery of Berezinskii-Kosterlitz-Thouless Correlations in the Quantum Kagome Compound Cs2Cu3SnF12 (Grbić, Jakovac, Kupčić, Tanaka, Horvatić)](http://link.aps.org/doi/10.1103/bm42-z87g)
   — $^{63,65}$Cu NQR below $T_N=20\,$K finds signatures of Berezinskii-Kosterlitz-Thouless
   correlations in this quantum kagome antiferromagnet, a first-of-kind observation in this
   compound (axis 3, condensed-matter physics). Abstract/authors/date verified via the APS PRL RSS
   feed this session. Peer-reviewed.
-- 2026-08-18 (v1 2026-08-15) — [Prüfer $2$-group and Milnor's Conjecture on Fundamental Groups (Wu, Yan), arXiv:2608.15505](https://arxiv.org/abs/2608.15505)
-  — completes the disproof of Milnor's 1968 conjecture (fundamental groups of complete
-  nonnegative-Ricci manifolds are finitely generated) in the two dimensions (4 and 5) left open
-  since Bruè–Naber–Semola's 2023 counterexamples in dimensions $\ge6$ (axis 1, Riemannian
-  geometry). Abstract + authors verified via arXiv API this session; prior open/closed status
-  corroborated via Wikipedia and the original 2023 arXiv listing, both opened this session. A
-  58-year-old classical conjecture now fully resolved across every dimension (true $n\le3$, false
-  $n\ge4$) — unrefereed but a clean, checkable capstone to a well-documented multi-paper program.
-- 2026-08-17 — [Reducibility of linear representations, free ideals, and Kippenhahn's conjecture (Stessin, Yang), arXiv:2608.14194](https://arxiv.org/abs/2608.14194)
-  — a complete resolution of Kippenhahn's conjecture (1951) on repeated factors in the
-  characteristic polynomial of Hermitian-matrix pencils, a 75-year-old problem in matrix/operator
-  theory (axis 1). Abstract verified via arXiv API this session (v1 2026-08-14); the conjecture's
-  age and standing corroborated via `tvly search`. Unrefereed preprint — standard caution.
-- 2026-08-17 — [A counterexample to Kusner's conjecture on equilateral sets (Chalmers), arXiv:2608.14013](https://arxiv.org/abs/2608.14013)
-  — disproves Kusner's 1983 conjecture on the maximum size of equilateral sets in $\ell_p^n$
-  spaces via an explicit 58-point construction in $\mathbb{R}^{56}$, the first such counterexample
-  for any finite $p\ge2$ (axis 1, convex/functional analysis). Abstract verified via arXiv API
-  this session (v1 2026-08-14). Unrefereed preprint — standard caution.
 - 2026-08-17 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [A counterexample to the Albertson-Berman conjecture about induced forests in planar graphs (Makarov), arXiv:2608.13964](https://arxiv.org/abs/2608.13964)
   — an independent, non-AI 39-vertex counterexample to the Albertson-Berman conjecture (open since
   1979) on induced forests in planar graphs, a 46-year-old named conjecture independently refuted

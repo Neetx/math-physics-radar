@@ -752,6 +752,95 @@ original 2026-10-07 creation note, a one-line pointer to this section, and the W
     continuing expert/community vetting discourse per the hard rules' "cite... expert commentary"
     allowance, not as new primary math results. last_evidence advances 2026-10-07 → 2026-10-10.
 
+Relocated 2026-12-19 (W51 weekly, Amendment L applied again) — a second round of per-day
+recalibration/vetting-status history older than the most recent ~8 weekly cycles (the 2026-10-13
+through 2026-10-23 dated entries, W42/W43), moved here VERBATIM, unaltered. TRENDS.md keeps the
+trend's header/evidence/what fields, its original 2026-10-07 creation note, a one-line pointer to
+this section, and the W44-onward notes.
+
+  - 2026-10-13 (daily): community-reaction wave CONTINUES on Tao's blog beyond the Huiberts post
+    above — "Additional recent pieces on math and AI" (2026-10-12) rounds up seven further
+    opinion pieces (Kevin Buzzard, Alexander Gamburd, Harald Helfgott, Gil Kalai, Asaf Karaglia,
+    Matilde Marcolli, Fenner Stanley Tanswell — named only in aggregate per the social-channel
+    no-individual-naming-beyond-a-bare-URL norm, not individually opened this session); a guest
+    post by Kate Stange and Edmund Harriss, "Illustration beyond Proof" (2026-10-11), takes the
+    debate into mathematical-illustration practice rather than proof per se; Woit's "Slopocalypse"
+    (2026-10-06, Not Even Wrong) is the same critique in the physics-commentary lane. None names a
+    new on-axis primary result (all discourse ABOUT the disclosure event, already evidenced above)
+    — logged as continued vetting-status/community-governance signal, not new evidence lines, to
+    avoid note bloat. SEPARATELY: result-family #003 (the quasi-Riemann-hypothesis claim, named
+    only in this trend's `what` text since creation) is PROMOTED today to its own seed trend —
+    see "OpenAI's claimed proof of the quasi-Riemann Hypothesis" above — closing a self-inflicted
+    capture-leak (a primary named only in prose, never given a discrete evidence/queue line) now
+    that independent human engagement (a MathOverflow collaborative-verification proposal)
+    specifically on that result-family has appeared, fulfilling note (b)'s standing flag that
+    individual results inside this bundle may need their own trend entries.
+  - [Amendment L relocation, 2026-12-05 (W49 weekly): the 2026-10-08 through 2026-10-12 dated
+    entries (AHM/Quanta vetting-status catches, the AGMAI statement, OpenAI's first self-reported
+    withdrawal, and the Tao/Hales community-governance posts) moved VERBATIM, unaltered, to
+    `logs/trend_history.md` § "OpenAI's mass mathematical-results disclosure" — now older than the
+    most recent ~8 weekly cycles. See that log for the full text.]
+  - 2026-10-15 (daily): TWO closures. (a) The 4-to-1 Games Conjecture primary flagged
+    "not located" since the 2026-10-08 report (Quanta's profile of Dor Minzer's human race against
+    this disclosure's Unique-Games-adjacent claim) is now LOCATED: Fei, Minzer, Wang, "On the
+    Hardness of 4-to-1 Games with Perfect Completeness" (https://arxiv.org/abs/2610.12378, v1
+    2026-10-14), confirming Khot's 4-to-1 Games Conjecture (CCC 2002) with PERFECT completeness —
+    stronger than the prior best (Dinur–Khot–Kindler–Minzer–Safra's almost-perfect-completeness
+    result). Found via today's exploration-slot pass over cs.CC (the paper crosses cs.CC, outside
+    this ledger's swept math/physics category set, so this was also a category-blind-miss catch,
+    closed). Own queue line added (below) alongside this note per capture discipline. (b) Result-
+    family #260 ("Spacetime Penrose inequalities…", OpenAI's own CONTENTS.md, dated 2026-10-05) is
+    identified as this disclosure's claimed treatment of the general spacetime Penrose conjecture —
+    see the new "spacetime Penrose conjecture" seed trend above, created this session after an
+    independent human paper (Bray–Dolmen–Khuri–Schmidt) explicitly engaged with this exact claim.
+    last_evidence advances 2026-10-10 → 2026-10-14 (the Penrose-family primary's own dated artifact).
+  - 2026-W42 recalibration (RECONCILIATION, resolving the standing flag from this trend's own
+    2026-10-07 creation note): HOLD at `seed` — the scale-as-landmark reasoning stands, now
+    reinforced rather than merely asserted. Since creation, this disclosure has produced exactly
+    the kind of independent-engagement and vetting-outcome signal the "Ten Advances" precedent
+    (held at queue pending those) was waiting for: (a) a genuine, if self-reported, vetting
+    OUTCOME — OpenAI's own 2026-10-07 withdrawal of 3 manuscripts including a claimed Hodge-
+    conjecture case; (b) an individual result-family (#003, the quasi-RH claim) drawing
+    independent human engagement specific enough to spin off its own seed trend (2026-10-13); (c)
+    a second result-family (#260, spacetime Penrose) likewise spinning off after an independent
+    human paper engaged with the identical claim (2026-10-15); (d) organized community-governance
+    reaction naming this disclosure specifically (AHM's statement, AGMAI's statement, Tao's "Math
+    2.0," Huiberts' "This is normal bad work"). This is a stronger evidentiary position than Ten
+    Advances had when it was held at queue. Not promoted beyond `seed` (no referee outcome on the
+    bulk of the 719 remaining manuscripts; this is still a disclosure-event trend, not a verified-
+    results trend) and not demoted to queue. Standing watch (the BSD-case claim specifically)
+    unchanged.
+  - 2026-10-22 (daily): TWO more individually-engaged result-families, same pattern as #003
+    (quasi-RH) and #260 (spacetime Penrose) above — a credentialed mathematician's own exposition
+    of the NAGATA CONJECTURE claim (Tevelev, 2610.30050) and a community-flagged correctness caveat
+    on the BORSUK'S-PROBLEM claim (Damásdi, via Kalai's blog) — see evidence above. Neither rises to
+    its own seed trend (unlike #003/#260, no NEW independent primary artifact exists yet for either
+    — Tevelev's note is exposition of the existing claim, and Damásdi's caveat is a blog comment,
+    not a paper); both folded in here instead. last_evidence advances 2026-10-14 → 2026-10-21. Watch
+    continues for the BSD-case claim and for whether either of today's two items draws a fuller
+    independent write-up.
+  - 2026-10-23 (daily): THREE more individually-engaged items, found via today's full-abstract pass
+    over math.SG (post-mortem) and the math category-rotation batch (exposition + a self-admitted
+    partial result). (a) — THE FIRST CONCRETE TECHNICAL POST-MORTEM on the 2026-10-07 Hodge-
+    conjecture withdrawal: an unsigned/unidentified-author note, "Rigidity, flexibility, and a sign
+    error" (https://arxiv.org/abs/2610.30976, math.SG, 2026-10-22) states plainly "[t]he documents
+    [OAI26a, OAI26b, OAI26c] claimed to prove cases of the Hodge conjecture via homological mirror
+    symmetry, before being withdrawn by OpenAI. We discuss the source of the error (but do not
+    analyse the rest of the argument)" — the first technical (not merely process/governance)
+    engagement with WHY the withdrawn manuscripts failed, beyond OpenAI's own self-reported
+    changelog. Author identity not independently confirmed this session (not named in the abstract
+    itself). Abstract opened via arXiv API this session; not added as a separate evidence line
+    (cap already at 10 after today's Barnette addition) — cited here, URL is the citable primary.
+    (b) Zhentao Li's Barnette's-conjecture exposition (above) — see evidence. (c) BELOW-BAR, not
+    added as evidence: el Houcein el Abdalaoui, "OpenAI partially disproves Littlewood's 1961
+    $L^\alpha$-flat theorem" (https://arxiv.org/abs/2610.30797, 2026-10-22) — the author's own
+    abstract calls OpenAI's counterexample "only a limited refutation, as such sequences fail to
+    satisfy an implicit assumption of Littlewood's theorem" — a self-admitted partial/qualified
+    result, routed to `observation_queue` instead (cross-referenced to this trend) rather than
+    consuming an evidence slot. last_evidence unchanged at 2026-10-21 (Barnette's exposition is
+    dated the same day; the sign-error post-mortem (2610.30976) is dated 2026-10-22 but was not
+    given its own evidence line — see above).
+
 ## Non-invertible (categorical) symmetries in QFT (generalized global symmetries) — relocated 2026-12-12 (W50, Amendment L)
 
 Entries older than the most recent ~8 weekly cycles (W42 onward kept on TRENDS.md), moved

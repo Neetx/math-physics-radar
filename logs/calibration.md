@@ -861,3 +861,72 @@ Parity∉QAC0 resolution, caught only via an off-axis exploration-slot side-effe
 entirely outside this ledger's swept math/physics arXiv set, flagged by the 2026-12-11 daily for
 this weekly to decide. Regression check: no amendment applied in the last two weeks (R, S) has
 regressed — no rollback.
+- 2026-12-19 — W51: queue 308→339 (+31: +30 across the week's 5 dailies 12-14..12-18, +1 this
+  weekly [JUNO mass-ordering indication, Amendment G catch]; 0 promoted-out, 0 dropped, 0 stale —
+  superseded items [the Minguzzi Bartnik precursor] kept as historical record per standard practice,
+  not removed) · evidence +~9 (7 daily additions to existing trends [Sutherland verifications on
+  abc/Schanuel, the exotic-4-sphere/Poincaré engagement, the Yang-Mills Quanta feature, the Linear
+  Hadwiger/M23 capture fixes] + 2 this weekly's own DORMANCY PROBE captures [sunflower-conjecture
+  exposition + AI-use statement; weak-magnetism Miller citation]) · moves ~20 (≈14 new-seed
+  creations across the week's dailies [abc/Vojta/Schanuel cluster, Whitehead+Casacuberta-Dicks,
+  Sacks's Embedding, stable Adams, Beal's, the Alpöge-Claude arithmetic-geometry cluster, Twin
+  Prime, Brocard-Ramanujan, TESS TNO-2, Dynamical André-Oort, Klingenberg-Sakai, Bartnik's
+  cosmological splitting] + 4 dormancy [spacetime Penrose, hot-spots-ratio, M23, Erdős-Szemerédi
+  sum-product] + 2 confidence raises [abc medium→high, exotic-4-sphere low→medium]; 0 archivals —
+  M23 and the sum-product disproof are BACKFILLED landmarks whose archive clock runs from
+  `first_seen` per the standing per-trend convention (64/66 days, not yet 120); X(2370) glueball
+  uses its own established last_evidence clock (109 days, not yet 120) · exploration/off-axis: n/a
+  this weekly (daily's duty) · discovery lag: n/a (no exploration-slot catches owned by this
+  session) · coverage: DAILY tier — 0 sources missing all week (Experiments block, AI-watch lane,
+  and primary feeds all diffed against this week's 5 source_rotation.md lines, LIGO/CERN-home
+  correctly absent per their standing monthly-recheck downgrades, not due); WEEKLY-SWEPT tier
+  (IHES/MPIM/Fields/Newton/KITP) actually re-swept this session — all live, routine, one
+  already-tracked item reconfirmed (KITP's Yang-Mills Working Group 4th statement, Nov 25, already
+  on file); SLMath correctly skipped per its standing quarterly-recheck downgrade (next due
+  ~2027-02) · routing-leak 0 · capture-leak: 614 distinct arXiv ids in TRENDS.md (up from 611 at
+  the 12-18 daily); phrase-pattern scan (4 "queued"/"already-queued"/"not yet queued"-adjacent
+  candidates) found 0 genuine leaks — one resolved via its own queue line, one via a prior
+  relocation to `logs/queue_history.md`, two were same-session false positives already captured ·
+  source-discovery: functor.network PROMOTED (2 sightings — Grechuk's Hadwiger exposition staged
+  12-14, his sunflower-conjecture exposition found this session) → Curated digests; markprizmic1-
+  source and cairn-commons.com HELD below the ≥2 bar (re-checked against this week's reports, no
+  recurrence) · Amendment I (silent-revision spot-check): full batch, all 158 trend-evidence arXiv
+  ids checked in one query (closing the backlog cleanly, as at W50) — 58 came back at v>1; 55
+  already documented in prior weeks' notes, 3 initially-flagged as new manually verified immaterial
+  (a pre-ledger journal-acceptance revision on a context-only citation; a 10-day v1→v2 bump found
+  3 months late anyway with no new claim; a version already seen at a prior fetch) — 0 material
+  folds this week · Amendment G older-paper citation-chase: INSPIRE-HEP `sort=mostcited&q=de
+  2026-09-15->2026-10-15` (20 reviewed) — surfaced ONE genuine on-axis miss outside the recurring
+  LZ-248-keV cluster: JUNO's neutrino-mass-ordering indication (2609.37895, 2.1σ, below the
+  landmark bar — a precision re-measurement, not a first-of-kind detection) — queued (see above);
+  the remaining 19 were the same already-tracked LZ cluster plus two off-axis black-hole
+  quasinormal-mode papers, correctly held below bar · annual-prize laureate checklist: all 5
+  tracked 2026 laureates confirmed present (cheap presence check) — 0 gap · AXIS FLOOR (this week's
+  5 dailies, 12-14→12-18, Amendment T methodology — batch-producer triage excluded from the tally;
+  none material this week): axis 1 ≈26 (7+6+5+3+5) · axis 2 = 1 · axis 3 = 3 · axis 4 = 3 · axis 5
+  crossover-only — fair share ≈8.25, half ≈4.1; axes 2, 3 AND 4 are all under half their fair share
+  this week. IMPORTANT DIAGNOSTIC: Amendment T's exclusion does NOT close the gap this week —
+  axis 1's size this week comes from a genuinely exceptional run of pure-math landmarks (9 new
+  seed trends on axis 1 alone), not batch-producer double-counting, so the axis-2/4 persistent
+  under-share (now a 4th consecutive week for both) is NOT merely the method artifact W50
+  diagnosed — it is at least partly a real, structural imbalance this domain-cadence ledger has not
+  yet resolved. Flagging for the curator's attention rather than proposing a further automatic
+  amendment: axis 2 (theoretical/mathematical physics) in particular has now been under floor more
+  weeks than not since W48, and no amendment tried so far (T) has closed it. Tunnel-vision check:
+  NOT an anchoring week (14 new seed trends, overwhelmingly on new sub-themes, not re-confirmation
+  of existing trends) — no warning. Monthly retrospective not due (`date +%d`=19 > 7; M13 due first
+  run of January).
+
+Self-amendment: Amendment T (proposed W50: exclude a batch producer's own triage-count from its
+home axis's fair-share tally once it has its own collection trend) and Amendment U (proposed W50:
+give cs.CC/cs.DS a standing presence in the daily primary sweep) BOTH APPLIED this session —
+cooling period elapsed, no curator veto found in `logs/strategy_notes.md`, signal persisted into
+W51 (axis 2/4 under-floor readings continued on 12-15, 12-16, 12-17, 12-18; no cs.CC/cs.DS-category
+catch surfaced this week to supersede U's motivation) — added to `routines/weekly.md` §2 (T) and
+`routines/daily.md`'s primary-feed-sweep step (U). No new proposals this week (the AXIS FLOOR
+diagnostic above is flagged for curator attention, not a self-amendment — a structural imbalance
+this radar has already tried one amendment against is better surfaced than auto-amended again
+without a clearer mechanism). Regression check: Amendment S (W50) has not regressed (the
+hexagonmath collection-trend-same-run-creation practice held; no new batch-producer crossing
+occurred this week to re-test it); Amendment R (W49, arXiv `announce_type:replace` checks) folded
+into this week's Amendment I full batch without incident — no rollback.
