@@ -1,17 +1,18 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-107-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-339-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--19-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-110-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-349-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--21-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-19, weekly recalibration):** two dormancy-probe captures and a source-registry addition, not a new result wave.
-- **Two trends crossing the 60-day quiet line turned out to be capture failures, not silence**: the [Erdős–Szemerédi sunflower conjecture](TRENDS.md#proof-of-the-erdsszemerdi-sunflower-conjecture-bucihelee) proof gained [Bogdan Grechuk's independent exposition](https://functor.network/user/3333/entry/2059) (and a correction — the paper's own AI-use statement credits ChatGPT 6 Astra Pro), and [first observation of weak magnetism in neutron decay](TRENDS.md#first-observation-of-weak-magnetism-in-neutron-decay-camarasa-domenegonzlez-alonsonovoa-brunet) gained an [independent follow-up calculation](https://arxiv.org/abs/2611.12801) (Gerald Miller) — both stay `seed`.
-- A citation-chase pass surfaced one new below-bar catch: [JUNO's neutrino-mass-ordering indication](https://arxiv.org/abs/2609.37895) (2.1σ, world-leading oscillation-parameter precision) — queued, not yet a landmark.
-- `study_shelf` pruned 152→144 (8 items past the 120-day cutoff, preserved in [this week's report](reports/weekly/2026-W51.md)); [functor.network](https://functor.network) promoted to the source registry.
+**Since last scan (2026-12-21):** the single biggest claim this radar has tracked, plus a new resolution of two famous old problems.
+- [OpenAI's claimed proof of the full Birch–Swinnerton-Dyer rank conjecture over ℚ](TRENDS.md#openais-claimed-proof-of-the-full-birchswinnerton-dyer-rank-conjecture-over--finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-family-386-unrefereed) (a Clay Millennium Prize Problem) — with finiteness of Tate–Shafarevich groups, RH for elliptic curves/symmetric powers, and the Tate conjecture for divisors in positive characteristic; wholly AI-generated, completely unrefereed.
+- [An exact solution to the three-dimensional Ising model](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution) — a claimed resolution of an 80+-year-old open problem in statistical mechanics, EXTREME caution.
+- [A solution to the closed geodesic problem for simply connected manifolds](TRENDS.md#a-solution-to-the-closed-geodesic-problem-for-simply-connected-manifolds-unrefereed-preprint--claim) (Yi Wang) — a ~57+-year-old open problem in Riemannian geometry/dynamics.
+- [The Resolution of the Gauss–Fourier conjecture](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) moved to `dormant` after an empty 60-day probe.
 
 ## Trends
 
-🌱 90 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 13
+🌱 92 · 📈 3 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 14
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -19,8 +20,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) | 📈 emerging | [2026-12-10](https://arxiv.org/abs/2612.15935) |
 | [Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)](TRENDS.md#resolution-of-the-komls--beck-fiala-discrepancy-conjectures-ai-discovered-human-confirmed) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.03427) |
 | [A candidate nonperturbative lattice definition of the Standard Model (Craig, chiral fermions)](TRENDS.md#a-candidate-nonperturbative-lattice-definition-of-the-standard-model-craig-chiral-fermions) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.05051) |
+| [OpenAI's claimed proof of the full BSD rank conjecture over ℚ (family 386, unrefereed)](TRENDS.md#openais-claimed-proof-of-the-full-birchswinnerton-dyer-rank-conjecture-over--finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-family-386-unrefereed) | 🌱 seed | [2026-12-19](https://raw.githubusercontent.com/openai/math/main/history.md) |
+| [An exact solution to the three-dimensional Ising model (unrefereed — claim, EXTREME caution)](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution) | 🌱 seed | [2026-12-18](https://arxiv.org/abs/2612.31314) |
 | [Disproof of the Klingenberg–Sakai conjecture (two independent constructions)](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) | 🌱 seed | [2026-12-17](https://arxiv.org/abs/2612.28939) |
 | [Proof of the full Dynamical André–Oort conjecture (Baker–DeMarco, 2011)](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) | 🌱 seed | [2026-12-17](https://arxiv.org/abs/2612.28537) |
+| [A solution to the closed geodesic problem for simply connected manifolds (unrefereed — claim)](TRENDS.md#a-solution-to-the-closed-geodesic-problem-for-simply-connected-manifolds-unrefereed-preprint--claim) | 🌱 seed | [2026-12-16](https://arxiv.org/abs/2612.26942) |
 | [Alpöge–anonymous–Claude's arithmetic-geometry proof cluster (abc, Vojta, Zilber–Pink, effective Mordell...)](TRENDS.md#alpgeanonymousclaudes-arithmetic-geometry-proof-cluster-abc-vojta-zilberpink-effective-mordellfaltingsrothshafarevichsubspace-szpiro-serre-uniformity-extended-rh-41-statements-now-lean-proved-obfuscated-code-controversy) | 🌱 seed | [2026-12-16](https://math.mit.edu/~drew/alpoge-anon-claude/) |
 | [A Lean-formalized proof of the Brocard–Ramanujan conjecture (Erdős Problem #398)](TRENDS.md#a-lean-formalized-proof-of-the-brocardramanujan-conjecture-erds-problem-398) | 🌱 seed | [2026-12-16](https://arxiv.org/abs/2612.26449) |
 | [A claimed proof of the Twin Prime Conjecture (unrefereed preprint — claim, EXTREME caution)](TRENDS.md#a-claimed-proof-of-the-twin-prime-conjecture-unrefereed-preprint--claim-extreme-caution) | 🌱 seed | [2026-12-15](https://arxiv.org/abs/2612.25640) |
@@ -103,12 +107,12 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Independent same-day AI claims refuting the Exponential Time Hypothesis (OpenAI + Anthropic)](TRENDS.md#independent-same-day-ai-claims-refuting-the-exponential-time-hypothesis-openai--anthropic) | 🌱 seed | [2026-10-27](https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/) |
 | [Resolution of Graham's rearrangement conjecture (additive combinatorics)](TRENDS.md#resolution-of-grahams-rearrangement-conjecture-additive-combinatorics) | 🌱 seed | [2026-10-25](https://arxiv.org/abs/2610.34424) |
 | [Resolution of the Propeller Conjecture (Khot–Naor 2008): OpenAI claim + independent human simplification (Heilman)](TRENDS.md#resolution-of-the-propeller-conjecture-khotnaor-2008-openai-claim--independent-human-simplification-heilman) | 🌱 seed | [2026-10-23](https://arxiv.org/abs/2610.32158) |
-| [Resolution of the Gauss–Fourier conjecture (critical points of rational functions)](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) | 🌱 seed | [2026-10-22](https://arxiv.org/abs/2610.30620) |
 | [AI-claimed resolution of the percolation-criticality conjecture (Benjamini–Schramm; Claude and OpenAI, independently)](TRENDS.md#ai-claimed-resolution-of-the-percolation-criticality-conjecture-benjaminischramm-claude-and-openai-independently) | 🌱 seed | [2026-10-21](https://arxiv.org/abs/2610.30063) |
 | [Proof of Chvátal's 1972 conjecture on intersecting families in ideals (Chang–Liu–Liu, extended by Keevash, re-proved by Ellis–Filmus–Friedgut)](TRENDS.md#proof-of-chvtals-1972-conjecture-on-intersecting-families-in-ideals-changliuliu-extended-by-keevash-re-proved-by-ellisfilmusfriedgut) | 🌱 seed | [2026-09-23](https://arxiv.org/abs/2609.28404) |
 | [Proof of Tutte's Snark Conjecture (1966) — and a new proof of the Four Color Theorem](TRENDS.md#proof-of-tuttes-snark-conjecture-1966--and-a-new-proof-of-the-four-color-theorem) | 🌱 seed | [2026-08-24](https://arxiv.org/abs/2608.22870) |
 | [Solution to the Banach-Ulam conjecture (1935) on invariant finitely-additive measures on compact metric spaces](TRENDS.md#solution-to-the-banach-ulam-conjecture-1935-on-invariant-finitely-additive-measures-on-compact-metric-spaces) | 🌱 seed | [2026-06-08](https://arxiv.org/abs/2606.09783) |
 | [Disproof of the Erdős unit-distance conjecture (OpenAI model, human-verified by Alon et al.)](TRENDS.md#disproof-of-the-erds-unit-distance-conjecture-openai-model-human-verified-by-alon-et-al) | 🌱 seed | [2026-05-20](https://arxiv.org/abs/2605.20695) |
+| [Resolution of the Gauss–Fourier conjecture (critical points of rational functions)](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) | 💤 dormant | [2026-10-22](https://arxiv.org/abs/2610.30620) |
 | [The spacetime Penrose conjecture (mathematical general relativity)](TRENDS.md#the-spacetime-penrose-conjecture-mathematical-general-relativity) | 💤 dormant | [2026-10-14](https://arxiv.org/abs/2610.20559) |
 | [A starlike counterexample to the hot spots conjecture (Atar–Burdzy)](TRENDS.md#a-starlike-counterexample-to-the-hot-spots-conjecture-atarburdzy) | 💤 dormant | [2026-10-14](https://arxiv.org/abs/2610.19908) |
 | [Proof of the Erdős–Simonovits rational exponents conjecture (Epoch AI model, human-verified)](TRENDS.md#proof-of-the-erdssimonovits-rational-exponents-conjecture-epoch-ai-model-human-verified) | 💤 dormant | [2026-10-13](https://arxiv.org/abs/2610.18713) |
@@ -126,6 +130,14 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 ## Worth studying
 
 
+- 2026-12-19 (shelf-added 2026-12-21) — [OpenAI's claimed proof of the full BSD rank conjecture over ℚ](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) —
+  if it holds up, the single most significant claim this radar has tracked: a Clay Millennium Prize
+  Problem, wholly AI-generated and completely unrefereed — a researcher should know this story is
+  developing even while treating the mathematics itself as entirely unverified.
+- 2026-12-18 (shelf-added 2026-12-21) — [An exact solution to the three-dimensional Ising model](https://arxiv.org/abs/2612.31314) —
+  a claimed resolution of one of statistical mechanics' most famous open problems (exactly solvable
+  since Onsager's 2D case in 1944, open in 3D for 80+ years) — EXTREME caution, unrefereed, but a
+  researcher in this field would want to be watching this claim regardless of its eventual fate.
 - 2026-12-15 (shelf-added 2026-12-17) — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/) —
   Andrew Sutherland's (MIT) independent multi-kernel Lean verification of OpenAI's abc-conjecture
   proof: all four named challenges pass every check, on standard axioms only — the single clearest
@@ -853,11 +865,12 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- [Anthropic's research blog](https://www.anthropic.com/research) published a new biology-only "Claude Conjectures" disclosure today (547 points on Hacker News) — correctly out of this radar's math/physics scope, not routed.
-- [Physics & Prompts](https://physicsandprompts.com) carries a skeptical commentary piece questioning AI-agent "planet discoveries" from large public sky surveys — general commentary, not tied to a specific tracked claim.
-- [Terence Tao's blog](https://terrytao.wordpress.com/), [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/), [John Baez's blog](https://johncarlosbaez.wordpress.com/), and [Gil Kalai's blog](https://gilkalai.wordpress.com/) had no new on-axis post beyond what is already captured this run.
+- [Terence Tao's blog](https://terrytao.wordpress.com/) posted a reflective guest essay on AI's growing role in mathematics, and separately closed out the Lean Kernel Challenge's first stage with a results report.
+- [John Baez's blog](https://johncarlosbaez.wordpress.com/) posted an expository piece on shelves, Laver tables, and large cardinals — general commentary, no new primary result.
+- [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) and [Gil Kalai's blog](https://gilkalai.wordpress.com/) had no new on-axis post beyond what is already captured this run.
+- Hacker News' front page was dominated by AI-industry/vendor stories today, nothing on-axis to route.
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [339 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-18](reports/2026-12-18.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [349 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-21](reports/2026-12-21.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

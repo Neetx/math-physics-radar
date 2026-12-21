@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -1427,7 +1427,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     verification methodology/scope (not yet independently examined in depth this session).
 
 ### OpenAI's mass mathematical-results disclosure (github.com/openai/math, Oct 2026 — 722 manuscripts/372 result families)
-- stage: seed | confidence: medium | first_seen: 2026-10-07 | last_evidence: 2026-11-23
+- stage: seed | confidence: medium | first_seen: 2026-10-07 | last_evidence: 2026-12-19
 - what: axis-5 AI-WATCH-LANE event (track the RESULTS, not the AI method): on 2026-10-06, OpenAI
   published "Sharing AI progress in mathematics" (openai.com) alongside a public GitHub repository,
   `github.com/openai/math` (Apache-2.0), containing 722 manuscripts organized into 372 "result
@@ -1459,10 +1459,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   departure from the "Ten Advances" precedent (held at queue), flagged below for the next weekly to
   reconcile.
 - evidence:
-  - 2026-10-06 — https://openai.com/index/sharing-ai-progress-in-mathematics/ — OpenAI's own
-    publication page, opened directly via `curl`/`tvly extract` this session: confirms date, scale,
-    Apache-2.0 GitHub release, Lean formalizations, and explicit reliance on agmai.org's
-    recommendations.
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/history.md — SPLIT INTO ITS OWN
+    SEED TREND this session: result-family #386 (BSD rank equality over ℚ; general
+    Tate–Shafarevich finiteness; RH for elliptic curves/symmetric powers; the Tate conjecture for
+    divisors in positive characteristic) — see "OpenAI's claimed proof of the full
+    Birch–Swinnerton-Dyer rank conjecture..." above, the single item this trend has explicitly
+    watched for since first_seen. Full detail/PDF citations live on that new trend, not duplicated
+    here. Opened directly via `raw.githubusercontent.com`/`pdftotext` this session.
   - 2026-10-07 — https://github.com/openai/math/blob/main/history.md — OpenAI's own changelog,
     opened directly via `raw.githubusercontent.com` this session: WITHDREW three manuscripts
     ("Algebraicity of Weil classes on split abelian eightfolds," "Algebraicity of Kuga–Satake
@@ -1557,6 +1560,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   summarized in this trend's own `what`/prior `notes`), only de-duplicated toward the
   per-result-family engagement signal this trend is tracking. last_evidence 2026-11-01 →
   2026-11-19.
+- notes: 2026-12-21 (daily): THE event this trend has explicitly watched for since 2026-10-07 —
+  "ANY expert engagement on the BSD-case claim... bigger even than the already-tracked OpenAI
+  Navier-Stokes claim" — arrived in an escalated form: not expert engagement on the existing
+  Selmer-corank-≤1 BSD case, but a NEW family (#386, 2026-12-19) claiming the FULL rank-equality
+  half of BSD over ℚ, general Tate–Shafarevich finiteness, RH for elliptic curves/symmetric
+  powers, and the Tate conjecture for divisors in positive characteristic. Split out to its own
+  seed trend per the established precedent (abc/Vojta/Yang-Mills/quasi-RH/matrix-mult-exponent) —
+  see that trend for full detail. Dropped the 2026-10-06 generic publication-page evidence line to
+  make room (least information-dense entry; the disclosure's existence/scale/date remain
+  summarized in this trend's own `what`, no information lost). last_evidence advances 2026-11-23
+  to 2026-12-19. The original, still-unescalated "BSD case" (#002, Selmer-corank-le-1) continues
+  to sit unresolved within this trend's `what` description — now subsumed by #386's general
+  result if #386 holds, but tracked separately until any vetting signal lands on either.
 - notes: 2026-11-24 (daily): a THIRD independent-expert engagement with result-family #079 added
   (Wang's local-smoothing exposition, found via today's math.CA title-triage) — now two separate
   authors (Temur, Wang) have each written their own digested account of this one claim, the
@@ -2677,6 +2693,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     re-derivation, so confidence held at `medium`; this is the closest this trend has come to
     genuine human engagement with the actual proof mechanics on both sides. `last_evidence`
     unchanged (both newly-captured items predate 2026-10-21).
+  - 2026-12-21 (daily, DORMANCY PROBE, 61 days quiet): probed GitHub (anthropics/formal-math,
+    openai/math — both re-checked today for other purposes, no new percolation item in either),
+    and a `tvly search` over the window. The search surfaced a pedagogical YouTube explainer
+    ("No Percolation at Criticality: the θ(p_c)=0 Proof, Visualized," undated in the snippet) that
+    appears to walk through the ALREADY-tracked Claude/Kozma–Nitzan route rather than report a new
+    result, and a claimed arXiv-hosted paper, "Critical site percolation dies on (almost) every
+    quasi-transitive graph," surfaced only via an `alphaxiv.org` mirror with a non-numeric URL
+    slug — a direct arXiv API title search this session found NO matching entry, so this could not
+    be verified as a real primary (flag as a possible search-index anomaly, not cited). INCONCLUSIVE
+    rather than a clean empty probe — kept at `seed` (not demoted); chase next session: confirm
+    whether a genuine site-percolation extension (Timár-style, nonunimodular case) exists on arXiv
+    under a different title, since the search snippet's math content (polynomial/exponential/
+    subexponential growth cases) is substantive enough to be a real claim, not boilerplate.
 
 ### Disproof of Hochster's small Cohen-Macaulay conjecture / negative resolution of the Eisenbud-Schreyer-Weyman Ulrich-bundle question
 - stage: seed | confidence: medium | first_seen: 2026-10-22 | last_evidence: 2026-11-30
@@ -2739,7 +2768,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     stands). last_evidence advances 2026-10-21 → 2026-11-30.
 
 ### Resolution of the Gauss–Fourier conjecture (critical points of rational functions)
-- stage: seed | confidence: low | first_seen: 2026-10-23 | last_evidence: 2026-10-22
+- stage: dormant | confidence: low | first_seen: 2026-10-23 | last_evidence: 2026-10-22
 - what: axis-1 DOMAIN-CADENCE LANDMARK (provisional), found in today's math category-rotation batch.
   A conjecture attributed to Gauss and Fourier, open for "over two centuries" per the authors' own
   framing, states every real critical point of $p'(s)/p(s)$ (for a real polynomial $p$) is
@@ -2762,6 +2791,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   rather than `medium` given no corroborating context on the authors/venue was found this session —
   next session or the weekly should attempt a `tvly search` for any response to these two papers.
   Watch for: any expert commentary, citation, or correction.
+- 2026-12-21 (daily, DORMANCY PROBE, 60 days quiet): `tvly search` on both papers' authors/titles
+  this session found only the two original preprints themselves (and their own arXiv/ar5iv/Semantic
+  Scholar mirrors) plus ONE further unrelated prior claim by the SAME author pair ("Complete
+  Resolution of B. Shapiro's Conjecture 12," 2025-10-10, Semantic Scholar) — itself a grand,
+  self-published "complete resolution" of a different named conjecture, reinforcing rather than
+  easing the standing hype-skepticism flag (a recurring claim-pattern from this pair, not a
+  one-off). No independent engagement, citation, or correction found on either Gauss-Fourier paper
+  in the 60-day window. EMPTY PROBE — moved to `dormant`. Re-check if either paper draws outside
+  engagement, or if a third Ma/Ma "complete resolution" surfaces (worth a per-submitter
+  concentration note at that point).
 
 ### Resolution of the Propeller Conjecture (Khot–Naor 2008): OpenAI claim + independent human simplification (Heilman)
 - stage: seed | confidence: medium | first_seen: 2026-10-26 | last_evidence: 2026-10-23
@@ -5080,7 +5119,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
 ### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
-- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-04
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-21
 - what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
   (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
   mathematical results across every discipline, almost all wholly or primarily AI-generated and
@@ -5121,6 +5160,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Erdős and Gyárfás; a Banach-space norm-attaining-operators question; a Heisenberg-manifold/
     Wang's-question result; a mean-curvature-flow tangent-flow-uniqueness claim — see
     `observation_queue`), none promoted to a trend; remainder bundled in `logs/results_catalog.md`.
+  - 2026-12-21 — https://hexagonmath.org/rss/all — a ~50-item same-day batch; 4 items individually
+    queued (a Sato-Tate/strong-Tate-conjecture result mistitled "Generalized Riemann Hypothesis
+    Proven for Abelian Varieties..."; the integral Mumford-Tate conjecture for mixed motives; a
+    linked Kronheimer-Mrowka-rank-conjecture/sutured-instanton=sutured-Heegaard-Floer pair; the
+    Poonen-Voloch 2010 conjecture over function fields — see `observation_queue`), ONE item routed
+    as ADDITIONAL EVIDENCE to the new OpenAI BSD/RH/Tate seed trend above (a same-week, independent-
+    venue convergence on BSD/Tate–Shafarevich-finiteness over positive-characteristic fields — see
+    that trend), none promoted to its own trend; remainder bundled in `logs/results_catalog.md`.
+- notes: 2026-12-21 (daily): today's batch included two headline-dressed arithmetic-geometry
+  titles (one literally claiming "GRH," on inspection a restricted Sato-Tate/error-bound result,
+  not the Riemann hypothesis) — a reminder that this producer's own titles can overstate scope;
+  triage must read the abstract, not just the title, before queuing. last_evidence 2026-12-04 to
+  2026-12-21.
 - notes: 2026-12-05 (weekly, W49, seed creation): creates the standing BATCH PRODUCERS collection
   trend for hexagonmath.org, closing a decision flagged every daily this week (11-30 through
   12-04) and already standing unresolved from the W48 report — the source has sustained ~45-50
@@ -5500,10 +5552,256 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   multi-group convergence bar), and commentary from the comparison-geometry community
   (Petrunin/Rong/Tuschmann circle).
 
+### OpenAI's claimed proof of the full Birch–Swinnerton-Dyer rank conjecture over ℚ, finiteness of Tate–Shafarevich groups, the Riemann hypothesis for elliptic curves and symmetric powers, and the Tate conjecture for divisors in positive characteristic (family 386, unrefereed)
+- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-19
+- what: axis-1 LANDMARK CLAIM (arithmetic geometry) — the single item this ledger's OpenAI
+  mass-disclosure collection trend has explicitly watched for since 2026-10-07 ("the single
+  biggest story this radar could register"): on 2026-12-19, `github.com/openai/math` added
+  result-family #386, FOUR manuscripts claiming: (1) Theorem 1.1, "For every elliptic curve
+  $E/\mathbb{Q}$, $\mathrm{rank}\,E(\mathbb{Q}) = \mathrm{ord}_{s=1}L(E,s)$" — the RANK EQUALITY
+  half of the Birch and Swinnerton-Dyer conjecture (1965), ONE OF THE SEVEN CLAY MILLENNIUM PRIZE
+  PROBLEMS, for EVERY elliptic curve over $\mathbb{Q}$ (the leading Taylor coefficient itself is
+  left undetermined — the "refined" BSD formula is not claimed); (2) finiteness of the
+  Tate–Shafarevich group $Ш(A/k)$ for EVERY abelian variety over EVERY number field (Tate's
+  finiteness conjecture, itself famous and open since the 1960s, previously known only in cases
+  of Mordell-Weil/Selmer rank $\le1$ — see the companion BSD-case entry already tracked on the
+  parent collection trend below); (3) the Riemann hypothesis for the Hasse–Weil $L$-function of
+  every elliptic curve $E/\mathbb{Q}$ AND all its symmetric powers $\mathrm{Sym}^mE$ (a restricted
+  case of the Grand Riemann Hypothesis); (4) the Tate conjecture for divisors on smooth proper
+  varieties of any dimension over finitely generated fields of positive characteristic (Tate,
+  1963), with the corollary that BSD rank equality and $Ш$-finiteness ALSO hold for every abelian
+  variety over every global function field. EXTREME hype-skepticism caution, the HEAVIEST this
+  ledger applies: wholly AI-generated (an unreleased OpenAI internal model), completely
+  UNREFEREED, zero independent engagement found this session (the disclosure is 2 days old at
+  fetch time). If even the rank-equality half of BSD over $\mathbb{Q}$ held up to scrutiny, this
+  would be the single most significant mathematical claim this radar has tracked to date — track
+  the vetting OUTCOME, do not adjudicate the mathematics.
+- evidence:
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/history.md — OpenAI's own
+    changelog, opened directly via `raw.githubusercontent.com` this session: confirms the Dec 19
+    date, the four-manuscript family, and the stated scope (rank equality over ℚ; general
+    Tate–Shafarevich finiteness; RH for elliptic curves/symmetric powers; Tate conjecture for
+    divisors in positive characteristic with the function-field BSD/Ш corollary).
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf
+    — OpenAI, "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ": PDF opened
+    and read (introduction + Theorem 1.1) directly via `raw.githubusercontent.com`/`pdftotext` this
+    session. States the rank conjecture as Wiles's Clay Millennium formulation, surveys the prior
+    partial-case literature (Coates–Wiles, Gross–Zagier–Kolyvagin, Kato, Skinner, W. Zhang,
+    Bhargava–Skinner–Zhang, and this ledger's own already-tracked Selmer-corank-$\le1$ BSD-case
+    preprint [37]) at length, and sketches a new arithmetic-intersection-theoretic approach (a
+    Frobenius-graph analogue of the function-field case) distinct from the Euler-system methods
+    used in all prior partial cases.
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf
+    — OpenAI, "Finiteness of Tate–Shafarevich groups of abelian varieties over number fields":
+    PDF opened directly this session (title/abstract/opening section); states the Cassels/Tate
+    finiteness conjecture as its target and claims it in full generality.
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf
+    — OpenAI, "The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers": PDF
+    opened directly this session; abstract claims all zeros of the completed $L$-function of
+    $\mathrm{Sym}^mE$ have real part $(m+1)/2$ for every $m\ge1$, via an arithmetic analogue of
+    Frobenius-graph intersection theory.
+  - 2026-12-19 — https://raw.githubusercontent.com/openai/math/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf
+    — OpenAI, "The Tate conjecture for divisors in positive characteristic": PDF opened directly
+    this session; Main Theorem claims surjectivity (integrally, over finite fields) of the divisor
+    cycle class map for smooth proper varieties of any dimension over characteristic-$p$
+    finitely-generated fields, with the function-field BSD/Sha corollary stated explicitly.
+  - 2026-12-21 — https://hexagonmath.org/2612.05102v1 — a SEPARATE, same-week claim from a
+    DIFFERENT AI-watch-lane venue (hexagonmath.org, not OpenAI): "The Birch-Swinnerton-Dyer Rank
+    Conjecture Holds; Tate-Shafarevich Groups Are Finite Across Finitely Generated
+    Positive-Characteristic Fields" — proves the Tate-Shafarevich group finite (including its
+    $p$-primary part, no reduction/transcendence-degree hypotheses) for every abelian variety over
+    every finitely generated positive-characteristic field $K$, with the corresponding
+    Mordell-Weil rank equality. Abstract opened directly via `curl` this session (today's
+    hexagonmath batch triage). STRIKING CONVERGENCE SIGNAL: two independent, unaffiliated
+    AI-disclosure venues published essentially the SAME positive-characteristic BSD/
+    Tate-Shafarevich result within days of each other (OpenAI 2026-12-19, hexagonmath 2026-12-21)
+    — doubled hype-skepticism caution applies (neither is independent human verification; this
+    could reflect a genuinely "in the air" technique becoming tractable, both models drawing on
+    the same recent literature, or one echoing the other), but it is nonetheless the kind of
+    same-target convergence this ledger's trend bar watches for. Does NOT independently
+    corroborate the ℚ-rank-equality or RH-for-elliptic-curves claims above, only the
+    positive-characteristic/Tate-conjecture-for-divisors corner.
+- notes: 2026-12-21 (daily, seed creation): caught via today's routine re-check of
+  `github.com/openai/math`'s own `history.md` (the AI-watch-lane sweep this ledger has performed
+  every run since Oct 7 specifically to catch this). Split out of the parent "OpenAI's mass
+  mathematical-results disclosure" collection trend below, same precedent as abc/Vojta/Yang-Mills/
+  quasi-RH/matrix-multiplication-exponent, given the extraordinary, Millennium-Prize-tier scale of
+  this specific family. FLAG "unrefereed preprint — claim," maximum caution across all four
+  component claims. Chase as the TOP priority every future session until a vetting signal
+  (referee report, independent human re-derivation, or named-expert commentary — Wiles, Kato,
+  W. Zhang, Bhargava, Skinner, or the broader arithmetic-geometry community) appears; also watch
+  the already-tracked parent collection trend's existing "BSD case" partial-result evidence for
+  any cross-reference or retraction triggered by this broader claim.
+
+### A solution to the closed geodesic problem for simply connected manifolds (unrefereed preprint — claim)
+- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-16
+- what: axis-1 LANDMARK CLAIM (Riemannian geometry/dynamics): claims that every simply connected
+  closed Riemannian manifold $M$ of dimension at least two admits infinitely many geometrically
+  distinct prime closed geodesics — the general "closed geodesic conjecture," open in this
+  generality since Poincaré-era questions on closed geodesics and Gromoll–Meyer's 1969 partial
+  criterion (free-loop-space Betti numbers unbounded $\Rightarrow$ infinitely many closed
+  geodesics), with further partial progress by Vigué-Poirrier–Sullivan (rational-homotopy
+  criterion), Hingston (generic/bumpy metrics), Rademacher, Bangert, and Franks's 1992 resolution
+  for $S^2$ specifically — ~57+ years old on the Gromoll–Meyer formalization, longer on the
+  underlying question, and independently engaged by that entire multi-decade partial-cases
+  literature. The method combines Morse theory on the free loop space, length/filling estimates
+  from string topology, and $S^1$-equivariant localization under $p$-fold iteration, deriving a
+  contradiction (if only finitely many closed geodesics existed) from a mod-$p$ reduction of a
+  rational Sullivan-model trace computation. Unrefereed preprint — claim.
+- evidence:
+  - 2026-12-16 — https://arxiv.org/abs/2612.26942 — Yi Wang, "A solution to the closed geodesic
+    problem for simply connected manifolds." Abstract + author verified via direct arXiv API fetch
+    this session (math.AT category-rotation title-triage — the first sweep of math.AT in this
+    lap; a GENUINE multi-day capture-leak closed same-day, not a stale miss, since this category
+    had not yet been covered since the 12-18 lap began).
+- notes: 2026-12-21 (daily, seed creation): caught via today's math.AT title-triage. Clears the
+  domain-cadence landmark bar on long-standing + independently-engaged grounds (a famous,
+  textbook-level open problem in dynamics/differential geometry, not merely a technical named
+  conjecture). Hype-skepticism caveat: single preprint, no co-authors, not yet refereed or
+  independently checked — watch for commentary from the closed-geodesics community (Hingston,
+  Bangert, Rademacher, or the broader symplectic/Morse-theory circle).
+
+### An exact solution to the three-dimensional Ising model (unrefereed preprint — claim, EXTREME caution)
+- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-18
+- what: axis-2/3 LANDMARK CLAIM (mathematical/statistical physics): claims an exact closed-form
+  solution for the dimensionless pressure (free energy) of the three-dimensional Ising model with
+  ferromagnetic nearest-neighbour interactions on the simple cubic lattice, valid at all positive
+  temperatures and for arbitrary real uniform magnetic fields including the critical point, with
+  explicit formulas for the critical temperature, spontaneous magnetization, and the critical
+  exponent of specific heat derived via differential Galois theory applied to a series
+  representation of the pressure. The exact solution of the 3D Ising model has been one of the
+  single most famous open problems in statistical mechanics since Onsager's 1944 exact solution of
+  the 2D case — ~80+ years open, textbook-famous far beyond its own subfield (arguably THE
+  canonical "hard problem" of classical statistical physics, unlike the exactly-solvable 2D case).
+  The authors state the main theorems were "formally verified in Lean 4" (self-reported this
+  session, not independently confirmed via a separate Lean-checker run). MAXIMUM hype-skepticism
+  caution, on a par with the BSD/RH claim above: an extraordinary claim of this magnitude in a
+  mature, heavily-studied field demands extraordinary independent scrutiny before any weight is
+  given to its correctness; "formally verified" claims in this ledger's own experience (e.g. the
+  AxiomMath/hexagonmath AI-watch lane) have sometimes concealed obfuscated or incomplete
+  formalizations.
+- evidence:
+  - 2026-12-18 — https://arxiv.org/abs/2612.31314 — Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun, "An
+    exact solution to the three-dimensional Ising model: the arithmetic construction." Abstract +
+    authors verified via direct arXiv API fetch this session (hep-lat title-triage, physics-
+    priority standing sweep).
+- notes: 2026-12-21 (daily, seed creation): caught via today's hep-lat title-triage. Clears the
+  domain-cadence landmark bar decisively on fame/age grounds (this is a first-of-kind resolution
+  of arguably the most celebrated open exact-solvability problem in classical statistical
+  mechanics). Zero independent engagement found this session (2-3 days old at fetch time) — flag
+  "unrefereed preprint — claim" at MAXIMUM caution; chase next session for any statistical-
+  mechanics/mathematical-physics community reaction (this would likely draw rapid, prominent
+  commentary if the result is genuine, given the problem's fame — the ABSENCE of any reaction yet
+  is itself unremarkable at 2-3 days' age but should be watched closely).
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-18 — Sanghoon Baek, Alexander Merkurjev, "Suslin's Conjecture on the group $\mathrm{SK}_1$
+  of a central simple algebra" — https://arxiv.org/abs/2612.28954 — proves Suslin's 1991 conjecture
+  (35 years old): if the index of a central simple algebra $A$ is not square-free, the reduced
+  Whitehead group of $A$ is nontrivial generically; deduces that $\mathrm{SL}_1(A)$ is not a
+  retract rational variety for such $A$. Axis 1. Long-standing (35y) but a technical algebra
+  conjecture, not yet shown celebrated beyond its own subfield, and Merkurjev (a leading expert)
+  is a co-author/discoverer here, not an independent engager — below the landmark bar for now per
+  AGENTS.md's "being named is not enough, neither is age alone." Flag prominently given
+  Merkurjev's stature (Merkurjev–Suslin theorem) — watch for any outside algebraist's commentary,
+  which would likely promote this quickly. Abstract + authors verified via direct arXiv API fetch
+  this session (math.KT category-rotation title-triage).
+- 2026-12-18 — Alexander Kupers, Ismael Sierra, "The stable rank conjecture of Rognes is false" —
+  https://arxiv.org/abs/2612.31285 — a counterexample to a SECOND John Rognes algebraic-K-theory
+  conjecture (the stable-rank spectral sequence vs. the motivic spectral sequence, rationally,
+  isomorphic from $E^2$ onward) — distinct from the already-queued 2026-12-10 disproof of Rognes'
+  connectivity conjecture (arXiv:2612.16744) by a different author group, though Kupers
+  co-authors both this and the Monod-conjecture item below. PER-SUBMITTER CONCENTRATION NOTE: 2nd
+  Rognes-conjecture disproof this ledger has queued, and Kupers's 2nd item this week (after
+  Monod's below) — not a bar change, a visible flag for a future retrospective. Below the landmark
+  bar (technical K-theory result, discoverers not independent engagers). Axis 1. Abstract +
+  authors verified via direct arXiv API fetch this session (math.KT/math.AT category-rotation
+  title-triage).
+- 2026-12-14 — Alexander Kupers, Daniil Rudenko, Ismael Sierra, "On the injectivity conjecture of
+  Monod" — https://arxiv.org/abs/2612.22720 — uses polylogarithmic cocycles to give a
+  counterexample to Monod's conjecture that the comparison map from bounded continuous cohomology
+  to continuous cohomology is injective. Axis 1. Age/fame not established this session (Monod's
+  conjecture dates to the 2000s bounded-cohomology literature); no independent engagement found.
+  Kupers's 1st item this week (see the Rognes stable-rank-conjecture entry above for the
+  per-submitter note). Abstract + authors verified via direct arXiv API fetch this session
+  (math.KT category-rotation title-triage).
+- 2026-12-18 — Huajun Huang, "The Marcus–de Oliveira conjecture for one spectrum on a circle or a
+  line" — https://arxiv.org/abs/2612.30246 — proves the 1980s Marcus–de Oliveira conjecture
+  (matrix theory: location of $\det(A+B)$ for normal $A,B$ with prescribed spectra) for normal
+  matrices of arbitrary order WHEN the spectrum of either summand lies on a circle or a line, with
+  no restriction on the other spectrum — a genuine partial advance on a ~40-year-old conjecture,
+  not a full resolution. Below the landmark bar (partial case); watch for a full resolution or a
+  third independent partial-case paper (convergence check). Axis 1. Abstract + author verified via
+  direct arXiv API fetch this session (math.RA/math.FA category-rotation title-triage).
+- 2026-12-18 — Yaojun Chen, Yanbo Zhang, Yunqing Zhang, "A short proof of the cycle–clique Ramsey
+  conjecture" — https://arxiv.org/abs/2612.30807 — gives a shorter, human proof of the
+  Erdős–Faudree–Rousseau–Schelp (1978) conjecture that $R(C_m,K_n)=(m-1)(n-1)+1$ for $m\ge n\ge3$
+  (except $m=n=3$), explicitly stated as avoiding "OpenAI's computer check of 3,099 cases" from
+  OpenAI's own prior 41-page proof. CAPTURE-LEAK CLOSURE: OpenAI's original manuscript (part of
+  its already-tracked Oct-6 722-manuscript disclosure, per the paper's own framing) was never
+  given its own evidence/queue line on this ledger — not located/opened this session (the
+  `github.com/openai/math` `history.md` excerpt fetched today does not reach back to the original
+  Oct-6 family listing); chase next session to pin the exact family number via `CONTENTS.md`. This
+  independent, cleaner human reproof IS a genuine vetting-status/independent-engagement signal for
+  that specific Oct-6 sub-result — below this ledger's own landmark bar on its own (a 48-year-old
+  conjecture, independently reproved, but not yet shown celebrated beyond Ramsey theory), queued
+  rather than promoted; a useful data point for the parent OpenAI mass-disclosure trend's
+  per-result vetting tracking. Axis 1. Abstract + authors verified via direct arXiv API fetch this
+  session (math.CO category-rotation title-triage).
+- 2026-12-16 — Jialiang Tang, Xiaoming Sun, "Saving Comparisons with Extra Keys: Refuting Frances
+  Yao's Selection Conjecture" — https://arxiv.org/abs/2612.27009 — disproves Frances Yao's 1974
+  conjecture (adding extra input keys cannot reduce the optimal worst-case comparison complexity of
+  selection) in the deterministic comparison model, for infinitely many ranks. 52 years old but a
+  specialist algorithms-theory conjecture, not shown celebrated beyond TCS; no independent
+  engagement found. Caught via the Amendment-U standing cs.CC/cs.DS title-triage (the lane added
+  specifically to catch landmark TCS results this ledger's math/physics arXiv rotation would
+  otherwise miss). Axis 4-adjacent (complexity theory, general not quantum) — below the landmark
+  bar, queued for visibility. Abstract + authors verified via direct arXiv API fetch this session.
+- 2026-12-21 — hexagonmath.org, "Generalized Riemann Hypothesis Proven for Abelian Varieties with
+  Real Multiplication over Totally Real and CM Fields" — https://hexagonmath.org/2612.05217v1 —
+  despite its headline title, the abstract proves joint Sato–Tate equidistribution with an
+  $O(\sqrt{x}\log x)$ prime-sum error bound for a restricted family of abelian varieties with
+  self-adjoint real multiplication, plus the strong Tate conjecture in all codimensions for
+  abelian varieties geometrically isogenous to products in that family — a genuine but RESTRICTED
+  partial result, not literally GRH. BATCH PRODUCER triage pick (1 of 5) from today's ~50-item
+  hexagonmath batch — see `logs/results_catalog.md` for the remainder. Axis 1. Below the landmark
+  bar (restricted case, title overstates scope). Abstract verified via direct `curl` fetch of the
+  per-category RSS feed this session.
+- 2026-12-21 — hexagonmath.org, "Integral Mumford–Tate Conjecture Proven for Mixed Motives" —
+  https://hexagonmath.org/2612.05194v1 — claims the integral Mumford–Tate conjecture (uniformly
+  bounded local indices after one finite extension) for every rational mixed Nori motive over a
+  finitely generated characteristic-zero field. BATCH PRODUCER triage pick (2 of 5), same batch as
+  above. Axis 1. Below the landmark bar (technical, no independent engagement, hexagonmath's
+  standing unrefereed-preprint caution tier). Abstract verified via direct `curl` fetch this
+  session.
+- 2026-12-21 — hexagonmath.org, "Kronheimer–Mrowka's Rank Conjecture Settled for All Rational
+  Homology 3-Spheres and Their Knots" — https://hexagonmath.org/2612.05111v1 — proves framed
+  instanton homology and $\widehat{HF}$ are isomorphic as $\mathbb{C}$-vector spaces for every
+  closed rational homology 3-sphere (settling the Kronheimer–Mrowka rank conjecture over
+  $\mathbb{C}$ in this setting), and more generally that sutured instanton and sutured Heegaard
+  Floer homology have equal dimension for balanced sutured manifolds with $H_2=0$ — explicitly
+  building on a COMPANION item in today's same batch, "Sutured instanton homology is isomorphic
+  to sutured Heegaard Floer homology" (https://hexagonmath.org/2612.05231v1), which itself states
+  it relies on "a recent AI-generated result" collapsing a spectral sequence relating knot Floer
+  and instanton knot homology. BATCH PRODUCER triage pick (3 of 5, treating the linked pair as
+  one item). Axis 1 (low-dimensional topology/gauge theory) — a significant structural unification
+  of two major 3-manifold invariant theories, but age/fame of "the Kronheimer-Mrowka rank
+  conjecture" specifically not established this session, no independent engagement, standard
+  hexagonmath unrefereed-preprint caution plus an explicit internal AI-to-AI citation chain (one
+  claimed result building on another, unaudited). Below the landmark bar for now — watch for
+  low-dimensional-topology community reaction. Abstracts verified via direct `curl` fetch this
+  session.
+- 2026-12-21 — hexagonmath.org, "The Poonen–Voloch (2010) Conjecture Proven over Global Function
+  Fields" — https://hexagonmath.org/2612.05104v1 — for $K$ a global function field, proves the
+  Brauer-Manin set of a closed subscheme of a torsor under an abelian variety equals the adelic
+  closure of its $K$-points, cut out by the Brauer group of the torsor alone (Poonen–Voloch,
+  2010 — 16 years old) over function fields, plus a density dichotomy for points orthogonal to
+  the Brauer group. BATCH PRODUCER triage pick (4 of 5). Axis 1. Below the landmark bar (barely
+  over 15y, restricted to function fields not the full conjecture, no independent engagement).
+  Abstract verified via direct `curl` fetch this session.
 - 2026-09-29 (found 2026-12-19 via this weekly's Amendment G INSPIRE-HEP citation-chase pass,
   `sort=mostcited&q=de 2026-09-15->2026-10-15`) — JUNO Collaboration, "Measurement of Neutrino
   Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering" —
@@ -7180,6 +7478,16 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
     inconclusive, not a confirmed "no outcome yet" — re-dated again; still worth one more chase of the
     repo's own `results/` path or a direct SAIR blog check next session before treating this as
     settled/abandoned.
+  - 2026-12-21 (daily, CHASE RESOLVED) — https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/
+    — Terence Tao's blog, opened directly via `curl` this session (today's community-pulse sweep):
+    confirms Stage 1 of the Lean Kernel Challenge has COMPLETED, with a results report (eight
+    benchmark tasks — e.g. computing a permanent, counting primes, the Mertens function — scored
+    on Lean-verified computational performance against the fixed benchmark algorithms); winning
+    submissions achieved up to three orders of magnitude acceleration. Stage 2 (more complex
+    math/science tasks) announced as upcoming. Axis 5 WATCH item resolved — not independently
+    opened on the results page itself this session (Tao's post is the primary disclosure found);
+    chase the results report's own page directly next session if a specific submission merits its
+    own evidence line.
 - 2026-11-19 (daily, VETTING-STATUS DEVELOPMENT) — Zhen Lei, Xiao Ren, "Finite-Time Blowup for
   Navier-Stokes with Smooth Forcing, Part I" — https://arxiv.org/abs/2609.35406 — found via a new
   source this session, MathHelm (research-mathematician forum, staged in SOURCES.md): an
@@ -7985,6 +8293,14 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-19 (shelf-added 2026-12-21) — [OpenAI's claimed proof of the full BSD rank conjecture over ℚ](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) —
+  if it holds up, the single most significant claim this radar has tracked: a Clay Millennium Prize
+  Problem, wholly AI-generated and completely unrefereed — a researcher should know this story is
+  developing even while treating the mathematics itself as entirely unverified.
+- 2026-12-18 (shelf-added 2026-12-21) — [An exact solution to the three-dimensional Ising model](https://arxiv.org/abs/2612.31314) —
+  a claimed resolution of one of statistical mechanics' most famous open problems (exactly solvable
+  since Onsager's 2D case in 1944, open in 3D for 80+ years) — EXTREME caution, unrefereed, but a
+  researcher in this field would want to be watching this claim regardless of its eventual fate.
 - 2026-12-15 (shelf-added 2026-12-17) — [Verification of OpenAI's abc conjecture proof](https://math.mit.edu/~drew/abc/) —
   Andrew Sutherland's (MIT) independent multi-kernel Lean verification of OpenAI's abc-conjecture
   proof: all four named challenges pass every check, on standard axioms only — the single clearest

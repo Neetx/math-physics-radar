@@ -1,4 +1,8 @@
-# Math-Physics Radar — 2026-12-18
+# Math-Physics Radar — 2026-12-21
 
-- **New trend** · [Proof of the full Dynamical André–Oort conjecture](TRENDS.md#proof-of-the-full-dynamical-androort-conjecture-bakerdemarco-2011) — Ji–Xie prove the 15-year-old Baker–DeMarco conjecture in full (preprint).
-- **New trend** · [Disproof of the Klingenberg–Sakai conjecture](TRENDS.md#disproof-of-the-klingenbergsakai-conjecture-injectivity-radius-pinching-c-1980--two-independent-constructions) — two independent groups construct collapsing counterexamples on $S^2\times S^3$ within a day of each other.
+- **New trend** · [OpenAI's claimed proof of the full BSD rank conjecture over ℚ](TRENDS.md#openais-claimed-proof-of-the-full-birchswinnerton-dyer-rank-conjecture-over--finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-family-386-unrefereed) — a Clay Millennium Prize Problem claim (claim).
+- **New trend** · [An exact solution to the three-dimensional Ising model](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution) — an 80-year-old statistical-mechanics problem (claim).
+- **New trend** · [A solution to the closed geodesic problem for simply connected manifolds](TRENDS.md#a-solution-to-the-closed-geodesic-problem-for-simply-connected-manifolds-unrefereed-preprint--claim) — a famous open problem in Riemannian geometry (preprint).
+- **Stage** · [Resolution of the Gauss–Fourier conjecture](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) seed → dormant — no outside engagement found in 60 days.
+- **New** · [On the injectivity conjecture of Monod](https://arxiv.org/abs/2612.22720) — a counterexample to Monod's bounded-cohomology injectivity conjecture.
+- **Study pick** · [OpenAI's claimed proof of the full BSD rank conjecture over ℚ: paper](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) — the single biggest claim this radar has tracked.

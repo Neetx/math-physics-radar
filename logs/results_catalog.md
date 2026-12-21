@@ -2404,3 +2404,50 @@ recovery of a stabilizer state from its label code," "The Ptolemaic and CAT(0) e
 line graph of the Petersen graph are 64/3," "Finite Homomorphism Tests for Group Extensions...,"
 "Pivot Gray Codes for Spanning Trees," "Unbounded Distance Degradation in Fixed-Degree Covers of
 Bivariate Bicycle Quantum Codes." None independently opened/verified this session beyond title.
+
+## 2026-12-21 — hexagonmath.org daily batch (BATCH PRODUCERS)
+~50-item same-day `/rss/all` batch (hexagon ids ≈2612.05094–2612.05267), triaged by title/
+abstract. Six items individually routed (four to `observation_queue` — a Sato-Tate/strong-Tate
+result mistitled "Generalized Riemann Hypothesis Proven..."; the integral Mumford-Tate conjecture
+for mixed motives; a linked Kronheimer-Mrowka-rank-conjecture/sutured-instanton=sutured-Heegaard-
+Floer pair; the Poonen-Voloch 2010 conjecture over function fields — plus one ("The
+Birch-Swinnerton-Dyer Rank Conjecture Holds...") routed as additional evidence on the new OpenAI
+BSD/RH/Tate seed trend, see TRENDS.md), none promoted to its own trend. Remainder bundled here
+without individual read: "A convex neural code with no open polyhedral realization in any
+dimension," "Boundary Insensitivity Unlocks Logarithmic-Time Quantum Thermalization at One
+Temperature in Every Dimension," "Sharp power rounding and transversals in graphs of bounded
+modular width," "The four-generator restricted Burnside group of exponent five," "Filling every
+seat under path independence," "Matching quantum marginals and different yields in ordered
+entanglement distillation," "Small-time local controllability is not semialgebraic," "CW
+STRUCTURES ON TOPOLOGICAL FOUR-MANIFOLDS," "Seafloor GPS Catches What Land GPS Misses on Giant
+Earthquake Faults," "The orders of the free Burnside groups of exponent four," "Graph layers for
+signed difference sets of orders 384 and 448," "Opposite pairs and distinct partial sums in a
+prime field," "Distinct distances determined by planar sets in general position," "On the Markov
+Uniqueness Conjecture," "A cyclic pair coloring for every linear space on thirteen points,"
+"Well-mixing permutations and pairs of Latin squares," "Two restrictions on products of prime
+reciprocal sums," "Sharp divisibility for shifted coefficients of a path determinant," "A balance
+criterion for binomial digit descent," "What survives random triangle removal?," "A finite-jet
+algebraic iteration for the metric-inducing operator," "The Riemann Hypothesis for
+Dirichlet-Twisted Symmetric Powers and Abelian Birch-Swinnerton-Dyer Rank Lower Bounds," "The
+terminal size of the random greedy sum-free process on an even cyclic group," "Separation and
+prime powers in disjoint blocks with equal least common multiples," "Weak Mixing of Polygonal
+Billiards and Spectral Rigidity of Euclidean Cone Surfaces," "Dynamical Mordell-Lang on surfaces
+in characteristic zero," "Schinzel's factorization conjecture," "Weak Mixing of Billiards in
+Convex Polytopes," "The final size of the square-free process on the hypercube," "The order of
+the six-generator free Burnside group of exponent four," "Cosmic-Ray Air Showers Rule Out Pure
+Protons Above Five Quintillion Electron Volts," "Relative Abundances and Monocultures Cannot
+Distinguish Globally Stable Competition from Mutualism," "Exact Math Rules Out Binding-Site-Only
+Explanations of Protein Changes," "Nature's Favorite Protein Folds Are Not Just the Easiest to
+Design," "DNA Language Models Invert Human Splicing Wiring via Protein-Coding Grammar," "Tiny
+Critical Besov Changes Steer 3D Navier-Stokes Flows Anywhere and Trigger Prescribed Self-Similar
+Blow-Up," "A function of degree 4 in the Selberg class with zeros off the critical line" (NOTE:
+on inspection this is a CONDITIONAL construction — assumes RH for ζ to build Selberg-class
+examples with zeros off the critical line in a DIFFERENT, higher-degree L-function; it is not an
+RH counterexample), "Unconditional Fermat's Last Theorem over Q(i), Q(sqrt(-2)), and Q(sqrt(-7)),
+Gaussian Beal's Conjecture, and Uniform Height Bounds over Imaginary Quadratic Fields via
+Arithmetic Tensor Geometry," "Fonarev's (2013) Fullness Conjecture Proved for Every Grassmannian,"
+"A Gaussian mass cutoff for the root lattice," "The two-summand case of the Erdős similarity
+conjecture with independent dilations," "A Strict Asymptotic Upper Bound for Unrestricted Sphere
+Packing," "A proof of Sobolewski's conjecture on monochromatic arithmetic progressions in the
+Thue-Morse word," "Faster Witness Encryption and Null-iO from LWE." None independently opened/
+verified this session beyond title/abstract snippet shown in the RSS feed.

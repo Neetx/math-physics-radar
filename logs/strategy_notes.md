@@ -2568,3 +2568,42 @@ coding) this week. No redirection needed.
   trend: the paper's own "Statement on the use of AI" (read directly from the PDF this session)
   discloses ChatGPT 6 Astra Pro found the proof of Theorem 2 — contradicting the trend's creation
   note's "no AI-assistance disclosed" — corrected in place.
+- 2026-12-21 (daily) — Axis 2's persistent under-floor streak (flagged by the curator at W51,
+  under-share "more weeks than not since W48," explicitly left un-amended pending a clearer
+  mechanism) BROKE today: deliberately giving hep-th/gr-qc/hep-lat extra scrutiny beyond the
+  standard single-category Amendment-J full-abstract pick (a discretionary response to the
+  curator's flag, not a routine-change) caught the three-dimensional Ising model exact-solution
+  claim via hep-lat title-triage — axis 2's first unambiguous landmark in several sessions. One
+  session's floor-met does not resolve the structural question the curator raised (whether
+  axis-1's batch/rotation volume mechanically crowds out axis 2 on an ordinary day); worth the
+  next weekly checking whether today's extra-scrutiny approach, if repeated as a standing practice
+  (not just a one-off response to a flag), measurably changes axis 2's multi-week share — a
+  concrete, testable alternative to another AXIS FLOOR amendment.
+- 2026-12-21 (daily) — PER-SUBMITTER CONCENTRATION: Alexander Kupers appears as a co-author on
+  THREE items this ledger has now queued within an 11-day window — the already-queued 2026-12-10
+  disproof of Rognes' connectivity conjecture does NOT list Kupers (Brück/Miller/Piterman), but
+  today's two NEW queue items both do: "The stable rank conjecture of Rognes is false"
+  (Kupers-Sierra, 2612.31285) and "On the injectivity conjecture of Monod" (Kupers-Rudenko-Sierra,
+  2612.22720) — a genuine same-author-pair (Kupers+Sierra) cluster of technical disproofs in
+  algebraic K-theory/bounded cohomology, distinct from the earlier (different-author) Rognes
+  connectivity-conjecture item. Not a bar change — flagged per the standing per-submitter note for
+  a future retrospective to evaluate this pair's track record as its own cohort.
+- 2026-12-21 (daily) — SOURCE-HYGIENE ANOMALY: a `tvly search` during today's percolation-trend
+  dormancy probe surfaced a claimed paper, "Critical site percolation dies on (almost) every
+  quasi-transitive graph," ONLY via an `alphaxiv.org` mirror with a non-numeric URL slug; a direct
+  arXiv API title search this session found no matching real entry. Not cited, not staged as a
+  source. Worth flagging for the weekly: this is the first time this ledger's tooling has surfaced
+  a search result for an apparently-nonexistent "paper" with plausible, substantive-sounding math
+  content in the snippet — a different failure mode from the usual SEO/aggregator noise this
+  radar already filters, closer to a fabricated/hallucinated search hit. If this recurs, `tvly`
+  search-result provenance may need an explicit verification step before even a `tvly search`
+  snippet is treated as worth a dormancy-probe mention.
+- 2026-12-21 (daily) — CONVERGENCE NOTE: OpenAI (2026-12-19) and hexagonmath.org (2026-12-21), two
+  unaffiliated AI-disclosure venues, published essentially the same positive-characteristic
+  Birch-Swinnerton-Dyer/Tate-Shafarevich-finiteness result within two days of each other — see the
+  new BSD/RH/Tate seed trend in TRENDS.md. Doubled hype-skepticism caution noted there; flagging
+  here too since a repeat of this pattern (two independent AI labs/venues landing on the same
+  landmark almost simultaneously) has now happened at least twice on this ledger (see also the
+  September percolation-criticality convergence, Claude vs. OpenAI) — worth the weekly considering
+  whether this is becoming a recognizable pattern of the AI-math-disclosure era specifically,
+  worth a standing note in AGENTS.md's scope description rather than re-discovering it each time.

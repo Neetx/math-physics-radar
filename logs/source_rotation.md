@@ -7095,3 +7095,136 @@ floors; domain-cadence quiet period, not escalated in isolation. Axis 5 (formali
 WATCH): two below-bar items queued (AxiomMath's Stanley Enumerative Combinatorics formalization;
 vals.ai's Smoktunowicz-theorem formalization) plus the Klingenberg-Sakai/DAO axis-1 seeds' own
 unrefereed-preprint status noted within their own trend homes.
+
+## 2026-12-21 (daily)
+Shallow clone detected this session (`git rev-parse --is-shallow-repository` returned true) —
+`git fetch --unshallow` run per the standing Amendment, confirmed not-shallow after (surfaced two
+historical `claude/*` remote branches, `modest-bohr-9415kc`/`peaceful-faraday-n2ehd0`, both already
+ancestors of `main`, no unique commits — no orphaned-branch recovery needed). Previous runs
+(12-14 through 12-18 daily, the W51 weekly) verified complete: all reports present with `Axes:`
+blocks; the W51 weekly report present. No calendar gap flag needed (12-19 Sat/12-20 Sun fall on the
+standing weekend `skipDays`, per AGENTS.md domain cadence — a weekend gap is expected, not a miss).
+Primary-feed sweep (radar-source-sweep): arXiv math category-rotation this session covered the 12
+categories NOT covered in the 12-18 lap-opener (math.DG/GT/PR/RT/LO/OA/DS/CA done 12-18) — math.NT,
+math.CO, math.OC, math.AG, math.AC, math.RA, math.KT, math.AT, math.SG, math.AP, math.FA, math.CV
+(title-triage, 35 each via the arXiv API) — completes this ~20-category lap. Physics-priority
+categories hep-th, gr-qc, hep-ph, hep-ex, hep-lat, cond-mat.str-el, astro-ph.CO, quant-ph — all
+opened (title-triage, 40 each), PLUS the standing Amendment-U cs.CC/cs.DS title-triage (40 each).
+Given axis 2's curator-flagged persistent under-floor streak (W48 through W51), today's run gave
+hep-th/gr-qc/hep-lat extra scrutiny (a discretionary deeper pass beyond the single Amendment-J
+category) rather than the usual single-category full-abstract rotation pick — this PAID OFF: the
+hep-lat sweep caught the three-dimensional-Ising-model exact-solution claim (see below), axis 2's
+first unambiguous landmark catch in several sessions. MAJOR CATCHES, multiple: (1) via
+`github.com/openai/math`'s own `history.md` (re-checked as part of every session's AI-watch-lane
+sweep): OpenAI's Dec-19 family #386 — claimed proofs of the FULL Birch-Swinnerton-Dyer rank
+conjecture over Q (a Clay Millennium Prize Problem), general Tate-Shafarevich finiteness, RH for
+elliptic curves/symmetric powers, and the Tate conjecture for divisors in positive characteristic —
+new seed trend, split from the parent OpenAI mass-disclosure collection trend per precedent, THE
+single item that trend has explicitly watched for since 2026-10-07. (2) math.AT category-rotation
+(first sweep of this category since the 12-18 lap began): Yi Wang, "A solution to the closed
+geodesic problem for simply connected manifolds" — new seed trend (a ~57+-year-old famous open
+problem in Riemannian geometry/dynamics). (3) hep-lat title-triage: Li-Li-Qi-Sun, "An exact
+solution to the three-dimensional Ising model" — new seed trend, MAXIMUM hype-skepticism caution
+(an 80+-year-old, textbook-famous open problem in statistical mechanics). (4) hexagonmath.org's
+~50-item daily batch included a SEPARATE, same-week claim of the positive-characteristic BSD/
+Tate-Shafarevich result — routed as additional (not independently corroborating) evidence on the
+new OpenAI trend, a striking two-venue convergence signal; 3 further items individually queued
+(Sato-Tate/strong-Tate result mistitled "GRH"; integral Mumford-Tate for mixed motives; a linked
+Kronheimer-Mrowka-rank-conjecture/sutured-instanton=sutured-Heegaard-Floer pair; Poonen-Voloch over
+function fields), remainder bundled in `logs/results_catalog.md`. (5) math.KT/RA rotation: Suslin's
+1991 SK1 conjecture resolved (Baek-Merkurjev, 35 years old, below bar pending outside engagement but
+flagged given Merkurjev's stature); a SECOND Rognes-conjecture disproof (stable rank, Kupers-Sierra)
+distinct from the already-queued connectivity-conjecture disproof; Monod's injectivity-conjecture
+counterexample (Kupers co-authors both — per-submitter concentration flagged); a partial
+Marcus-de Oliveira-conjecture resolution. (6) math.CO: an independent, shorter human reproof of
+OpenAI's cycle-clique Ramsey conjecture claim (closes a capture leak on that specific Oct-6
+sub-result, a genuine vetting-status signal). (7) Amendment-U cs.CC/cs.DS sweep: Frances Yao's
+1974 Selection Conjecture refuted (52 years old, below bar, TCS-specialist fame only).
+DAILY-tier primary feeds: CERN Courier (stale, same Nov-13 batch as prior sessions), Fermilab,
+Simons Foundation — all opened directly, routine. Experiments block: DESI (`desi.lbl.gov` opened
+directly, nothing new beyond the already-tracked Nov posts), IceCube (`/category/news/feed/`
+opened, routine Pole-life/award items), LZ publications page (opened directly, same already-tracked
+"Skin Detector System" item, no new e-print) — all opened. LIGO/CERN-home remain on their
+downgraded monthly-recheck cadence (LIGO next due today per the W47 decision; not independently
+re-tested this session — flag for next session to perform the monthly re-test).
+AI-watch lane: `github.com/openai/math` `history.md` (the Dec-19 BSD-family catch above);
+anthropic.com/research, hexagonmath.org `/rss/all` (today's ~50-item batch, triaged above),
+axiommath.ai/research, vals.ai/blogs, physicsandprompts.com, agmai.org, mathhelm.org/feed.atom,
+cims.nyu.edu, zenodo.org — the non-hexagonmath/non-OpenAI members of this lane were NOT
+independently re-swept this session (time-budget consumed by the depth of today's catches,
+particularly the four-manuscript BSD-family PDF reads) — flag for tomorrow's run to resume the
+full AI-watch-lane sweep.
+Community pulse (radar-pulse): Terence Tao's blog (TWO new posts opened — "AI and the Infinite
+Beach of Mathematics," a guest-post reflective essay on AI-in-math referencing the OpenAI
+Navier-Stokes claim, general commentary not itself new evidence; "Lean Kernel Challenge - stage 1
+report," closing the long-standing SAIR Lean Kernel Challenge chase — see `observation_queue`);
+John Baez's blog (new post, "Shelves and the Infinite," an expository piece on Laver tables/large
+cardinals, correctly off-axis/general commentary, no new primary named); Peter Woit (nothing newer
+than the already-tracked Dec 8 post); Gil Kalai (nothing newer than the already-tracked Dec 16
+event post); Gowers (nothing newer than the already-tracked Oct 16 post); Hacker News front page
+(Algolia API, opened — entirely off-axis today, AI-industry/Anthropic-drama stories, correctly not
+routed); MathOverflow `/feeds` (opened, nothing landmark-shaped — one BSD-adjacent Q&A, routine);
+Physics SE `/feeds` (opened, nothing landmark-shaped, routine homework-level questions); Mathstodon
+public timeline (opened, dominated by off-topic content, no on-axis catch); Reddit r/math `.rss`
+re-tested, still 403 (standing domain-wide block, not re-escalated).
+Repo watch (radar-repo-watch): `api.github.com`/`releases.atom` for lean4/mathlib4/rocq still
+returns the standing session-proxy-scoping 403 ("not enabled for this session"); `tvly` reinstalled
+this session (`pip install tavily-cli`, the PyPI package is deprecated per its own CLI notice but
+still functional) and confirmed working against `TAVILY_API_KEY` — not used for a dedicated
+release-tag check this session (time-budget; today's `tvly search` calls were spent on dormancy
+probes instead) — resume the lean4/mathlib4/rocq release check next session. Yang-Mills
+shepherding-committee / google-research `cogentic_research_papers` repos not independently
+re-checked this session (time-budget).
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.OC 12-18): nlin.SI (integrable
+systems) — 40/40 fresh entries read via the arXiv API, nothing landmark-shaped, correctly
+off-axis/quiet this session.
+DORMANCY PROBES (2 trends at/past the 60-day `last_evidence` line, neither a backfill so the
+normal last_evidence-based clock applies — the two already-flagged backfills, Chvátal's conjecture
+and Tutte's Snark conjecture, run their clock from `first_seen` per the 12-16 precedent and are not
+yet due): (1) "AI-claimed resolution of the percolation-criticality conjecture" (61 days) — probed
+GitHub (anthropics/formal-math, openai/math, both re-checked today for other purposes) plus a
+`tvly search`; found a pedagogical YouTube explainer of the already-tracked Claude route and an
+UNVERIFIABLE `alphaxiv.org`-hosted claim (a direct arXiv API title search found no matching real
+entry) — INCONCLUSIVE, not a clean empty probe, kept at `seed`; flag the `alphaxiv.org` anomaly for
+source hygiene (not cited, not staged as a source). (2) "Resolution of the Gauss-Fourier
+conjecture" (60 days) — probed via `tvly search` on the authors/title; found only the two original
+preprints and ONE further prior grandiose claim by the SAME author pair (a 2025 "Complete
+Resolution of B. Shapiro's Conjecture 12") — EMPTY PROBE (genuinely no new engagement in the
+window) — moved to `dormant`.
+Convergence check: no new ≥3-independent-group cluster found among queue items this session (the
+Moore's-conjecture-on-homotopy-exponents disproof remains at exactly two groups, not re-chased this
+session).
+Self-heal: none attempted this session (no `degraded:` marker crossed the heal-owed bar); `tvly`
+itself was reinstalled (missing from this session's environment, per AGENTS.md's own fallback
+instruction) rather than healed from a failure.
+Source-discovery: no new untracked domain staged this session — `alphaxiv.org` was deliberately
+NOT staged (see dormancy-probe note above; a direct arXiv search could not confirm the one item
+surfaced through it is a real paper, so this source's reliability is itself in question, the
+opposite of a staging-worthy signal).
+`capture-leak`: 8 new ids checked / 8 confirmed captured, 0 leaks (today's new arXiv ids:
+2612.26942, 2612.31314, 2612.28954, 2612.31285, 2612.22720, 2612.30246, 2612.30807, 2612.27009;
+plus 6 hexagonmath ids individually routed: 2612.05217, 2612.05194, 2612.05111, 2612.05231,
+2612.05104, 2612.05102) — continuing the standing triage-for-cost practice (a full 627-id
+mechanical sweep is a weekly-level check, not repeated in full every daily). Full-file mechanical
+count: 627 unique arXiv-pattern ids (up from 618 pre-session; some of the increase is hexagonmath's
+own arXiv-mirroring id scheme, not all genuine arXiv submissions). `observation_queue` now ~349
+items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-expected per AGENTS.md).
+README.md and SUMMARY.md regenerated in the same commit. AXIS FLOOR: Axis 1 (pure mathematics): 2
+new seed trends (closed-geodesic-problem resolution; the BSD/RH/Tate family, also axis-1) plus 8
+below-bar queue items (Suslin's conjecture, Rognes stable-rank disproof, Monod's injectivity
+counterexample, Marcus-de Oliveira partial result, the cycle-clique Ramsey independent reproof,
+Frances Yao's conjecture refutation, the Kronheimer-Mrowka/sutured-instanton pair, Poonen-Voloch)
+— FLOOR MET, exceptionally strongly. Axis 2 (theoretical & mathematical physics): 1 new seed trend
+(the three-dimensional Ising model exact-solution claim, mathematical/statistical physics) — FLOOR
+MET, decisively, ending the W48-W51 persistent under-floor pattern the curator flagged for this
+axis specifically (see today's report and `logs/strategy_notes.md`). Axis 3 (modern experimental/
+phenomenological physics): the Ising claim also touches this axis (statistical/condensed-matter
+physics); no separate axis-3-only item routed today (Experiments block fully swept, routine) —
+FLOOR MET via the shared Ising catch. Axis 4 (quantum foundations & QI): 0 items routed on new
+sub-themes (quant-ph title-triage found nothing landmark-shaped; today's hexagonmath batch had two
+quantum-information-flavored bundled items — entanglement distillation, thermalization — neither
+individually significant enough to triage out of the bundle) — UNDER FLOOR, 1st occurrence after
+several met floors; domain-cadence quiet period for this axis specifically, not escalated in
+isolation. Axis 5 (formalized mathematics, WATCH): the SAIR Lean Kernel Challenge stage-1-report
+chase closed; the 3D-Ising claim's self-reported Lean 4 verification noted within its own trend
+home (not independently confirmed).
