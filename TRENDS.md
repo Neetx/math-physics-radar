@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -2137,7 +2137,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     assessable output. last_evidence advances 2026-10-21 → 2026-10-30 (retreat announcement date).
 
 ### A candidate nonperturbative lattice definition of the Standard Model (Craig, chiral fermions)
-- stage: emerging | confidence: medium | first_seen: 2026-10-13 | last_evidence: 2026-11-03
+- stage: emerging | confidence: medium | first_seen: 2026-10-13 | last_evidence: 2026-12-21
 - what: axis-2 DOMAIN-CADENCE LANDMARK, a TITLE-BLIND capture-gap catch (Amendment J failure class —
   no conjecture/theorem/proof keyword in the title). Nathaniel Craig (particle theorist, UC Santa
   Barbara/KITP, on a one-year visiting position at OpenAI since this summer) nonperturbatively
@@ -2192,6 +2192,24 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   blog), not the arXiv title-triage sweep — same title-blind failure class as the trend's own
   creation. Chase next session: Hsu's uncited paper, and any lattice-QCD specialist reaction to
   Witten's note specifically.
+  - 2026-12-21 — https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf
+    — Nathaniel Craig (UC Santa Barbara/KITP, OpenAI), "Hamiltonian Formulation of Chiral Lattice
+    Gauge Theories": a DIFFERENT approach from the trend's original Euclidean-path-integral/overlap-
+    fermion construction — a Hamiltonian lattice formulation in 3+1 dimensions, gapping mirror
+    fermions with a gauge-symmetry-preserving pairing field, illustrated on chiral SU(5) (matter
+    content admitting the Standard Model gauge group). Directly engages the obstruction Witten's
+    note flagged (Euclidean path-integral non-positivity blocking Monte Carlo in practice): the
+    paper's second, Hamiltonian-based realization is offered as having "realistic prospects for
+    simulation." PDF opened and read directly this session (via the OpenAI "GPT-Ada" press release,
+    `openai.com/index/gpt-ada-physics/`, dated 2026-12-21 — announced alongside the de Sitter
+    M-theory result, see new seed trend below). Not yet on arXiv at fetch time.
+- notes: 2026-12-22 (daily): second author-driven advance via a different (Hamiltonian, not
+  Euclidean) construction, released as part of OpenAI's new "GPT-Ada"/"Voyager" disclosure program
+  (same program as the de Sitter M-theory result below) rather than the `github.com/openai/math`
+  channel already tracked elsewhere on this ledger — Craig himself remains the common author
+  across both the original overlap-fermion route and this Hamiltonian route. `last_evidence`
+  advances 2026-11-03 → 2026-12-21. Confidence held `medium` (addresses, but does not yet
+  independently resolve by outside confirmation, the positivity obstruction).
 
 ### Proof of the Erdős–Simonovits rational exponents conjecture (Epoch AI model, human-verified)
 - stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-10-13
@@ -5694,10 +5712,183 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   commentary if the result is genuine, given the problem's fame — the ABSENCE of any reaction yet
   is itself unremarkable at 2-3 days' age but should be watched closely).
 
+### A frontier de Sitter model in M-theory, and companion chiral-lattice-gauge-theory work (OpenAI's new "GPT-Ada"/"Voyager" disclosure program)
+- stage: seed | confidence: low | first_seen: 2026-12-22 | last_evidence: 2026-12-21
+- what: axis-2 DOMAIN-CADENCE LANDMARK (string/M-theory, quantum gravity): a new construction of a
+  metastable de Sitter vacuum at large radius in M-theory — the "simplest model yet of stable,
+  accelerating expansion in M-theory" per OpenAI's own account — developed by three named,
+  credentialed human physicists (G. Bruno De Luca, Eva Silverstein, Gonzalo Torroba; Silverstein is
+  among the most senior figures in string cosmology) working with "GPT-Ada," the first model
+  released through a new OpenAI program, "Voyager." The construction targets one of theoretical
+  physics' most famous and long-contested open problems: finding a consistent, stable de Sitter
+  (accelerating) vacuum within string/M-theory, a question tied directly to the 1998 discovery of
+  cosmic acceleration (Nobel Prize 2011) and debated since at least KKLT (2003) — 20+ years old,
+  made sharper and more contested by the "swampland"/dS-conjecture literature (Obied–Ooguri–
+  Spodyneiko–Vafa, 2018) that argues such vacua may not exist in consistent quantum gravity at all.
+  AI-ASSISTED (not purely AI-generated): named human co-authors with their own track record on
+  this exact problem (an earlier, non-AI De Luca–Silverstein–Torroba paper on Casimir-force
+  stabilization is cited as the immediate predecessor). Drew IMMEDIATE, pointed skepticism from a
+  leading critic of the string landscape program (Peter Woit) the same day — independent expert
+  engagement, albeit critical, not confirmatory. Unrefereed preprint — claim; flag accordingly.
+- evidence:
+  - 2026-12-18 (v1) — https://arxiv.org/abs/2612.30255 — G. Bruno De Luca, Eva Silverstein, Gonzalo
+    Torroba, "A Frontier de Sitter model in M theory": abstract states the model is "developed with
+    a frontier OpenAI model," combines OM5-plane/negatively-curved-twisted-torus/flux/Casimir/E8-
+    wall-energy contributions, and finds "a metastable de Sitter minimum at large radius." Abstract
+    + authors + date verified via direct arXiv API fetch this session.
+  - 2026-12-21 — https://openai.com/index/gpt-ada-physics/ — OpenAI's own press release, "GPT-Ada
+    helps physicists make progress on decades-old problems": confirms the de Sitter result and a
+    companion Craig chiral-lattice-gauge-theory paper (routed as evidence on the existing Craig
+    trend above) as the first two outputs of the new "Voyager" program's "GPT-Ada" model; names the
+    classical antecedents the construction builds on (Giddings–Kachru–Polchinski; Horava–Witten).
+    Page opened and read directly via `curl`/`WebFetch` this session.
+  - 2026-12-21 — https://www.math.columbia.edu/~woit/wordpress/?p=16057 — Peter Woit, "The Anti-
+    Singularity": names the paper directly, calls the research program it exemplifies "pseudo-
+    science" (Woit's long-standing, named critical position on the string landscape), and separately
+    notes the companion Craig chiral-fermion paper as "certainly not pseudoscience" by contrast —
+    the first named-expert public reaction, critical rather than confirmatory. Post opened and read
+    directly via `curl` this session (found via today's Not Even Wrong RSS sweep).
+- notes: 2026-12-22 (daily, seed creation): caught via today's community-pulse sweep of Not Even
+  Wrong, which named both the arXiv primary and the OpenAI press release directly; corroborated via
+  Hacker News front page (same-day "OpenAI Voyager" / "GPT-Ada" stories). Clears the domain-cadence
+  landmark bar on both fame (a Nobel-Prize-linked, 20+-year, famously contested problem) and
+  independent-engagement grounds (Woit's immediate, named critical commentary) — the AI-ASSISTED
+  (not purely AI-generated) and named-senior-co-author profile (Silverstein) distinguishes this from
+  the ledger's more extreme "wholly AI-generated, anonymous/unreleased-model" entries, but the
+  underlying de Sitter-in-string-theory question remains genuinely, deeply contested within the
+  field independent of any AI involvement — track the vetting outcome, do not adjudicate the
+  physics. A new OpenAI disclosure vector worth noting for SOURCES.md: "GPT-Ada" / the "Voyager"
+  program, announced via `openai.com/index/` (not the `github.com/openai/math` channel already
+  tracked) — same parent organization, no new source staging needed. Watch for: string-theory
+  community technical engagement beyond Woit's non-technical skepticism, and further "Voyager"/
+  GPT-Ada disclosures.
+
+### A Lean 4 formalization of BCHM's existence of minimal models theorem (AxiomMath)
+- stage: seed | confidence: medium | first_seen: 2026-12-22 | last_evidence: 2026-12-21
+- what: axis-5 DOMAIN-CADENCE LANDMARK (formalized mathematics): AxiomMath released a complete Lean
+  4 formalization of the main theorem of Birkar–Cascini–Hacon–McKernan (BCHM, 2010) — the landmark
+  paper establishing existence of minimal models (and, under stronger hypotheses, canonical models)
+  for varieties of general type in any dimension over the complex numbers, and finite generation of
+  the canonical ring for every smooth projective (and, by extension, smooth proper) complex variety.
+  BCHM is one of the central results of the minimal model program in birational algebraic geometry:
+  it fed directly into Caucher Birkar's 2018 Fields Medal and Christopher Hacon & James McKernan's
+  2018 Breakthrough Prize in Mathematics (Shigefumi Mori's 1990 Fields Medal covered the
+  3-dimensional case BCHM generalized) — long-standing (16 years) and celebrated far beyond its own
+  subfield by any reasonable reading of the landmark bar. This is a FORMALIZATION of an already-
+  published, already-refereed theorem (not a new mathematical result), built on AxiomMath's own
+  prior Mathlib-based Minimal Model Program and Stacks Project formalizations — the same
+  "complete-Lean-formalization-of-a-major-existing-theorem" pattern as this ledger's CFSG, Faltings,
+  and Weil Conjectures trends.
+- evidence:
+  - 2026-12-21 — https://axiommath.ai/research/bchm-formalization/ — AxiomMath, "Existence of
+    Minimal Models, Formalized in Lean": states all three parts of BCHM's main theorem (minimal-
+    model existence; canonical-model existence under stronger hypotheses; finite generation of the
+    section/canonical ring) are formalized over ℂ, extended to smooth proper (not just projective)
+    varieties, built atop AxiomMath's prior Minimal Model Program and Stacks Project Lean work, via
+    the "spiraling induction" technique of the original BCHM proof. Page opened and read directly
+    via `curl`/`WebFetch` this session (today's AI-watch-lane resumption of the axiommath.ai sweep,
+    flagged owed since 2026-12-21).
+- notes: 2026-12-22 (daily, seed creation): caught via today's resumed full AI-watch-lane sweep of
+  `axiommath.ai/research/blog` (flagged incomplete in yesterday's report). Independent verification
+  (a third party rebuilding/checking the Lean code outside AxiomMath) not yet found this session —
+  standard caution for a self-published formalization claim, though a Lean kernel check is itself a
+  meaningful self-vetting signal per this ledger's ζ(5)/Lehmer precedent. Watch for: third-party
+  rebuild confirmation, and any commentary from birational geometers (Birkar, Hacon, McKernan, or
+  the broader algebraic-geometry community) on the formalization's fidelity to the original proof.
+
+### Resolution of Yates's Problem (minimal Turing degrees without strong minimal covers)
+- stage: seed | confidence: medium | first_seen: 2026-12-22 | last_evidence: 2026-12-18
+- what: axis-1 DOMAIN-CADENCE LANDMARK (mathematical logic, computability theory): Yates's Problem —
+  described in the paper's own abstract as "one of the oldest open problems in computability
+  theory" — asks whether every minimal Turing degree has a strong minimal cover. This preprint
+  answers it NEGATIVELY, constructing a hyperimmune-free minimal Turing degree with the cupping
+  property that provably has no strong minimal cover, via an explicit perfect-tree construction.
+  C.E.M. Yates was a foundational figure in computability theory in the 1960s–70s; a problem bearing
+  his name and still open after this long is textbook-level famous within the subfield. Single
+  author; no AI-assistance disclosed in the abstract (a useful, non-AI counterpoint to most of this
+  ledger's recent landmark catches). Unrefereed preprint — claim, standard caution.
+- evidence:
+  - 2026-12-18 (v1) — https://arxiv.org/abs/2612.30458 — Keshav Srinivasan, "Resolution of Yates's
+    Problem: minimal degrees without strong minimal covers." Abstract + author + date verified via
+    direct arXiv API fetch this session (math.LO listing-page title-triage, the exploration-slot's
+    off-axis rotation incidentally landing on-axis — see today's coverage log). Srinivasan has a
+    prior independent-set-theory track record already on this ledger (Sacks's Embedding Conjecture
+    shown independent of ZFC, Lean-formalized).
+- notes: 2026-12-22 (daily, seed creation): caught via today's math.LO title-triage (part of the
+  category-rotation lap). Clears the domain-cadence landmark bar on fame-within-subfield + age
+  grounds (the paper's own framing as "one of the oldest open problems" in a well-established field,
+  consistent with Yates's 1960s-era work). Watch for: independent engagement from computability
+  theorists (the Cooper/Lerman/Slaman/Soare circle), and whether Srinivasan's now-recurring presence
+  on this ledger (Sacks's Embedding Conjecture; this) warrants a per-submitter note for a future
+  retrospective.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-22 — Spencer Unger / unknown, "A proof of Miller's conjecture" — https://arxiv.org/abs/2612.28259
+  — proves Chris Miller's conjecture on first-order expansions of the real field: if an expansion
+  does not define ℤ, its open core satisfies the maximal generalization of o-minimality. Axis 1
+  (model theory). Named, specific conjecture in a recognized subfield, but fame/age beyond
+  o-minimality specialists not established this session — below the landmark bar for now. Abstract
+  + title verified via direct arXiv fetch this session (math.LO title-triage).
+- 2026-12-22 — "A counterexample to the Ramsey expansion conjecture" — https://arxiv.org/abs/2612.28215
+  — constructs a relational finitely bounded strong amalgamation class with no precompact Ramsey
+  expansion. Axis 1 (structural Ramsey theory). Terse abstract, no context found this session on the
+  conjecture's age/originator — below bar, flagged for a closer look if named commentary surfaces.
+  Abstract verified via direct arXiv fetch this session (math.LO title-triage).
+- 2026-12-22 — "A Proof of the Flexible Atom Conjecture" — https://arxiv.org/abs/2612.27020 — proves
+  Maddux's 1994 conjecture (32 years old) that every finite integral relation algebra with a flexible
+  atom has a finite representation; explicitly AI-assisted (adapts a GPT-6.2-Sol-found, Carter-
+  simplified construction; ChatGPT 6.3 Astra found an initial proof). Axis 1 (relation algebra/
+  algebraic logic). Long-standing by age but not established as celebrated beyond its own subfield —
+  below the landmark bar; flag given the explicit multi-model AI-assistance chain. Abstract verified
+  via direct arXiv fetch this session (math.LO title-triage).
+- 2026-12-22 — Ge, Jiang, Qian, Tuschmann-adjacent subfield note: hexagonmath.org, "Counterexamples to
+  Lück's Torsion Approximation Conjectures on Closed Seven-Manifolds and Equivalence with Determinant
+  Approximation" — https://hexagonmath.org/2612.05841v1 — unconditionally refutes three of Lück's
+  2016 torsion-approximation conjectures (normalized analytic/topological/integral-homology torsion
+  convergence) on an explicit family of closed 7-manifolds via parity-oscillating dyadic congruence
+  covers; Lück's conjecture for closed ASPHERICAL manifolds remains explicitly open. Axis 1
+  (geometric topology/L²-invariants). Only 10 years old and the aspherical case (the more famous
+  one) is untouched — below the landmark bar. Abstract verified via direct fetch this session
+  (hexagonmath batch triage).
+- 2026-12-22 — hexagonmath.org, "First Failures of the Integral Hodge Conjecture on Products of
+  Simple Abelian Varieties" — https://hexagonmath.org/2612.05852v1 — sharpens the known failure
+  locus of the INTEGRAL Hodge conjecture (known to fail since Atiyah–Hirzebruch 1962) via explicit
+  constructions on products of simple abelian varieties, attaining the elementary $2d$-factor upper
+  bound. Axis 1 (algebraic geometry/Hodge theory). A technical refinement of long-known counter-
+  example phenomena, not a first resolution — below the landmark bar. Abstract verified via direct
+  fetch this session (hexagonmath batch triage).
+- 2026-12-22 — hexagonmath.org, "The Strong Zilber–Pink Conjecture for Geometric Variations of Mixed
+  Hodge Structure" — https://hexagonmath.org/2612.05830v1 — claims the full strong Zilber–Pink
+  conjecture for admissible graded-polarizable integral VMHS of geometric origin on smooth
+  quasi-projective complex varieties, distinct in scope from this ledger's already-tracked
+  Zilber–Pink-for-algebraic-tori claim (Tangli Ge, hexagonmath, below bar). Axis 1 (arithmetic/
+  Hodge-theoretic unlikely intersections). Unrefereed, no independent engagement found this
+  session — below the landmark bar pending corroboration; flagged for the capture-leak/convergence
+  check since this ledger now holds two distinct AI-disclosure-lane Zilber–Pink claims. Abstract
+  verified via direct fetch this session (hexagonmath batch triage).
+- 2026-12-22 — mathhelm.org thread, "OHSS-17: A Lean-Verified Framework for Structural Obstructions
+  in Collatz Dynamics, Millennium Problem Models, and Relativistic–Quantum Relations" —
+  https://mathhelm.org/t/420/ohss-17-a-lean-verified-framework-for-structural-obstructions-in-collat
+  — explicitly NOT a resolution claim: a Lean-formalized (496 modules, 2,563 theorems/lemmas,
+  standard axioms) map of what is provable vs. conditional vs. unprovable-by-this-method across
+  Collatz dynamics and Millennium-Problem-adjacent models, by a recurring submitter ("OHSS-17," also
+  posted 2026-12-13 — per-submitter concentration note). Axis 1/5 (formalized mathematics, WATCH).
+  Exploratory/negative-result framing, not landmark-tier — below bar. Thread summary opened via
+  direct fetch this session (AI-watch-lane sweep, mathhelm.org is a primary source per SOURCES.md).
+- 2026-12-22 — math.GT title-triage, below-bar notes (not individually queued as separate lines,
+  bundled here): "A Counterexample to the Double Soul Conjecture" (K. Grove's conjecture,
+  arXiv:2612.31737 — Hermitian symmetric space $E_7/(E_6\cdot S^1)$ fails the double-disk-bundle
+  decomposition; age/fame beyond the Cheeger–Gromoll soul-theorem circle not established this
+  session) and "Homology cobordism and the triangulation problem" (arXiv:2612.31975, not opened in
+  full this session, title-level flag only).
+- 2026-12-22 — hexagonmath.org batch bundle: ~44 further fresh items from today's `/rss/all` batch
+  (50 total, the 6 above individually triaged) — routine technical results across number theory,
+  operator algebras, combinatorics, logic, and quantum information; none individually cleared the
+  landmark bar on title/abstract triage. Full list in today's `logs/source_rotation.md` line; see
+  `logs/results_catalog.md` for the bundled catalog entry under the hexagonmath collection trend.
 - 2026-12-18 — Sanghoon Baek, Alexander Merkurjev, "Suslin's Conjecture on the group $\mathrm{SK}_1$
   of a central simple algebra" — https://arxiv.org/abs/2612.28954 — proves Suslin's 1991 conjecture
   (35 years old): if the index of a central simple algebra $A$ is not square-free, the reduced
@@ -8293,6 +8484,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-18 (shelf-added 2026-12-22) — [A Frontier de Sitter model in M theory](https://arxiv.org/abs/2612.30255) —
+  De Luca, Silverstein, and Torroba's AI-assisted (OpenAI "GPT-Ada") construction of a metastable
+  de Sitter vacuum in M-theory, targeting a Nobel-linked, 20+-year-contested problem; drew immediate
+  public skepticism from a leading string-landscape critic (Peter Woit) the same week — a story
+  worth watching for the physics community's technical reaction, not the AI angle alone.
 - 2026-12-19 (shelf-added 2026-12-21) — [OpenAI's claimed proof of the full BSD rank conjecture over ℚ](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) —
   if it holds up, the single most significant claim this radar has tracked: a Clay Millennium Prize
   Problem, wholly AI-generated and completely unrefereed — a researcher should know this story is

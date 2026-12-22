@@ -2451,3 +2451,41 @@ conjecture with independent dilations," "A Strict Asymptotic Upper Bound for Unr
 Packing," "A proof of Sobolewski's conjecture on monochromatic arithmetic progressions in the
 Thue-Morse word," "Faster Witness Encryption and Null-iO from LWE." None independently opened/
 verified this session beyond title/abstract snippet shown in the RSS feed.
+
+2026-12-22 (daily) — hexagonmath.org batch, ~44 further items from today's `/rss/all` fresh batch
+(50 total; 6 individually triaged into `observation_queue`/evidence — see TRENDS.md and today's
+report): "Ruzsa's conjecture on congruence-preserving sequences," "Sharp Mixing Times for Reflected
+Brownian Motion on the Birkhoff Polytope," "Mahler's classification in the algebraic closure of the
+field of E-values," "Periods, Indices and Splitting Fields of Torsors under Simple Jacobians," "The
+Sharp Exponent for Fooling Gaussian Polynomial Thresholds," "Single-point Wigner-sign testing under
+photon loss and absolute-efficiency uncertainty," "Full Power Sets and Definable Tests over Graphs
+of Histories," "Superspecial reduction of abelian surfaces with quaternion multiplication,"
+"Counting unlabeled cubic graphs in polynomial time," "A General Theory of Optimal Multi-Item
+Auctions," "Spectral stability of viscous ideal-gas shocks of arbitrary strength," "Breaking the
+10,000 Barrier: Infinite Additive-Square-Free Words on Four Integers of Diameter 9,946,"
+"Preparing the QWZ band under pointwise stability," "Period Specialization, Hodge-Generic Points,
+and Betti Strata," "Separating Maxwell-Equivalent Photon-Sphere Geometries with Two Massive Scalar
+Fluxes," "Abel–Jacobi Orbits and Griffiths Groups on Fixed Threefolds with Trivial Canonical
+Bundle," "Common and Strongly Common Graphs with Prescribed Girth, Chromatic Number and
+Connectivity," "A First Lesson in Arithmetic Tensor Geometry," "A 0.757 Approximation for Quantum
+MaxCut," "Conditional Minimum Degrees of Points on Products of Curves," "Equilibria of point
+charges counted over all signs," "Bilinear forms with Kloosterman sums at ratios," "A Quantitative
+Strengthening of Schanuel's Conjecture," "The covering number C(15,8,4) is 30," "First-Order
+Recovery of Successor Closures on the Space of Finite Observations," "Havret's positive-root
+conjecture for random matrix products and the detection of rare hidden excursions," "Point degrees
+in projective lattices and an affine deficit of nine," "The Real Model Case of a Geometric
+Reformulation of Serre's Uniformity Conjecture," "Paul Gordan, Lectures on Invariant Theory
+(AI-transcribed/translated historical text)," "Six-Kernel Lean 4 Smooth-Divisor Tiling for Erdős
+Problem #301 and Computational Sieves for Erdős Problems #317 and #389," "Quantum Reconstruction
+from a Strict Prediction Advantage," "Counting partial Hadamard matrices at every fixed exponent
+above one," "Simultaneous patience in matrix games," "Algoritmi de numero Indorum (AI-transcribed
+historical text)," "The covering number C(17,9,4) is 28," "Indices of Frobenius subalgebras in
+tensor categories," "Definable Henselian Valuations on Positive-Characteristic NIP Fields," "Random
+Schrödinger operators and the existence of absolutely continuous spectrum in the Anderson model,"
+"Simultaneous Chosen-Input VOLE and Outer Products from Ring-LWE," "A Tensor–Torsor Approach to
+Matrix Multiplication," "Two-Qubit Peres–Horodecki PPT² Separability...in Lean 4," "Depth-Succinct
+Distributed Garbling for Arbitrary Boolean Circuits," "Complemented subspaces of Lp and the
+Bourgain-Rosenthal-Schechtman index," "Expansions and end extensions of uncountable models of
+BΣ_n," "PSPACE-Hardness of Complex Border Waring Rank for Sparse Polynomials," "The Geometry of
+Computational Universes." None individually cleared the landmark bar on title/abstract triage
+this session.

@@ -2607,3 +2607,34 @@ coding) this week. No redirection needed.
   September percolation-criticality convergence, Claude vs. OpenAI) — worth the weekly considering
   whether this is becoming a recognizable pattern of the AI-math-disclosure era specifically,
   worth a standing note in AGENTS.md's scope description rather than re-discovering it each time.
+- 2026-12-22 (daily) — Axis 4 (quantum foundations & QI) under floor for a 2ND CONSECUTIVE daily
+  (12-21 and 12-22), crossing this ledger's own precedent threshold for explicit weekly attention
+  (same pattern as the 12-15/12-16 and 12-17/12-18 axis-2 occurrences). Contributing factor this
+  session specifically: the quant-ph title-triage pass itself was not independently re-run today
+  (time-budget consumed by the de Sitter/BCHM/Yates/hexagonmath-batch chases) — a genuine coverage
+  gap this time, not only a "nothing landmark-shaped found" result. Flag for W52 to check whether
+  this is a recurring cost-crowding pattern specifically on days with several deep individual-item
+  chases, distinct from the axis-1-volume-crowding pattern already under curator review.
+- 2026-12-22 (daily) — NEW DEGRADED-SOURCE FAILURE MODE: the export.arxiv.org API endpoint hit a
+  severe, persistent HTTP 429 that did not clear across 6+ retries with cooldowns up to 150 seconds
+  each (~10+ minutes cumulative backoff) — a different failure class from this ledger's usual
+  per-tool or per-session quota exhaustion, more consistent with a shared-proxy-IP rate limit being
+  exhausted by concurrent traffic from other sessions. The `arxiv.org/list/<cat>/recent` HTML
+  listing page (a different host/endpoint from `export.arxiv.org`) was NOT affected and
+  successfully substituted. Recommend `radar-source-heal` add a standing note to SOURCES.md: when
+  the API 429s, try the listing-page HTML immediately rather than repeatedly retrying the API with
+  escalating cooldowns (this session lost significant time-budget to that retry sequence before
+  finding the working substitute). cond-mat.*, math-ph, cs.CC, and cs.DS (the Amendment-U standing
+  lane) went unswept today as a direct result — first occurrence of the Amendment-U lane itself
+  being skipped since its W51 adoption, worth tracking if it recurs.
+- 2026-12-22 (daily) — DORMANCY PROBES were not run this session at all (time-budget) — flagged
+  explicitly rather than silently; no trend was moved to `dormant`/archived today as a result
+  (correct per the hard rule against assuming silence from an unprobed trend), but this means the
+  queue of trends now due or overdue for a probe has grown by one more day. Resume next session
+  as the first-priority item after the mandatory sweeps.
+- 2026-12-22 (daily) — SOURCE-DISCOVERY NOTE: OpenAI's new "GPT-Ada" model and "Voyager" disclosure
+  program (`openai.com/index/gpt-ada-physics/`, `openai.com/index/voyager/`) is a new vector within
+  the already-tracked openai.com/research AI-watch-lane source — no new source staging needed
+  (same parent organization/domain), but worth noting for context: this is now the SECOND
+  OpenAI publishing vector active alongside `github.com/openai/math`'s own disclosure channel, this
+  one specifically for physics (vs. math/TCS). Watch for further "Voyager"/GPT-Ada items.

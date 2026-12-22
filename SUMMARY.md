@@ -1,8 +1,6 @@
-# Math-Physics Radar — 2026-12-21
+# Math-Physics Radar — 2026-12-22
 
-- **New trend** · [OpenAI's claimed proof of the full BSD rank conjecture over ℚ](TRENDS.md#openais-claimed-proof-of-the-full-birchswinnerton-dyer-rank-conjecture-over--finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-family-386-unrefereed) — a Clay Millennium Prize Problem claim (claim).
-- **New trend** · [An exact solution to the three-dimensional Ising model](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution) — an 80-year-old statistical-mechanics problem (claim).
-- **New trend** · [A solution to the closed geodesic problem for simply connected manifolds](TRENDS.md#a-solution-to-the-closed-geodesic-problem-for-simply-connected-manifolds-unrefereed-preprint--claim) — a famous open problem in Riemannian geometry (preprint).
-- **Stage** · [Resolution of the Gauss–Fourier conjecture](TRENDS.md#resolution-of-the-gaussfourier-conjecture-critical-points-of-rational-functions) seed → dormant — no outside engagement found in 60 days.
-- **New** · [On the injectivity conjecture of Monod](https://arxiv.org/abs/2612.22720) — a counterexample to Monod's bounded-cohomology injectivity conjecture.
-- **Study pick** · [OpenAI's claimed proof of the full BSD rank conjecture over ℚ: paper](https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf) — the single biggest claim this radar has tracked.
+- **New trend** · [A frontier de Sitter model in M-theory](TRENDS.md#a-frontier-de-sitter-model-in-m-theory-and-companion-chiral-lattice-gauge-theory-work-openais-new-gpt-adavoyager-disclosure-program) — an AI-assisted construction targeting a 20+-year string-theory problem (claim).
+- **New trend** · [A Lean 4 formalization of BCHM's existence of minimal models theorem](TRENDS.md#a-lean-4-formalization-of-bchms-existence-of-minimal-models-theorem-axiommath) — the theorem behind two Fields Medals, now machine-checked.
+- **New trend** · [Resolution of Yates's Problem](TRENDS.md#resolution-of-yatess-problem-minimal-turing-degrees-without-strong-minimal-covers) — one of computability theory's oldest open problems, answered negatively (preprint).
+- **New** · [Hamiltonian Formulation of Chiral Lattice Gauge Theories](https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf) — a second route to a lattice Standard Model (→ [Standard-Model lattice trend](TRENDS.md#a-candidate-nonperturbative-lattice-definition-of-the-standard-model-craig-chiral-fermions)).

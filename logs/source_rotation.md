@@ -7228,3 +7228,104 @@ several met floors; domain-cadence quiet period for this axis specifically, not 
 isolation. Axis 5 (formalized mathematics, WATCH): the SAIR Lean Kernel Challenge stage-1-report
 chase closed; the 3D-Ising claim's self-reported Lean 4 verification noted within its own trend
 home (not independently confirmed).
+
+2026-12-22 (daily): Shallow-clone check run first (`git fetch --unshallow`, was shallow, now full);
+two historical session branches re-confirmed as ancestors of HEAD, no orphaned `radar:` commits.
+Previous 7 days' daily/weekly commits all have matching reports with `Axes:` blocks — no
+INCOMPLETE-RUN warning needed.
+Primary-feed sweep (radar-source-sweep): arXiv math category-rotation this session covered
+math.RT, math.OA, math.GT, math.CV, math.FA (all via the arXiv API, title-triage) plus math.LO
+(via the `arxiv.org/list/<cat>/recent` HTML listing page, after the API endpoint itself hit a
+severe, persistent 429 rate-limit — see DEGRADED note below). Amendment J full-abstract-equivalent
+pass: math.LO (50/50 fresh entries read via the listing page, in full title + a dozen abstract
+spot-checks) — surfaced the Yates's-Problem landmark catch plus 3 below-bar named-conjecture
+items (Miller's conjecture, Ramsey expansion conjecture counterexample, Flexible Atom Conjecture).
+Physics-priority standing sweep: hep-th, hep-ph, gr-qc, hep-ex, hep-lat (all via the arXiv API,
+title-triage) — routine, nothing landmark-shaped (hep-lat re-confirmed the already-tracked 3D
+Ising claim, no new item). **DEGRADED (new failure mode, first occurrence): the export.arxiv.org
+API endpoint hit a severe, persistent HTTP 429 ("Rate exceeded") that did NOT clear across 6+
+retries with cooldowns up to 150 seconds each (cumulative ~10+ minutes of backoff attempted) —
+cond-mat.*, math-ph, cs.CC, and cs.DS (the Amendment-U standing lane) could NOT be reached via the
+API this session. The `rss.arxiv.org` RSS feeds were also checked as a fallback but returned
+genuinely empty (today's announcement batch had not yet posted at this session's early-UTC fire
+time, confirmed across 5 categories, not a block). The `arxiv.org/list/<cat>/recent` HTML listing
+page (a different host/endpoint) was NOT rate-limited and successfully substituted for math.LO —
+this same listing-page method should be tried FIRST for cond-mat/math-ph/cs.CC/cs.DS next session
+before re-attempting the API, rather than repeating this session's costly API-retry-then-fallback
+order. Flagging for `radar-source-heal`: this is a new failure class (shared-proxy-IP rate
+exhaustion, not a per-category or per-session quota), worth a standing "try the listing-page HTML
+first" note in SOURCES.md if it recurs.** AI-watch lane (full resumption, closing yesterday's
+flagged gap): `github.com/openai/math` `history.md` (no new family beyond the already-tracked
+Dec-19 BSD family), `anthropic.com/research` (not independently re-swept this session — time
+consumed by the de Sitter/BCHM/Yates chases below), hexagonmath.org `/rss/all` (50 fresh items,
+6 individually triaged — see TRENDS.md/results_catalog.md), axiommath.ai/research/blog (the BCHM-
+formalization catch below), vals.ai/blogs (checked, routine AI-benchmark content, no math/physics
+catch), physicsandprompts.com (checked, newsfeed pointer to the already-captured GPT-Ada story, no
+independent catch), agmai.org (checked, static recommendations content unchanged), mathhelm.org
+feed.atom (the OHSS-17 thread catch below), cims.nyu.edu (redirect only, not independently
+re-verified this session — flag for tomorrow), zenodo.org (not independently re-checked this
+session — flag for tomorrow).
+Community pulse (radar-pulse): Terence Tao (2 new posts — "AI and the Infinite Beach of
+Mathematics" already tracked yesterday; "Frankenstein; or, What Not To Do When Creating New Gods,"
+a guest post on AI culture, correctly off-axis/no primary named); John Baez (2 new posts —
+"Post-Millennium Problems," a meta-commentary announcing a future blog series on AI Millennium-
+Problem claims, no new primary named this session; "Shelves and the Infinite," already tracked);
+Peter Woit (1 new post, "The Anti-Singularity" — the de Sitter M-theory catch, see new seed trend);
+Gil Kalai, Gowers, Strassler, Hossenfelder (all checked, nothing newer than already-tracked posts);
+Hacker News front page (Algolia API, opened — corroborated the GPT-Ada/Voyager story independently,
+plus several off-axis AI-industry/governance stories correctly not routed); MathOverflow `/feeds`
+(opened, 30 fresh entries, routine research-level Q&A consistent with already-tracked claims, no
+new catch); Physics SE `/feeds` (opened, routine homework-level, no catch); Mathstodon public
+timeline (opened, dominated by off-topic content, no catch); Reddit r/math `.rss` re-tested, still
+403 (standing domain-wide block, not re-escalated).
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` both
+proxy-scope-403 on direct `curl`/API as usual, but `WebFetch` on the plain `.atom` URL worked
+cleanly for both (lean4: v4.38.0-rc2 Dec 19, routine; Rocq: V9.3.1 Dec 15, routine) — mathlib4 not
+independently re-checked this session (time-budget). `raw.githubusercontent.com/openai/math/main/
+history.md` (the no-new-family confirmation above), `google-research/google-research`
+`cogentic_research_papers/README.md` (no new batch beyond the already-tracked Dec-2 pair, routine),
+`github.com/yang-mills-group` (no activity beyond Nov 25, routine) — all opened via `WebFetch`.
+Exploration slot (radar-explore, OFF-AXIS rotation, following nlin.SI 12-21): intended math.NA,
+but the arXiv RSS feed was empty (today's batch not yet posted) and the API was rate-limited (see
+DEGRADED note above) — the slot's OWN off-axis intent was satisfied incidentally by the math.LO
+full-abstract pass itself (math.LO being outside this ledger's usual landmark-bearing categories
+until today's Yates's-Problem catch), but a DEDICATED off-axis venue read was not completed this
+session — flag for tomorrow to properly rotate to math.NA or a fresh off-axis pick.
+DORMANCY PROBES: not run this session (time-budget — the de Sitter/BCHM/Yates/hexagonmath-batch
+chases consumed the available window) — flag explicitly for tomorrow's run; no trend was moved to
+`dormant`/archived today absent a probe, consistent with the hard rule against assuming silence.
+Convergence check: the hexagonmath "Strong Zilber–Pink Conjecture for Geometric Variations of
+Mixed Hodge Structure" item is now a SECOND, distinct AI-disclosure-lane Zilber–Pink claim
+alongside the already-tracked algebraic-tori claim (Tangli Ge) — noted in the queue entry, not yet
+a 3-group convergence (still only 2 distinct claims, different scopes).
+Self-heal: none attempted this session beyond the listing-page-HTML workaround noted above (not a
+`degraded:`-marker-crossing heal, a same-session improvisation); flagging the new 429 failure mode
+for `radar-source-heal` consideration next session.
+Source-discovery: no new untracked domain staged this session (all of today's primaries came from
+already-swept sources: arXiv, hexagonmath.org, axiommath.ai, openai.com, mathhelm.org, Woit's
+blog).
+`capture-leak`: 7 new arXiv ids checked / 7 confirmed captured, 0 leaks (today's new ids:
+2612.30255, 2612.30458, 2612.28259, 2612.28215, 2612.27020, 2612.31737, 2612.31975; plus 6
+hexagonmath ids individually routed: 2612.05841, 2612.05852, 2612.05830, and the 3 others queued
+as a bundled Double-Soul/triangulation-problem note). `observation_queue` now ~357 items (soft cap
+~40, deliberate long-standing over-cap, domain-cadence-expected per AGENTS.md). README.md and
+SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): 2 new seed trends (Yates's Problem resolution; implicitly
+the BCHM-formalization trend also touches axis 1's algebraic-geometry content) plus 7 below-bar
+queue items (Miller's conjecture, Ramsey expansion counterexample, Flexible Atom Conjecture, Lück
+torsion counterexamples, integral Hodge conjecture failures, the second Zilber–Pink claim, the
+Double-Soul-conjecture counterexample) — FLOOR MET, strongly. Axis 2 (theoretical & mathematical
+physics): 1 new seed trend (the de Sitter M-theory/GPT-Ada story) plus 1 evidence append (Craig's
+Hamiltonian chiral-lattice-gauge-theory paper, on the existing trend) — FLOOR MET, continuing the
+12-21 break of the W48-W51 persistent under-floor pattern for a second consecutive session (worth
+the next weekly's attention per yesterday's note on whether this reflects a standing practice
+change or a short-lived cluster). Axis 3 (modern experimental/phenomenological physics): no
+separate axis-3-only item routed today (Experiments block — DESI, IceCube, LZ, CERN/Fermilab/
+Simons — all checked, routine) — UNDER FLOOR, 1st occurrence after the 12-21 met floor (a quiet
+day, not escalated in isolation). Axis 4 (quantum foundations & QI): 0 items routed on new
+sub-themes (quant-ph title-triage not independently re-run this session beyond yesterday's; today's
+hexagonmath batch had 2 quantum-flavored bundled items, neither individually significant) — UNDER
+FLOOR, 2nd occurrence (12-21 also under floor) — crosses the 2-consecutive-occurrence threshold
+this ledger's own precedent flags for explicit weekly attention. Axis 5 (formalized mathematics,
+WATCH): 1 new seed trend (the BCHM Lean formalization) plus the mathhelm OHSS-17 thread queued —
+FLOOR MET, strongly.
