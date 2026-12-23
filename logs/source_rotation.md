@@ -7329,3 +7329,78 @@ FLOOR, 2nd occurrence (12-21 also under floor) — crosses the 2-consecutive-occ
 this ledger's own precedent flags for explicit weekly attention. Axis 5 (formalized mathematics,
 WATCH): 1 new seed trend (the BCHM Lean formalization) plus the mathhelm OHSS-17 thread queued —
 FLOOR MET, strongly.
+
+## 2026-12-23 (daily)
+Shallow-clone check: `git rev-parse --is-shallow-repository` returned true; `git fetch --unshallow`
+run before any orphaned-branch check (standing amendment). Two old session branches
+(claude/modest-bohr-9415kc, claude/peaceful-faraday-n2ehd0) re-confirmed as ancestors of `main`,
+no orphaned `radar:` commits. Previous 7 days' daily/weekly commits all have matching reports with
+`Axes:` blocks — no INCOMPLETE-RUN warning needed.
+Primary-feed sweep (radar-source-sweep): export.arxiv.org API recovered from yesterday's 429 (tested
+clean this session). arXiv category-rotation titles opened via listing-page fallback (today's
+RSS batch not yet posted at this early-UTC fire time, confirmed empty `rss.arxiv.org` for math.AG):
+math.AC, math.RA, math.KT, math.AG (rotation lap); hep-th, gr-qc, cond-mat.str-el, cond-mat.supr-con,
+astro-ph.CO, hep-ph, hep-ex, hep-lat, math-ph (physics-priority standing set); cs.CC, cs.DS
+(Amendment-U standing lane) — all opened and title-triaged. quant-ph given the Amendment-J
+full-abstract pass (axis-4 priority per yesterday's 2-consecutive under-floor flag) — caught
+Jeronimo's independent QAC0-parity exponential lower bound (appended to the Moore's-conjecture
+trend). hexagonmath.org `/rss/all` (50-item batch) opened via `curl`; top 6 individually triaged
+(Qiao-Zhang group-isomorphism item was arXiv, not hexagonmath — see below), remainder bundled to
+`logs/results_catalog.md`. PRL, PRX, RMP, Quantum, CERN Courier, CERN home (`/feed/`, still healthy),
+Simons Foundation, IceCube (`category/news/feed/`), mathhelm.org (`feed.atom`), icarm.io (`/feed`),
+physicsandprompts.com, axiommath.ai/research/, vals.ai/blogs, agmai.org, LZ (`lz.lbl.gov/publications`)
+all opened — all routine/already-tracked, no new captures beyond what's below. `news.fnal.gov/feed/`
+degraded again (SSO-redirect pattern recurring, consistent with prior standing note) — not escalated
+(known intermittent pattern, not a new failure mode). DESI, Zenodo, cims.nyu.edu, SciPost, INSPIRE-HEP
+most-cited pass, Nature Physics/Communications, Mathstodon, Physics SE, and the n-Category Café/
+Baez/Strassler/Hossenfelder/Ravi Vakil/Scientific American digest lane were NOT independently
+re-swept this session (time-budget, after the extensive hexagonmath + arXiv-rotation + dormancy-probe
+work below) — resume next session as first priority.
+Community pulse (radar-pulse): Hacker News front page (Algolia API, opened — no on-axis story;
+"Anthropic's Crypto-Notes" correctly left off-axis per the sibling-radar boundary), MathOverflow
+`/feeds` (opened, routine — "What the heck is arithmetic tensor geometry?" is community discussion
+of the already-tracked OpenAI family-382 claim, intake only), Terence Tao, Not Even Wrong, Gowers,
+Gil Kalai (all opened — all already-tracked ground: Tao's invariant-subspace exposition and Woit's
+"Shepherds Release the Flock" post were both independently re-discovered this session and confirmed
+ALREADY CAPTURED on their respective trends, no new action). Reddit (r/math, r/mathematics):
+standing domain-wide block, not re-escalated. Mathstodon, Physics SE: not independently re-swept
+(see above).
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` via
+`WebFetch` (proxy-scope-403 on direct `curl`/API as usual) — both routine, no new release beyond
+what's already tracked (lean4 v4.38.0-rc2 Dec 19; Rocq 9.3.1 Dec 15). `google-research/google-research`
+cogentic_research_papers and `github.com/yang-mills-group` NOT independently re-checked this session.
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.LO 12-22): math.NA — routine
+numerical-analysis batch, zero on-axis/landmark yield (logged per the off-axis-rotation convention
+even at zero yield).
+DORMANCY PROBES: one run this session — "Disproof of the Erdős unit-distance conjecture" (dormancy
+clock at 70 days from first_seen, a BACKFILLED landmark) probed via `WebSearch`; empty (no post-June
+2026 update found) → moved to `dormant`. No other probes run this session (time-budget) — resume
+next session; the probe backlog has grown by one more day for all other trends.
+Convergence check: no new ≥3-group cluster found this session beyond the already-tracked dynamical-
+dark-energy trend (now 7 independent lines) and the already-tracked Moore's-parity-conjecture trend
+(now 3 independent proof/exposition routes, confidence raised to `high`).
+Self-heal: none attempted this session (no `degraded:`-marker-crossing heal owed; `news.fnal.gov`'s
+recurring SSO pattern is tracked as intermittent, not newly heal-owed).
+Source-discovery: no new untracked domain staged this session (all of today's primaries came from
+already-swept sources: arXiv, hexagonmath.org).
+Per-submitter concentration: Dave Goel (hexagonmath) posted 4 same-day items today (3D
+crystallization, Nash embedding dimension, Blackadar's question, plus an uncaptured turbulence
+paper) — flagged per the standing concentration note, same submitter already tracked via the
+Smale's-mean-value-conjecture seed trend.
+`capture-leak`: 10 new ids checked / 10 confirmed captured (exactly once each), 0 leaks (today's new
+ids: 2612.33273, 2612.35356, 2612.35494, 2612.34634, 2612.06405, 2612.06404, 2612.06406, 2612.06418,
+2612.06411, 2612.31505). Full-file mechanical sweep not repeated this session (weekly-level check).
+`observation_queue` now 365 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-
+expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): 1 new seed trend (group isomorphism in polynomial time) plus
+5 below-bar queue items (Elementary Type Conjecture, 3D crystallization, Nash embedding dimension,
+Blackadar's question, Bloch's constant, Stone-Weierstrass for non-separable C*-algebras — 6 total)
+— FLOOR MET, strongly. Axis 2 (theoretical & mathematical physics): no separate item routed today
+(hep-th/gr-qc/math-ph all checked, routine) — UNDER FLOOR. Axis 3 (modern experimental/
+phenomenological physics): 1 evidence append (Chacko et al.'s dark-force paper, dynamical-dark-energy
+trend) plus 1 below-bar queue item (12,000-solar-mass lensing perturber) — FLOOR MET. Axis 4 (quantum
+foundations & QI): 1 evidence append + stage/confidence raise (Jeronimo's independent QAC0-parity
+proof, Moore's-conjecture trend) — FLOOR MET, ending the 2-consecutive-daily under-floor streak
+(12-21, 12-22) flagged yesterday. Axis 5 (formalized mathematics, WATCH): no new formalization
+artifact routed today (icarm.io's "Palomar" registry re-discovered but is 4-month-old, already
+known) — UNDER FLOOR.

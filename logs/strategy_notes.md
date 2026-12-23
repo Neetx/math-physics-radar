@@ -2638,3 +2638,30 @@ coding) this week. No redirection needed.
   (same parent organization/domain), but worth noting for context: this is now the SECOND
   OpenAI publishing vector active alongside `github.com/openai/math`'s own disclosure channel, this
   one specifically for physics (vs. math/TCS). Watch for further "Voyager"/GPT-Ada items.
+- 2026-12-23 (daily) — Caught a genuine landmark via the cs.CC/cs.DS Amendment-U standing lane
+  exactly as that amendment was designed to: "Testing isomorphism of finite groups in time
+  polynomial in the group order" (Qiao–Zhang, arXiv:2612.33273) claims to resolve the ~48-year-old
+  Group Isomorphism Problem. Seeded on fame+age grounds despite zero independent engagement yet
+  (3 days old) — worth the weekly checking in a week or two whether this holds up, given the
+  outsized claim.
+- 2026-12-23 (daily) — PER-SUBMITTER CONCENTRATION, escalating: Dave Goel (hexagonmath) posted 4
+  same-day items today, including two potentially landmark-tier claims if genuine (3D
+  crystallization for Lennard-Jones potentials; the sharp Nash embedding dimension for smooth
+  surfaces) — both disclosed "none of this contribution has been checked and understood by any
+  human." This submitter now has a recurring pattern of EXTREME-caution, zero-human-checked,
+  high-magnitude-sounding claims (cf. the already-tracked Smale's-mean-value-conjecture and
+  tangent-flow-uniqueness items). Worth a monthly retrospective entry once enough of this
+  submitter's claims have had time to be vetted (or not) one way or the other.
+- 2026-12-23 (daily) — Axis 4's 2-consecutive-daily under-floor streak (12-21, 12-22) broke today
+  via the Amendment-J full-abstract pass deliberately prioritizing quant-ph — caught Jeronimo's
+  independent QAC0-parity exponential lower bound, which also raised the Moore's-parity-conjecture
+  trend to `emerging`/`high` confidence (now 2 independent corroborations beyond the OpenAI
+  primary). Axis 2 and axis 5 were under floor today instead — no single axis has been under floor
+  3+ consecutive dailies currently, so none crosses the standing escalation threshold.
+- 2026-12-23 (daily) — tvly CLI was not installed at session start (`which tvly` found nothing);
+  installed via the documented `curl -fsSL https://cli.tavily.com/install.sh | bash` one-liner
+  per AGENTS.md, but the account's Tavily plan is quota-exhausted ("exceeds your plan's set usage
+  limit") — fell back to `WebSearch` for the handful of lookups needed this session (conjecture
+  age/fame confirmation), per AGENTS.md's explicit fallback instruction. Not treated as a
+  `degraded:` source (Tavily quota exhaustion is a recurring, already-documented pattern on this
+  ledger, not a new failure mode).

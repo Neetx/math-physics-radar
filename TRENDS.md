@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -2252,7 +2252,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     domain-cadence 60-day threshold. Confidence held `medium`.
 
 ### Disproof of the Erdős unit-distance conjecture (OpenAI model, human-verified by Alon et al.)
-- stage: seed | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-20
+- stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-20
 - what: axis-1 DOMAIN-CADENCE LANDMARK, BACKFILLED CAPTURE-LEAK CLOSURE. The planar unit distance
   problem (Erdős, 1946 — "one of the best-known questions in combinatorial geometry," with a
   monetary prize historically offered for its resolution) is disproved: an internal OpenAI model
@@ -2305,6 +2305,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     arXiv or elsewhere this session (no URL invented per the hard rule); flagged as a chase item for
     a future session. The Sawin capture is enough to keep this trend active — NOT moved to
     `dormant`. Stage held `seed`/medium.
+  - 2026-12-23 (daily, DORMANCY PROBE → moved `dormant`): first_seen hits 70 days today (dormancy
+    clock = first_seen for this BACKFILLED landmark, per the precedent above). Probed via
+    `WebSearch` for any post-June-2026 update on the Alon/Bloom/Gowers/Litt/Sawin/Shankar/
+    Tsimerman/Wang/Wood result, or on the flagged Naslund exponent-1.043 chase — found only the
+    already-known May/June 2026 coverage (OpenAI's announcement, Ars Technica); nothing dated after
+    June 2026 on any channel this trend's evidence comes from (arXiv author search, OpenAI's own
+    disclosure channel, math-commentary press). Empty probe → moved `dormant` per the domain-cadence
+    60-day threshold. Confidence held `medium` (a well-vetted result gone quiet, not a weakening of
+    the underlying vetting); the Naslund chase item remains open for a future session.
 
 ### Disproof of the Erdős–Szemerédi sum-product conjecture (Bloom–Sawin–Schildkraut–Zhelezov)
 - stage: dormant | confidence: medium | first_seen: 2026-10-14 | last_evidence: 2026-05-27
@@ -3722,7 +3731,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Confidence held medium.
 
 ### Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)
-- stage: emerging | confidence: medium | first_seen: 2026-11-17 | last_evidence: 2026-12-10
+- stage: emerging | confidence: medium | first_seen: 2026-11-17 | last_evidence: 2026-12-21
 - what: axis-3 MULTI-GROUP DIRECTION trend (promoted via today's mandatory convergence check):
   ≥3 independent orgs/author groups now hold concrete artifacts converging on the same sub-theme
   — late-time cosmological evidence (currently ~3σ, NOT yet a 5σ discovery) that dark energy's
@@ -3736,6 +3745,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   EXTRAORDINARY-CLAIM CAUTION (hype-skepticism rule): consistently ~3σ across analyses, below the
   5σ discovery threshold, look-elsewhere effects apply; track the vetting, do not call it resolved.
 - evidence:
+  - 2026-12-21 — https://arxiv.org/abs/2612.35494 — Chacko, Kilic, Marques-Tavares, Mukherjee, Youn,
+    "A Hubble-Scale Dark Force and the Apparent DESI Phantom Crossing": a SEVENTH independent line,
+    proposing an ultralight ($m\sim H_0$) scalar field Yukawa-coupled to dark matter whose
+    non-monotonic evolution mimics an apparent phantom crossing in standard $w_0$-$w_a$ fits to
+    CMB + DESI DR2 BAO + supernovae — a genuine alternative-mechanism theoretical interpretation of
+    the same anomaly (distinct from, and a counterpoint to, the Kim-Mota-Tamosiunas statistical
+    critique already tracked). Abstract/authors verified via direct arXiv API fetch this session
+    (astro-ph.CO physics-priority standing sweep).
   - 2026-12-10 — https://arxiv.org/abs/2612.15935 — García Escudero, Gluscevic, Bird, Newman, Rudie,
     "Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-α Forest Likelihood": a SIXTH
     independent line, testing the DDE response against the Lyman-α forest 1D flux power spectrum
@@ -3765,6 +3782,9 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   - 2026-07-14 — https://arxiv.org/abs/2607.13009 — "Model-Independent Indication for a Localized
     Anomaly in the Late-Time Expansion History": a model-independent spline reconstruction of DESI
     DR2 BAO + DES SN distances finds a localized ~3.5σ deviation from Planck-2018 ΛCDM at z≈0.3–0.6.
+- notes: 2026-12-23 (daily): a SEVENTH independent line added (Chacko et al.'s dark-force
+  mechanism, dated 2026-12-21); `last_evidence` advanced 2026-12-10 → 2026-12-21. No stage move
+  (still contested, ~3σ).
 - notes: 2026-11-17 (daily, promoted from observation_queue via the mandatory convergence check):
   this sub-theme has recurred across the queue since 07-15 (H₀-World-Cup/late-time-anomaly thread)
   without being promoted; today's DES final-dataset primary (an independent SURVEY/collaboration,
@@ -5372,7 +5392,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   anyone else) issues a substantive follow-up beyond the relay.
 
 ### Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰) — OpenAI, independently expounded
-- stage: seed | confidence: medium | first_seen: 2026-12-11 | last_evidence: 2026-12-08
+- stage: emerging | confidence: high | first_seen: 2026-12-11 | last_evidence: 2026-12-21
 - what: axis-4 LANDMARK (BACKFILLED — a ~2.5-month-old capture gap, see notes): OpenAI's own
   mathematical-results disclosure channel (`github.com/openai/math`, item #274) proves that
   constant-depth quantum circuits with arbitrary one-qubit gates, unbounded-arity Toffoli gates and
@@ -5405,6 +5425,21 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     Found via today's off-axis exploration-slot pass over cs.CC (a title-blind, category-blind miss
     for the daily's math/physics category sweep, same class as the 3SUM/APSP trend's cs.DS/cs.CC
     gap).
+  - 2026-12-21 — https://arxiv.org/abs/2612.35356 — Fernando Granha Jeronimo, "An Exponential Lower
+    Bound for Parity in QAC0": a THIRD, fully independent proof route (no connection to OpenAI or
+    to the Grier-Morris-Vasconcelos exposition) — establishes an explicit exponential
+    ($\exp(\Omega(n^{\alpha_d}))$ unbounded-arity-Toffoli-gate) lower bound for parity against
+    constant-depth quantum circuits with arbitrary quantum advice, via a quantum analogue of the
+    Linial-Mansour-Nisan theorem. Strengthens the result from "no fixed positive advantage" to an
+    explicit exponential separation. Abstract + author verified via direct arXiv API fetch this
+    session (quant-ph Amendment-J full-abstract pass, axis-4 priority given the 2-consecutive-daily
+    under-floor flag in `logs/strategy_notes.md`).
+- notes: 2026-12-23 (daily): stage moved seed → emerging, confidence medium → high on today's
+  independent third proof route (Jeronimo) — now TWO independent authoritative corroborations
+  (the Grier-Morris-Vasconcelos exposition, 2026-12-08; Jeronimo's independent exponential-bound
+  proof, 2026-12-21) beyond the original OpenAI primary, clearing this ledger's confidence:high bar.
+  Closes axis-4's 2-consecutive-daily under-floor streak (12-21, 12-22) flagged in
+  `logs/strategy_notes.md`.
 - notes: 2026-12-11 (daily, seed creation): a genuine ~2.5-month capture gap — the OpenAI primary
   (2026-09-24) predates this ledger's "OpenAI mass mathematical-results disclosure" collection
   trend's own creation (2026-10-07) and was never individually surfaced from that batch producer's
@@ -5822,10 +5857,110 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   on this ledger (Sacks's Embedding Conjecture; this) warrants a per-submitter note for a future
   retrospective.
 
+### Group isomorphism testable in time polynomial in the group order (Qiao–Zhang; unrefereed preprint — claim)
+- stage: seed | confidence: low | first_seen: 2026-12-23 | last_evidence: 2026-12-20
+- what: axis-1/4-adjacent DOMAIN-CADENCE LANDMARK (algebra/complexity theory). The Group
+  Isomorphism Problem — given two finite groups of order $N$ (by multiplication table), decide in
+  polynomial time whether they are isomorphic — has been open since the 1970s (the
+  Tarjan–Zalcstein generator-enumeration bound, $N^{\log N+O(1)}$, cited since Miller, STOC '78),
+  with the best prior general bound only $N^{(1/4+o(1))\log N}$ (Rosenbaum, 2013) despite
+  substantial recent progress on the related $n\times n\times n$-tensor-isomorphism problem
+  (Sun, STOC '23; Ivanyos–Mendoza–Qiao–Sun–Zhang, FOCS '24). This preprint claims a
+  $\mathsf{poly}(N)$-time algorithm for the general case, removing the long-standing
+  quasi-polynomial barrier entirely — a first-of-kind resolution of a famous, ~48-year-old open
+  algorithmic problem, long treated (alongside graph isomorphism) as a canonical hard case in
+  complexity theory (surveyed repeatedly in CACM/ECCC; Babai's 2015 quasipolynomial graph-
+  isomorphism result, which group isomorphism reduces TO but not FROM, is the closest precedent
+  for the scale of this claim). UNREFEREED PREPRINT — CLAIM, high caution per the hard rules: 3
+  days old at fetch time, no independent verification or expert commentary found this session.
+  Track the vetting outcome; do not treat as resolved.
+- evidence:
+  - 2026-12-20 — https://arxiv.org/abs/2612.33273 — Youming Qiao, Chuanqi Zhang, "Testing
+    isomorphism of finite groups in time polynomial in the group order": presents a
+    $\mathsf{poly}(N)$-time algorithm deciding isomorphism of two order-$N$ finite groups; as a
+    corollary, isomorphism of $n\times n\times n$ tensors over $\mathbb F_q$ is solvable in
+    $q^{O(n)}$ time. Abstract + authors verified via direct arXiv API fetch this session
+    (cs.DS Amendment-U standing-lane title-triage); fame/age of the Group Isomorphism Problem
+    independently confirmed via `WebSearch` this session (CACM/ECCC/Wikipedia coverage of the
+    Tarjan–Zalcstein-era open status and the Rosenbaum/Sun/Babai lineage).
+- notes: 2026-12-23 (daily, seed creation): caught via today's cs.DS standing-lane title-triage
+  (Amendment U). Clears the domain-cadence landmark bar on fame+age grounds (a problem open since
+  the 1970s, treated as a canonical complexity-theory landmark alongside graph isomorphism) despite
+  zero independent engagement yet — the magnitude of the claim (removing a 48-year quasi-polynomial
+  barrier entirely) warrants tracking from day one rather than waiting in the queue, per this
+  ledger's own practice for similarly outsized claims (cf. the 3SUM/APSP refutation, the matrix-
+  multiplication-exponent claim). Watch for: a flaw report, independent code/proof verification, or
+  expert commentary (Babai, Grochow, Rosenbaum, or the broader TCS community) in either direction.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-21 — Piotr Pstrągowski, "The Elementary Type Conjecture is True" —
+  https://arxiv.org/abs/2612.34634 — proves Efrat's 1995 Elementary Type Conjecture (roots in
+  Marshall's 1980 quadratic-forms conjecture, ~30-46 years old) for finitely generated maximal
+  pro-$l$ quotients of absolute Galois groups of fields containing a primitive $l$-th root of
+  unity. Long-standing by age (confirmed via `WebSearch` this session: credited to Ido Efrat,
+  1995 pro-$p$ Galois statement, building on Marshall 1980) but a specialist Galois-
+  cohomology/pro-$p$-group-theory conjecture; solo author (also the paper's only author, not an
+  independent engager), zero outside engagement found this session — below the landmark bar for
+  now per AGENTS.md's "being named is not enough, neither is age alone." Flag for promotion if
+  independent commentary from the Mináč–Palaisti–Pasini–Tân–Quadrelli circle (cited in the
+  abstract as the ones who would draw out the consequences) appears. Axis 1. Abstract + author
+  verified via direct arXiv API fetch this session (math.KT category-rotation title-triage).
+- 2026-12-23 (hexagonmath, Dave Goel, AI-generated, EXTREME caution — "None of this contribution
+  has been checked and understood by any human" — same submitter already tracked via the Smale's-
+  mean-value-conjecture seed trend; PER-SUBMITTER CONCENTRATION: 4 same-day items from this
+  submitter today, see also the next 2 entries plus a turbulence paper not individually queued) —
+  "3D Crystallization Proved for Steep Lennard-Jones Potentials; Pressure Flips Hexagonal Crystals
+  to Cubic" — https://hexagonmath.org/2612.06405v1 — claims to determine the zero-temperature
+  phase diagram (hcp→fcc transition) for 3D particle systems under the untruncated
+  Lennard-Jones-type potential family $r^{-bs}-br^{-s}$, proving face-centered-cubic optimality
+  for the Gaussian core model and large-exponent inverse powers. The 3D crystallization problem
+  (rigorously proving realistic pair potentials force periodic order) is a famous, long-standing
+  open problem in mathematical physics/discrete geometry — if genuine, landmark-tier — but zero
+  human checking disclosed and this submitter's recurring unverified-claim track record on this
+  ledger hold it below the bar pending independent engagement. Axis 1/2 (math-ph/math.MG). Page
+  opened directly via `curl` this session (hexagonmath `/rss/all` daily batch sweep).
+- 2026-12-23 (hexagonmath, Dave Goel, AI-generated, EXTREME caution, same submitter/concentration
+  as above) — "Nash's Minimum Dimension to Embed Every Smooth Surface Without Stretching Equals 5"
+  — https://hexagonmath.org/2612.06404v1 — claims five is the sharp minimal Euclidean dimension
+  for smooth isometric embeddings of every closed smooth Riemannian surface, with partial results
+  in dimension four. Touches the famous Nash-embedding-theorem program but the exact sharp-
+  dimension framing's fame/age was not independently established this session; zero human
+  checking disclosed — below the landmark bar pending independent engagement. Axis 1
+  (math.DG/math.GT). Page opened directly via `curl` this session.
+- 2026-12-23 (hexagonmath, Dave Goel, AI-generated, EXTREME caution, same submitter/concentration
+  as above) — "Blackadar's (1985) Semiprojective Limit Question Solved for the Two-Sphere" —
+  https://hexagonmath.org/2612.06406v1 — answers Blackadar's 1985 question (41 years old,
+  singled out for the $C(S^2)$ case by Thiel 2019) for $C(S^2)$ specifically, not the general
+  question. PARTIAL (one case) plus zero human checking disclosed — below the landmark bar.
+  Axis 1 (math.OA/math.AT/math.FA). Page opened directly via `curl` this session.
+- 2026-12-23 (hexagonmath, Junhui Choi, AI-generated ["Claude Opus 5.6"], "has not checked the
+  mathematical argument" — contributor discloses no mathematical training beyond school level) —
+  "A computer-assisted proof that Bloch's constant is at least 0.471" —
+  https://hexagonmath.org/2612.06418v1 — improves the best known lower bound on Bloch's constant
+  (open since Bloch 1925, ~100 years, a celebrated complex-analysis constant whose EXACT value
+  remains unknown) from 0.458 (Zeng, Dec 2026, Lean-verified) to 0.471 via a computer-assisted
+  box-certificate argument; upper bounds sit just below 0.47186. A PARTIAL numeric improvement,
+  not a resolution of the constant's exact value — below the landmark bar on that count alone,
+  compounded by zero human mathematical review. Axis 1 (math.CV). Page opened directly via `curl`
+  this session.
+- 2026-12-23 (hexagonmath, Matthew Kennedy, no AI-disclosure shown) — "The Stone-Weierstrass
+  problem for non-separable C*-algebras" — https://hexagonmath.org/2612.06411v1 — constructs a
+  proper unital inclusion of non-separable simple nuclear C*-algebras with identical pure-state/
+  irreducible-representation restriction, giving a NEGATIVE resolution of the Stone-Weierstrass
+  problem for non-separable C*-algebras. Named, apparently human author (an established operator
+  algebraist); age/fame of this specific problem beyond operator-algebra specialists not
+  established this session — below the landmark bar pending wider engagement. Axis 1 (math.OA/
+  math.FA). Page opened directly via `curl` this session.
+- 2026-12-21 — "Discovery of a compact 12,000 solar mass perturber in a quasar lens" —
+  https://arxiv.org/abs/2612.31505 — reports an intermediate-mass-black-hole-scale perturber
+  detected via quasar gravitational-lensing anomalies. Notable detection-technique result but
+  first-of-kind status and independent engagement not established this session (title/author
+  level only — full abstract not independently rendered this session, time-budget). Axis 3.
+  Flag for a closer read next session. Title + arXiv id verified via direct listing-page fetch
+  this session (astro-ph.CO physics-priority standing sweep).
 - 2026-12-22 — Spencer Unger / unknown, "A proof of Miller's conjecture" — https://arxiv.org/abs/2612.28259
   — proves Chris Miller's conjecture on first-order expansions of the real field: if an expansion
   does not define ℤ, its open core satisfies the maximal generalization of o-minimality. Axis 1
@@ -8484,6 +8619,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-20 (shelf-added 2026-12-23) — [Testing isomorphism of finite groups in time polynomial in the group order](https://arxiv.org/abs/2612.33273) —
+  Qiao and Zhang's claimed polynomial-time algorithm for the Group Isomorphism Problem, open since
+  the 1970s and a canonical hard case in algebraic algorithms alongside graph isomorphism — worth
+  watching regardless of outcome, given the magnitude of the claim and its total lack of
+  independent scrutiny so far (3 days old, unrefereed).
 - 2026-12-18 (shelf-added 2026-12-22) — [A Frontier de Sitter model in M theory](https://arxiv.org/abs/2612.30255) —
   De Luca, Silverstein, and Torroba's AI-assisted (OpenAI "GPT-Ada") construction of a metastable
   de Sitter vacuum in M-theory, targeting a Nobel-linked, 20+-year-contested problem; drew immediate
