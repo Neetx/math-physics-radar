@@ -1,18 +1,17 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-114-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-365-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--23-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-115-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-370-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--24-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-23):** a 48-year-old algorithmic open problem claimed solved, two independent confirmations landing on already-tracked AI claims, and a quiet-but-well-vetted result moved to dormant.
-- [Group isomorphism in polynomial time](TRENDS.md#group-isomorphism-testable-in-time-polynomial-in-the-group-order-qiaozhang-unrefereed-preprint--claim) (new seed) — Qiao & Zhang claim a poly-time algorithm for the Group Isomorphism Problem, open since the 1970s.
-- [Resolution of Moore's 1999 parity conjecture](TRENDS.md#resolution-of-moores-1999-parity-conjecture-parity--qac--openai-independently-expounded) seed → emerging — [Jeronimo's independent exponential lower bound](https://arxiv.org/abs/2612.35356) is a second independent confirmation beyond OpenAI's primary.
-- [Convergence toward evidence for evolving dark energy](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) — a 7th independent line: [a Hubble-scale dark-force explanation](https://arxiv.org/abs/2612.35494) for the apparent DESI phantom crossing.
-- [Disproof of the Erdős unit-distance conjecture](TRENDS.md#disproof-of-the-erds-unit-distance-conjecture-openai-model-human-verified-by-alon-et-al) seed → dormant — a dormancy probe found no post-June-2026 activity on this well-vetted result.
+**Since last scan (2026-12-24):** a 111-year-old three-body-problem conjecture of Birkhoff claimed resolved, plus two striking open-problem claims added to the watchlist.
+- [Birkhoff's retrograde orbit conjecture proof](TRENDS.md#proof-of-birkhoffs-1915-retrograde-orbit-conjecture-in-the-restricted-three-body-problem-liusalomo-unrefereed-preprint--claim) (new seed) — Liu & Salomão claim a full proof of G. D. Birkhoff's 1915 three-body-problem conjecture.
+- [The failure of the Ultimate-L conjecture](https://arxiv.org/abs/2612.36019) (queued) — Poveda's solo claim that Woodin's Ultimate-L conjecture is false.
+- [The Erdős–Szekeres conjecture up to a polynomial factor](https://arxiv.org/abs/2612.37321) (queued) — tightens Suk's 2016 near-resolution of the 1935 convex-position conjecture.
 
 ## Trends
 
-🌱 94 · 📈 4 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 15
+🌱 95 · 📈 4 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 15
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -25,6 +24,7 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [De Sitter model in M-theory (GPT-Ada)](TRENDS.md#a-frontier-de-sitter-model-in-m-theory-and-companion-chiral-lattice-gauge-theory-work-openais-new-gpt-adavoyager-disclosure-program) | 🌱 seed | [2026-12-21](https://openai.com/index/gpt-ada-physics/) |
 | [Lean formalization of BCHM (AxiomMath)](TRENDS.md#a-lean-4-formalization-of-bchms-existence-of-minimal-models-theorem-axiommath) | 🌱 seed | [2026-12-21](https://axiommath.ai/research/bchm-formalization/) |
 | [Group isomorphism in polynomial time (Qiao–Zhang, claim)](TRENDS.md#group-isomorphism-testable-in-time-polynomial-in-the-group-order-qiaozhang-unrefereed-preprint--claim) | 🌱 seed | [2026-12-20](https://arxiv.org/abs/2612.33273) |
+| [Birkhoff's retrograde orbit conjecture proof (Liu–Salomão, claim)](TRENDS.md#proof-of-birkhoffs-1915-retrograde-orbit-conjecture-in-the-restricted-three-body-problem-liusalomo-unrefereed-preprint--claim) | 🌱 seed | [2026-12-19](https://arxiv.org/abs/2612.32098) |
 | [OpenAI's mass mathematical-results disclosure (github.com/openai/math, Oct 2026 — 722 manuscripts/372 result families)](TRENDS.md#openais-mass-mathematical-results-disclosure-githubcomopenaimath-oct-2026--722-manuscripts372-result-families) | 🌱 seed | [2026-12-19](https://raw.githubusercontent.com/openai/math/main/history.md) |
 | [OpenAI's claimed proof of the full BSD rank conjecture over ℚ (family 386, unrefereed)](TRENDS.md#openais-claimed-proof-of-the-full-birchswinnerton-dyer-rank-conjecture-over--finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-family-386-unrefereed) | 🌱 seed | [2026-12-19](https://raw.githubusercontent.com/openai/math/main/history.md) |
 | [An exact solution to the three-dimensional Ising model (unrefereed — claim, EXTREME caution)](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution) | 🌱 seed | [2026-12-18](https://arxiv.org/abs/2612.31314) |
@@ -133,6 +133,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Worth studying
 
+- 2026-12-19 (shelf-added 2026-12-24) — [Birkhoff's retrograde orbit conjecture in the planar circular restricted three-body problem](https://arxiv.org/abs/2612.32098) —
+  a claimed full proof of George Birkhoff's 1915 conjecture on the three-body problem, a 111-year-old
+  question with a real history of partial results from major symplectic geometers (Hofer–Wysocki–
+  Zehnder among them) — worth knowing regardless of outcome, as classical-mechanics landmarks this
+  old and this well-engaged are rare.
 - 2026-12-20 (shelf-added 2026-12-23) — [Testing isomorphism of finite groups in time polynomial in the group order](https://arxiv.org/abs/2612.33273) —
   Qiao and Zhang's claimed polynomial-time algorithm for the Group Isomorphism Problem, open since
   the 1970s and a canonical hard case in algebraic algorithms alongside graph isomorphism — worth
@@ -878,11 +883,11 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- Hacker News' front page carried no on-axis math/physics story today (routine tech/AI-industry news).
-- [MathOverflow](https://mathoverflow.net/feeds)'s recent-questions feed carried community discussion of OpenAI's already-tracked "arithmetic tensor geometry" method — no new primary result.
-- [Terence Tao's blog](https://terrytao.wordpress.com/) and [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) both carried only already-tracked posts this session (the invariant-subspace exposition; the Yang–Mills Shepherding Committee statement) — no new catch.
+- Hacker News' front page carried [a hexagonmath complexity-theory preprint](https://hexagonmath.org/2612.06298v1) at 91 points — queued, not yet independently captured.
+- [MathOverflow](https://mathoverflow.net/feeds)'s recent-questions feed carried an unverified thread on "AI-proofs of Con(NF)" — not independently opened this session (StackExchange-family fetch block); flagged for next session.
+- [Terence Tao's blog](https://terrytao.wordpress.com/) and [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) both carried only already-tracked posts this session — no new catch.
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [365 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-23](reports/2026-12-23.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [370 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-24](reports/2026-12-24.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

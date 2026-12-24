@@ -7404,3 +7404,101 @@ proof, Moore's-conjecture trend) — FLOOR MET, ending the 2-consecutive-daily u
 (12-21, 12-22) flagged yesterday. Axis 5 (formalized mathematics, WATCH): no new formalization
 artifact routed today (icarm.io's "Palomar" registry re-discovered but is 4-month-old, already
 known) — UNDER FLOOR.
+
+## 2026-12-24 (daily)
+Shallow-clone check: `git rev-parse --is-shallow-repository` returned true; `git fetch --unshallow`
+run before any orphaned-branch check (standing amendment). Two old session branches
+(claude/modest-bohr-9415kc, claude/peaceful-faraday-n2ehd0) re-confirmed as ancestors of `main`,
+no orphaned `radar:` commits. Previous 7 days' daily/weekly commits all have matching reports with
+`Axes:` blocks — no INCOMPLETE-RUN warning needed.
+Primary-feed sweep (radar-source-sweep): `tvly` CLI not installed this session; the documented
+`curl | bash` installer was denied by this session's own auto-mode permission classifier
+(policy-level, not a tool/site failure) — fell back to direct `curl`/`WebFetch`/`WebSearch` per
+AGENTS.md's explicit fallback instruction, not logged as a new `degraded:` source (same recurring
+pattern as prior Tavily-unavailable sessions). `export.arxiv.org` API hit the same recurring severe
+429 as several recent sessions; substituted the healed `arxiv.org/list/<cat>/recent` HTML-listing
+fallback for ALL arXiv category checks this session (worked cleanly for every category tried).
+arXiv category-rotation this session covered: math.CO, math.PR, math.RT, math.DS, math.LO, math.OA,
+math.OC (the "routinely covered" baseline set) plus math.SG, math.AP, math.CA (bounded-cycle
+rotation, fresh categories after the AC/RA/KT/AG lap completed 12-23) — all via the listing-page
+fallback, title-triage on ~50 fresh entries each (today's RSS batch again not yet posted at this
+early-UTC fire time, confirmed empty on a `rss.arxiv.org` spot-check). Physics-priority standing
+set: hep-th, hep-ph, gr-qc, hep-ex, hep-lat, math-ph, cond-mat.str-el, cond-mat.supr-con,
+astro-ph.CO — all via the listing-page fallback, title-triage. Amendment-U standing lane: cs.CC,
+cs.DS — both opened. quant-ph opened (title-triage only this session, no dedicated full-abstract
+pick — see Amendment J note below). **MAJOR CATCH (math.SG/DS rotation): Birkhoff's 1915 retrograde
+orbit conjecture proof (Liu–Salomão) — new seed trend, see TRENDS.md.** Below-bar catches from the
+same sweep: Ultimate-L conjecture failure (Poveda, math.LO), the Erdős–Szekeres near-resolution
+tightening (math.CO), a 3D Majda conjecture counterexample (math.AP), a #ETH refutation (Gaspers,
+cs.CC) — all queued. INSPIRE-HEP (hep-th/hep-ph/gr-qc `q=<cat>&sort=mostrecent` queries, all via
+plain `curl`) cross-checked against the same day's arXiv batch — no items beyond what the arXiv
+sweep already surfaced. APS (PRL/PRX/RMP), Quantum, CERN Courier, Fermilab, Simons Foundation,
+IceCube, hexagonmath.org (`/rss/all`, 50-item batch — top items triaged: "Integer Factorization
+Reduces to Finding Nash Equilibrium" queued separately via its HN appearance; none of the rest
+individually cleared the bar, remainder bundled to `logs/results_catalog.md`), mathhelm.org
+(`feed.atom`) all opened — all routine/already-tracked. SciPost: STILL DEGRADED (same recurring
+Anubis bot-check challenge on both the API and article pages; `sitemap.xml` workaround confirms
+issue counts have advanced but titles remain inaccessible — not re-escalated, same standing
+failure mode). DESI (`www.desi.lbl.gov/`) opened but the bare HTML returned only a JS-shell with no
+extractable headline text (consistent with this source's known JS-render limitation) — not a new
+failure mode, not escalated. Nature Physics/Communications RSS opened but served the recurring
+empty-CDATA-title issue; the per-article Googlebot-UA workaround was not attempted this session
+(time-budget) — resume next session. Mathstodon public-timeline API opened but returned
+general-fediverse noise, not filtered research-math content (no on-axis catch, consistent with this
+endpoint's known limitation). MathOverflow (`/feeds`) and Physics SE (`/feeds`) both opened via
+plain `curl` — Physics SE fully routine (homework-level); MathOverflow surfaced one unverified
+pointer ("Is this sufficient evidence for the correctness of these AI-proofs of Con(NF)?" — WebFetch
+blocked on the thread itself per the standing StackExchange-family block, a `WebSearch` chase found
+only the already-known, non-AI Holmes–Wilshaw Con(NF) consistency work, not confirming any new
+AI-generated claim) — flagged for next session to open via a different method, not queued without
+verification. Hacker News (Algolia front-page API) opened — surfaced the hexagonmath
+"Integer Factorization Reduces to Finding Nash Equilibrium" story (91 points), queued (not yet
+independently captured). r/math, r/mathematics, r/Physics, r/cosmology, r/ParticlePhysics,
+r/AskPhysics: standing domain-wide Reddit block, not re-escalated.
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` via
+`WebFetch` (proxy-scope-403 on direct `curl`/API as usual, confirmed again this session) — both
+routine, no new release beyond what's already tracked (lean4 v4.38.0-rc2 Dec 19; Rocq 9.3.1 Dec 15).
+`github.com/google-research/google-research` `cogentic_research_papers/README.md` opened directly
+via `raw.githubusercontent.com` — confirmed its most recent batch is still the already-tracked
+2026-12-02 Cohen-Lenstra pair, no new batch since; the Nov-25 six-paper batch (including the
+unconditional integer-factorization claim) is already fully evidenced on this ledger's Cogentic
+trend, confirmed via a capture-leak cross-check this session (0 leaks found in that batch).
+`github.com/yang-mills-group`, `github.com/openai`, `github.com/anthropics` NOT independently
+re-checked this session (time-budget).
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.NA 12-23): math.SG/math.AP/
+math.CA served double duty as this session's rotation AND exploration reads (significance-first,
+full-batch title triage) given the session's time allocation toward the arXiv-wide sweep; no
+dedicated separate off-axis category opened beyond the rotation set — a genuine partial miss on the
+OFF-AXIS ROTATION directive's letter (it calls for a category OUTSIDE the day's on-axis
+rotation/physics-priority set), logged honestly rather than claimed compliant.
+DORMANCY PROBES: the percolation-criticality trend (last probed 12-21, 64 days quiet from
+first_seen) was re-checked — a fresh `arxiv.org/search` query for "site percolation quasi-transitive"
+still found no genuine matching paper (reinforcing the 12-21 session's "search-index anomaly, not a
+real primary" conclusion for the alphaxiv.org mirror hit) — INCONCLUSIVE, not a clean empty probe,
+so the trend stays at `seed`/`medium`; no note added (no change from the 12-21 state, per NOTE
+DISCIPLINE). No other trend probed this session (time-budget) — the probe backlog (99 non-dormant
+trends, oldest unprobed effective dates in late October/early November) continues to grow; resume
+as first priority next session.
+Convergence check: no new ≥3-group cluster found this session (the 3 same-day high-Tc
+superconductivity claims are 3 distinct materials/claims, not convergent confirmation of one
+result — bundled as a cluster note in `observation_queue`, not promoted).
+Self-heal: none attempted this session (no `degraded:`-marker-crossing heal owed this session;
+SciPost's Anubis block and DESI's JS-shell issue are both standing, not newly heal-owed).
+Source-discovery: no new untracked domain staged this session (all of today's primaries came from
+already-swept sources: arXiv, hexagonmath.org).
+`capture-leak`: 9 new ids checked / 9 confirmed captured (2612.32098, 2612.36019, 2612.37321,
+2612.36492, 2612.34699, 2612.33721, 2612.33320, 2612.33008, 2612.06298 — queued or evidenced per
+TRENDS.md above), 0 leaks. Full-file mechanical sweep not repeated this session (weekly-level
+check).
+`observation_queue` now 370 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-
+expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): 1 new seed trend (Birkhoff's retrograde orbit conjecture)
+plus 4 below-bar queue items (Ultimate-L failure, Erdős–Szekeres tightening, 3D Majda
+counterexample, the factoring/Nash-equilibrium reduction) — FLOOR MET, strongly. Axis 2
+(theoretical & mathematical physics): the Birkhoff trend is also axis-2-adjacent (celestial
+mechanics/symplectic geometry); no separate hep-th/gr-qc/math-ph item routed — FLOOR MET via the
+shared trend. Axis 3 (modern experimental/phenomenological physics): 1 below-bar queue item (the
+3-paper high-Tc superconductivity cluster) — FLOOR MET. Axis 4 (quantum foundations & QI): no
+separate item routed today (quant-ph title-triage only, no full-abstract pick; the #ETH item is
+axis-4-ADJACENT general complexity, not quantum) — UNDER FLOOR. Axis 5 (formalized mathematics,
+WATCH): no new formalization artifact routed today — UNDER FLOOR.

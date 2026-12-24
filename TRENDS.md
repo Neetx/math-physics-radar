@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -5892,10 +5892,102 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   multiplication-exponent claim). Watch for: a flaw report, independent code/proof verification, or
   expert commentary (Babai, Grochow, Rosenbaum, or the broader TCS community) in either direction.
 
+### Proof of Birkhoff's 1915 retrograde orbit conjecture in the restricted three-body problem (Liu–Salomão; unrefereed preprint — claim)
+- stage: seed | confidence: medium | first_seen: 2026-12-24 | last_evidence: 2026-12-19
+- what: axis-1/2 DOMAIN-CADENCE LANDMARK (dynamical systems / symplectic geometry / celestial
+  mechanics). George D. Birkhoff's 1915 conjecture on the planar circular restricted three-body
+  problem — that the retrograde periodic orbit he proved exists on each bounded energy-surface
+  component (for energies below the first Lagrange value) bounds a disk-like global surface of
+  section — is 111 years old and has drawn decades of independent partial-result engagement by
+  major symplectic geometers (Hofer–Wysocki–Zehnder's finite-energy-foliation methods;
+  Hryniewicz–Salomão's prior work on the simply-covered case; numerical evidence from Ligon),
+  beyond being tied to the broadly famous three-body problem itself. This preprint claims the FULL
+  conjecture for all mass ratios and all energies below the first Lagrange value — Birkhoff's own
+  original parameter range — via explicit symplectic coordinate changes verified with rigorous
+  interval arithmetic, plus a companion 3-2-3 foliation result just above the critical energy.
+  UNREFEREED PREPRINT — CLAIM: one of the two authors (Salomão) has a research history in this
+  exact sub-area (prior partial results), which strengthens informed-attempt confidence but is not
+  independent verification; zero outside engagement found this session (paper is 5 days old).
+- evidence:
+  - 2026-12-19 — https://arxiv.org/abs/2612.32098 — Lei Liu, Pedro A. S. Salomão, "Birkhoff's
+    retrograde orbit conjecture in the planar circular restricted three-body problem": full proof
+    for all mass ratios and energies below the first Lagrange value, via explicit symplectic
+    coordinate changes and interval-arithmetic-verified convexity estimates. Abstract + authors
+    verified via direct arXiv page fetch this session (math.DS/math.SG category-rotation
+    title-triage); conjecture's 1915 origin, fame, and decades of independent partial-result
+    engagement (Hofer–Wysocki–Zehnder, Hryniewicz–Salomão, Ligon) confirmed via `WebSearch` this
+    session (MathWorld + arXiv prior-work citations).
+- notes: 2026-12-24 (daily, seed creation): caught via today's math.SG category-rotation
+  title-triage. Clears the domain-cadence landmark bar on fame+age grounds (111-year-old
+  conjecture tied to G. D. Birkhoff and the classically famous three-body problem, with
+  substantial independent engagement across decades by major symplectic geometers) despite the new
+  proof itself being a single unrefereed preprint. Watch for: expert commentary from the
+  symplectic-geometry/celestial-mechanics community (Hofer, Wysocki, Zehnder, or others who worked
+  the partial cases), or an independent interval-arithmetic re-check given the proof's reliance on
+  computer-verified estimates.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-24 — Alejandro Poveda, "The failure of the Ultimate-L conjecture" —
+  https://arxiv.org/abs/2612.36019 — proves Tower Sealing from a supercompact cardinal and a
+  proper class of Woodin cardinals, implying no supercompact cardinals exist under Woodin's
+  V=Ultimate-L; in particular, Woodin's Ultimate-L conjecture fails. Axis 1 (set theory/logic).
+  EXTREME-significance claim by the author's own framing ("a major shift in paradigm in the
+  foundations of mathematics") but below the landmark bar for now: solo author, unrefereed, zero
+  independent engagement, and the conjecture's own age is ambiguous (Woodin's Ultimate-L program
+  dates to ~2010-2011 talks, with the main published treatment only 2017 — under or barely at the
+  15-year threshold per `WebSearch` this session). Flag prominently for next session: watch for
+  any set-theorist's reaction (Woodin himself, or the inner-model-theory community). Abstract
+  verified via direct arXiv page fetch this session (math.LO category-rotation title-triage).
+- 2026-12-24 — Yifan Hu, Guokuan Shao, Guozhen Shen, "The Erdős–Szekeres conjecture up to a
+  polynomial factor" — https://arxiv.org/abs/2612.37321 — proves ES(n) ≤ 2^{n+O(log n)} for the
+  classical 1935 Erdős–Szekeres "happy ending" convex-position problem, tightening the error term
+  on Suk's already-celebrated 2016 near-resolution (2^{n+O(√(n log n))}) by a further
+  near-exponential factor. Axis 1 (combinatorial geometry). Below the landmark bar: NOT a
+  resolution of the exact conjecture (ES(n)=2^{n-2}+1 itself remains open), an incremental
+  tightening of a known near-resolution rather than itself the landmark. Flagged prominently given
+  the conjecture's extreme fame. Abstract + authors verified via direct arXiv page fetch this
+  session (math.CO category-rotation title-triage).
+- 2026-12-24 — Mu Gao, Yu Lu, Fei Tao, Huicheng Yin, "A counterexample to 3D Majda conjecture" —
+  https://arxiv.org/abs/2612.36492 — constructs a totally-linearly-degenerate 3D compressible
+  Euler system (Chaplygin gases) where velocity stays bounded but vorticity blows up in finite
+  time, disproving Andrew Majda's 1984 conjecture that such systems have global smooth solutions
+  unless the solution itself blows up outright (no intermediate "bounded velocity, unbounded
+  derivative" case). Axis 1/2 (PDE/mathematical fluid dynamics). 42 years old but a specialist
+  hyperbolic-conservation-laws conjecture, not shown celebrated beyond its subfield this session —
+  below the landmark bar. Abstract + authors verified via direct arXiv page fetch this session
+  (math.AP category-rotation title-triage).
+- 2026-12-24 — Serge Gaspers, "A Refutation of #ETH via Ring CSPs, and Its Algorithmic
+  Consequences" — https://arxiv.org/abs/2612.34699 — refutes the Counting Exponential Time
+  Hypothesis (#ETH) via a subexponential-time algorithm for counting Ring-CSP partition functions,
+  recovering and generalizing prior #k-SAT counting algorithms. Axis 4-adjacent (complexity
+  theory, general not quantum). Caught via the Amendment-U standing cs.CC title-triage lane. Below
+  the landmark bar (a specialist complexity-theory hypothesis, distinct from the already-tracked
+  plain-ETH refutation trend; no independent engagement found this session). Abstract + author
+  verified via direct arXiv page fetch this session.
+- 2026-12-24 (hexagonmath) — "Integer Factorization Reduces to Finding Nash Equilibrium" —
+  https://hexagonmath.org/2612.06298v1 — gives a polynomial-time reduction placing integer
+  factorization in PPAD, via a construction the authors state can be derandomized using "recent
+  AI-led developments in analytic number theory"; explicitly does NOT imply CLS-hardness. Axis
+  1/4-adjacent (complexity theory). Discovered via today's Hacker News front-page check (91
+  points, 15 comments) — relates to, but is distinct from, this ledger's already-tracked Google
+  Cogentic unconditional-factoring seed trend (same underlying problem, different question:
+  structural complexity-class placement rather than an algorithm). Below the landmark bar (not
+  itself a resolved conjecture; unrefereed, no independent engagement). Page opened directly via
+  `curl` this session.
+- 2026-12-24 — same-day high-pressure/high-Tc superconductivity claim cluster (NOT individually
+  queued, bundled): "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single
+  crystals" (arXiv:2612.33721), "Distinct Superconducting Transitions up to 272 K in Coexisting
+  La-Sc-H Phases" (arXiv:2612.33320), "Signatures of superconductivity above 116 K in a pyramid
+  nickelate under high pressure" (arXiv:2612.33008) — three independent same-day claims from
+  today's cond-mat.supr-con sweep, all in the recurring high-Tc/hydride/nickelate hype-prone
+  subfield. Axis 3. Below the landmark bar individually (none first-of-kind; this subfield has a
+  history of claims later contested/retracted) and not a ≥3-group DIRECTION trend (three distinct
+  materials/claims, not convergent confirmation of one result) — logged for visibility given the
+  same-day clustering, per hype-skepticism caution. Titles + arXiv ids verified via direct
+  listing-page fetch this session (cond-mat.supr-con physics-priority standing sweep).
 - 2026-12-21 — Piotr Pstrągowski, "The Elementary Type Conjecture is True" —
   https://arxiv.org/abs/2612.34634 — proves Efrat's 1995 Elementary Type Conjecture (roots in
   Marshall's 1980 quadratic-forms conjecture, ~30-46 years old) for finitely generated maximal
@@ -8619,6 +8711,11 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-19 (shelf-added 2026-12-24) — [Birkhoff's retrograde orbit conjecture in the planar circular restricted three-body problem](https://arxiv.org/abs/2612.32098) —
+  a claimed full proof of George Birkhoff's 1915 conjecture on the three-body problem, a 111-year-old
+  question with a real history of partial results from major symplectic geometers (Hofer–Wysocki–
+  Zehnder among them) — worth knowing regardless of outcome, as classical-mechanics landmarks this
+  old and this well-engaged are rare.
 - 2026-12-20 (shelf-added 2026-12-23) — [Testing isomorphism of finite groups in time polynomial in the group order](https://arxiv.org/abs/2612.33273) —
   Qiao and Zhang's claimed polynomial-time algorithm for the Group Isomorphism Problem, open since
   the 1970s and a canonical hard case in algebraic algorithms alongside graph isomorphism — worth
