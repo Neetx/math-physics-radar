@@ -2489,3 +2489,51 @@ Bourgain-Rosenthal-Schechtman index," "Expansions and end extensions of uncounta
 BΣ_n," "PSPACE-Hardness of Complex Border Waring Rank for Sparse Polynomials," "The Geometry of
 Computational Universes." None individually cleared the landmark bar on title/abstract triage
 this session.
+
+## 2026-12-25 — hexagonmath.org daily batch (BATCH PRODUCERS)
+~50-item same-day `/rss/all` batch, triaged by title (most via significance-first skim; a
+holiday-day session with reduced time-budget). Two items individually routed to
+`observation_queue` (see TRENDS.md): "Isotopically homogeneous knots are tame: a solution of
+Bing's problem" (Lucas Alves de Almeida); "The multiplicative complexity of 2×2 matrix
+multiplication over F_2 is seven" (Vaibhav Tulsyan) — bundled here instead, on reflection, as a
+specific small computational-complexity constant, not a named open conjecture. Jaden Wong's
+5-item same-day sub-batch of basic Lean formalizations — "Formalized Symmetric Groups,"
+"Formalized Context-Free Grammars," "Formalized Graph Coloring," "Formalized Comparison Sorting,"
+"Formalized Computability Foundations" — noted as axis-5 formalization-artifact activity (already-
+known results being formalized, not new theorems) and bundled here rather than individually
+queued. Remainder (title-only, no individual read this session): "Strong tournaments split into
+two monophonic interval sets, and hull sets of bipartite tournaments," "The bound 1/e for pairs of
+equal average height in a partial order persists for height differences up to 0.495," "Every
+rational number in [0.41,1/2] is a balance constant," "On a conjecture of Aas and Sjöstrand about
+the TASEP on a ring," "Affine permutations avoiding 3412 or 4123: proof of conjectures of Crites,
+Woodhouse and Zizyte," "The shield number of the stable marriage problem," "Envy-free decompositions
+of random assignments need not exist," "The exact Rosenthal-type bound for mean-zero random
+variables and p>4" / "and 3<p<4," "Two groups, three wanted goods: five sixths can always be
+satisfied," "Two groups, two wanted goods: two thirds can always be satisfied," "Anisotropic
+Self-Affine Fourier Decay, Minimal-Subfield Hyperplane Dichotomy, and Fractal Diophantine
+Counting...," "Graphs with few negative eigenvalues," "An integral proof of Sun's conjecture on a
+weight-five analogue of Zeilberger's series," "Every graph on 22 vertices has at least six
+nonpositive eigenvalues," "Strictly isosceles sets in Euclidean space: the slope 9/4, an exact
+formula of period 20, and the extremal configurations," "Uniqueness of Glimm–Lax solutions for
+bounded measurable data," "Geometric domination in lattice grids: the order n^{2/3}, higher
+dimensions...," "On the critical exponent conjecture for the Riesz projection on polytori,"
+"Centered Maximal Averages of a Box," "Hard-sphere Boltzmann shock profiles at arbitrary Mach
+number," "Infinite Games with Eventual Perfect Monitoring Have a Value for Every Bounded Borel
+Payoff...," "Interior barriers of the unit square have length greater than 2.3001," "Weak Endpoint
+Lower Bounds for Higher Riesz Vectors," "Target-Set Discharging and Capped Packing for
+{2}-Domination in Planar and Degenerate Graph Products," "Generic Morse property of Bloch bands and
+simple nondegenerate spectral edges...," "Server Fair Reception and the Brešar–Henning–Klavžar
+Question for {2}-Domination...," "Global exact controllability to trajectories for semilinear heat
+equations under subcritical logarithmic growth," "Supremum Bounds for Weighted Complete Sequences,"
+"Endoscopic dual group for spherical varieties," "Unique normal forms for the extensional lambda
+calculus with surjective pairing," "Sharp Rescaling Constants for Rank-One Operators," "Soules'
+conjecture for real positive semidefinite matrices holds exactly through order five," "MONOSTABLE
+ELLIPTIC EQUATIONS / POSITIVE SOLUTIONS ON UNBOUNDED DOMAINS," "Modularity of Rank-Two Finite-Field
+Hypergeometric Functions and Wild Inertia," "Coloring Rectangles," "Proof of Cigler's divisibility
+conjectures for sums of Gaussian binomial coefficients," "Critical Growth in Orthonormal Strichartz
+Estimates on the Line," "Gaussian Gabor Phase Retrieval at Critical Density," "Adaptive Stepsizes
+Provably Outperform Predetermined Schedules in Relatively Inexact Gradient Descent," "The
+consistency strength of Feferman's systems for the foundations of category theory," "A Smooth
+Three-Torus Counterexample to Gekhtman's Cyclic Geodesic Pursuit Conjecture," "An Alternative Proof
+of Melfi's Conjecture on Practical Numbers." None individually cleared the landmark bar on
+title-triage this session.

@@ -1,17 +1,18 @@
 # Math-Physics Radar
 
-![trends](https://img.shields.io/badge/trends-115-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-370-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--24-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-116-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-1-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-376-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--25-2f9e44?style=flat-square)
 
 Frontier research in **mathematics and modern & quantum physics** — theorems and resolved conjectures, discoveries and anomalies, and the math↔physics frontier — from primary sources (arXiv, journals, CERN/LIGO/Fermilab, and the major math & physics institutes), for a mathematically-literate researcher. Generated from [TRENDS.md](TRENDS.md), the ledger of record — click a trend for its full evidence.
 
-**Since last scan (2026-12-24):** a 111-year-old three-body-problem conjecture of Birkhoff claimed resolved, plus two striking open-problem claims added to the watchlist.
-- [Birkhoff's retrograde orbit conjecture proof](TRENDS.md#proof-of-birkhoffs-1915-retrograde-orbit-conjecture-in-the-restricted-three-body-problem-liusalomo-unrefereed-preprint--claim) (new seed) — Liu & Salomão claim a full proof of G. D. Birkhoff's 1915 three-body-problem conjecture.
-- [The failure of the Ultimate-L conjecture](https://arxiv.org/abs/2612.36019) (queued) — Poveda's solo claim that Woodin's Ultimate-L conjecture is false.
-- [The Erdős–Szekeres conjecture up to a polynomial factor](https://arxiv.org/abs/2612.37321) (queued) — tightens Suk's 2016 near-resolution of the 1935 convex-position conjecture.
+**Since last scan (2026-12-25):** a first-of-kind exotic-hadron detection 49 years in the making, plus three open-problem claims added to the watchlist.
+- [First observation of an H-dibaryon resonance](TRENDS.md#first-observation-of-a-narrow-h-dibaryon-resonance-like-structure-between-the-λλ-and-ξ-p-thresholds-j-parc-e42-unrefereed-preprint--claim) (new seed) — J-PARC E42 reports a 6.1σ exotic-hadron signal near the $ΛΛ$ threshold, first sought by Jaffe in 1977.
+- [The existence of Michael spaces is independent of ZFC](https://arxiv.org/abs/2612.35402) (queued) — Fernandes & Mezabarba settle E. Michael's 1963 problem in general topology.
+- [Calabi's Conjectures for Hypersurfaces](https://arxiv.org/abs/2612.41446) (queued) — Møller disproves Calabi's 1965 minimal-hypersurface boundedness conjecture for all $n\ge3$.
+- [Proof of Thurston's positivity conjecture](https://arxiv.org/abs/2612.36669) (queued) — extends D. Thurston's skein-algebra positive-basis conjecture to general closed surfaces.
 
 ## Trends
 
-🌱 95 · 📈 4 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 15
+🌱 96 · 📈 4 · 🚀 1 · 🌊 0 · 🏔 0 · 📉 0 · 💤 15
 
 | trend | stage | latest signal |
 |---|---|---|
@@ -20,7 +21,8 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 | [Convergence toward evidence for evolving (dynamical) dark energy (DESI + DES + independent reanalyses)](TRENDS.md#convergence-toward-evidence-for-evolving-dynamical-dark-energy-desi--des--independent-reanalyses) | 📈 emerging | [2026-12-21](https://arxiv.org/abs/2612.35494) |
 | [Resolution of Moore's 1999 parity conjecture (Parity ∉ QAC⁰) — OpenAI, independently expounded](TRENDS.md#resolution-of-moores-1999-parity-conjecture-parity--qac--openai-independently-expounded) | 📈 emerging | [2026-12-21](https://arxiv.org/abs/2612.35356) |
 | [Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)](TRENDS.md#resolution-of-the-komls--beck-fiala-discrepancy-conjectures-ai-discovered-human-confirmed) | 📈 emerging | [2026-11-03](https://arxiv.org/abs/2611.03427) |
-| [hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)](TRENDS.md#hexagonmathorgs-sustained-ai-generated-mathematics-disclosure-stream-batch-producers-collection) | 🌱 seed | [2026-12-21](https://hexagonmath.org/rss/all) |
+| [First observation of an H-dibaryon resonance (J-PARC E42, claim)](TRENDS.md#first-observation-of-a-narrow-h-dibaryon-resonance-like-structure-between-the-λλ-and-ξ-p-thresholds-j-parc-e42-unrefereed-preprint--claim) | 🌱 seed | [2026-12-24](https://arxiv.org/abs/2612.40369) |
+| [hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)](TRENDS.md#hexagonmathorgs-sustained-ai-generated-mathematics-disclosure-stream-batch-producers-collection) | 🌱 seed | [2026-12-25](https://hexagonmath.org/rss/all) |
 | [De Sitter model in M-theory (GPT-Ada)](TRENDS.md#a-frontier-de-sitter-model-in-m-theory-and-companion-chiral-lattice-gauge-theory-work-openais-new-gpt-adavoyager-disclosure-program) | 🌱 seed | [2026-12-21](https://openai.com/index/gpt-ada-physics/) |
 | [Lean formalization of BCHM (AxiomMath)](TRENDS.md#a-lean-4-formalization-of-bchms-existence-of-minimal-models-theorem-axiommath) | 🌱 seed | [2026-12-21](https://axiommath.ai/research/bchm-formalization/) |
 | [Group isomorphism in polynomial time (Qiao–Zhang, claim)](TRENDS.md#group-isomorphism-testable-in-time-polynomial-in-the-group-order-qiaozhang-unrefereed-preprint--claim) | 🌱 seed | [2026-12-20](https://arxiv.org/abs/2612.33273) |
@@ -883,11 +885,10 @@ Frontier research in **mathematics and modern & quantum physics** — theorems a
 
 ## Community pulse
 
-- Hacker News' front page carried [a hexagonmath complexity-theory preprint](https://hexagonmath.org/2612.06298v1) at 91 points — queued, not yet independently captured.
-- [MathOverflow](https://mathoverflow.net/feeds)'s recent-questions feed carried an unverified thread on "AI-proofs of Con(NF)" — not independently opened this session (StackExchange-family fetch block); flagged for next session.
-- [Terence Tao's blog](https://terrytao.wordpress.com/) and [Peter Woit's "Not Even Wrong"](https://www.math.columbia.edu/~woit/wordpress/) both carried only already-tracked posts this session — no new catch.
+- [Hacker News' front page](https://news.ycombinator.com/) carried no on-axis math/physics story today (holiday-quiet).
+- [AxiomMath's research blog](https://axiommath.ai/research) posted two December items ("Collatz: The Long Way Home," "A 50-Year Tangle in Topology Is Resolved") — both already fully captured on this ledger (Collatz-density queue item, stable Adams conjecture trend).
 - Reddit's math/physics subreddits remain unreachable from this session (a standing, domain-wide access block) — no pulse sampled from that lane this run.
 
 ## Output map
 
-[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [370 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-24](reports/2026-12-24.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)
+[TRENDS.md](TRENDS.md) (full ledger) · watchlist: [376 items](TRENDS.md#observation_queue) · [reports/](reports/) (newest: [2026-12-25](reports/2026-12-25.md)) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) (operating rules) · [SOURCES.md](SOURCES.md) (source registry)

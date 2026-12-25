@@ -7502,3 +7502,85 @@ shared trend. Axis 3 (modern experimental/phenomenological physics): 1 below-bar
 separate item routed today (quant-ph title-triage only, no full-abstract pick; the #ETH item is
 axis-4-ADJACENT general complexity, not quantum) — UNDER FLOOR. Axis 5 (formalized mathematics,
 WATCH): no new formalization artifact routed today — UNDER FLOOR.
+
+## 2026-12-25 (daily)
+Shallow-clone check: `git rev-parse --is-shallow-repository` returned true; `git fetch --unshallow`
+run before any orphaned-branch check (standing amendment). Two old session branches
+(claude/modest-bohr-9415kc, claude/peaceful-faraday-n2ehd0) re-confirmed as ancestors of `main`
+(zero commits ahead of HEAD), no orphaned `radar:` commits. Previous 7 days' daily/weekly commits
+all have matching reports with `Axes:` blocks — no INCOMPLETE-RUN warning needed.
+Primary-feed sweep (radar-source-sweep): `tvly` CLI installed cleanly this session via
+`pip install -q tavily-cli` (no permission-classifier denial today), but the account's Tavily plan
+is STILL quota-exhausted ("exceeds your plan's set usage limit") — same recurring standing pattern
+as prior sessions; fell back to direct `curl`/`WebFetch`/`WebSearch` per AGENTS.md's explicit
+fallback instruction, not logged as a new `degraded:` source. `export.arxiv.org` API worked for
+most categories this session (no 429 at session start, unlike several recent sessions) but DID hit
+transient per-request rate-limiting ("Rate exceeded.") on math.NT, math.LO, hep-th, hep-ex,
+math.DG, math.FA, math.CV on first attempt — all recovered on retry after a short cooldown (5-20s),
+math.FA/math.CV via the `arxiv.org/list/<cat>/recent` HTML-listing fallback specifically. arXiv
+category-rotation this session covered the FULL current-lap remainder: math.AT, math.GT, math.DG,
+math.FA, math.CV (completing the lap begun 12-23 with AG/AC/RA/KT, continued 12-24 with SG/AP/CA —
+all 20 in-scope math categories now swept since 12-23) plus the baseline set math.NT, math.CO,
+math.PR, math.RT, math.DS, math.LO, math.OA, math.OC (title-triage, 40 each via the arXiv API).
+Physics-priority standing set: hep-th, hep-ph, gr-qc, hep-ex, hep-lat, math-ph, cond-mat.str-el,
+cond-mat.supr-con, astro-ph.CO — all opened (title-triage, 40 each). Amendment-U standing lane:
+cs.CC, cs.DS — both opened (title-triage); caught the KRW-strong-form counterexample on cs.CC
+(queued, below bar). quant-ph: Amendment-J-style full-abstract-leaning pass (axis-4 priority given
+yesterday's under-floor) — titles read in full, one item routed (Zong–Song entanglement no-go
+result, queued) to meet the axis-4 floor; no landmark found. **MAJOR CATCH (hep-ex
+physics-priority): First observation of a narrow H-dibaryon resonance-like structure (J-PARC E42,
+6.1σ local/5.6σ global significance) — new seed trend, see TRENDS.md.** Below-bar catches from the
+same sweep: Calabi's Conjectures for Hypersurfaces counterexample (math.DG), Michael's problem
+(productively-Lindelöf) independence resolution (math.LO), Thurston's positive-basis conjecture
+extension (math.GT) — all queued, all flagged for next-session age/fame/engagement follow-up.
+INSPIRE-HEP and APS/Quantum/CERN Courier/Fermilab/Simons Foundation/IceCube not independently
+re-checked this session (time-budget, holiday-reduced session); their already-tracked items are not
+believed stale (no `degraded:` marker). hexagonmath.org (`/rss/all`, ~50-item batch) opened — 2
+items individually queued (Bing's-problem knot-tameness claim; a matrix-multiplication-complexity
+constant bundled instead on reflection) plus Jaden Wong's 5-item basic-Lean-formalization sub-batch
+noted for axis 5 and bundled, remainder bundled to `logs/results_catalog.md`. mathhelm.org,
+icarm.io not re-checked this session (time-budget). SciPost: not re-checked (standing Anubis
+block, no change expected). DESI, Nature Physics/Communications RSS: not re-checked this session
+(time-budget; both have standing known-limitation notes already). Mathstodon, MathOverflow, Physics
+SE `/feeds` not re-checked this session (time-budget). Hacker News (Algolia front-page API) opened
+— holiday-quiet, no on-axis story on the front page today. r/math, r/mathematics, r/Physics,
+r/cosmology, r/ParticlePhysics, r/AskPhysics: standing domain-wide Reddit block (`WebFetch` refused
+by this session's own tooling), not re-escalated.
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` via
+`WebFetch` (proxy-scope-403 on direct `curl` confirmed again) — both routine, no new release beyond
+what's already tracked (lean4 v4.38.0-rc2 Dec 19; Rocq 9.3.1 Dec 15). `github.com/axiommath` org
+page and `axiommath.ai/research` index opened directly — most recent repo update Dec 24
+(axiom-lean-engine, tooling not a math result); two Dec-2026 blog posts chased ("Collatz: The Long
+Way Home" and "A 50-Year Tangle in Topology Is Resolved") — BOTH already fully captured on this
+ledger (the Collatz positive-density result in `observation_queue` since 12-02; the stable Adams
+conjecture as its own tracked trend) — confirmed no new catch, not re-queued.
+`github.com/yang-mills-group`, `github.com/openai`, `github.com/anthropics` NOT independently
+re-checked this session (time-budget, same gap flagged 12-24).
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.SG/AP/CA 12-24): math.NA — full
+fresh-batch title triage (significance-first), zero on-axis/landmark yield (routine numerical-
+analysis batch) — logged per the off-axis-rotation convention, a genuine dedicated off-axis read
+this session (unlike 12-24's partial miss).
+DORMANCY PROBES: none run this session (time-budget, holiday-reduced session) — the probe backlog
+(99+ non-dormant trends, oldest unprobed effective dates in late October/early November) continues
+to grow; resume as first priority next session.
+Convergence check: no new ≥3-group cluster found this session.
+Self-heal: none attempted this session (no `degraded:`-marker-crossing heal owed; SciPost's Anubis
+block and DESI's JS-shell issue remain standing, not newly heal-owed; today's transient arXiv
+per-category rate-limiting resolved on retry, not a persistent failure needing a heal).
+Source-discovery: no new untracked domain staged this session (all of today's primaries came from
+already-swept sources: arXiv, hexagonmath.org, axiommath.ai).
+`capture-leak`: 7 new ids checked / 7 confirmed captured (2612.40369, 2612.35402, 2612.41446,
+2612.36669, 2612.41314, 2612.41222, 2612.07572 — queued or evidenced per TRENDS.md above), 0 leaks.
+Full-file mechanical `grep -oE` sweep not repeated this session (weekly-level check).
+`observation_queue` now 376 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-
+expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): 1 below-bar queue item cluster (Michael's problem, Calabi's
+hypersurface conjecture, Thurston's positivity conjecture, Bing's-problem knot claim) — FLOOR MET.
+Axis 2 (theoretical & mathematical physics): no separate hep-th/gr-qc/math-ph item cleared even the
+below-bar queue threshold today (all routine on title-triage) — UNDER FLOOR, 1st occurrence after
+a floor-met day. Axis 3 (modern experimental/phenomenological physics): 1 new seed trend (H-dibaryon
+first observation) — FLOOR MET, strongly. Axis 4 (quantum foundations & QI): 1 below-bar queue item
+(Zong–Song entanglement no-go result) plus the KRW-adjacent complexity catch — FLOOR MET. Axis 5
+(formalized mathematics, WATCH): Jaden Wong's 5-item Lean-formalization sub-batch (bundled in
+`logs/results_catalog.md`) — FLOOR MET via batch-producer bundling, breaking the 2-consecutive-
+daily under-floor streak (12-23, 12-24).

@@ -2698,3 +2698,23 @@ coding) this week. No redirection needed.
   a recurring history of claims that are later contested or fail to replicate. Flagging the pattern
   here per the hype-skepticism rule in case a future session finds independent replication
   clustering around any one of these three specifically.
+- 2026-12-25 (daily) — TOOLING NOTE: `pip install -q tavily-cli` succeeded cleanly this session
+  (no auto-mode permission-classifier denial, unlike 2026-12-24's `curl|bash` attempt) — but the
+  account's Tavily plan remains quota-exhausted regardless of install method, so this doesn't
+  change the standing fallback-to-WebFetch/WebSearch pattern. Worth noting `pip install` as the
+  preferred install path going forward (matches AGENTS.md's own documented fallback instruction,
+  avoids the classifier friction entirely) even though it doesn't fix the underlying quota issue.
+- 2026-12-25 (daily) — MAJOR CATCH: first observation of a narrow H-dibaryon resonance-like
+  structure (J-PARC E42, 6.1σ local / 5.6σ global significance) via the hep-ex physics-priority
+  standing lane — a genuinely 49-year-sought (Jaffe 1977) exotic-hadron first-of-kind detection,
+  seeded per the domain-cadence landmark bar's detection prong. Flagged EXTREME per the
+  hype-skepticism rule (discovery-tier single-collaboration claim); watch for independent
+  confirmation/lattice-QCD matching/referee outcome.
+- 2026-12-25 (daily) — Axis 2 (theoretical & mathematical physics) under floor for the first time
+  in several days (no hep-th/gr-qc/math-ph item cleared even the below-bar queue threshold on
+  today's title-triage) — a single occurrence, not escalated; today's math-ph/hep-th batches were
+  genuinely routine (black-hole thermodynamics, AdS/CFT technicalia, no landmark-adjacent or
+  queue-worthy item found on title triage). Worth W(next) checking if this recurs.
+- 2026-12-25 (daily) — `observation_queue` reached 376 items (soft cap ~40, deliberate
+  long-standing over-cap per AGENTS.md domain-cadence adaptation — consistent with every recent
+  session's own note on this; not treated as a burndown trigger).

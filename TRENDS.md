@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -5157,7 +5157,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
 ### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
-- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-21
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-25
 - what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
   (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
   mathematical results across every discipline, almost all wholly or primarily AI-generated and
@@ -5206,6 +5206,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     as ADDITIONAL EVIDENCE to the new OpenAI BSD/RH/Tate seed trend above (a same-week, independent-
     venue convergence on BSD/Tate–Shafarevich-finiteness over positive-characteristic fields — see
     that trend), none promoted to its own trend; remainder bundled in `logs/results_catalog.md`.
+  - 2026-12-25 — https://hexagonmath.org/rss/all — a ~50-item same-day batch; 2 items individually
+    queued ("Isotopically homogeneous knots are tame: a solution of Bing's problem" — see
+    `observation_queue`; "The multiplicative complexity of $2\times2$ matrix multiplication over
+    $\mathbb{F}_2$ is seven" bundled below as not independently notable), and Jaden Wong's 5-item
+    same-day sub-batch of basic Lean formalizations (symmetric groups, context-free grammars, graph
+    coloring, comparison sorting, computability foundations) noted as axis-5 formalization-artifact
+    activity (not landmark — formalizing already-known results) and bundled in
+    `logs/results_catalog.md`; none promoted to its own trend.
 - notes: 2026-12-21 (daily): today's batch included two headline-dressed arithmetic-geometry
   titles (one literally claiming "GRH," on inspection a restricted Sato-Tate/error-bound result,
   not the Riemann hypothesis) — a reminder that this producer's own titles can overstate scope;
@@ -5926,10 +5934,92 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   the partial cases), or an independent interval-arithmetic re-check given the proof's reliance on
   computer-verified estimates.
 
+### First observation of a narrow H-dibaryon resonance-like structure between the $ΛΛ$ and $Ξ^-p$ thresholds (J-PARC E42; unrefereed preprint — claim)
+- stage: seed | confidence: medium | first_seen: 2026-12-25 | last_evidence: 2026-12-25
+- what: axis-3 DOMAIN-CADENCE LANDMARK (first-of-kind detection). The H-dibaryon — a hypothetical
+  flavor-singlet six-quark (uuddss) state — was first proposed by Jaffe's 1977 MIT bag-model
+  calculation (~49 years ago); his specific mass prediction was later excluded by double-Λ
+  hypernuclei events, but a state near the $ΛΛ$ threshold has remained an actively pursued,
+  experimentally unconfirmed target across decades (BNL, STAR, Belle, HAL QCD lattice
+  calculations, and this experiment's own J-PARC E42 program). Using kaon-induced reactions on
+  carbon nuclei at 1.8 GeV/c to cleanly populate the $S=-2$ channel, the collaboration observes a
+  narrow resonance-like structure between the $ΛΛ$ and $Ξ^-p$ (not $ΞN$) thresholds: mass
+  $2250.6\pm1.5$ (stat.) MeV/$c^2$, width $9.4\pm4.3$ (stat.) MeV, local significance $6.1σ$,
+  global significance $5.6σ$ (look-elsewhere-effect-corrected). A genuine collaboration result
+  (not solo/AI-assisted), but a discovery-tier claim — PROVISIONAL per the hype-skepticism rule
+  until independent confirmation (an independent experiment, or a lattice-QCD calculation matching
+  this specific mass/width) and peer review.
+- evidence:
+  - 2026-12-24 — https://arxiv.org/abs/2612.40369 — Jung et al. (J-PARC E42 collaboration), "First
+    observation of an H-dibaryon state between the $ΛΛ$ and $Ξ^- p$ thresholds": abstract, author
+    list, and statistics verified via direct arXiv API fetch this session (hep-ex category-rotation
+    title-triage); H-dibaryon's 1977 Jaffe origin and subsequent experimental/lattice history
+    (Nagara event exclusion of the original prediction, Belle's null $\Upsilon$-decay search, HAL
+    QCD lattice results favoring a near-threshold state) confirmed via `WebSearch` this session.
+- notes: 2026-12-25 (daily, seed creation): caught via today's hep-ex category-rotation
+  title-triage (part of the physics-priority standing set). Clears the domain-cadence landmark bar
+  as a first-of-kind detection (regardless of the conjecture-age/fame prong, which governs
+  resolved-conjecture landmarks, not detections). Watch for: independent confirmation by another
+  experiment (e.g. a J-PARC follow-up run, or a BNL/future facility search), a matching lattice-QCD
+  calculation, and the referee outcome — a $5$–$6σ$ single-experiment claim for an exotic hadron is
+  exactly the profile the hype-skepticism rule exists for (cf. this field's history of contested
+  multiquark-state claims).
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-25 — Gabriel Fernandes, Renan Maneli Mezabarba, "The existence of Michael spaces is
+  independent of ZFC" — https://arxiv.org/abs/2612.35402 — settles Michael's 1963 problem (whether
+  a Michael space — a Lindelöf space whose product with the irrationals is not Lindelöf — can fail
+  to exist in ZFC) by a countable-support iteration of proper forcings with the Laver property;
+  shows the irrationals are consistently productively Lindelöf-but-not-Menger. Axis 1 (set
+  theory/general topology). A genuinely 63-year-old named problem with decades of independent
+  engagement (Alster 1983, Moore 1999, Tall–Tsaban, Duanmu–Tall–Zdomskyy, Aurichi–Zdomskyy) —
+  flagged prominently for next session, but below the landmark bar for NOW: this specific
+  resolution is a 4-day-old unrefereed 2-author preprint with zero outside commentary yet. Watch
+  for a set-theoretic-topology expert's reaction (the field is small but active).
+- 2026-12-25 — Niels Martin Møller, "Calabi's Conjectures for Hypersurfaces" —
+  https://arxiv.org/abs/2612.41446 — constructs complete smooth minimal hypersurface immersions
+  in $\mathbb{R}^{n+1}$ ($n\ge3$) that are bounded (and have bounded projections), disproving
+  Calabi's 1965 conjecture (the "Calabi–Yau problem for hypersurfaces") in all higher dimensions,
+  extending the Jorge–Xavier (1980)/Nadirashvili (1996) surface ($n=2$) counterexamples. Axis 1
+  (differential geometry/minimal surfaces). Solo-author, unrefereed, zero independent engagement
+  yet (paper is same-day) — below the landmark bar; the underlying conjecture is 61 years old but
+  specific to minimal-surface theory, not broadly celebrated outside it. Track the vetting outcome.
+- 2026-12-25 — Semeon Arthamonov, Daniil Sarafannikov, Dmitry Solovyev, "Proof of Thurston's
+  positivity conjecture" — https://arxiv.org/abs/2612.36669 — proves D. Thurston's positive-basis
+  conjecture for Kauffman bracket skein algebras of general (closed, genus≥2, and bounded)
+  oriented surfaces, extending previously known torus/bounded cases, via induction on geometric
+  intersection number combined with Queffelec's band positivity theorem. Axis 1 (topology/quantum
+  algebra). Below the landmark bar: extends known partial cases rather than a first resolution,
+  and the conjecture's age/fame is unclear (post-2010s skein-algebra positivity program, likely
+  under the 15-year threshold) — queued for age/fame confirmation next session, not seeded.
+- 2026-12-25 — Xiao-Lan Zong, Wei Song, "No Liouvillian Formula for the Relative Entropy of
+  Entanglement of Two Qubits" — https://arxiv.org/abs/2612.41314 — shows that for almost all
+  full-rank two-qubit entangled states, the relative entropy of entanglement (as a function of
+  white-noise fraction on a fixed entangled interval) admits no closed Liouvillian expression —
+  a negative/no-go result in entanglement theory. Axis 4 (entanglement theory). Below the landmark
+  bar (a technical no-go result, not a first-of-kind or resolved named conjecture); routed to meet
+  today's axis-4 floor (quant-ph Amendment-J-adjacent title-triage; no dedicated full-abstract
+  pick found a landmark this session).
+- 2026-12-25 — "A Counterexample to a Strong Form of the KRW Conjecture" —
+  https://arxiv.org/abs/2612.41222 — refutes a strengthening of the 1991 Karchmer–Raz–Wigderson
+  conjecture on formula complexity, leaving the original KRW conjecture itself open. Axis 4-adjacent
+  (complexity), caught via the Amendment-U cs.CC standing lane. Below bar (refutes a strong form,
+  does not resolve the named conjecture itself) — title-triage only this session, full abstract not
+  read.
+- 2026-12-25 — Lucas Alves de Almeida (hexagonmath), "Isotopically homogeneous knots are tame: a
+  solution of Bing's problem" — https://hexagonmath.org/2612.07572v1 — per the abstract (opened
+  this session): Bing asked whether a simple closed curve $K$ in 3-space must be tame if every
+  point of $K$ can be carried to every other point by a $K$-preserving ambient isotopy; Shilepsky
+  conjectured yes; this paper claims to prove it. Axis 1-adjacent (geometric topology). EXTREME
+  caution: hexagonmath-sourced (recurring "none of this contribution has been checked and
+  understood by any human" pattern per prior sessions' notes), and R.H. Bing's and Shilepsky's
+  original dates not independently pinned this session (Bing died 1986; likely a 1960s-70s
+  problem, which would clear the age bar, but age alone is not enough and zero expert engagement
+  on this specific proof exists yet). Queued, not seeded — watch for geometric-topology community
+  reaction.
 - 2026-12-24 — Alejandro Poveda, "The failure of the Ultimate-L conjecture" —
   https://arxiv.org/abs/2612.36019 — proves Tower Sealing from a supercompact cardinal and a
   proper class of Woodin cardinals, implying no supercompact cardinals exist under Woodin's
