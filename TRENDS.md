@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -325,54 +325,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     lower bounds": building on Conlon–Ferber–Wigderson and Sawin, an EIGHTH independent author group
     improving multicolor Ramsey lower bounds via independent-set density bounds in K_t-free graphs —
     same citation-chase catch, also predating this trend's creation, never previously captured.
-  - 2026-W27 through W37 recalibration history (daily "no new lower-bound item found" entries
-    plus the W27-W35 dormancy/reactivation/promotion cycle and the 2026-09-03 daily through W37
-    recalibrations) RELOCATED to `logs/trend_history.md` (W27-W35 moved 2026-10-24 at W43;
-    2026-09-03 through W37 moved 2026-11-07 at W45, Amendment L applied) — moved verbatim,
-    unaltered; see that file for the full day-by-day record.
-  - 2026-W38 recalibration: HELD accelerating/medium. last_evidence 2026-08-22 is 28 days old, well
-    inside the 60-day window (dormancy line 2026-10-21 unchanged). No 7th independent group or
-    referee/vetting outcome surfaced across the week's dailies (09-14→09-18, each keyword-sweeping
-    fresh math batches — a landmark-dense week on OTHER sub-themes, incl. FLT's Lean formalization,
-    Erdős-Sós, Sylvester, Kusner, Chvátal, Pach-Tardos, but nothing on Ramsey-number lower bounds
-    specifically). Confidence held medium (doubled unrefereed-preprint caution on Steiner's result
-    stands). Not promoted (no fresh W38 velocity).
-  - 2026-W40 recalibration: HELD accelerating/medium. last_evidence 2026-09-22 is 11 days old, well
-    inside the 60-day window (dormancy line 2026-11-21). No 7th independent group or referee/vetting
-    outcome surfaced across the week's dailies (09-28→10-02, each scanning fresh math batches — a
-    landmark-dense week on OTHER sub-themes, incl. Kahn-Saks, Cassels-Swinnerton-Dyer, Ehlers-Kundt,
-    inhomogeneous Duffin-Schaeffer, Graham's rearrangement, the Hopf problem, Lehmer's permutation
-    conjecture, but nothing on Ramsey-number lower bounds specifically). This week's Amendment G
-    citation-chase pass was spent on the Komlós/Beck-Fiala trend instead (see that trend's note) —
-    rotate the chase back to this trend's own anchors next time. Confidence held medium (doubled
-    unrefereed-preprint caution on Steiner's result stands). Not promoted.
-  - 2026-W41 recalibration: Amendment I version-history spot-check — 2608.02537 (Steiner) found
-    silently revised to v2 (updated 2026-09-07, ~1 month unnoticed), same author/result, no new
-    group, folded into its evidence line; the other 6 tracked preprints (2507.12926, 2604.23986,
-    2605.25843, 2605.28793, 2608.21769, 2609.26563) show no v-update beyond what prior checks
-    already found. Amendment G citation-chase (rotated back to this trend per the W40 note) on the
-    Ma–Shen–Xie anchor (22 citing papers) surfaced TWO genuine capture-gap catches — Hunter–
-    Milojević–Sudakov's independent alternate proof (2512.17718, Dec 2025) and Campos–Pohoata's
-    multicolor-lower-bound update (2601.15183, Jan 2026) — a SEVENTH and EIGHTH independent group,
-    both predating this trend's own creation and missed until now (titles carry no obvious
-    "Ramsey lower bound" keyword match — the same title-blind-miss pattern as the capture-gap
-    pattern flagged in recent weeklies). Evidence cap still has room (9/10), no rotation needed.
-    Several more citing papers on Ramsey-adjacent sub-themes (Erdős–Rogers function variants,
-    Ramsey goodness, zero-sum/coprime Ramsey numbers) were below-bar for this trend and routed to
-    `observation_queue` instead (see queue). last_evidence 2026-09-22 unchanged (no later actual
-    date surfaced). Group count now 8; still not promoted to `mainstreaming` (no standard-practice-
-    adoption signal, only group count/pace).
-  - 2026-W42 recalibration (Amendment I version-history spot-check, re-run): THREE further silent
-    revisions found that the W41 pass's own "no v-update" conclusion had missed — 2507.12926
-    (Ma–Shen–Xie) to v2, updated 2026-04-26 (same title/authors; this was already correctly noted
-    on this ledger's own `study_shelf` entry for this paper, just never propagated back to this
-    trend's evidence/notes — now synced); 2605.28793 (Bradač) to v3, updated 2026-06-16 (same
-    title/author); 2512.17718 (Hunter–Milojević–Sudakov) to v2, updated 2026-05-18 (same title/
-    authors). All three predate this trend's own last_evidence (2026-09-22) and are same-
-    author/same-result revisions — no new groups, no last_evidence change. Also CORRECTED a date
-    error (not a revision): the W41 citation-chase note recorded Campos–Pohoata's 2601.15183 as
-    "2026-01-08," but the paper's actual (single-version) date is 2026-01-21 — fixed in the
-    evidence line above. Group count unchanged at 8; not promoted.
+  - 2026-W27 through W42 recalibration history (daily "no new lower-bound item found" entries, the
+    W27-W35 dormancy/reactivation/promotion cycle, the 2026-09-03 daily through W37 recalibrations,
+    and W38-W42) RELOCATED to `logs/trend_history.md` (W27-W35 moved 2026-10-24 at W43; 2026-09-03
+    through W37 moved 2026-11-07 at W45; W38-W42 moved 2026-12-26 at W52, Amendment L applied) —
+    moved verbatim, unaltered; see that file for the full day-by-day record.
   - 2026-W44 recalibration (Amendment I version-history spot-check, re-run): a FOURTH silent
     revision found that both the W41 and W42 passes missed — 2605.25843 (Lin–Niu) to v2, updated
     2026-07-02, same title/authors, predating this trend's last_evidence (2026-09-22). No new
@@ -969,7 +926,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Voisin's own cited reduction paper still not independently opened (standing chase item).
 
 ### Resolution of Graham's rearrangement conjecture (additive combinatorics)
-- stage: seed | confidence: high | first_seen: 2026-09-29 | last_evidence: 2026-10-25
+- stage: seed | confidence: high | first_seen: 2026-09-29 | last_evidence: 2026-12-01
 - what: Ronald Graham's 1971 conjecture — that any sequence of distinct nonzero residues mod a
   prime p can be reordered so that all partial sums are distinct — is fully resolved via a
   four-paper chain spanning four independent author groups (2022-2026), each extending the
@@ -999,6 +956,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     from the composite-cyclic case above to EVERY sufficiently large finite abelian group (not just
     cyclic), also resolving a related conjecture of Alspach and Liversidge for large sets. Abstract
     + date verified via direct arXiv API fetch this session.
+  - 2026-10-29 (found 2026-W52 DORMANCY PROBE) — https://arxiv.org/abs/2610.40712 — Nguyen, Tran,
+    Vu, "Anti-concentration and Graham's rearrangement problem in finite abelian groups": a SECOND,
+    fully independent author group proves the Alspach–Liversidge conjecture IN FULL for every finite
+    abelian group (probabilistic/absorption method, a new Fourier-moment estimate), not merely for
+    large sets as the already-tracked 2610.34424 does — independent corroboration of the general
+    abelian case via a different route. Abstract + authors verified via `export.arxiv.org` API this
+    session.
+  - 2026-12-01 (found 2026-W52 DORMANCY PROBE) — https://arxiv.org/abs/2612.02209 — Kuang, Wang,
+    "Graham's rearrangement conjecture in finite groups": extends the result past abelian groups
+    entirely — any sufficiently large subset of the non-identity elements of ANY finite group (not
+    just abelian) admits such an ordering, via an additive-dimension criterion and random-walk
+    return probabilities on Cayley digraphs; a third, most-general extension yet. Abstract + authors
+    verified via `export.arxiv.org` API this session.
 - notes: 2026-09-29 (daily, seed creation): caught via a Quanta Magazine piece ("Mathematicians
   Harness Randomness To Crack a 55-Year-Old Conjecture," 2026-09-28, Shalma Wegsman) found in the
   community-pulse digest sweep; all four arXiv ids opened and verified this session (a ~7-month-old
@@ -1041,6 +1011,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     this session's search-based probe of exactly that open question) extends the result to every
     sufficiently large finite abelian group. Added as a 6th evidence line; last_evidence advances
     2026-08-08 → 2026-10-25. Genuinely active follow-on chain, not quiet — stays `seed`/`high`.
+  - 2026-W52 recalibration (DORMANCY PROBE, 62 days quiet crossed the line today): NOT empty — a web
+    search targeted at exactly this trend's own watch item (the general-finite-group case) surfaced
+    TWO further independent follow-ons: Nguyen–Tran–Vu's full (not merely large-set) proof of
+    Alspach–Liversidge for every finite abelian group, and Kuang–Wang's extension past abelian
+    groups entirely to arbitrary finite groups. Added as 7th/8th evidence lines; last_evidence
+    advances 2026-10-25 → 2026-12-01. A genuinely thriving follow-on chain (now 4+ independent author
+    groups across 3 months on the general-group generalization alone) — stays `seed`/`high`, not
+    dormant.
 
 ### The Hopf problem — a complex structure on S⁶ (Alpöge/Claude, 1947 problem)
 - stage: seed | confidence: medium | first_seen: 2026-10-01 | last_evidence: 2026-12-02
@@ -2641,7 +2619,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     `last_evidence` advanced 10-19→11-09. Kept `seed`/medium — NOT moved to `dormant`.
 
 ### AI-claimed resolution of the percolation-criticality conjecture (Benjamini–Schramm; Claude and OpenAI, independently)
-- stage: seed | confidence: medium | first_seen: 2026-09-04 (promoted from `observation_queue` 2026-10-22) | last_evidence: 2026-10-21
+- stage: dormant | confidence: medium | first_seen: 2026-09-04 (promoted from `observation_queue` 2026-10-22) | last_evidence: 2026-10-21
 - what: axis-1 DOMAIN-CADENCE LANDMARK + AI-WATCH LANE: TWO fully independent AI organizations have
   now separately claimed proofs that critical Bernoulli percolation has no infinite cluster — the
   Benjamini–Schramm criticality conjecture, which (via Kozma–Nitzan's 2024 reduction) implies
@@ -2733,6 +2711,13 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     whether a genuine site-percolation extension (Timár-style, nonunimodular case) exists on arXiv
     under a different title, since the search snippet's math content (polynomial/exponential/
     subexponential growth cases) is substantive enough to be a real claim, not boilerplate.
+  - 2026-W52 recalibration (DORMANCY PROBE, resolves the 12-21/12-24 inconclusive flag): a direct
+    web search for the specific claim ("site percolation," "quasi-transitive graphs," Benjamini–
+    Schramm) surfaced only the pre-existing Grimmett–Li 2022/2024 "Hyperbolic site percolation" /
+    "Percolation critical probabilities of matching lattice-pairs" papers (already superseded
+    context, not a new 2026 claim) — the `alphaxiv.org` anomaly does not correspond to any real
+    arXiv entry. CLEAN EMPTY probe this time. Moved `seed` → `dormant`; no archive action (last
+    real evidence 2026-10-21, 66 days — well under the 120-day line from first_seen 2026-09-04 too).
 
 ### Disproof of Hochster's small Cohen-Macaulay conjecture / negative resolution of the Eisenbud-Schreyer-Weyman Ulrich-bundle question
 - stage: seed | confidence: medium | first_seen: 2026-10-22 | last_evidence: 2026-11-30
@@ -2830,7 +2815,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   concentration note at that point).
 
 ### Resolution of the Propeller Conjecture (Khot–Naor 2008): OpenAI claim + independent human simplification (Heilman)
-- stage: seed | confidence: medium | first_seen: 2026-10-26 | last_evidence: 2026-10-23
+- stage: dormant | confidence: medium | first_seen: 2026-10-26 | last_evidence: 2026-10-23
 - what: axis-1/5 DOMAIN-CADENCE LANDMARK, split from the already-tracked OpenAI mass-disclosure trend
   (same precedent as the quasi-Riemann-Hypothesis #003 and spacetime-Penrose #260 splits). The
   Propeller Conjecture of Khot and Naor (2008) — the sum of squared lengths of Gaussian first moments
@@ -2862,6 +2847,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   of the 3D case is a genuine, checkable vetting-positive signal distinct from mere exposition. Watch
   for: citations of Heilman's paper, further independent engagement, and any commentary on OpenAI's
   own manuscript specifically.
+  - 2026-W52 recalibration (DORMANCY PROBE, 64 days quiet): a citation/follow-up search for
+    Heilman's paper and for OpenAI's result-family #096 found nothing beyond the already-tracked
+    2013 Heilman–Jagannath–Naor precursor (a different, pre-existing paper this trend's own `what`
+    field already distinguishes from) — EMPTY probe. Moved `seed` → `dormant`; no archive action
+    (first_seen 2026-10-26, well under the 120-day line).
 
 ### Resolution of the Harary–Hill conjecture (crossing number of $K_n$): OpenAI claim + independent human exposition (Balko)
 - stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-11-05
@@ -2907,7 +2897,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     claim. Salazar's 2611.03515 shows no v-update. Not promoted.
 
 ### Independent same-day AI claims refuting the Exponential Time Hypothesis (OpenAI + Anthropic)
-- stage: seed | confidence: low | first_seen: 2026-10-27 | last_evidence: 2026-10-27
+- stage: dormant | confidence: low | first_seen: 2026-10-27 | last_evidence: 2026-10-27
 - what: axis-5 AI-WATCH-LANE DOMAIN-CADENCE LANDMARK, EXTRAORDINARY-CLAIM caution at the highest
   tier this ledger tracks. The Exponential Time Hypothesis (ETH, Impagliazzo–Paturi 1999-2001)
   postulates 3-SAT requires $2^{\Omega(n)}$ worst-case time; it underlies most of fine-grained
@@ -2967,6 +2957,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     directly via `curl` this session, logged here (not given separate evidence lines, to respect
     the 10-item cap) as early community engagement with the mathematics itself, distinct from the
     press/governance reaction above. last_evidence advances 2026-10-26 → 2026-10-27.
+  - 2026-W52 recalibration (DORMANCY PROBE, 60 days quiet): a news/press search for the
+    Impagliazzo–Paturi–Williams review's outcome found it still ACTIVE/ongoing (one secondary
+    summary reports Williams called parts of OpenAI's proof routine while flagging other parts for
+    scrutiny, Impagliazzo called the result surprising — neither a referee report nor a verdict),
+    with no update beyond what is already tracked — EMPTY probe for NEW evidence. Moved `seed` →
+    `dormant`; this does not mean the controversy is settled, only that no fresh primary artifact
+    has appeared in 60 days. No archive action (first_seen 2026-10-27, well under 120 days). Watch:
+    the review's eventual conclusion is exactly the kind of event that should reactivate this trend
+    immediately on the next capture.
 
 ### OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion
 - stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-12-09
@@ -5965,10 +5964,108 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   exactly the profile the hype-skepticism rule exists for (cf. this field's history of contested
   multiquark-state claims).
 
+### A Lean-formalized proof of the cobordism hypothesis (Baez–Dolan, 1995), within Anthropic/David Jordan's quantum-topology "golden library"
+- stage: seed | confidence: low | first_seen: 2026-12-26 | last_evidence: 2026-12-23
+- what: axis-1/2/5 DOMAIN-CADENCE LANDMARK + AI-WATCH LANE, caught via a WEEKLY coverage-gap heal
+  (anthropic.com/research went unswept by every daily this entire week — see this session's
+  coverage review). David Jordan (quantum topologist, Univ. of Edinburgh, paid Anthropic
+  consultant Jul–Dec 2026) and Anthropic engineers (lead: Shayne Longpre) publish a guest post
+  describing a large-scale effort ("golden library") to formalize the current state of quantum
+  topology in Lean: 421 "pinnacle" results (385 landmark theorems + 36 high-profile conjectures),
+  1,819 supporting theorems, 24,957 definitions, ~77M lines of Lean, with a four-agent
+  (cataloger/author/referee/auditor) pipeline and an nLab-style wiki explorer. The single
+  landmark-bar-clearing item within it: a Lean treatment of the COBORDISM HYPOTHESIS (Baez–Dolan,
+  1995 — foundational in quantum topology/TQFT, famously hard to even STATE correctly; Lurie
+  sketched a proof in 2009 with disclosed gaps, Calaque–Scheimbauer supplied a key 2015
+  definition), stated in ~15,661 lines/83 modules reducing to a ~10-line final statement. Jordan
+  and Agnes Beaudry state they received, Dec 8, what they describe as "a complete referee report"
+  of Lurie's proof (enhanced by the later Calaque–Scheimbauer work) — NOT independently verified
+  this session. The library also claims coverage of geometric Langlands (no further detail given)
+  and restates (not re-derives) the already-tracked FLT/RH Lean results as worked examples. HEAVY
+  hype-skepticism + provenance caution: the post's own appendix states agents were instructed NOT
+  to prove open conjectures, leaving the cobordism-hypothesis result's exact status ambiguous
+  (theorem given Lurie's sketch as a license, or a fresh proof?); scale, error-rate, and the
+  cobordism/RH claims are self-reported; an internal adversarial audit of 11 Anthropic-adjacent
+  Lean libraries (incl. this one, FLT, RH, and a Hironaka resolution-of-singularities library)
+  flagged 3,916 suspected critical/major-error items, NOT yet human-confirmed. Several listed
+  contributors (Jordan, Beaudry, Nima Afkhami-Jeddi) are disclosed paid Anthropic contractors.
+- evidence:
+  - 2026-12-23 — https://www.anthropic.com/news/tools-for-a-golden-library — Jordan's guest post
+    (Anthropic Science), opened directly via `WebFetch` this session: full scale/method/caveat
+    detail as above.
+  - 2026-12-23 — https://github.com/formal-math-library/quantum-topology/tree/4934c65 — the
+    repository itself (commit 4934c65), referenced but NOT independently opened/audited this
+    session (time-budget) — chase next session: confirm the cobordism-hypothesis Lean file
+    actually compiles against a clean Mathlib checkout and locate the referee-report document
+    Jordan/Beaudry describe.
+- notes: 2026-W52 recalibration (weekly, seed creation): caught only via this session's coverage-
+  gap heal of anthropic.com/research, which EVERY daily this week (12-21 through 12-25) logged as
+  "not independently re-swept" — a genuine week-long coverage lie on a DAILY-tier source, now
+  closed (see this week's report, Source strategy section). Seeded at `low` confidence (not
+  `medium`): the cobordism hypothesis is long-standing (31 years) and famous within its subfield,
+  clearing the landmark bar on age/fame, but the "complete referee report" claim is wholly
+  unverified this session and the agents-told-not-to-prove-open-conjectures caveat directly
+  undercuts confidence that this is a clean new resolution rather than a formalization of Lurie's
+  already-sketched argument. Watch for: independent opening of the repository/referee-report
+  document, any technical reaction from quantum-topology specialists (Jacob Lurie, Dan Freed,
+  Claudia Scheimbauer, David Calaque), and whether the geometric-Langlands coverage claim resolves
+  to anything citable. The two black-hole-physics results from the same coverage-gap heal
+  (Hawking-Page transition abruptness at weak coupling in N=4 SYM; an exact modular-bootstrap mass
+  bound M₁≤c/9.1266 for spinless 3D gravity, Anthropic, 2026-11-17) are routed to
+  `observation_queue` instead — technical completions of a specific calculation, not named-
+  conjecture resolutions, below this trend's own bar.
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-11-17 (found 2026-W52 via this session's anthropic.com/research coverage-gap heal — a
+  5-week-old miss, the whole week's dailies having logged this DAILY-tier source as "not
+  independently re-swept") — Anthropic, "Claude solves two open problems in black-hole physics" —
+  https://anthropic.com/research/claude-black-hole-physics — (1) completes a 2003-era calculation
+  showing the Hawking-Page transition stays abrupt (first-order) at weak coupling in N=4 super
+  Yang-Mills; (2) finds an exact modular-bootstrap bound on the lightest black-hole mass for
+  spinless 3D gravity, M₁≤c/Λ with Λ≈9.1266, improving the prior proven Hartman–Mazáč–Rastelli
+  bound of c/8.5. Lean-verified (September 2026) and physicist-checked per Anthropic's own post;
+  Anthropic itself caveats neither result describes our universe or settles quantum gravity. Axis
+  2 (theoretical physics/quantum gravity) + axis-5 AI-WATCH. Below the landmark bar: technical
+  completions of specific calculations, not resolutions of a named, long-standing conjecture.
+  Opened directly via `WebFetch` this session.
+- 2026-03-23 (CAPTURE-LEAK, found 2026-W52 mechanical sweep — named "already-tracked" on the
+  lattice-Standard-Model trend's own notes since the 2026-10-17 W42 weekly, but never given a
+  discrete queue/evidence line of its own) — Agrawal, Craig, Madden, Valenzuela Lombera, "The
+  FERMIACC: Agents for Particle Theory" — https://arxiv.org/abs/2603.22538 — an agentic
+  OpenAI-agents-based system that autonomously generates and quantitatively checks theory
+  hypotheses against HEP data. Axis-5 AI-WATCH LANE ONLY (the tool, not a tracked math/physics
+  result) — same author (Craig) as the lattice Standard Model trend. Abstract + authors verified
+  via `export.arxiv.org` API this session.
+- 2026-09-17 (CAPTURE-LEAK, found 2026-W52 mechanical sweep — named "correctly queued below-bar"
+  on the Marton's-conjecture/PFR trend's own W38 note, but never given a discrete line) —
+  Arunachalam, Dutt, Grewal, Gupte, "Marton's conjecture in polynomial time" —
+  https://arxiv.org/abs/2609.20771 — an algorithmic (polynomial-time) version of the
+  Gowers–Green–Manners–Tao proof of Marton's conjecture, enabling learning applications; an
+  algorithmic contribution, not a tighter exponent constant, so does not count as a new group on
+  that trend's own tracked sub-theme. Axis 1/4 (algorithmic additive combinatorics). Abstract +
+  authors verified via `export.arxiv.org` API this session.
+- 2026-05-04 (CAPTURE-LEAK, found 2026-W52 mechanical sweep — named "queued in its own right" on
+  the Ramsey-number lower-bound trend's own W39 note, but never given a discrete line) — Fan, Li,
+  Lin, Ning, "An improved double-exponential lower bound for $r_4(5,n)$" —
+  https://arxiv.org/abs/2605.04105 — moves the hypergraph Ramsey number $r_4(5,n)$ closer to the
+  Erdős–Hajnal conjecture; co-authored by Lin Qizhong, already one of the Ramsey trend's tracked
+  authors (off-diagonal Lin–Niu evidence line) — an extension of an already-counted author's
+  portfolio, not a clean independent group. Axis 1. Abstract + authors verified via
+  `export.arxiv.org` API this session.
+- 2026-07-01/07-02 (CAPTURE-LEAK PAIR, found 2026-W52 mechanical sweep — named "the
+  deconfined-criticality queue thread" on the non-invertible-symmetries trend's own 2026-07-27
+  creation note, but never given discrete lines) — (a) Chen, Sachdev, Zi Yang Meng, "Deconfined
+  criticality between an antiferromagnetic insulator and a nodal d-wave superconductor: a quantum
+  Monte Carlo study" — https://arxiv.org/abs/2607.00762 — quantum Monte Carlo evidence for a
+  continuous deconfined transition between a Néel insulator and a d-wave superconductor; (b) Wang,
+  Chen, "Evidence for Deconfined Magnetic Order in the Kitaev-$J_3$ Model" —
+  https://arxiv.org/abs/2607.01815 — variational Monte Carlo evidence that ordered phases of the
+  Kitaev-$J_3$ model retain remnant $\mathbb Z_2$ topological structure. Axis 3 (condensed matter);
+  below bar (two single-system deconfined-criticality studies, not yet a multi-group DIRECTION
+  convergence). Abstracts + authors verified via `export.arxiv.org` API this session.
 - 2026-12-25 — Gabriel Fernandes, Renan Maneli Mezabarba, "The existence of Michael spaces is
   independent of ZFC" — https://arxiv.org/abs/2612.35402 — settles Michael's 1963 problem (whether
   a Michael space — a Lindelöf space whose product with the irrationals is not Lindelöf — can fail
@@ -8169,7 +8266,15 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
 - 2026-10-26 (hexagonmath) — "The rank of $3\times3$ matrix multiplication over $\mathbb F_2$ is 23"
   — https://hexagonmath.org/2610.00548v1 — a classical open algebraic-complexity question, claims
   Lean-checked certificates. UNVERIFIED this session (title/abstract-only triage); hexagonmath-tier
-  caution.
+  caution. **2026-W52 recalibration (~60-day aging review): VERIFIED — the same claim, same sole
+  author (Tejasvi Singh Tomar), is also posted on arXiv proper (arXiv:2610.11823, 2026-10-08,
+  predating the hexagonmath mirror): proves the F2 tensor rank is exactly 23 (matching Laderman's
+  algorithm), closing a 2026 multi-group progression (Bläser 2003's 19 → Wang's 20/21 →
+  Yang-et-al.'s 21 → this 23), via a computer-assisted substitution method with Lean 4-checked
+  certificates. Still below bar as a STANDALONE trend (single author on the closing step; no
+  independent confirmation yet of this specific final step), but upgraded from hexagonmath-only to
+  a verified arXiv primary. Abstract + author + date verified via `export.arxiv.org` API this
+  session. Re-dated, kept as a live watch item: chase independent engagement with the closing step.**
 - 2026-10-26 (hexagonmath) — "Sorting networks on 13 inputs need 45 comparators" —
   https://hexagonmath.org/2610.00549v1 — claims $S(13)=45$, the 13-input case of the Bose–Nelson
   sorting-network problem. UNVERIFIED this session (title/abstract-only triage — possible overlap
@@ -8178,7 +8283,15 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
 - 2026-10-26 (hexagonmath) — "Area law for three-dimensional U(1) lattice gauge theory with the
   Wilson action at every coupling" — https://hexagonmath.org/2610.00552v1 — claims a long-open
   area-law result in lattice gauge theory. UNVERIFIED this session (title/abstract-only triage);
-  hexagonmath-tier caution; axis 2.
+  hexagonmath-tier caution; axis 2. **2026-W52 recalibration (~60-day aging review): VERIFIED —
+  the same claim, same sole author (Tejasvi Singh Tomar, same author as the matrix-rank item
+  above), is also posted on arXiv proper (arXiv:2611.38488, 2026-11-28): proves static-charge
+  confinement (Wilson-loop area law) for 3D U(1) lattice gauge theory with the Wilson action at
+  every coupling, extending Göpfert–Mack's Villain-action result and answering the open question
+  Sourav Chatterjee's 2602.00436 note explicitly flagged; parts Lean 4-formalized. Still below bar
+  as a standalone trend (single author, no independent confirmation yet), but upgraded from
+  hexagonmath-only to a verified arXiv primary. Abstract + author + date verified via
+  `export.arxiv.org` API this session. Re-dated, kept as a live watch item.**
 - 2026-10-26 (hexagonmath) — "A modular obstruction to the $P$-adic Leopoldt conjecture for the
   Carlitz module" — https://hexagonmath.org/2610.00525v1 — claims statements by Anglès and Lucas
   fail in general. UNVERIFIED this session (title/abstract-only triage); hexagonmath-tier caution.
@@ -9457,38 +9570,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   — an all-level proof of the four-point SU(2) AGT correspondence at generic β, completing the
   17-year-old Alday-Gaiotto-Tachikawa link between 4d N=2 gauge theory and 2d Liouville/Toda CFT
   beyond the special/rational-β cases covered by prior partial proofs.
-- 2026-08-27 (v1 2026-08-26) — [Matching complements in subcubic graphs and a proof of the 3-Decomposition Conjecture (Jicheng Ma)](https://arxiv.org/abs/2608.25385)
-  — resolves Hoffmann-Ostenhof's 3-Decomposition Conjecture in full: every finite connected cubic
-  loopless multigraph decomposes into a spanning tree, a 2-regular subgraph, and a matching — a
-  long-standing "wide open" problem in structural graph theory, previously known only for
-  Hamiltonian/planar cubic graphs and a special 2-factor case.
-- 2026-08-26 (v1 2026-08-25) — [Classification of Maximally Charged Black Holes (Hirsch, Zhang)](https://arxiv.org/abs/2608.24843)
-  — a complete classification of every maximally-charged (mass-charge-equality-saturating) black
-  hole spacetime in 3+1 dimensions: any such initial data set must embed isometrically into a
-  Majumdar-Papapetrou spacetime; a clean rigidity/equality-case theorem in mathematical GR.
-- 2026-08-26 (v1 2026-08-25) — [The Isaacs-Navarro-Wolf conjecture (Rossi)](https://arxiv.org/abs/2608.24685)
-  — a proof of a standing open conjecture in finite-group character theory, explicitly discovered
-  with AI assistance (the ongoing AI-assisted-math wave); single-author, unrefereed — worth knowing
-  for both the result and as a fresh data point on AI-assisted proof discovery.
-- 2026-08-25 (v1 2026-08-24) — [Counterexamples to Escobar's conjecture (Sun, Wang, Wang)](https://arxiv.org/abs/2608.23063)
-  — disproves Escobar's 1999 conjecture bounding the first Steklov eigenvalue below by the boundary
-  principal-curvature floor, for every dimension $n\ge3$, via explicit conformal deformations of
-  the unit ball; a clean, complete resolution (in the negative) of a 27-year-old named conjecture,
-  unrefereed.
-- 2026-08-24 (v1 2025-08-05) — [Decoupling via Affine Spectral-Independence: Beck-Fiala and Komlós Bounds Beyond Banaszczyk (Bansal, Jiang)](https://arxiv.org/abs/2508.03961)
-  — resolves the 1981 Beck-Fiala conjecture for degree $k\ge\log^2 n$ and gives the first
-  improvement in decades on the related Komlós conjecture; a ~1-year-old capture-leak catch
-  surfaced via a 2026-08-21 Quanta feature.
-- 2026-08-24 — [A new doubly charmed baryon (LHCb Collaboration)](https://cerncourier.com/a/a-new-doubly-charmed-baryon/)
-  — the first new particle found with LHCb's upgraded detector; a capture-leak catch from a
-  2026-07-23 CERN Courier feature.
-- 2026-08-21 — [Spontaneous formation and optical manipulation of a woven domain fabric in a ferroelectric crystal (Xin, Gelkop, Noheda, DelRe et al.)](https://www.nature.com/articles/s41377-026-02374-7)
-  — first observation of a robust, topologically-protected woven fabric of interlaced ferroelectric
-  domains that self-organizes in bulk KTN:Li near room temperature and can be locally rewritten
-  with a laser; peer-reviewed (Light: Science & Applications).
-- 2026-08-21 — [On the proof of Bray's conjecture (Jiang, Li, Wang)](https://arxiv.org/abs/2608.20215)
-  — resolves a 1997 conjecture of Hubert Bray bounding the volume of closed manifolds with a
-  Ricci/scalar-curvature comparison condition by that of the standard sphere.
 - 2026-08-20 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [First Search for Ultraheavy Dark Matter Using a Magnetically Levitated Particle (POLONAISE collaboration), arXiv:2608.20464](https://arxiv.org/abs/2608.20464)
   — the first search for ultraheavy dark matter using a milligram-scale ferromagnet magnetically
   levitated in a superconducting trap, a first-of-kind detection technique (axis 3, dark-matter

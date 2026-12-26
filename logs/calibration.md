@@ -930,3 +930,65 @@ without a clearer mechanism). Regression check: Amendment S (W50) has not regres
 hexagonmath collection-trend-same-run-creation practice held; no new batch-producer crossing
 occurred this week to re-test it); Amendment R (W49, arXiv `announce_type:replace` checks) folded
 into this week's Amendment I full batch without incident — no rollback.
+
+2026-W52 (weekly, 2026-12-26): queue funnel: 376→382 (+6: 5 capture-leak fixes [FERMIACC
+AI-tooling paper; Marton's-conjecture-in-polynomial-time; the r₄(5,n) Ramsey-trend leak;
+the deconfined-criticality pair] + 1 new catch [Claude's black-hole-physics results, caught
+~39 days late via a coverage-gap heal]; 0 promoted-out this session, 0 dropped — the 60+-day
+cohort (52 items, below the ~100 sampling threshold) read in full, all correctly classified
+still-live/settled-record, 2 upgraded from hexagonmath-only to verified arXiv primaries
+[Tomar's F2-matrix-rank-23 and 3D-U(1)-lattice-gauge-theory results]) · study_shelf 120-day
+prune (cutoff 2026-08-28): 149→141 (8 pruned, all preserved verbatim in this week's report) ·
+evidence +2 to one trend (Graham's rearrangement conjecture, two independent follow-on groups
+found via its own overdue dormancy probe) · moves: 1 new seed [the cobordism-hypothesis/
+"golden library" trend] + 3 dormancy [Propeller Conjecture, the ETH-refutation claims,
+percolation-criticality — all on CLEAN empty dormancy probes this time, closing two
+previously-inconclusive probes] + 0 confidence changes + 0 archivals (RECONCILE check: every
+already-dormant trend's archive clock, using first_seen for backfilled landmarks per the
+standing precedent, remains under 120 days — no retroactive reactivation/archival needed) ·
+Amendment L size-cap: the Ramsey-number trend's notes (21 raw dated lines, most actually
+evidence-section catches rather than session notes — true notes-only count was 8, well under
+the ~15 trigger on a corrected count) had its remaining pre-W44 session notes (W38–W42)
+relocated to `logs/trend_history.md` regardless, continuing the existing W43/W45 relocation
+sequence; no OTHER trend currently exceeds the trigger on a notes-only count (max elsewhere:
+10, Marton's conjecture) — this session's own first full-ledger notes-only audit found the
+PRIOR sessions' >15 flags (Yang-Mills 19, OpenAI mass-disclosure 18, non-invertible-symmetries
+16) were counting evidence lines together with notes; corrected methodology going forward ·
+exploration/off-axis: n/a this weekly (daily's duty) · discovery lag: the cobordism-hypothesis
+catch (posted 12-23, found 12-26, 3 days) and the black-hole-physics catch (posted 11-17,
+found 12-26, 39 days) — both via the SAME coverage-gap heal, see `coverage` below ·
+**coverage: DAILY tier — 2 sources (`anthropic.com/research`, `cims.nyu.edu`) sat COMPLETELY
+unswept for all 5 dailies this week, a genuine coverage lie on two DAILY-tier "swept every
+run" sources, not a tool failure (both opened cleanly on the first try this session) — HEALED:
+`cims.nyu.edu` 302-redirects to `courant.nyu.edu` (SOURCES.md corrected), and
+`anthropic.com/research` surfaced 2 significant catches on its first open in 6 days
+(see above); `zenodo.org` also unswept all week and NOT resolved (a generic browse yields
+nothing useful) — proposed downgrade to a triggered-only check, see `logs/strategy_notes.md`.**
+WEEKLY-SWEPT tier (IHES/Fields/Newton/KITP): a lighter-than-usual `WebSearch`-only pass this
+session (time-budget), nothing landmark-shaped found, genuinely so as far as this pass could
+tell — not a full institute-by-institute browse, flagged honestly rather than skipped
+silently · routing-leak 0 · capture-leak: 665 distinct arXiv ids in TRENDS.md; refined
+phrase-pattern + section-membership sweep found **5 genuine leaks** (listed under queue
+funnel above) — all queued this session, 0 remain · source-discovery: no new untracked
+domain staged this session (today's primaries came from already-tracked anthropic.com/research
+and already-swept arXiv) · annual-prize laureate checklist: all 5 tracked 2026 laureates
+(Abel, Fields, Breakthrough-Math, Breakthrough-Physics, Shaw) confirmed present (3 relocated
+to `logs/queue_history.md`, 2 live — Nobel Physics as its own trend, Abel on `study_shelf`) —
+0 gap · Amendment G older-paper citation-chase: INSPIRE-HEP `sort=mostcited&q=date
+2026-09-01->2026-10-01` (15 reviewed) — all field-standard review/catalog papers (particle
+data group review, dark-matter review, FLAG review, DESI DR1, GWTC-4.0 — the last superseded
+on this ledger by the already-tracked GWTC-5.0) — 0 genuine on-axis miss this pass. Tunnel-
+vision check: NOT an anchoring week (see `logs/strategy_notes.md` — this week's catches are
+overwhelmingly new sub-themes). Monthly retrospective not due (`date +%d`=26 > 7; next due
+first run of January).
+
+Self-amendment: no amendment applied this session (nothing proposed at W51 — the curator-
+attention flag on axis 2/4 under-share stands, unresolved by Amendment T alone, consistent
+with that flag's own framing). ONE new proposal this week (cooling period, apply at W53 if
+signal persists): re-order the daily AI-watch-lane pass to check `anthropic.com/research`
+FIRST, motivated by this session's coverage-gap heal finding it produced 2 significant
+catches from a single missed-week's backlog, a materially higher catch rate than its lane
+peers, while being the one source the dailies' own time-budget notes show dropped first.
+Regression check: Amendment T (W51) and Amendment U (W51) — one week elapsed, not yet the
+2-consecutive-week window; no rollback due. Amendment S (W50) holds (no new batch-producer
+crossing to re-test it this week).

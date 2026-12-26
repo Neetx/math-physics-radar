@@ -2718,3 +2718,38 @@ coding) this week. No redirection needed.
 - 2026-12-25 (daily) — `observation_queue` reached 376 items (soft cap ~40, deliberate
   long-standing over-cap per AGENTS.md domain-cadence adaptation — consistent with every recent
   session's own note on this; not treated as a burndown trigger).
+- 2026-12-26 (weekly, W52) — COVERAGE-GAP HEAL, significant: `anthropic.com/research` (a DAILY-tier
+  "swept every run" source) sat completely unswept for all 5 dailies this week (12-21 through
+  12-25) — a genuine coverage lie, not a tool failure (plain `WebFetch` returns a clean listing).
+  Closed this session; surfaced two previously-uncaptured items — a Lean-formalized cobordism-
+  hypothesis result within Anthropic/David Jordan's "golden library" quantum-topology disclosure
+  (posted 12-23, now a seed trend) and a black-hole-physics result (Hawking-Page transition +
+  modular-bootstrap bound, posted 2026-11-17, over a month old when caught — now queued). Also
+  healed `cims.nyu.edu`, which silently 302-redirects to `courant.nyu.edu` (NYU's Courant rebrand)
+  — same week-long unswept pattern, now fixed, no new catch (all items already tracked). `zenodo.org`
+  remains hard to probe usefully (a generic keyword search returns no results; it needs a more
+  specific, triggered query, not a standing browse) — not resolved this session, same
+  not-independently-swept pattern persists; propose downgrading it from "swept every run" to
+  "checked only when another lane names a specific Zenodo DOI," since a blind browse of this
+  source has never once produced a catch on this ledger.
+- 2026-12-26 (weekly, W52) — PROPOSED AMENDMENT (routines/daily.md, AI-watch-lane ordering;
+  motivated by the coverage-gap heal above): re-order the AI-watch-lane pass so
+  `anthropic.com/research` is checked FIRST, before hexagonmath.org/vals.ai/axiommath.ai — it has
+  produced 2 significant, previously-missed catches from a SINGLE session's heal (this week), a
+  materially higher catch-rate-per-check than this lane's other members, yet the dailies'
+  own time-budget notes show it being skipped first whenever the lane runs short on time.
+  Cooling period: propose now, apply at W53 if the signal persists (another week where the
+  AI-watch lane runs short and anthropic.com/research is the one source dropped).
+- 2026-12-26 (weekly, W52) — AXIS FLOOR: axes 2 and 4 continue to read under half their fair share
+  on multiple dailies this week (axis 2 under floor 12-23/12-25; axis 4 under floor 12-21/12-22),
+  the same persistent pattern flagged by the curator at W51 after Amendment T's own application
+  did not close the gap. No new amendment proposed THIS week (W51's own note already flagged this
+  for direct curator attention rather than a further mechanical floor-amendment, and that
+  assessment still holds — the gap looks like genuine domain quietness on these two axes some
+  weeks, not a tally-mechanics artifact, given this week's axis-2 catches, when they came, were
+  substantive: the 3D Ising exact-solution claim, the de Sitter M-theory story).
+- 2026-12-26 (weekly, W52) — Tunnel-vision check: NOT an anchoring week — this week's catches
+  (BSD/RH/Tate family, closed-geodesic problem, 3D Ising, Birkhoff's retrograde-orbit conjecture,
+  H-dibaryon, group isomorphism, Yates's Problem, BCHM Lean formalization, de Sitter M-theory, the
+  cobordism-hypothesis/golden-library trend) are overwhelmingly new sub-themes, not evidence piling
+  onto pre-existing trends.

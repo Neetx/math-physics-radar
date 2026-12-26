@@ -79,6 +79,20 @@ mixed with general PR (= intake — follow to the paper). Filter for on-axis res
   cause: this channel sat in the staging area rather than a swept list, so no DAILY run was
   actively checking it until the 09-15 daily's side-effect catch — see `logs/strategy_notes.md`
   2026-09-15).
+  **HEAL-OR-ESCALATE (2026-W52 weekly): this source sat COMPLETELY unswept for all 5 dailies this
+  week (12-21 through 12-25) — on 3 of those days (12-21, 12-22) explicitly flagged "not
+  independently re-swept," on the other 3 (12-23/24/25) not even mentioned in the AI-watch-lane
+  log — a week-long coverage lie on a DAILY-tier source. Closed this session: plain `WebFetch` on
+  `https://www.anthropic.com/research` returns a clean, current listing with no access problem
+  whatsoever (not a tool failure — a pure time-budget/triage-priority gap, the AI-watch lane
+  apparently deprioritized under daily time pressure in favor of the arXiv/hexagonmath volume).
+  Surfaced TWO genuinely significant, previously-uncaptured items this session (see TRENDS.md: the
+  cobordism-hypothesis/"golden library" seed trend, posted 12-23; the black-hole-physics queue
+  item, posted 2026-11-17 — over a month old when finally caught). Given this is a recurring
+  pattern (the same root cause flagged once already at this source's own promotion, above), this
+  session's recommendation: the daily routine should check this source EARLY in the AI-watch-lane
+  pass, not last, since it has the best significant-catch rate per check of any AI-watch source
+  this month.**
 Experiments & data-release collaborations (the real "new-artifact drop" of this domain — a detection / data release / result IS a primary artifact; follow to the collaboration paper on arXiv):
 - LIGO Scientific Collaboration — https://www.ligo.org/news.php **[verified 2026-07-02; HTML → `tvly extract`. DEGRADED 2026-08-25/08-26 (direct `curl`, even with a browser UA, hits a Cloudflare "Attention Required" challenge page). HEALED 2026-08-27: `WebFetch` on the plain `http://www.ligo.org/news` URL (no `.php`, no forced HTTPS) returns the full LSC news listing cleanly — `WebFetch` on the original `https://www.ligo.org/news.php` URL instead reports a same-host redirect to this URL, so fetch the redirected URL directly. Prefer this over `tvly extract` going forward (works even while `tvly` is quota-exhausted). DEGRADED AGAIN 2026-09-18: both the plain `/news` URL (curl and `WebFetch`) and `/news.php` return 503/403 this session — a fresh, different failure from the 08-25/08-26 Cloudflare block (that one was a challenge page; this is a clean server error) — logged as a single-daily transient, not yet heal-owed (re-test next session before escalating). NEW FAILURE MODE, NOW HEAL-OWED (2026-11-17, 3rd occurrence: 11-12, 11-16, 11-17): direct `curl` 403s (Cloudflare); `WebFetch` on the plain `/news` URL returns a 200 but with STALE content — newest item still "GWTC-5.0" dated May 26 2026, unchanged across all three sessions, meaning no genuinely new LIGO news has been missed (the staleness itself, not a real gap, is the problem) — `tvly extract` attempted this session, failed (account-quota exhaustion). No working unstale method found across 3 sessions; re-test a cache-busting query string or `tvly` once quota resets next session before further escalation.
   **HEAL-OR-REMOVE DECISION (2026-W47 weekly): re-tested a cache-busting query string this
@@ -148,6 +162,14 @@ Experiments & data-release collaborations (the real "new-artifact drop" of this 
   "Mozilla/5.0"` works, no `tvly` needed), no feed. **CORRECTED 2026-09-28: the exact path is
   `https://cims.nyu.edu/~tristanb/` (publications list: `~tristanb/publications/`) — a
   `~buckmaster/` guess 403's; verified live via `WebFetch` this session.**
+  **HEAL 2026-W52 (weekly): this source sat completely unswept for all 5 dailies this week
+  (12-21 through 12-25, each logging it "not independently re-swept") — a week-long coverage lie
+  on a DAILY-tier source, closed this session. Root cause: `cims.nyu.edu` now 302-redirects to
+  `courant.nyu.edu` (NYU's Courant Institute rebranded its subdomain) — `https://courant.nyu.edu/~tristanb/`
+  is the live URL; verified via `WebFetch` this session (full "What's new"/"Research highlights"
+  listing, all items already tracked on this ledger's Euler/Navier-Stokes-blowup trend — no new
+  catch, but confirms the source is healthy). Update the canonical URL to the `courant.nyu.edu`
+  host going forward.**
 - agmai.org (Advisory Group on Mathematics and Artificial Intelligence, hosted at IAS) — **[promoted
   2026-10-03 (W40 weekly); verified live via `WebFetch` this session (200 OK) — cleared the ≥2-
   sighting bar (launch page 2026-09-22; recommendations document 2026-09-29, see

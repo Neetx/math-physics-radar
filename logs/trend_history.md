@@ -866,3 +866,50 @@ verbatim/unaltered per Amendment L (per-trend size cap).
     (Volpato) to v2 updated 2026-09-11, and 2609.11895 (Ohki-Uemura) to v2 updated 2026-09-25 (both
     older than last_evidence, no date impact). All three are same-author/same-result revisions, not
     new groups — no stage/confidence impact. No 15th independent group found. Not promoted.
+
+## Ramsey-number lower-bound breakthroughs (extremal combinatorics) — relocated 2026-W52
+(W27-W35 and 2026-09-03 through W37 entries relocated earlier, at W43/W45 respectively — see above.
+This batch continues the same trend's history, W38 through W42.)
+  - 2026-W38 recalibration: HELD accelerating/medium. last_evidence 2026-08-22 is 28 days old, well
+    inside the 60-day window (dormancy line 2026-10-21 unchanged). No 7th independent group or
+    referee/vetting outcome surfaced across the week's dailies (09-14→09-18, each keyword-sweeping
+    fresh math batches — a landmark-dense week on OTHER sub-themes, incl. FLT's Lean formalization,
+    Erdős-Sós, Sylvester, Kusner, Chvátal, Pach-Tardos, but nothing on Ramsey-number lower bounds
+    specifically). Confidence held medium (doubled unrefereed-preprint caution on Steiner's result
+    stands). Not promoted (no fresh W38 velocity).
+  - 2026-W40 recalibration: HELD accelerating/medium. last_evidence 2026-09-22 is 11 days old, well
+    inside the 60-day window (dormancy line 2026-11-21). No 7th independent group or referee/vetting
+    outcome surfaced across the week's dailies (09-28→10-02, each scanning fresh math batches — a
+    landmark-dense week on OTHER sub-themes, incl. Kahn-Saks, Cassels-Swinnerton-Dyer, Ehlers-Kundt,
+    inhomogeneous Duffin-Schaeffer, Graham's rearrangement, the Hopf problem, Lehmer's permutation
+    conjecture, but nothing on Ramsey-number lower bounds specifically). This week's Amendment G
+    citation-chase pass was spent on the Komlós/Beck-Fiala trend instead (see that trend's note) —
+    rotate the chase back to this trend's own anchors next time. Confidence held medium (doubled
+    unrefereed-preprint caution on Steiner's result stands). Not promoted.
+  - 2026-W41 recalibration: Amendment I version-history spot-check — 2608.02537 (Steiner) found
+    silently revised to v2 (updated 2026-09-07, ~1 month unnoticed), same author/result, no new
+    group, folded into its evidence line; the other 6 tracked preprints (2507.12926, 2604.23986,
+    2605.25843, 2605.28793, 2608.21769, 2609.26563) show no v-update beyond what prior checks
+    already found. Amendment G citation-chase (rotated back to this trend per the W40 note) on the
+    Ma–Shen–Xie anchor (22 citing papers) surfaced TWO genuine capture-gap catches — Hunter–
+    Milojević–Sudakov's independent alternate proof (2512.17718, Dec 2025) and Campos–Pohoata's
+    multicolor-lower-bound update (2601.15183, Jan 2026) — a SEVENTH and EIGHTH independent group,
+    both predating this trend's own creation and missed until now (titles carry no obvious
+    "Ramsey lower bound" keyword match — the same title-blind-miss pattern as the capture-gap
+    pattern flagged in recent weeklies). Evidence cap still has room (9/10), no rotation needed.
+    Several more citing papers on Ramsey-adjacent sub-themes (Erdős–Rogers function variants,
+    Ramsey goodness, zero-sum/coprime Ramsey numbers) were below-bar for this trend and routed to
+    `observation_queue` instead (see queue). last_evidence 2026-09-22 unchanged (no later actual
+    date surfaced). Group count now 8; still not promoted to `mainstreaming` (no standard-practice-
+    adoption signal, only group count/pace).
+  - 2026-W42 recalibration (Amendment I version-history spot-check, re-run): THREE further silent
+    revisions found that the W41 pass's own "no v-update" conclusion had missed — 2507.12926
+    (Ma–Shen–Xie) to v2, updated 2026-04-26 (same title/authors; this was already correctly noted
+    on this ledger's own `study_shelf` entry for this paper, just never propagated back to this
+    trend's evidence/notes — now synced); 2605.28793 (Bradač) to v3, updated 2026-06-16 (same
+    title/author); 2512.17718 (Hunter–Milojević–Sudakov) to v2, updated 2026-05-18 (same title/
+    authors). All three predate this trend's own last_evidence (2026-09-22) and are same-
+    author/same-result revisions — no new groups, no last_evidence change. Also CORRECTED a date
+    error (not a revision): the W41 citation-chase note recorded Campos–Pohoata's 2601.15183 as
+    "2026-01-08," but the paper's actual (single-version) date is 2026-01-21 — fixed in the
+    evidence line above. Group count unchanged at 8; not promoted.
