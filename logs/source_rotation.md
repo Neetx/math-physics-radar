@@ -7584,3 +7584,105 @@ first observation) — FLOOR MET, strongly. Axis 4 (quantum foundations & QI): 1
 (formalized mathematics, WATCH): Jaden Wong's 5-item Lean-formalization sub-batch (bundled in
 `logs/results_catalog.md`) — FLOOR MET via batch-producer bundling, breaking the 2-consecutive-
 daily under-floor streak (12-23, 12-24).
+
+## 2026-12-28 (daily)
+Shallow-clone check: `git rev-parse --is-shallow-repository` returned true; `git fetch --unshallow`
+run before any orphaned-branch check (standing amendment). `origin/main` matched local HEAD
+exactly after unshallowing; no orphaned `radar:` commits found. Previous runs (12-21 through
+12-25 daily, the W52 weekly on 12-26) verified complete: all reports present with `Axes:` blocks;
+the W52 weekly report present. 12-27 (Sunday) is the standing weekend `skipDays` gap, expected per
+AGENTS.md domain cadence, not a miss.
+Primary-feed sweep (radar-source-sweep): `tvly` reinstalled (`pip install -q tavily-cli`) but the
+account's Tavily plan remains quota-exhausted ("exceeds your plan's set usage limit") — fell back
+to direct `curl`/`WebFetch`/`WebSearch` per AGENTS.md's explicit fallback instruction, not logged
+as a new `degraded:` source (same recurring pattern). `export.arxiv.org` API worked cleanly this
+session (no rate-limiting). arXiv category-rotation this session covered math.NT, math.AG,
+math.AT, math.CV, math.FA (fresh categories, continuing the bounded-cycle lap); physics-priority
+standing set hep-th, gr-qc, math-ph, hep-ph, hep-ex, hep-lat, cond-mat.str-el, cond-mat.supr-con,
+astro-ph.CO all opened (title-triage, 40 each via the API); Amendment-U standing lane cs.CC, cs.DS
+both opened. quant-ph given the Amendment-J full-abstract pass (axis-4 priority) — 4 ambiguous
+non-keyword titles read in full, no landmark found (routine foundations/complexity work). Below-bar
+catches from the arXiv sweep, all queued: Halmos's third-problem counterexample (math.FA); Mukai's
+syzygy-conjecture counterexample (math.AG); a Marcus-Spielman-Srivastava conjecture counterexample
+(math.FA); a deterministic graph-isomorphism runtime improvement (cs.DS, below landmark bar, same
+authors' own prior work).
+**MAJOR CATCH (AI-watch lane): OpenAI escalated its Dec-19 BSD rank-equality claim (family 386) to
+the COMPLETE Birch–Swinnerton-Dyer conjecture — exact leading-coefficient formula, not just rank
+equality — for every abelian variety over every number field (family 387, Dec 25), via a new
+"synthetic arithmetic cohomology" technique; caught via `github.com/openai/math`'s own
+`history.md`. Independent engagement found THE SAME SESSION: Andrew Sutherland (MIT) is running an
+in-progress Lean-kernel verification of an 11-challenge bundle from scope document 387
+(math.mit.edu/~drew/full-bsd, updated 2026-12-27 17:27 UTC) — 70/88 checks passed, 2/11 challenges
+fully verified, the rest still running; the page states explicitly this does not confirm the Lean
+statements match the Clay Institute's official problem description or the mathematics itself.
+Appended as major evidence to the existing family-386 trend (title updated to reflect the
+escalation), confidence raised low→medium on the strength of the live verification activity (not
+a correctness confirmation). Checked mathhelm.org's own mirror of this release — "No replies yet"
+(posted within the hour, confirmed via `curl`, not independent engagement, just a venue mirror).**
+AI-watch lane (full sweep, `anthropic.com/research` checked FIRST per the W52 weekly's proposed
+reordering — the signal persisted, applying it informally this daily; formal amendment still
+awaits the weekly's cooling-period review): `anthropic.com/research` opened directly via
+`WebFetch` — "Will Claude discover dark matter?" (Dec 22, Ben Safdi/CAL axion experiment, AI-
+tooling not a result, queued as axis-5 WATCH) and "Introducing Claude Conjectures" (Dec 17,
+biology-focused, out of this radar's math/physics scope) both reviewed, no new math/physics result
+beyond the already-tracked golden-library/black-hole items. `github.com/openai/math` `history.md`
+(the BSD-387 catch above). `axiommath.ai/research/` opened via `WebFetch` — top item "Existence of
+Minimal Models, Formalized in Lean" already fully captured on the existing BCHM-formalization
+trend, no new catch. hexagonmath.org `/rss/all` (today's ~50-item batch) opened via `curl` — 2
+items individually queued (Shub's entropy-conjecture finite-smoothness counterexample;
+Peres-Schramm-Steif dynamical-percolation questions), remainder bundled in
+`logs/results_catalog.md`. mathhelm.org `feed.atom` opened via `curl` — surfaced a serial,
+non-credible RH claim (Weicun Zhang, preprints.org v62 since 2021) correctly left unqueued (no
+engagement, long-running crank pattern unrelated to the Alpöge/Masullo threads). vals.ai, icarm.io
+`/feed` (routine, no new on-axis catch beyond the already-tracked Palomar registry), cims
+(courant.nyu.edu), zenodo.org, agmai.org, physicsandprompts.com NOT independently re-checked this
+session (time-budget, consumed by the BSD-387/Sutherland-verification chase). DAILY-tier primary
+feeds CERN Courier, Fermilab, Simons Foundation, IceCube, DESI, LZ, INSPIRE-HEP, SciPost, PRL/PRX/
+RMP/Quantum, Nature Physics/Communications NOT independently re-checked this session (same
+time-budget constraint) — resume next session as first priority alongside the dormancy-probe
+backlog.
+Community pulse (radar-pulse): Hacker News front page (Algolia API) opened — "Everything I know
+about arithmetic tensor geometry" (148 pts) chased, surfacing an attribution dispute (Bryant–Tupper
+"Diversity Theory" prior work) already adjacent to the tracked OpenAI transcendence-family trend,
+not independently queued (a critique of framing/attribution, not a new mathematical result). Peter
+Woit's blog (2 new posts opened: "The Case for Human Mathematics," relaying a Peter Scholze podcast
+on AI's impact on research math — general commentary, no new primary; "The Attack of the Science
+Populists," a book review — off-axis). Terence Tao, Gil Kalai, Gowers not independently re-checked
+this session (time-budget). MathOverflow, Physics SE, Mathstodon not independently re-checked this
+session. Reddit (r/math, r/mathematics, r/Physics, r/cosmology, r/ParticlePhysics, r/AskPhysics):
+standing domain-wide block, not re-escalated.
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` via
+`WebFetch` — both routine, no new release beyond what's already tracked (lean4 v4.38.0-rc2 Dec 19;
+Rocq 9.3.1 Dec 15). `github.com/yang-mills-group` opened via `WebFetch` — all repos last updated
+Nov 25, no new activity. `github.com/google-research/google-research` `cogentic_research_papers/
+README.md` opened via `raw.githubusercontent.com` — still the Dec 2 Cohen-Lenstra batch, no new
+batch. `github.com/openai`, `github.com/anthropics` (the formal-proof repo org, distinct from the
+research-blog channel) not independently re-checked this session.
+Exploration slot (radar-explore, OFF-AXIS rotation, following math.NA 12-24/math.SG-AP-CA
+12-24-partial): q-bio.PE (population/evolutionary biology) — 35/35 fresh entries read via the
+arXiv API, nothing landmark-shaped, correctly off-axis/quiet this session — a genuine dedicated
+off-axis read.
+DORMANCY PROBES: none run this session (time-budget, consumed by the BSD-387 chase) — the probe
+backlog continues to grow; resume as first priority next session.
+Convergence check: no new ≥3-independent-group cluster found among queue items this session.
+Self-heal: none attempted this session (no `degraded:`-marker-crossing heal owed; `tvly` quota
+exhaustion is a recurring, not newly heal-owed, pattern).
+Source-discovery: no new untracked domain staged this session (all of today's primaries came from
+already-swept sources: arXiv, hexagonmath.org, openai/math, anthropic.com, math.mit.edu/~drew,
+mathhelm.org).
+`capture-leak`: 4 new arXiv ids checked / 4 confirmed captured (2612.39388, 2612.39869, 2612.40299,
+2612.39483 — all queued per TRENDS.md above), 0 leaks. Full-file mechanical `grep -oE` sweep not
+repeated this session (weekly-level check).
+`observation_queue` now 390 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-
+expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): the BSD-387 escalation (also axis-1) plus 3 below-bar queue
+items (Halmos's third problem, Mukai's syzygy conjecture, the MSS conjecture counterexample) —
+FLOOR MET, strongly. Axis 2 (theoretical & mathematical physics): no separate hep-th/gr-qc/math-ph
+item cleared even the below-bar queue threshold today (routine batches) — UNDER FLOOR. Axis 3
+(modern experimental/phenomenological physics): the DMRadio/CAL AI-tooling WATCH item (not a
+physics result) — UNDER FLOOR on a results basis (no physics result routed today), noted for the
+weekly. Axis 4 (quantum foundations & QI): the graph-isomorphism item and cs.CC/cs.DS sweep found
+nothing landmark-shaped on this axis specifically today; the quant-ph full-abstract pass found
+nothing — UNDER FLOOR. Axis 5 (formalized mathematics, WATCH): Sutherland's in-progress Lean
+verification of the BSD-387 bundle is itself a significant axis-5 formalization-verification
+event — FLOOR MET.

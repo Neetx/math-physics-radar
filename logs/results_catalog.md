@@ -2537,3 +2537,48 @@ consistency strength of Feferman's systems for the foundations of category theor
 Three-Torus Counterexample to Gekhtman's Cyclic Geodesic Pursuit Conjecture," "An Alternative Proof
 of Melfi's Conjecture on Practical Numbers." None individually cleared the landmark bar on
 title-triage this session.
+
+## 2026-12-28 (daily) — hexagonmath.org batch (~50 items; title-triage)
+Two items individually queued (see TRENDS.md observation_queue): Shub's entropy conjecture
+finite-smoothness counterexample; six Peres-Schramm-Steif dynamical-percolation-on-trees
+questions answered. Remainder, bundled: "Replicable Prediction with Expert Advice: Regret of
+Order sqrt(T) at Fixed Replicability," "Essential spectral gaps for convex cocompact hyperbolic
+surfaces with 2/5 < δ < 4/7," "Maximum Cuts Are Approximate Strong Equilibria in Weighted
+Max-k-Cut Games," "Randomization Helps Non-Clairvoyant Scheduling with a Predicted Order," "Sharp
+affine-line Furstenberg bounds in all dimensions," "The Aviles–Giga Γ-limit on planar Lipschitz
+domains with free and clamped boundary conditions," "Imitation dynamics: an evolutionarily stable
+strategy need not be globally stable," "A tight Ω(log k / log log k) integrality gap for the
+earthmover and metric relaxations of 0-Extension," "A Sharp Height Threshold for Cubic Imbalance
+in Latin Rectangles," "The trace disagreement spectrum below one quarter on GL_2," "Selective
+Learning with Two Models: The Non-Adaptive Excess Risk Is of Order log log n/log n," "Sharp
+incidence bounds for points and transverse varieties," "Graph Puzzles I.2-preview:
+Berge–Fulkerson covers of cycle permutation graphs," "Prescribing subrank growth under direct
+sums," "Increasing paths in edge-ordered complete graphs can be sublinear," "Meagreness and Local
+Nullity of the Scalar Maass Cuspidal Locus in Marked Hyperbolic Teichmüller Space," "No exact
+balance in Catalan posets," "Relative eigenvalue asymptotics for weighted Laplace Gram matrices,"
+"Coloring P5-free graphs with at most ω² colors," "The half-Ruelle entropy bound on closed Anosov
+manifolds," "A counterexample to single-letter optimality in the two-decoder Heegard–Berger
+problem," "Essential self-adjointness on locally symmetric spaces and eigenvalue multiplicities
+on pseudo-spheres," "Random low-rank matrices can be recovered when most entries are wrong,"
+"Cyclotomic Decomposition of Néron–Severi Representations and Artin L-Functions of Hyperkähler
+Varieties," "Small prime factors and parity at a prescribed sieve level," "Cyclic self-isogenies
+and moment recovery for shifted primes," "Entanglement cost with symmetric side channels,"
+"Recovering filters from finite-index language classes," "Unconditional bases in all closed
+subspaces of a Banach space," "A pairing of rational primitives and the normalized dilation of a
+central trinomial sum," "Sun's Conjecture 23 via quartic transfer and logarithms of torsion
+values," "A Watson boundary and normalized prime dilations for a weighted binomial sum at
+negative sixty-four," "Normalized dilations of seventh powers of central binomial coefficients at
+reciprocal arguments," "Normalized dilations of fourth Franel sums at all prime-power depths,"
+"Sun's Conjecture 74 on trinomial squares and a congruence for translated blocks," "Exact Matching
+on Distance-Hereditary Graphs," "The endpoint multilinear restriction estimate," "Hamiltonian and
+Longest Paths with Prescribed Endpoints in Convex Bipartite and Interval Graphs," "On the growth
+of rectangular partial sums of multiple Fourier series," "Closed-Independent Duality,
+Quotient-Matroid Circuit Filtrations, and Edmonds Intersection Bounds for Representable
+Matroids," "Counting homotopy types by allowing interference," "Infinitely Many Projectively
+Unique Polytopes in Every Dimension at Least Four," "Lattice points in tubes and plane
+restrictions on the three-torus under Vojta's inequality," "A weak-type lower bound for
+rearranged Fourier sums," "Ultraflat polynomials with prescribed coefficient moduli," "Infinite
+quadratic variation of ergodic averages of indicators," "A single logarithm for almost everywhere
+convergence of planar spherical Fourier integrals," "Combinatorial Maps, Rotation Systems, and
+Euler's Formula in Lean 4." None individually cleared the landmark bar on title-triage this
+session.

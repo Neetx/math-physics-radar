@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -5156,7 +5156,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
 ### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
-- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-25
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-28
 - what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
   (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
   mathematical results across every discipline, almost all wholly or primarily AI-generated and
@@ -5213,6 +5213,10 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     coloring, comparison sorting, computability foundations) noted as axis-5 formalization-artifact
     activity (not landmark — formalizing already-known results) and bundled in
     `logs/results_catalog.md`; none promoted to its own trend.
+  - 2026-12-28 — https://hexagonmath.org/rss/all — a ~50-item same-day batch; 2 items individually
+    queued (Shub's entropy conjecture finite-smoothness counterexample; six Peres-Schramm-Steif
+    questions on dynamical percolation on trees answered — see `observation_queue`), remainder
+    bundled in `logs/results_catalog.md`; none promoted to its own trend.
 - notes: 2026-12-21 (daily): today's batch included two headline-dressed arithmetic-geometry
   titles (one literally claiming "GRH," on inspection a restricted Sato-Tate/error-bound result,
   not the Riemann hypothesis) — a reminder that this producer's own titles can overstate scope;
@@ -5612,12 +5616,38 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   multi-group convergence bar), and commentary from the comparison-geometry community
   (Petrunin/Rong/Tuschmann circle).
 
-### OpenAI's claimed proof of the full Birch–Swinnerton-Dyer rank conjecture over ℚ, finiteness of Tate–Shafarevich groups, the Riemann hypothesis for elliptic curves and symmetric powers, and the Tate conjecture for divisors in positive characteristic (family 386, unrefereed)
-- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-19
-- what: axis-1 LANDMARK CLAIM (arithmetic geometry) — the single item this ledger's OpenAI
-  mass-disclosure collection trend has explicitly watched for since 2026-10-07 ("the single
-  biggest story this radar could register"): on 2026-12-19, `github.com/openai/math` added
-  result-family #386, FOUR manuscripts claiming: (1) Theorem 1.1, "For every elliptic curve
+### OpenAI's claimed proof of the STRONG (full) Birch–Swinnerton-Dyer conjecture over every number field, Sato-Tate equidistribution, finiteness of Tate–Shafarevich groups, the Riemann hypothesis for elliptic curves and symmetric powers, and the Tate conjecture for divisors in positive characteristic (families 386/387, unrefereed)
+- stage: seed | confidence: medium | first_seen: 2026-12-21 | last_evidence: 2026-12-27
+- what: axis-1 LANDMARK CLAIM (arithmetic geometry), MAJOR ESCALATION this session —
+  the single item this ledger's OpenAI mass-disclosure collection trend has explicitly watched
+  for since 2026-10-07 ("the single biggest story this radar could register"), now claimed in
+  FULL, not just its rank-equality half: on 2026-12-25, `github.com/openai/math` added
+  result-family #387 (7 manuscripts, incl. 4 "Synthetic arithmetic cohomology" papers), claiming
+  the EXACT BSD leading-coefficient formula — not merely rank equality — for EVERY abelian
+  variety over EVERY number field (`The Birch and Swinnerton-Dyer conjecture for abelian
+  varieties over number fields`), and specifically for every elliptic curve over ℚ (`The strong
+  Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ`): this is the COMPLETE Clay
+  Millennium Prize statement, closing exactly the gap the 2026-12-19 family #386 release (below)
+  left open ("the leading Taylor coefficient itself is left undetermined"). Independent
+  engagement arrived within 2 days: Andrew Sutherland (MIT — the same independent verifier
+  already tracked on this ledger's RH/GRH and abc/Vojta trends) is running his comparator/
+  multi-kernel Lean-verification protocol on an 11-challenge bundle drawn from scope document
+  387, which ALSO includes two further named claims beyond BSD itself — Sato-Tate equidistribution
+  for abelian varieties over number fields, and a partial case of Kato's main conjecture (a
+  cyclotomic zeta-class length formula) — as of this session (2026-12-27 17:27 UTC) 70/88 checks
+  have passed, 2 of 11 challenges fully verified (8/8), the rest at 6/8 with the comparator/
+  paranoid-kernel runs still in progress; Sutherland's own page states explicitly that kernel
+  verification does NOT confirm the Lean statements match the Clay Institute's official problem
+  description, nor adjudicate the mathematics — a formal-consistency check, not a proof review.
+  EXTREME hype-skepticism caution unchanged: wholly AI-generated (an unreleased OpenAI internal
+  model), completely UNREFEREED prose, and even the in-progress Lean verification is explicitly
+  NOT a correctness confirmation. Still, this is the single most significant claim this radar has
+  tracked to date if any part holds — raised confidence low→medium given the live, named,
+  independent verification activity (not mathematical confirmation) now underway, track the
+  vetting OUTCOME.
+  Below (family 386, 2026-12-19) is the original, narrower rank-equality release this family 387
+  escalation supersedes in scope but does not retract — kept as the origin of this thread: on
+  2026-12-19, `github.com/openai/math` added result-family #386, FOUR manuscripts claiming: (1) Theorem 1.1, "For every elliptic curve
   $E/\mathbb{Q}$, $\mathrm{rank}\,E(\mathbb{Q}) = \mathrm{ord}_{s=1}L(E,s)$" — the RANK EQUALITY
   half of the Birch and Swinnerton-Dyer conjecture (1965), ONE OF THE SEVEN CLAY MILLENNIUM PRIZE
   PROBLEMS, for EVERY elliptic curve over $\mathbb{Q}$ (the leading Taylor coefficient itself is
@@ -5681,6 +5711,46 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     same-target convergence this ledger's trend bar watches for. Does NOT independently
     corroborate the ℚ-rank-equality or RH-for-elliptic-curves claims above, only the
     positive-characteristic/Tate-conjecture-for-divisors corner.
+  - 2026-12-25 — https://raw.githubusercontent.com/openai/math/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf
+    — OpenAI, "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields"
+    (family 387): PDF opened and read (abstract + Theorem 1.1) directly via
+    `raw.githubusercontent.com`/`pdftotext` this session. Theorem 1.1 gives the FULL BSD formula
+    $L^{(r)}(A/K,1)/r! = \Omega_K(A)R_K(A)\#Ш(A/K)\prod_v c_v(A) / (\#A(K)_{tors}\#A^\vee(K)_{tors})$
+    for every abelian variety $A$ over every number field $K$ — the exact leading-coefficient
+    formula, using a new "synthetic arithmetic cohomology" volume-comparison technique (companion
+    papers Synthetic arithmetic cohomology I–IV, same-day release, not independently opened this
+    session).
+  - 2026-12-25 — https://raw.githubusercontent.com/openai/math/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf
+    — OpenAI, "The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ"
+    (family 387): PDF opened and read (abstract + Theorem 1.1) directly this session. Theorem 1.1
+    gives the exact BSD leading-coefficient formula for every elliptic curve $E/\mathbb{Q}$ of
+    every rank, also claiming algebraic independence of the values $L(E,m)$, $m\ge2$, over the
+    field of periods.
+  - 2026-12-27 — https://math.mit.edu/~drew/full-bsd — Andrew Sutherland (MIT), "Verification of
+    Lean proofs of the Birch and Swinnerton-Dyer and Sato-Tate conjectures for abelian varieties
+    over number fields": page opened directly this session (last updated 2026-12-27 17:27 UTC).
+    An 11-challenge comparator/multi-kernel bundle drawn from OpenAI's scope document 387 (commit
+    `0364b3e06d1c`), covering BSD itself, Sato-Tate equidistribution for abelian varieties,
+    ℓ-independence of monodromy groups, RH for elliptic curves over ℚ, and a partial case of
+    Kato's main conjecture, among others — 70/88 individual checks passed at fetch time, 2 of 11
+    challenges fully verified (8/8), the remaining 9 at 6/8 with comparator/paranoid-kernel runs
+    still in progress. The page states explicitly that whether the Lean challenge statements
+    match the Clay Institute's official BSD description, or the mathematics itself, "is a
+    separate question, which these checks do not answer" — a kernel/comparator consistency check,
+    not an independent proof review.
+- notes: 2026-12-27 (daily): MAJOR ESCALATION — OpenAI's 2026-12-25 family 387 claims the
+  COMPLETE Birch–Swinnerton-Dyer conjecture (exact leading coefficient, not just rank equality)
+  for every abelian variety over every number field, closing the gap family 386 (2026-12-19) left
+  open; caught this session via the routine AI-watch-lane re-check of `github.com/openai/math`'s
+  `history.md`. Independent engagement found THE SAME SESSION: Andrew Sutherland's in-progress
+  Lean-kernel verification (math.mit.edu/~drew/full-bsd, 2026-12-27) is the first outside
+  engagement with this specific family-387 escalation — raised confidence low→medium on the
+  strength of this live, named verification activity (not a correctness confirmation). Chase as
+  the TOP priority every future session: watch for (a) Sutherland's verification completing (9
+  challenges still running at fetch time), (b) any comparison of the Lean statements against the
+  Clay Institute's official problem description, (c) named mathematician commentary beyond
+  kernel-check mechanics (Wiles, Kato, Bhargava, Skinner, W. Zhang, or the broader
+  arithmetic-geometry community).
 - notes: 2026-12-21 (daily, seed creation): caught via today's routine re-check of
   `github.com/openai/math`'s own `history.md` (the AI-watch-lane sweep this ledger has performed
   every run since Oct 7 specifically to catch this). Split out of the parent "OpenAI's mass
@@ -8897,6 +8967,55 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   mathematics, WATCH) — below bar: formalization of an existing (20-year-old) theorem, not a new
   result; AI-benchmark self-disclosure, unrefereed. Verified via `tvly extract` on `vals.ai/blogs`
   this session.
+- 2026-12-28 — https://arxiv.org/abs/2612.39388 — Catalin Badea, Ryan O'Loughlin, "On the third
+  problem of Halmos: a counterexample with annular spectrum": a negative answer to the "inverse
+  problem" of Paul Halmos's famous "Ten Problems in Hilbert Space" (Bull. AMS, 1970 — 56 years
+  old). Flagged prominently: Halmos's Ten Problems is a celebrated benchmark list in operator
+  theory (comparable in stature within its subfield to Smale's problems, already treated as
+  landmark-adjacent elsewhere on this ledger), but no independent/celebrated-beyond-subfield
+  engagement signal found this session — held below the landmark bar pending that signal (age
+  alone is insufficient per AGENTS.md). Abstract/authors verified via direct arXiv API fetch this
+  session (math.FA category-rotation title-triage).
+- 2026-12-28 — https://arxiv.org/abs/2612.39869 — Federico Caucci, Jinhyung Park, "Counterexamples
+  to Mukai's conjecture on syzygies of algebraic varieties": disproves Mukai's syzygy conjecture
+  (mid-1990s) in every dimension $\ge2$. Below bar (no independent-engagement signal found this
+  session; a technical algebraic-geometry conjecture, fame within subfield only). Abstract/authors
+  verified via direct arXiv API fetch this session (math.AG category-rotation title-triage).
+- 2026-12-28 — https://arxiv.org/abs/2612.40299 — Zhiqiang Xu, Zili Xu, "Counterexamples to a
+  Conjecture of Marcus, Spielman, and Srivastava on Mixed Characteristic Polynomials": disproves a
+  conjecture of the Kadison-Singer-problem solvers (MSS, ~2013) on which scalar families maximize
+  the largest root of a mixed characteristic polynomial. Below bar (conjecture under 15 years old).
+  Abstract/authors verified via direct arXiv API fetch this session (math.FA category-rotation
+  title-triage).
+- 2026-12-28 — https://arxiv.org/abs/2612.39483 — MohammadTaghi Hajiaghayi, Mahdi JafariRaviz,
+  "Deterministic Graph Isomorphism in $n^{o(\log n)}$ Time": improves the authors' own prior
+  $n^{O(\log n)}$ bound; a technical refinement, not a resolution of the open P-vs-GI question and
+  not independent of Babai's 2015 quasipolynomial landmark (already resolved, not reopened). Below
+  bar. Abstract/authors verified via direct arXiv API fetch this session (cs.DS standing-lane
+  title-triage).
+- 2026-12-28 (hexagonmath, BATCH PRODUCERS individual pick) — https://hexagonmath.org/2612.09996v1
+  — "Diffeomorphisms of arbitrary finite smoothness violating Shub's entropy conjecture": claims a
+  $C^r$ counterexample, for every finite $r$, to Michael Shub's 1974 entropy conjecture (already
+  known false for merely-continuous/non-smooth maps since Shub–Williams 1975; this claims the
+  stronger finite-smoothness case). Below bar (hexagonmath unrefereed-preprint caution tier, no
+  outside engagement found this session) but flagged — Shub's conjecture is a named, 50+-year-old
+  landmark question in dynamical systems if the finite-smoothness case is genuinely new. Title/
+  abstract opened via `curl` this session (today's `/rss/all` batch triage).
+- 2026-12-28 (hexagonmath, BATCH PRODUCERS individual pick) — https://hexagonmath.org/2612.09988v1
+  — "Answers to six questions of Peres, Schramm and Steif on dynamical percolation on trees":
+  claims to resolve all six open questions posed by Peres, Schramm and Steif on dynamical
+  percolation. Below bar (subfield-technical, no outside engagement found this session). Title/
+  abstract opened via `curl` this session.
+- 2026-12-28 — DMRadio/CAL (Cal Axion LC) axion dark-matter experiment (Ben Safdi, UC Berkeley;
+  part of the DMRadio collaboration) — WATCH item, AI-tooling not a result: per
+  `anthropic.com/research` ("Will Claude discover dark matter?", posted 2026-12-22, opened directly
+  this session, closing the W52-flagged coverage gap), Claude wrote a finite-element simulation
+  package used to optimize the CAL detector design, roughly halving its projected cost; NO
+  detection/measurement reported (the post's own framing: "Claude won't find dark matter for us").
+  Axis-5 WATCH (AI-assisted experiment engineering, not a physics result) — note the assistance,
+  do not track the AI method; flag DMRadio/CAL as a candidate axis-3 Experiments-block facility
+  (same class as LZ/DUNE) if/when it reports an actual physics result — a CAL-Pathfinder prototype
+  is expected to first run in early 2027.
 
 ## source_rotation
 
@@ -8914,6 +9033,12 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-25 (shelf-added 2026-12-28) — [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ](https://raw.githubusercontent.com/openai/math/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf) —
+  OpenAI's claimed proof of the COMPLETE Birch–Swinnerton-Dyer conjecture (exact leading-coefficient
+  formula, not just rank equality) for every number field — the single most consequential claim
+  this radar tracks, with a live independent Lean-kernel verification by Andrew Sutherland (MIT)
+  already underway (math.mit.edu/~drew/full-bsd, 70/88 checks passed at fetch time) — worth
+  watching this verification complete regardless of outcome.
 - 2026-12-19 (shelf-added 2026-12-24) — [Birkhoff's retrograde orbit conjecture in the planar circular restricted three-body problem](https://arxiv.org/abs/2612.32098) —
   a claimed full proof of George Birkhoff's 1915 conjecture on the three-body problem, a 111-year-old
   question with a real history of partial results from major symplectic geometers (Hofer–Wysocki–
