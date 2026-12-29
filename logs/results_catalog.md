@@ -2582,3 +2582,48 @@ quadratic variation of ergodic averages of indicators," "A single logarithm for 
 convergence of planar spherical Fourier integrals," "Combinatorial Maps, Rotation Systems, and
 Euler's Formula in Lean 4." None individually cleared the landmark bar on title-triage this
 session.
+
+## 2026-12-29 (daily) — hexagonmath.org batch (~49 items; title-triage)
+"First and second moments of fixed-order character L-functions over function fields and the
+rational numbers," "Fluctuations of Poisson grains under self-similar sensing and count score
+selection," "Graph Puzzles V.8-preview: Nowhere-zero 5-flows on signed permutation snarks,"
+"Variation Estimates for Circular Fourier Sums on Two-Dimensional Flat Tori," "Nonadaptive
+permutation recovery by subset-image queries," "Adaptive loop counts and persistence in a
+heavy-tailed age-dependent Poisson graph," "On Subgaussian and Sidon Orthonormal Systems,"
+"Discrete restriction below six and spectral windows on quaternary ellipsoids," "Ten annular heat
+traces determine genus-two SU(2) holonomy and a common gain," "Edmonds' Matroid Intersection
+Theorem, Exchange Graphs, and Min-Max Duality in Lean 4," "The span of singular matrices in real
+matrix spaces," "Localised one-dimensional interior or boundary controls for the incompressible
+Navier-Stokes system," "Property (SI) for Jiang-Su stabilized reduced group C*-algebras,"
+"Identifying a sheared layer lattice from anonymous doublets with one faulty station," "Vizing's
+Edge-Coloring Theorem, Kempe Chain Swaps, and Fans in Lean 4," "Cubic Blue Phases Beat Every
+One-Dimensional Pattern in Strongly Chiral Liquid Crystals at Certain Temperatures," "Near-quadratic
+counterexamples and equality thresholds in graph supersaturation," "Interpolation costs and product
+Carleson measures in the polydisc," "0/1 Knapsack in Lean 4," "Prawitz Normalization and the
+Subformula Property for Intuitionistic Propositional Natural Deduction in Lean 4," "A strict bound
+on Θ in the new derived model under covering," "Free arrangements with isomorphic complements and
+equal Tutte polynomials," "A two-sheet congruence for truncated periods and the moments of central
+binomial cubes at 16 and 256," "Borel version of Martin conjecture," "Machine-Checked Fenwick
+Trees, Monoid Segment Trees, and Lazy Propagation in Lean 4," "Prime-power congruences for weighted
+Delannoy and Apéry sums," "Reciprocal moments and third digits of binomial periods at CM
+parameters," "Tarski's Undefinability of Truth, the Diagonal Lemma, and Gödel's First
+Incompleteness Theorem in Lean 4," "The Hungarian Algorithm (Kuhn-Munkres) and Strong Duality for
+Minimum-Weight Perfect Bipartite Matching in Lean 4," "Conjugate tangents at the equianharmonic
+point and binomial moments at discriminants -3 and -27," "Hadwiger's (1957) Illumination Conjecture
+Holds for Polytopes Where No Direction Illuminates Three Vertices," "Two-digit transfer of binomial
+moments at discriminant -8," "Proof of Bulín's conjecture on polymorphisms of finite oriented
+trees," "System F (Polymorphic Lambda Calculus) in Lean 4," "Supersingular reciprocity and
+reciprocal moments of central binomial cubes," "The Zarankiewicz problem and regular completion at
+side q²+q+2," "Computation Tree Logic (CTL), Fixed-Point Equivalences, and Explicit Model Checking
+in Lean 4," "Difference matrices of every index over large finite groups," "Two-level sieving and
+weight-preserving reduction for odd distinct coverings," "Viterbo's Inequality Survives for the
+Ekeland-Hofer-Zehnder Capacity of Every Stretched or Skewed Cube," "Deligne's Wild Lefschetz Problem
+and a Sharp Degree Bound," "A 4/3-rounding for the half-integral 2-edge-connected spanning subgraph
+problem," "Maximizing level counts for Coulomb Riesz means near exponent one," "The complexity of
+data skipping without balance constraints," "The Four-Slope Katz-Tao Sum-Difference Exponent,"
+"Quadratic logarithms in the geometric sector of the four-state Potts model," "Predicting a spin
+glass from noisy couplings," "Disorder bounded below rounds the high layering transitions of
+two-dimensional SOS wetting," "Strict upper bounds for the asymptotic rank of odd cycle tensors."
+One item individually queued ("A Negative Answer to the Generalized Andrews-Curtis Conjecture,"
+Sayed Barez — see TRENDS.md observation_queue). None of the above cleared the landmark bar on
+title-triage this session.

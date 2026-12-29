@@ -7686,3 +7686,105 @@ nothing landmark-shaped on this axis specifically today; the quant-ph full-abstr
 nothing — UNDER FLOOR. Axis 5 (formalized mathematics, WATCH): Sutherland's in-progress Lean
 verification of the BSD-387 bundle is itself a significant axis-5 formalization-verification
 event — FLOOR MET.
+
+2026-12-29 (daily): Shallow-clone check ran first (`git rev-parse --is-shallow-repository` →
+true); `git fetch --unshallow` run before any orphan check, confirmed not-shallow after. Two
+branches appeared in the unshallow fetch (`claude/modest-bohr-9415kc`, `claude/peaceful-faraday-
+n2ehd0`) — both confirmed ancestors of `main` via `git merge-base --is-ancestor`, no orphaned
+`radar:` commits found. Previous 7 days' commits (daily 12-21 through 12-28, weekly W51/W52) all
+have matching reports with `Axes:` blocks; 12-19/12-20/12-26/12-27 are expected weekend `skipDays`
+gaps. `tvly` quota-exhausted again this session ("exceeds your plan's set usage limit") — fell back
+to direct `curl`/`WebFetch`/`WebSearch`/arXiv API per AGENTS.md throughout.
+Primary-feed sweep (radar-source-sweep): arXiv category-rotation this session covered math.AC,
+math.RA, math.KT, math.GT, math.DG (continuing the bounded-cycle lap begun 12-23/12-28; remaining
+this lap: math.AT, math.SG, math.AP, math.CV, math.CA) via the `export.arxiv.org` API (title-
+triage, 60 results), plus the baseline set math.NT/CO/PR/RT/DS/LO/OA/OC (title-triage, 80 results
+across 2 calls split to dodge per-request rate-limiting — `export.arxiv.org` enforced unusually
+aggressive per-request cooldowns today, 15-45s between successful calls, worse than prior
+sessions' "5-20s" norm). Physics-priority standing set hep-th, hep-ph, gr-qc, hep-ex, hep-lat,
+math-ph, cond-mat.str-el, cond-mat.supr-con, astro-ph.CO, astro-ph.HE all opened (title-triage via
+the API); Amendment-U standing lane cs.CC/cs.DS opened (title-triage, 40 results) — surfaced a
+below-bar Maximum-Independent-Set-on-even-hole-free-graphs polynomial-time result, queued.
+quant-ph given the Amendment-J full-abstract-leaning pass (title+partial-abstract, 40 results) —
+no landmark found. hexagonmath.org `/rss/all` (today's ~49-item batch) opened via `curl` — 1 item
+individually queued (a disproof of the generalized Andrews-Curtis conjecture), remainder bundled in
+`logs/results_catalog.md`. openai/math `history.md` changelog (via `raw.githubusercontent.com`) —
+still family 387 (Dec 25), no new family. openai.com/research — no math/TCS disclosure. Andrew
+Sutherland's BSD-387 verification page (math.mit.edu/~drew/full-bsd) — UNCHANGED since the last
+report's 2026-12-27 17:27 UTC snapshot (still 70/88, 2/11 fully verified) — checked, no update.
+AI-watch lane checked EARLY per the W52 recommendation: anthropic.com/research opened via
+`WebFetch` first in the lane — newest post still the already-tracked 12-23 "golden library" item,
+confirming no new coverage gap this week. axiommath.ai/research/blog, icarm.io/feed, vals.ai/blogs,
+mathhelm.org/feed.atom (healthy via `curl` today, no WebFetch 403 this session) all opened — no new
+on-axis catch beyond items already tracked (the AxiomMath "50-year tangle"/stable-Adams and
+"Collatz: The Long Way Home" posts both confirmed already-captured on existing trends/queue items
+via direct content checks). CERN Courier, Fermilab, Simons Foundation, IceCube (`category/news/
+feed/`), DESI, LZ, SciPost (API — no Anubis block today, healthy), PRL/PRX, Quantum journal all
+opened via `curl`/`WebFetch` — all routine, nothing on-axis beyond already-tracked items. Nature
+Physics/Communications feeds returned empty-title/503 again — explained this session (not just a
+recurring access-method failure): Hacker News front page named "Springer Nature websites offline
+for days after cyberattack" as a live top story, a genuine site-side outage, not a tool/UA issue —
+noted for next session's heal log. INSPIRE-HEP hep-th most-recent surfaced a genuine new on-axis
+catch: Shigemi Ohta's independent technical-scrutiny paper on the Yang-Mills formal specification's
+finite-mass condition (arXiv:2612.40437, Dec 24) — appended as evidence to the existing Yang-Mills
+trend (evidence-cap rotation applied, dropping 2 lower-value entries to stay at the 10-item cap).
+Community pulse (radar-pulse): Hacker News front page (Algolia API) opened — nothing math/physics
+landmark-shaped; explains the Nature-family outage (see above). Terence Tao, Gil Kalai, Peter Woit,
+Gowers, John Baez blogs all opened via `curl`. Woit's "The Shepherds Release the Flock" (Nov 25)
+and Tao's "A motivated explanation of the negative solution to the invariant subspace problem"
+(Dec 15) both confirmed already-captured. Gil Kalai's Dec 25 "Updates: December 9-23" round-up post
+opened directly and read in full via `WebFetch` — a dense multi-item digest; cross-checked against
+TRENDS.md and found the Ultimate-L-conjecture-failure item (Poveda) and the Erdős-Szekeres-
+polynomial-factor item ALREADY captured by the 12-28 daily's own arXiv sweep (reassuring — the
+radar's own category-rotation sweep had already independently found these). Of the remainder, 6
+items independently verified and queued this session via direct arXiv API fetches (Tverberg
+partitions, Erdős matching conjecture for large n, 4-AP-free density, critical percolation one-arm
+polynomial decay, three-body-problem PSPACE-hardness, plus the Maximum-Independent-Set item found
+independently via the day's own cs.CC/cs.DS sweep); 2 further items opened directly via `WebFetch`
+on their own GitHub repos (Scott Armstrong's AI-agent FPP-fluctuation/KPZ-exponent claim — EXTREME
+significance, flagged prominently and added to study_shelf; Roger Hu's Laver-tables reflection-
+principle manuscript); a handful more (Kaiyi Zhang's discrete-log claim, Claude's polytope-diameter
+bound, the poset 1/3-2/3 roadmap, the log-rank bound, the sphere-packing claim, a cascade-conjecture
+counterexample) left UNVERIFIED this session (time-budget) and queued as a single flagged cluster
+for next session's direct chase, per capture discipline (named, not left in report prose only).
+MathOverflow, Physics SE, Mathstodon not independently re-checked this session (time-budget).
+Reddit (r/math, r/mathematics, r/Physics, r/cosmology, r/ParticlePhysics, r/AskPhysics): standing
+domain-wide block, not re-escalated.
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` `releases.atom` via
+`WebFetch` — both routine, no new release beyond what's already tracked (lean4 v4.38.0-rc2 Dec 19;
+Rocq 9.3.1 Dec 15). `github.com/yang-mills-group` opened via `WebFetch` — all repos last updated
+Nov 25, no new activity. `github.com/google-research/google-research` `cogentic_research_papers/
+README.md` opened via `raw.githubusercontent.com` — still the Dec 2 Cohen-Lenstra batch, no new
+batch. `github.com/openai`, `github.com/anthropics` (the formal-proof repo org) not independently
+re-checked this session.
+Exploration slot (radar-explore, OFF-AXIS rotation, following q-bio.PE 12-28): nlin.SI (integrable
+systems) — 33 fresh entries read via the `arxiv.org/list/nlin.SI/recent` HTML-listing fallback
+(the API was unusually persistently rate-limited today), nothing landmark-shaped, correctly
+off-axis/quiet this session — a genuine dedicated off-axis read.
+DORMANCY PROBES: none run this session (time-budget, consumed by the Kalai-round-up chase and the
+Yang-Mills Ohta capture) — the probe backlog continues to grow; resume as first priority next
+session.
+Convergence check: no new ≥3-independent-group cluster found among queue items this session.
+Self-heal: none attempted this session (no `degraded:`-marker-crossing heal owed; `tvly`
+quota-exhaustion and the Nature-family cyberattack outage are both explained, not newly
+heal-owed).
+Source-discovery: 1 new untracked domain staged this session — github.com/scottnarmstrong (a
+second, distinct repo under an already-partially-known author; see SOURCES.md → Discovered-source
+candidates).
+`capture-leak`: 8 new arXiv ids checked / 8 confirmed captured (2612.40437, 2612.42143, 2612.43370,
+2612.22686, 2612.23446, 2612.27199, 2612.24674, 2612.22767 — all routed to evidence/queue per
+TRENDS.md above), plus 2 GitHub-repo primaries (scottnarmstrong/FPP-fluctuations,
+Rogerhu12/math-preprints) and 1 hexagonmath id (2612.10896) also routed, 0 leaks. Full-file
+mechanical `grep -oE` sweep not repeated this session (weekly-level check, per 12-28 precedent).
+`observation_queue` now ~401 items (soft cap ~40, deliberate long-standing over-cap, domain-cadence-
+expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): the Andrews-Curtis-generalized disproof, Even-Hole-Free MIS,
+Aharoni-Berger-almost-all, Tverberg partitions, Erdős matching conjecture, 4-AP-free density,
+critical percolation, plus the Laver-tables manuscript — FLOOR MET, strongly. Axis 2 (theoretical &
+mathematical physics): the Ohta Yang-Mills finite-mass-condition evidence append — FLOOR MET.
+Axis 3 (modern experimental/phenomenological physics): no new physics result cleared even the
+below-bar queue threshold today (routine DESI/LZ/CERN Courier/Fermilab/IceCube batches, all
+already-tracked ground) — UNDER FLOOR. Axis 4 (quantum foundations & QI): the three-body-problem
+PSPACE-hardness result and the Even-Hole-Free MIS complexity result both axis-4-adjacent — FLOOR
+MET. Axis 5 (formalized mathematics, WATCH): Scott Armstrong's AI-agent FPP-fluctuation Lean checks
+and Roger Hu's Laver-tables manuscript are axis-5 formalization-artifact activity — FLOOR MET.

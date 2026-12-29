@@ -836,6 +836,16 @@ per-trend basis). Cleared from this staging list.
   `tvly search` snippet (not yet independently opened as a full page). HELD below the ≥2-sighting
   bar (1 sighting, re-checked this weekly against the week's reports, no recurrence); no feed
   checked yet.
+- github.com/scottnarmstrong (Scott Armstrong, NYU Courant probabilist) — 1 — "Fluctuations and
+  curvature in planar first-passage percolation" (+ companion papers), an AI-agent-produced claim
+  on the FPP/KPZ fluctuation-exponent problem, repo `FPP-fluctuations` — first seen 2026-12-29 —
+  found via Gil Kalai's blog round-up while chasing December leads; a working mathematician's own
+  self-publication/Lean-verification repo, same off-arXiv-disclosure-lane pattern as
+  cims.nyu.edu/alpo.ge, but AI-agent-attributed content under a named human researcher's account
+  (distinct from the already-tracked `github.com/scottnarmstrong/yang-mills-informalization`
+  independent-write-up repo under the same author — same person, a second distinct repo/project).
+  VERIFIED LIVE this session via `WebFetch` (README/claims opened in full). HELD below the
+  ≥2-sighting bar (1 sighting); access via direct `WebFetch`, no feed.
 
 ## Social & community channels (Phase 2 — INTAKE ONLY, never evidence)
 

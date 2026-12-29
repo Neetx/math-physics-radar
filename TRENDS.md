@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -2968,7 +2968,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     immediately on the next capture.
 
 ### OpenAI's claimed proof of Yang–Mills existence and a QCD/Standard-Model completion
-- stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-12-09
+- stage: seed | confidence: medium | first_seen: 2026-10-27 | last_evidence: 2026-12-24
 - what: axis-2/3 EXTRAORDINARY-CLAIM, the single highest-magnitude item this ledger has ever logged
   if confirmed: Yang–Mills existence and mass gap is one of the seven Clay Millennium Prize Problems
   (claymath.org). OpenAI's Oct 26 publication, "Working with academic communities to build
@@ -2995,26 +2995,6 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     — OpenAI's own publication page (direct `curl`/`WebFetch` 403; opened via `tvly extract` this
     session, corroborated by a `tvly search` snippet quoting the Sept 9/Sept 18/Oct 16 dates
     verbatim). Confirms the claim, the dates, and the Gross-led review panel.
-  - 2026-10-26/27 — https://www.math.columbia.edu/~woit/wordpress (post "Secret Unified Physics
-    Slop," found via its RSS feed, `?p=15948`) — Peter Woit's critical same-day commentary: raises
-    the mass-gap-scope ambiguity and the no-public-manuscript point above, and separately notes an
-    UNRELATED, publicly-posted independent effort by Levent Alpöge (already on this ledger via the
-    Hopf-problem/S⁶ trend) and Ethan Sussman toward rigorous Yang–Mills (a ~1000-page 3D manuscript,
-    plus a claimed-but-unchecked 4D existence argument "tens of thousands of pages" long) — not
-    independently opened this session (no URL given in the extracted text); flagged for next
-    session to locate and assess. Woit's post opened directly via `tvly extract` (feed URL) this
-    session, not via WebFetch (the direct `curl`/`WebFetch` on this domain intermittently returns
-    HTTP 000 — see `logs/strategy_notes.md`).
-  - 2026-10-27 — https://www.scientificamerican.com/article/dueling-proofs-from-openai-and-anthropic-astound-scientists/
-    and https://www.scientificamerican.com/article/openai-just-scooped-human-researchers-on-a-million-dollar-quantum-math-problem
-    — Joseph Howlett, two Scientific American pieces (both opened directly via `WebFetch` this
-    session): Roland Bauerschmidt (NYU) on Tadeusz Balaban's decades-old Yang–Mills papers —
-    "there's no one who understands these papers and can tell whether they're correct or not";
-    confirms (via Ethan Sussman) the Alpöge–Sussman independent from-scratch effort is real,
-    ongoing, and that OpenAI's announcement "appears to have beaten them to it"; Michael R. Douglas
-    (Harvard, review-panel member) calls the claim "a major advance" and "just the start"; Tristan
-    Buckmaster (already tracked elsewhere on this ledger) disputes OpenAI's claimed month-long
-    verification timeline, saying Lean verification "takes, at most, a couple of days."
   - 2026-11-09/10 (document; opened 2026-11-16) — https://github.com/yang-mills-group/YM/blob/main/docs/assessment-1.pdf
     — the shepherding committee's own "Validation of the OpenAI Yang–Mills construction"
     (companion to their Nov 10 release), downloaded via `raw.githubusercontent.com` and read
@@ -3114,6 +3094,24 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     construction solves the full Millennium problem, consistent with the committee's own assessment
     — independent, more measured expert engagement with the CORE pure-YM weak-existence result,
     complementing (not contradicting) Woit's harsher read of the QCD/SM-completion add-ons.
+  - 2026-12-24 — https://arxiv.org/abs/2612.40437 — Shigemi Ohta, "Boundary-value clauses,
+    integrability conventions, and the finite-mass condition in a formal statement of
+    four-dimensional Yang-Mills theory": independent technical scrutiny of the Lean 4 specification
+    (not the construction itself) behind the Nov 2026 existence submission — studies whether the
+    mass-gap half's "finite mass" requirement is actually forced by the specification's
+    analytic-continuation clauses, reducing it to a boundary-value uniqueness property (BU) for
+    holomorphic functions. Proves BU HOLDS for one field insertion but FAILS for two or more,
+    tracing the failure to a standard formal-mathematics convention (the integral of a
+    non-integrable function is defined as zero). A solo-author finding of a genuine gap in the
+    formal specification's own mass-gap-adjacent machinery — independent engagement/scrutiny
+    signal, not itself a correctness verdict on the submitted construction. Abstract + authors
+    verified via the arXiv API this session (hep-th most-recent sweep via INSPIRE-HEP).
+- notes: 2026-12-29 (daily): evidence-cap rotation — DROPPED the 2026-10-26/27 Woit "Secret Unified
+  Physics Slop" post (its unique content, the first mention of the Alpöge–Sussman effort, is fully
+  superseded by the concrete repository link tracked below) and the 2026-10-27 Scientific American
+  "dueling proofs" piece (its named-expert quotes are corroborated/extended by the later 11-11/12
+  Scientific American and 12-09 Quanta entries) to make room while adding the Ohta finite-mass-
+  condition scrutiny paper, keeping the cap at 10. last_evidence advances 2026-12-09 → 2026-12-24.
 - notes: DROPPED 2026-11-16 (evidence-cap rotation, oldest/least-central): the committee's
   2026-11-03 governance document (RULES AND PROCEDURES PDF) — process/conflict-of-interest detail,
   superseded now the substantive Nov 9-10 release it anticipated has landed (see evidence above).
@@ -5156,7 +5154,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
 ### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
-- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-28
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-29
 - what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
   (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
   mathematical results across every discipline, almost all wholly or primarily AI-generated and
@@ -5217,6 +5215,9 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     queued (Shub's entropy conjecture finite-smoothness counterexample; six Peres-Schramm-Steif
     questions on dynamical percolation on trees answered — see `observation_queue`), remainder
     bundled in `logs/results_catalog.md`; none promoted to its own trend.
+  - 2026-12-29 — https://hexagonmath.org/rss/all — a ~49-item same-day batch; 1 item individually
+    queued (a disproof of the generalized Andrews-Curtis conjecture — see `observation_queue`),
+    remainder bundled in `logs/results_catalog.md`; none promoted to its own trend.
 - notes: 2026-12-21 (daily): today's batch included two headline-dressed arithmetic-geometry
   titles (one literally claiming "GRH," on inspection a restricted Sato-Tate/error-bound result,
   not the Riemann hypothesis) — a reminder that this producer's own titles can overstate scope;
@@ -9016,6 +9017,108 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   do not track the AI method; flag DMRadio/CAL as a candidate axis-3 Experiments-block facility
   (same class as LZ/DUNE) if/when it reports an actual physics result — a CAL-Pathfinder prototype
   is expected to first run in early 2027.
+- 2026-12-29 (hexagonmath, BATCH PRODUCERS individual pick) — Sayed Barez, "A Negative Answer to
+  the Generalized Andrews-Curtis Conjecture" — https://hexagonmath.org/2612.10896 — constructs,
+  for each $r\geq1$ and $n\geq\max\{2,r\}$, a finitely presented perfect group of weight $r$ with
+  infinitely many Andrews-Curtis classes of normally generating $n$-tuples, refuting the
+  GENERALIZED Andrews-Curtis conjecture of Borovik, Lubotzky and Myasnikov. Axis 1 (group theory).
+  Below the landmark bar: this is a variant/generalization posed by three named mathematicians
+  (not independently dated this session, but evidently more recent than the original 1965
+  Andrews-Curtis conjecture itself, which REMAINS open and is unaffected by this result); no
+  outside engagement found this session; hexagonmath unrefereed-preprint caution tier. Title/
+  abstract opened via `curl` this session (today's `/rss/all` batch triage).
+- 2026-12-29 — Duc A. Hoang, "Maximum Independent Set in Even-Hole-Free Graphs in Polynomial Time"
+  — https://arxiv.org/abs/2612.42143 — resolves the long-open complexity status of Maximum
+  Independent Set on even-hole-free graphs (previously only a quasipolynomial-time algorithm was
+  known) with a genuine polynomial-time algorithm. Axis 4 (algorithmic graph theory/complexity).
+  Below the landmark bar for now: a strong algorithmic result on a long-studied open problem, but
+  fame/age beyond its own subfield and independent engagement not established this session —
+  flag for a dormancy-probe-style fame/engagement check next session. Abstract + author verified
+  via the arXiv API this session (cs.CC/cs.DS standing-lane title-triage, Amendment U).
+- 2026-12-29 — Aryeh Lev Zabokritskiy, "Rainbow matchings in random families, resolving the
+  Aharoni-Berger conjecture for almost all families" — https://arxiv.org/abs/2612.43370 — proves
+  that, for a uniformly random family of $n$ perfect matchings on disjoint $2n$-vertex sets, a
+  rainbow matching of the FULL size $n$ (not just the conjectured $n-1$) exists with probability
+  $1-e^{-cn^2}$, even after adversarial perturbation. Axis 1 (combinatorics). Below the landmark
+  bar: an almost-all/probabilistic result, not a resolution of the (still-open, worst-case)
+  Aharoni-Berger conjecture itself. Abstract + author verified via the arXiv API this session
+  (math.NT/CO/PR/RT baseline title-triage).
+- 2026-12-29 — Scott Armstrong, Ahmed Bou-Rabee et al. (AxiomProver-assisted AI-agent session,
+  Dec 12-13 2026), "Fluctuations and curvature in planar first-passage percolation" (+ companion
+  growth-model and directed-landscape papers) — https://github.com/scottnarmstrong/FPP-fluctuations
+  — EXTREME-significance claim by its own content: a $|z|^{1/3}$ two-sided bound on both the
+  standard deviation and the mean-error of first-passage time $T(0,z)$ on $\mathbb{Z}^2$ (i.e. the
+  KPZ-predicted $2/3$ variance exponent) for i.i.d. "useful" edge weights with a finite exponential
+  moment, plus a $C^2$ limit-shape with positive Hölder curvature and a directed-landscape scaling
+  limit. If correct this would resolve one of the most famous open problems in probability theory
+  (the FPP/KPZ fluctuation-exponent conjecture, open since the 1960s-70s). EXTREME caution,
+  compounding red flags beyond the usual unrefereed tier: explicitly an AI-agent output from a
+  single 2-day session, "proposed proofs written by an AI research agent," "No part of this work
+  has been refereed by human mathematicians" per the repo's own disclosure; the Lean checks verify
+  only that the code compiles and matches frozen statement anchors, NOT that the Lean statements
+  match the 117-page planar paper's actual mathematical content; zero independent engagement found
+  this session; no arXiv posting located. Found via Gil Kalai's blog round-up (intake only);
+  GitHub repo opened directly via `WebFetch` this session. Candidate new self-publication source
+  (see SOURCES.md → Discovered-source candidates).
+- 2026-12-29 (unverified — via Gil Kalai's "Updates: December 9-23, 2026" blog round-up,
+  https://gilkalai.wordpress.com/2026/12/25/updates-december-9-december-23-2026/, opened directly
+  this session; individual primaries below NOT independently opened this session, flagged for next
+  session's chase) — a cluster of claimed advances named in the round-up not yet captured on this
+  ledger: Kaiyi Zhang, a subexponential discrete-logarithm algorithm on elliptic curves over
+  $\mathbb{F}_q$ (axis 1, cryptography/number theory — check against the already-tracked "Google
+  Cogentic unconditional classical factoring/discrete-log" trend for overlap); a Claude-produced
+  improvement to the polytope-graph-diameter upper bound, $\Delta(d,n)\le n^{O(\sqrt{\log d})}$
+  (axis 1 — check against the already-tracked "OpenAI's claimed disproof of the polynomial Hirsch
+  conjecture" trend); Chan's roadmap + Heilman's manuscript claims on the $1/3$-$2/3$ conjecture
+  for posets width $\le5$/$\ge30$ (axis 1 — check against the already-tracked "Advances in poset
+  linear-extension theory" trend); Song and Zhang, an $O(r^{1/3}\log^7(2r))$ bound on deterministic
+  communication complexity for the log-rank conjecture (axis 4); Qiyuan Gu, a lattice
+  sphere-packing density claim $n^{3-o(1)}\cdot2^{-n}$ in high dimensions (axis 1); a reader-claimed
+  (not the post author's) counterexample to Kalai's 1974 full cascade conjecture, with Lean
+  verification, at github.com/wispiANt/lean-proofs. None of these independently verified this
+  session — flagged prominently for next session rather than left in report prose only (capture
+  discipline).
+- 2026-12-29 — Roger Hu, "PA ⊢ LT: Reflection-Principle Equivalences for Laver Tables under
+  n-Huge Cardinals" (Dec 13-14 2026 manuscript, AI-generated) —
+  https://github.com/Rogerhu12/math-preprints/tree/main/laver-tables — claims, for the assertion
+  LT that least periods of Laver tables are unbounded, a provable equivalence between "PA ⊢ LT" and
+  arithmetic reflection statements for ZF/ZFC plus a weak-amenability axiom, and separately for
+  ZFC plus an $n$-huge-cardinal axiom scheme — NOT a simple "natural ZFC-independent statement"
+  (correcting the looser framing this was found under in a community round-up). Axis 1 (set
+  theory/logic). Below bar: AI-generated, unrefereed, "awaits independent expert review" per its
+  own README, niche technical scope. GitHub repo opened directly via `WebFetch` this session.
+- 2026-12-29 — Yu Feng, "Polynomial decay of the one-arm probability for critical percolation in
+  dimensions three and higher" — https://arxiv.org/abs/2612.24674 — proves a polynomial decay rate
+  for the one-arm probability of critical bond percolation on $\mathbb{Z}^d$ for $3\le d\le10$
+  (previously known only for $d=2$ and $d\ge11$); builds on Benjamini-Kalai-Schramm. Axis 1
+  (probability). Below bar: closes a specific technical gap in a well-studied problem, not a named
+  conjecture's full resolution. Found via Gil Kalai's blog round-up (intake only); abstract +
+  author independently verified via the arXiv API this session.
+- 2026-12-29 — Ilan Doron-Arad, Elchanan Mossel, "The Three-Body Problem is Computationally Hard"
+  — https://arxiv.org/abs/2612.22767 — proves PSPACE-hardness for predicting future positions in
+  the Newtonian three-body problem. Axis 2/4 (physics-complexity interface). Below bar: a notable
+  new complexity result, not a named-conjecture resolution; no independent engagement found this
+  session. Found via Gil Kalai's blog round-up (intake only); abstract + authors independently
+  verified via the arXiv API this session.
+- 2026-12-29 — Aleksey Lopez, Pablo Soberón, "Asymptotically sharp bounds for the number of
+  Tverberg partitions" — https://arxiv.org/abs/2612.22686 — proves a lower bound $((r-1)!)^d\cdot
+  e^{-Cdr}$ on the number of Tverberg partitions (Sierksma's conjecture asks for the sharp
+  $((r-1)!)^d$, which remains open). Axis 1 (combinatorial geometry). Below bar: asymptotic
+  progress, not the exact conjecture. Found via Gil Kalai's blog round-up (intake only); abstract
+  + authors independently verified via the arXiv API this session.
+- 2026-12-29 — Elizaveta Iarovikova et al. (8 authors), "The Erdős matching conjecture for large
+  $n$" — https://arxiv.org/abs/2612.23446 — proves the 1965 Erdős matching conjecture for all
+  uniformities/matching-number parameters once $n$ is sufficiently large. Axis 1 (extremal
+  combinatorics). Below bar: a "for large $n$" case, not the conjecture for all $n$; a famous,
+  long-studied conjecture, so flagged for a fame/engagement recheck once any commentary appears.
+  Found via Gil Kalai's blog round-up (intake only); abstract + authors independently verified via
+  the arXiv API this session.
+- 2026-12-29 — Thomas Karam, "A rank on order-4 tensors and exponentially small density for
+  subsets of $\mathbb{Z}_4^n$ without 4-term progressions" — https://arxiv.org/abs/2612.27199 —
+  proves $|A|\le 3e^{-n/200}\cdot4^n$ for 4-AP-free subsets of $\mathbb{Z}_4^n$, addressing Problem
+  P4 of the Pach-Palincza list. Axis 1 (additive combinatorics). Below bar: a specific quantitative
+  bound, not a named landmark conjecture. Found via Gil Kalai's blog round-up (intake only);
+  abstract + author independently verified via the arXiv API this session.
 
 ## source_rotation
 
@@ -9033,6 +9136,13 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-12/13 (shelf-added 2026-12-29) — [Fluctuations and curvature in planar first-passage percolation](https://github.com/scottnarmstrong/FPP-fluctuations) —
+  an AI-agent-produced claim, under NYU probabilist Scott Armstrong's name, of the $|z|^{1/3}$
+  fluctuation exponent (the KPZ-predicted $2/3$ variance scaling) for first-passage percolation —
+  one of probability theory's most famous open problems, unresolved since the 1960s-70s — worth
+  knowing regardless of outcome: zero human refereeing per the repo's own disclosure, and the Lean
+  checks verify only code-compiles-and-matches-anchors, not that the formal statements match the
+  117-page paper's actual mathematical content.
 - 2026-12-25 (shelf-added 2026-12-28) — [The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ](https://raw.githubusercontent.com/openai/math/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf) —
   OpenAI's claimed proof of the COMPLETE Birch–Swinnerton-Dyer conjecture (exact leading-coefficient
   formula, not just rank equality) for every number field — the single most consequential claim
