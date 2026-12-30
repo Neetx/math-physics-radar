@@ -7788,3 +7788,124 @@ already-tracked ground) — UNDER FLOOR. Axis 4 (quantum foundations & QI): the 
 PSPACE-hardness result and the Even-Hole-Free MIS complexity result both axis-4-adjacent — FLOOR
 MET. Axis 5 (formalized mathematics, WATCH): Scott Armstrong's AI-agent FPP-fluctuation Lean checks
 and Roger Hu's Laver-tables manuscript are axis-5 formalization-artifact activity — FLOOR MET.
+
+2026-12-30 (daily): Shallow-clone check ran first (`git rev-parse --is-shallow-repository` →
+true); `git fetch --unshallow` run before any orphan check, confirmed not-shallow after. No
+orphaned `radar:` commits found (current branch exactly matches `origin/main`, 0/0 diff). Previous
+7 days' commits (daily 12-24 through 12-29, W52 weekly on 12-26) all have matching reports with
+`Axes:` blocks; 12-27 (Sunday) is the expected weekend `skipDays` gap. `tvly` remains
+quota-exhausted ("exceeds your plan's set usage limit") — fell back to direct `curl`/arXiv
+listing-page HTML/`WebFetch`/`WebSearch` per AGENTS.md throughout.
+Primary-feed sweep (radar-source-sweep): `export.arxiv.org` enforced aggressive rate-limiting this
+session ("Rate exceeded." on repeated calls even after 40-50s backoff) — worked around by using
+the `arxiv.org/list/<cat>/recent` HTML listing pages for the bulk title-triage pass (all categories
+below) and direct `arxiv.org/abs/<id>` pages for individual abstract reads (both unaffected by the
+export-API limiting); logging this substitution per AGENTS.md's self-healing guidance for next
+session. arXiv category-rotation this session covered math.AT, math.SG, math.AP, math.CV, math.CA
+(completing the bounded-cycle lap begun 12-23; the lap now restarts at math.NT next session) via
+listing pages, plus the baseline set math.NT/CO/PR/RT/DS/LO/OA/OC (listing pages); physics-priority
+standing set hep-th, hep-ph, gr-qc, hep-ex, hep-lat, math-ph, cond-mat.str-el, cond-mat.supr-con,
+astro-ph.CO, astro-ph.HE, quant-ph all opened (listing pages); Amendment-U standing lane cs.CC/cs.DS
+opened (listing pages, corrected a per-entry id/title misalignment bug found mid-sweep — see
+below). Off-axis exploration slot: physics.hist-ph (genuinely off-axis, quiet — 5 fresh entries,
+none landmark-shaped, logged per the convention even on a null result).
+PROCESS NOTE: an early id/title-extraction script mismatched arXiv ids to titles for one category
+(cs.CC) by parsing the listing page's `<dt>`/`<dd>` id and title lists as two separate global
+sequences instead of per-entry — caught and fixed before any wrong id was cited as evidence (3
+candidate titles turned out, on correct re-extraction, to belong to different papers entirely);
+no incorrect citation reached TRENDS.md. Worth flagging for a future session: parse per-entry
+`<dt>...</dt><dd>...</dd>` pairs together, never two separate global regex passes, when scraping
+the arXiv listing-page HTML.
+MAJOR CATCH (AI-watch lane): Andrew Sutherland's BSD-387 verification page
+(math.mit.edu/~drew/full-bsd/) now shows ALL 88 of 88 checks PASSED across all eleven comparator
+challenges (up from 70/88, 2/11 fully verified, at the 12-27 snapshot) — the nine remaining
+challenges needed two memory-related patches from the authors, not correctness fixes. Appended as
+evidence to "OpenAI's claimed proof of the STRONG (full) Birch–Swinnerton-Dyer conjecture..." and,
+combined with an independent-method confirmation of special cases found the same session
+(hexagonmath 2612.11984, via $p$-adic Hodge theory rather than OpenAI's synthetic-arithmetic-
+cohomology machinery), raised that trend's confidence medium→high. `WebSearch` confirmed no named
+mathematician beyond Sutherland has yet commented, and that Clay's own rules require 2 years'
+survival plus general acceptance before any prize consideration.
+MAJOR CATCH (community pulse → capture): chased yesterday's flagged Kalai-round-up cluster item —
+located and opened directly both Swee Hong Chan's "A finite roadmap to the 1/3–2/3 conjecture"
+(hexagonmath 2612.01981v2, human-authored) and Steven Heilman's AI-generated completion manuscript
+(hexagonmath 2612.02085v1) — appended as major evidence to the "Advances in poset linear-extension
+theory" trend (the 58-year-old 1/3-2/3 conjecture now CLAIMED fully resolved, held at EXTREME
+caution given Chan's own "we claim no credit" disclaimer on the two load-bearing finite-width
+computations). Closes that item from yesterday's unverified cluster note.
+New seed trends split from the OpenAI mass-disclosure collection (same precedent as quasi-RH/
+Propeller/Harary-Hill): Talagrand's conjecture (result family #175, independent exposition found
+via math.CO title-triage) and the coarse Novikov conjecture counterexample (result family #307,
+independent exposition found via math.OA title-triage) — both OpenAI primaries confirmed against
+`github.com/openai/math`'s own `CONTENTS.md` before splitting out. New standalone seed trend:
+Thomas' Conjecture (1991, model theory) refuted in its finite-relational-language form
+(arXiv:2612.46848, math.LO) — age/fame and the non-relational-signature caveat on the 2016
+Bodor-Cameron-Szabó counterexample confirmed via `WebSearch` before seeding.
+Below-bar catches from the arXiv/hexagonmath sweep, all queued: Hadwiger's illumination conjecture
+for three-antipodal-set polytopes; Goss's RH for genus-≤2 curves over F_2; a further Zilber-Pink/
+André-Oort-for-Drinfeld-modules special case; a further Claude-zeta-zeros-simplicity increment
+(>67.388%); Sadofschi Costa's relative-Andrews-Curtis-conjecture counterexample; a corrected
+strong-spectral-gap-conjecture proof (Bader-Sauer); Ruberman-Saveliev's new proof technique for the
+already-resolved triangulation conjecture; a Massey-Vanishing-Conjecture counterexample; the
+Lewis-Reiner-Stanton conjectures; the Nerves-of-Steel Conjecture; a conditional Lebesgue-measure
+version of Martin's conjecture; a Nash-equilibria-in-anonymous-games complexity threshold result;
+a DSSYK/'t Hooft-model duality proof; and (EXTREME caution, not seeded) Weicun Zhang's
+self-published, 5-year/62-version Riemann Hypothesis claim via MathHelm — author's other work is
+in control theory, not number theory, a classic crank-pattern profile; categorically distinct from
+the already-tracked Alpöge/Claude RH-GRH trend.
+AI-watch lane: anthropic.com/research opened directly via `WebFetch` — no new math/physics post
+beyond items already tracked (confirmed the W52 coverage-gap heal held: new items this week are a
+Rust-migration post and an economic-index report, neither on-axis). axiommath.ai/research/blog
+opened via `WebFetch` (JS-rendered shell via direct `curl`) — surfaced two new "Formally Verifying
+OpenSSL" posts (Dec 2026): judged OUT OF SCOPE (applied-cryptography software verification, not a
+math theorem resolution) and not queued, logged here so a future session doesn't re-chase it as a
+gap. openai/math `history.md` — still family 387 (Dec 25), no new family. icarm.io/rss.xml (the
+`/feed/` path 404s; `/rss.xml` works) — newest item still the Dec 17 hiring post, nothing new.
+mathhelm.org/feed.atom — opened, surfaced the Weicun Zhang RH cluster above (queued, not seeded)
+plus the already-captured poset-1/3-2/3 lead.
+Community pulse (radar-pulse): Terence Tao, Gil Kalai, Peter Woit, John Carlos Baez blogs all
+opened via `curl`. Tao's two new posts (both AI-governance guest posts, no new math/physics
+primary) and Woit's two new posts (podcast/book commentary, no primary) read and judged
+intake-only, not evidence. Baez's 5-part "Post-Millennium Problem" series (Dec 21-29) is
+speculative commentary proposing NEW candidate open problems, not a result — logged for context,
+not queued. Hacker News front page not independently re-checked this session (time-budget,
+consumed by the BSD/poset chases). MathOverflow, Physics SE, Mathstodon, Reddit: standing patterns
+unchanged.
+Repo watch (radar-repo-watch): `github.com/leanprover/lean4` and other external-org GitHub paths
+hit this session's repo-scoped proxy restriction ("sessions are bound to their configured
+repositories") on the releases.atom endpoint specifically — `raw.githubusercontent.com` content
+fetches (used for openai/math) are unaffected by this restriction and worked normally. Not
+independently re-checked this session for lean4/rocq releases or the yang-mills-group/Cogentic
+repos as a result — same standing proxy-scoping limitation noted in many prior sessions, not a new
+finding.
+DORMANCY PROBES: resumed as first priority per the standing backlog flag. Probed "Advances in
+poset linear-extension theory" (63 days quiet by last_evidence at session start) — NOT empty: the
+Chan/Heilman 1/3-2/3 catch above resolves this probe with a major capture, not silence; trend
+stays `seed` (not moved to dormant). No further probes run this session (time-budget).
+Convergence check: the Zilber-Pink-adjacent queue cluster now holds 4 distinct special-case claims
+across 3 sources (Tangli Ge/hexagonmath algebraic tori; a strong-Zilber-Pink-for-VMHS hexagonmath
+claim; today's Drinfeld-modules special case; a Papas arXiv curve-case claim from 2026-11-29) —
+flagged for the weekly to assess whether this now clears the ≥3-independent-group convergence bar
+for a DIRECTION trend (each is a genuinely distinct special case, not yet cross-checked for
+author overlap this session).
+Self-heal: `export.arxiv.org`'s aggressive rate-limiting today worked around via the listing-page/
+abs-page fallback (see above) — not logged `degraded:` since a working substitute was found and
+used throughout, consistent with prior sessions' treatment of this same recurring pattern.
+Source-discovery: none newly staged this session (all sources used were already tracked).
+`capture-leak`: every primary named this session (arXiv ids, hexagonmath ids, GitHub/mathhelm
+URLs) was routed directly to evidence or `observation_queue` as it was found, per the daily-level
+capture-discipline practice; 0 leaks. Full-file mechanical `grep -oE` id-sweep not run this session
+(treated as a weekly-level check per the 12-28/12-29 precedent).
+`observation_queue` now ~415+ items (soft cap ~40, deliberate long-standing over-cap, domain-
+cadence-expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): the Talagrand-conjecture split, the coarse-Novikov-
+conjecture split, Thomas' Conjecture, the 1/3-2/3-conjecture major update, and the Hadwiger/Goss/
+Zilber-Pink/Andrews-Curtis/Massey-Vanishing/Lewis-Reiner-Stanton/Nerves-of-Steel/Martin-conjecture
+queue items — FLOOR MET, strongly. Axis 2 (theoretical & mathematical physics): the DSSYK/'t Hooft
+duality queue item — FLOOR MET (thin). Axis 3 (modern experimental/phenomenological physics): no
+new physics result cleared even the below-bar queue threshold today (routine DESI/LZ/CERN
+Courier/Fermilab/IceCube/astro-ph batches, all already-tracked ground) — UNDER FLOOR. Axis 4
+(quantum foundations & QI): the Nash-equilibria-in-anonymous-games complexity result is
+axis-4-adjacent — FLOOR MET (thin). Axis 5 (formalized mathematics, WATCH): the BSD-387 full Lean
+verification completion and the Heilman AI-generated 1/3-2/3 completion are both axis-5
+formalization-artifact activity — FLOOR MET.

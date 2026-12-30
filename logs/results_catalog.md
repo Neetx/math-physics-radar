@@ -2627,3 +2627,49 @@ two-dimensional SOS wetting," "Strict upper bounds for the asymptotic rank of od
 One item individually queued ("A Negative Answer to the Generalized Andrews-Curtis Conjecture,"
 Sayed Barez — see TRENDS.md observation_queue). None of the above cleared the landmark bar on
 title-triage this session.
+
+## hexagonmath.org — 2026-12-30 batch
+
+~50-item same-day batch (hexagon ids ≈2612.11963–2612.12022). Five items individually triaged this
+session (see TRENDS.md): one routed as additional evidence to the OpenAI BSD/Tate seed trend
+(2612.11984, Tate conjecture for cyclic covers + BSD over function fields — independent p-adic
+Hodge-theory confirmation of special cases), three queued to `observation_queue` (Hadwiger's
+illumination conjecture for three-antipodal-set polytopes, 2612.12002; Goss's Riemann hypothesis
+for genus-≤2 curves over F_2, 2612.11988; a further Zilber–Pink/André–Oort-for-Drinfeld-modules
+special case, 2612.11983), and one cross-referenced into the standing Claude-zeta-zeros-simplicity
+queue note (a new >67.388% record, 2612.12014). The remainder, none clearing the landmark bar on
+title-triage: "The Deterministic Communication Complexity of Edge versus Independent Set," "Metal
+Fins Minimize a Melting Slab's Latent-Heat Resistance Only If They Conduct Over Twice as Well as
+the Melting Material," "A Moderate Threshold for Positive Metric Entropy of the Standard Map,"
+"Symmetric powers of virtual surfaces and Kapranov zeta functions," "Local unitary cancellation for
+three parties and failure for four," "Divisibility and additive functionals on commutative
+semigroups," "Additive torsion of every order in the Grothendieck ring of varieties in positive
+characteristic," "Covering, Separation, and Membership at All Positive Integer Levels Over a Group
+Basis," "Periodicity of tilings and spectra on the real line," "No Deeply Submerged Porous Baffle
+Can Overdamp Sloshing Waves, Whatever Its Resistance," "Exact Guarantees for Online Maximin Shares
+with Binary Types," "Definable families of slopes and centralizers of Abel time changes," "Uniform
+Decidability of All Integer Levels of the Dot-Depth and Straubing–Thérien Hierarchies," "Uniform
+open image for Drinfeld modules of higher rank," "When five squares decide a packing," "The cost of
+winning balanced districts," "A sharp Brascamp–Lieb inequality for Hilbert series," "Recognizing
+split graphs of mim-width 1 is NP-complete," "Powers and oscillations in Quet's recurrence,"
+"Formal periods of t-motives: a Kontsevich–Zagier theorem in positive characteristic,"
+"Exponential-algebraic closedness implies quasiminimality for the Carlitz exponential," "The
+Carderi–Thom group is reflexively trivial," "Height bounds for surfaces with ample cotangent bundle
+over function fields of positive characteristic," "Frobenius Compactness and Exponential
+Closedness for the Carlitz Exponential," "The Drinfeld analogue of Nesterenko's theorem, and height
+bounds of Lang and Lehmer type," "The p-adic Lang–Rohrlich question at supersingular denominators,"
+"The square-root window for colouring sparse random graphs," "The Optimal Coefficient in the
+Characteristic-p Vojta Inequality for Curves," "Periods of t-motives and Drinfeld modules at the
+infinite and the finite places," "Uniform open image for rank-two Drinfeld modules," "Induced
+configurations of PG(3,3) in a projective plane of order twelve," "A half-size threshold for real
+zeros of rank-two matroid Ehrhart numerators," "Peaks and valleys in Hilbert functions of almost
+complete intersections," "Uniform Lipschitz universality without linear copies of $c_0$," "A sharp
+lower bound for spin models on locally tree-like regular bipartite graphs," "A Log-Free
+Multiplicity Estimate for Drinfeld Quasi-Modular Forms," "Unforced 2D Flows Can Start Bounded and
+Speed Up Without Limit: Navier–Stokes over Time, Euler Instantly," "Two families of triple covering
+numbers from PG(3,q)," "Lefschetz criteria and Hilbert functions for binomial Macaulay dual
+generators," "Sign matrices with Gram error below $16n$ are within two entries of a Hadamard
+matrix," "Sharp volume uniformization for complete Kähler manifolds with nonnegative Ricci
+curvature," "A one-fifth density bound for odd bipartite Möbius ladders," "The Lipschitz diameter
+of the isomorphism class of a Banach space," "Maxima of the argument of zeta on short intervals,"
+"A sharp directed $L^1$ Poincaré inequality on the cube."

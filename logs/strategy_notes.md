@@ -2753,3 +2753,31 @@ coding) this week. No redirection needed.
   H-dibaryon, group isomorphism, Yates's Problem, BCHM Lean formalization, de Sitter M-theory, the
   cobordism-hypothesis/golden-library trend) are overwhelmingly new sub-themes, not evidence piling
   onto pre-existing trends.
+
+- 2026-12-30 (daily) — AXIS FLOOR escalation: axis 3 (modern experimental/phenomenological
+  physics) is UNDER FLOOR for a 2ND CONSECUTIVE daily (12-29, 12-30), crossing this ledger's own
+  precedent threshold for explicit weekly attention (same pattern previously flagged for axes 2,
+  4, and 5 at various points in December). Both days' DESI/LZ/CERN-Courier/Fermilab/IceCube/
+  astro-ph batches were genuinely routine (no new detection, data release, or anomaly cleared even
+  the below-bar queue threshold) — not an obvious coverage gap, but worth W1-2027 checking whether
+  this reflects genuine holiday-period quiet on the experimental side or a triage-priority
+  crowding-out by the week's heavy AI-watch-lane/arXiv-landmark volume (BSD-387, the poset
+  1/3-2/3 claim, two new OpenAI-split trends, Thomas' Conjecture all competed for this session's
+  time-budget).
+- 2026-12-30 (daily) — PROCESS NOTE, tooling: `export.arxiv.org`'s API enforced unusually
+  aggressive rate-limiting this session (a literal "Rate exceeded." response body, not a timeout,
+  persisting even after 40-50s backoff between calls) — worked around by using
+  `arxiv.org/list/<cat>/recent` HTML listing pages for the bulk title-triage pass and direct
+  `arxiv.org/abs/<id>` pages for individual abstract reads, both unaffected. Recommend
+  `radar-source-heal` record this substitution in SOURCES.md's arXiv entry: when the API
+  `search_query` endpoint returns "Rate exceeded." (as opposed to a timeout or a 429), the listing-
+  page/abs-page fallback is immediately available with no backoff needed, rather than retrying the
+  API repeatedly.
+- 2026-12-30 (daily) — PROCESS NOTE: a same-session scraping bug was caught before it reached the
+  ledger — a Python extraction script parsed arXiv listing-page ids and titles as two separate
+  global lists rather than per-entry `<dt>/<dd>` pairs, which silently misaligned them for one
+  category (cs.CC) before three candidate titles were re-checked and found to belong to different
+  papers entirely. No incorrect citation reached TRENDS.md, but flagging the failure MODE (not a
+  site/tool failure, an extraction-logic bug) so a future session's own ad-hoc scraping code
+  parses matched `<dt>...</dt>\s*<dd>...</dd>` pairs together, never two independent global regex
+  passes over the same listing page.
