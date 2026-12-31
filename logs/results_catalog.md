@@ -2673,3 +2673,48 @@ matrix," "Sharp volume uniformization for complete Kähler manifolds with nonneg
 curvature," "A one-fifth density bound for odd bipartite Möbius ladders," "The Lipschitz diameter
 of the isomorphism class of a Banach space," "Maxima of the argument of zeta on short intervals,"
 "A sharp directed $L^1$ Poincaré inequality on the cube."
+
+## 2026-12-31 (daily) — hexagonmath.org batch (~50 items; title-triage)
+Two items individually triaged this session (see TRENDS.md → BATCH PRODUCERS collection trend
+evidence and `observation_queue`): "A Counterexample to Mather's Differentiability Conjecture and
+Irrational Corners of Stable Norms" (2612.12956, wholly AI-generated, unchecked by any human) and
+"New methods for the Tate and Birch–Swinnerton-Dyer conjectures over function fields" (2612.11994,
+partial/conditional progress, noted as relevant to the tracked OpenAI BSD/Tate seed trend). The
+remainder, none clearing the landmark bar on title-triage: "Cohen–Lenstra moments and
+non-universality for Taelman class modules," "The Halperin–Carlsson conjecture for
+$(\mathbb{Z}/p)^3$ and $T^4$," "An improved Stewart–Tijdeman bound and order statistics for abc
+triples," "The Kim–Sarnak exponent $7/64$ is never attained for $GL(2)$ over $\mathbb{Q}$," "Ball
+quotients and abc inequalities for points on the line," "A Visibility Calculus for Polygons,"
+"Large first eigenspaces on Fibonacci congruence covers," "Every Ideal Crystal Has a Kohn–Sham
+Potential," "Joint Recovery from Modular Fixed-Point Counts on Finite Covers," "One Random Pairing
+Meets Every Volume Bound at Once When No Direction Illuminates Three of Eight Boundary Points,"
+"The uniform chart law is optimal at every place," "A Galois Classification of Minimum Auxiliary
+Counts in Horn Proofs," "Brascamp–Lieb constant one on a discrete group is decided by its abelian
+subgroups," "Parity-Dependent Scattering and the Collapse of Giant Read Periods in
+Lorentz-Covariant Event Ants," "Linear rank inequalities are undecidable over all fields
+simultaneously," "Sharp Stability at Degenerate Equality Cases," "When the Kernel Deficit Equals
+Twice the Hull Deficit: Equality Cases and Sharp Stability," "Harper's theorem at every rank for
+root lattices," "Harper's theorem and tensor rigidity for Hermitian lattices," "Treewidth
+thresholds for graphic tests of matroid representability," "Recovering trees from leaf marginals
+of uniform independent sets," "Symmetric powers of Latin square matroids and the classification
+of infinite chains," "Exact Saturation Threshold for Scalar Increments in the Three-Dimensional
+Kraichnan Model," "Sharp Thresholds for Recovering Implications from Fixed-Point Data," "Critical
+multipliers for the central limit theorem under logarithmic $\rho$-mixing," "Symmetric squares
+without tensor squares and amalgamation in rank three," "The waist of the sphere via convex
+separation," "The Ingleton Region under Independent Repetition," "Cyclic operators and cyclotomic
+invariant-subspace polynomials over finite fields," "An Analytic Giant-Period Theorem for
+Lorentz-Covariant Event Ants," "Balanced sums of products of four almost primes," "A pentagonal
+correction to the quadratic bound for shared prices," "Effective weak Malle and Manin bounds via
+arithmetic tensor geometry," "Asymptotic Ramanujan on the split special orthogonal group in five
+variables," "The optimal homogeneous Wielandt injectivity exponent $D^2-D+1$ and its extremizers,"
+"Rational models of connected monodromy groups and the parity of multiplicity," "Word invariants
+for the complex group of type G2," "The Harary–Kainen–Schwenk conjecture on the crossing number of
+toroidal grids," "The Terminal Highway of Langton's Ant on Hyperbolic Square Tilings: A Uniform
+Computer-Assisted Theorem," "Products of Triangles Satisfy Hadwiger's (1957) Illumination Bound in
+Volume Form for Every Set of Points," "Localization and delocalization of interacting
+quasiperiodic particles," "Depth-Bounded Converse Theorems Fail up to Rank $n-2$," "Finitely many
+formal singularity types on Betti schemes," "Triality, adjoint lifting, and Ramanujan bounds for
+$\mathrm{GL}_3$," "Tight tripod decompositions near uniform mass on six sites," "Negative type for
+integrated obstacle potentials on finite networks," "Banach-valued strong laws under sublinear
+expectations: critical exponents and endpoint geometry," "Two scales of selection in mechanical
+Hamilton–Jacobi equations."

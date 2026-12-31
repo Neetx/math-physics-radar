@@ -7909,3 +7909,110 @@ Courier/Fermilab/IceCube/astro-ph batches, all already-tracked ground) — UNDER
 axis-4-adjacent — FLOOR MET (thin). Axis 5 (formalized mathematics, WATCH): the BSD-387 full Lean
 verification completion and the Heilman AI-generated 1/3-2/3 completion are both axis-5
 formalization-artifact activity — FLOOR MET.
+
+2026-12-31 (daily): Shallow-clone check ran first (`git rev-parse --is-shallow-repository` →
+true); `git fetch --unshallow` run before any orphan check, confirmed not-shallow after. No
+orphaned `radar:` commits found (the two stray `claude/modest-bohr-9415kc` and
+`claude/peaceful-faraday-n2ehd0` branches are both confirmed ancestors of `origin/main` via
+`git merge-base --is-ancestor`, already merged). Previous 7 days' commits (daily 12-24 through
+12-30, W52 weekly on 12-26) all have matching reports with `Axes:` blocks; 12-27 (Sunday) is the
+expected weekend `skipDays` gap. `tvly` remains quota-exhausted ("exceeds your plan's set usage
+limit") — fell back to direct `curl`/arXiv listing-page HTML/`WebFetch`/`WebSearch` throughout.
+AXIS FLOOR PRIORITY: axis 3 (modern experimental/phenomenological physics) was under floor 2
+consecutive dailies (12-29, 12-30) — given first priority this session per the daily routine's own
+rule (start triage with the fewest-routed axis).
+Primary-feed sweep (radar-source-sweep): Experiments block — CERN Courier RSS opened (still the
+same stale Nov-13 batch as several prior sessions, a known standing pattern, not re-flagged
+`degraded:`); Fermilab RSS, IceCube `/category/news/feed/` RSS, Simons Foundation RSS, DESI
+homepage, LZ publications page all opened, all routine/already-tracked. CERN home `/feed/` still
+404s (standing, downgraded to monthly re-test per the W45 decision, not re-flagged). **LIGO monthly
+re-test (due ~2026-12-21, now overdue) SUCCEEDED this session**: `WebFetch` on `ligo.org/news`
+returned a clean, CURRENT listing (no 403, no stale content) — surfaced GWTC-6.0 (2026-12-15,
+arXiv:2612.23563), the final O4 catalog release, 100 new events including the first GW-only
+Hubble-constant measurement beating GW170817's precision — a major axis-3 catch, queued + added to
+`study_shelf`. Also surfaced, via the IceCube feed, a null-result sub-TeV-neutrino/sub-threshold-GW
+coincidence search (arXiv:2611.41349, 2026-12-09) — queued.
+arXiv category-rotation: full-abstract-equivalent (title+abstract-informative-title) Amendment J
+pass on hep-ex (50 fresh entries read in full — all technical/methodology/phenomenology, nothing
+landmark-shaped) given the axis-3 floor priority. Title-triage: hep-ph, gr-qc, cond-mat.str-el,
+cond-mat.supr-con, astro-ph.CO, astro-ph.HE, hep-lat, math-ph, quant-ph (all physics-priority
+standing set) plus Amendment-U standing lane cs.CC/cs.DS, plus baseline math.NT/CO/PR/RT/DS/LO/
+OA/OC, plus rotation picks math.AG/math.AC (closing the known math.AG/AC coverage-gap class) — all
+opened via `arxiv.org/list/<cat>/recent` (export.arxiv.org API again returned "Rate exceeded." on
+a retry, same substitution as 12-30). Catches: a Batchelor-Li paper on 3D-Ising integrability
+(2612.48504, appended as vetting-relevant evidence to the tracked exact-3D-Ising-solution trend);
+Stanley's P-partition conjecture proof (2612.49002, queued); Rouse's generalized-Lehmer-conjecture
+disproof (2612.48513, queued); a Jacobian-conjecture degree-104/107 equivalence increment
+(2612.42914, queued, cross-referenced to the standing cluster); "The Magic Hierarchy Collapses"
+(2612.47533, queued, axis-4-adjacent); "Refuting the Strong SetIntersection Conjecture"
+(2612.48857, queued). Off-axis exploration slot: math.NA (genuinely off-axis, quiet — 50 fresh
+entries, all numerical-methods/applied-math, none landmark-shaped, logged per convention even on a
+null result); nlin.SI also checked but found to overlap axis 2 (integrable systems) rather than be
+genuinely off-axis, logged for the record (surfaced the Batchelor-Li Ising paper above via this
+check).
+AI-watch lane: anthropic.com/research opened directly via `WebFetch` — newest items (Dec 23
+cobordism/golden-library, Dec 22 "Will Claude discover dark matter?") both already tracked, nothing
+new since. hexagonmath.org/rss/all opened — a ~50-item same-day batch; 2 items individually
+triaged (Mather's differentiability conjecture counterexample, 2612.12956; Tate/BSD-over-function-
+fields partial progress, 2612.11994 — both queued, see TRENDS.md), remainder bundled in
+`logs/results_catalog.md`; BATCH PRODUCERS collection trend evidence rotated (oldest 10-24 line
+dropped, cap stays at 10). openai/math `history.md` — still family 387 (Dec 25), no new family.
+icarm.io/rss.xml — newest item still the Dec 17 hiring post, nothing new. axiommath.ai/research/blog
+opened — surfaced "A 50-Year Tangle in Topology Is Resolved" (Nitu Kitchloo's human-authored
+resolution of the 63-year-old stable Adams conjecture, Lean-certified by AxiomProver); CORRECTION
+caught before commit: this is ALREADY a tracked seed trend (`### Resolution of the (p-local) stable
+Adams conjecture...`, created 2026-12-16, same two URLs, same facts) — this session's find is a
+pure RE-DISCOVERY via a different path (axiommath.ai/research/blog listing vs. the 12-16 daily's
+AI-watch-lane AxiomMath-blog sweep that first caught it), not new information; NO new trend created,
+no new evidence appended (NOTE DISCIPLINE: nothing changed on that trend today). mathhelm.org/feed.atom opened — both new RH-related threads already
+captured (12-21 daily), no new item. physicsandprompts.com opened — all 4 posts are AI-governance/
+process commentary, no new physics result named, not queued.
+Community pulse (radar-pulse): Terence Tao, Gil Kalai, Peter Woit blogs opened via `curl`. Tao's
+posts since 12-29 (Frankenstein/AI-governance, "AI and the Infinite Beach of Mathematics," a SAIR
+"Lean kernel challenge" benchmark-competition report) all checked — the Lean kernel challenge is an
+algorithm-speedup benchmark (out of scope per the AI-method-exclusion rule, not queued), the
+invariant-subspace-problem post already captured. Woit's new post ("The Case for Human
+Mathematics," Dec 27) names no new primary (a Scholze podcast + a reader comment) — BUT that reader
+comment links an anonymous GitHub repo (`github.com/constantterm/gln`) claiming Lean proofs of
+Langlands reciprocity for GL_n, the grand Riemann hypothesis, RH+automorphy for motives, and
+Fontaine-Mazur for abelian varieties. Chased per the hard rule (intake comment → open the actual
+primary): the repo itself was opened directly, and `Challenge.lean` was fetched via
+`raw.githubusercontent.com` and found riddled with `sorry` placeholders and axiomatized
+Langlands-program hypotheses — i.e. NOT a complete proof on direct inspection, despite 2.6k stars.
+Queued at EXTREME caution, not seeded. Hacker News front page checked — one math/TCS item (an
+older, recirculating BB(3,3)/Bigfoot busy-beaver record from March 2025, not a new December 2026
+result) — not queued (not new). MathOverflow, Physics SE, Mathstodon, Reddit: standing patterns
+unchanged.
+Repo watch (radar-repo-watch): `leanprover/lean4` releases.atom (v4.38.0-rc2, 2026-12-19) and
+`rocq-prover/rocq` releases.atom (V9.3.1, 2026-12-15) both opened via `WebFetch` — routine
+toolchain versioning, not queued. `anthropics`/`openai`/`google-research`/`yang-mills-group` repos
+not independently re-checked this session beyond the `openai/math history.md` changelog above
+(time-budget, consumed by the axis-3 priority chase and the Adams-conjecture/gln-repo finds).
+DORMANCY PROBES: none run this session (time-budget; the Ising-trend evidence append above was a
+title-triage catch, not a dedicated probe).
+Convergence check: no new ≥3-independent-group cluster found this session beyond the
+already-flagged Zilber-Pink cluster (unchanged, still weekly-pending).
+Self-heal: LIGO's monthly re-test succeeded (see above) — update SOURCES.md entry accordingly (done
+this session). `export.arxiv.org` rate-limiting substitution logged per the standing 12-30 pattern,
+not re-flagged `degraded:`.
+Source-discovery: none newly staged this session — Kitchloo's personal JHU page and the
+`constantterm/gln` repo are both one-off, claim-specific pages (same precedent as Sutherland's
+GRH-verification page), not staged as recurring sources.
+`capture-leak`: every primary named this session (arXiv ids, hexagonmath ids, GitHub/JHU/AxiomMath
+URLs) was routed directly to evidence/queue/study_shelf as it was found; 0 leaks in today's own
+additions. Full-file mechanical `grep -oE` id-sweep across ALL history again deferred to the
+weekly (4th consecutive daily deferring this — 12-28, 12-29, 12-30, 12-31 — flag for the next
+weekly to actually run it rather than deferring a 5th time).
+`observation_queue` now ~424 items (soft cap ~40, deliberate long-standing over-cap,
+domain-cadence-expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): Stanley's P-partition proof, Rouse-Lehmer disproof, the
+Jacobian-conjecture increment, the Mather's-conjecture counterexample, the Tate/BSD-function-fields
+partial progress, the SetIntersection refutation, the gln-repo EXTREME-caution claim — FLOOR MET,
+strongly. Axis 2 (theoretical & mathematical physics): the Batchelor-Li 3D-Ising-integrability
+vetting evidence — FLOOR MET (thin). Axis 3 (modern experimental/phenomenological physics):
+GWTC-6.0 (major catch, study-shelf-worthy) + the IceCube null-result coincidence search — FLOOR
+MET, strongly (closing the 2-consecutive-daily under-floor flag from 12-29/12-30). Axis 4 (quantum
+foundations & QI): "The Magic Hierarchy Collapses" is axis-4-adjacent — FLOOR MET (thin). Axis 5
+(formalized mathematics, WATCH): no new axis-5 formalization catch today beyond the already-tracked
+stable-Adams-conjecture trend (re-found, not new) — UNDER FLOOR this session, flagged for the next
+run to prioritize.

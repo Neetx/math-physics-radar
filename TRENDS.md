@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -5185,7 +5185,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   entanglement was not previously tracked on this ledger either — checked, no existing trend).
 
 ### hexagonmath.org's sustained AI-generated mathematics disclosure stream (BATCH PRODUCERS collection)
-- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-30
+- stage: seed | confidence: low | first_seen: 2026-10-24 | last_evidence: 2026-12-31
 - what: axis-5 AI-WATCH-LANE BATCH PRODUCER (AGENTS.md/daily.md → BATCH PRODUCERS): hexagonmath.org
   (Hexagon Mathematics Foundation) publishes a sustained ~45-50-item/day batch of claimed
   mathematical results across every discipline, almost all wholly or primarily AI-generated and
@@ -5209,9 +5209,6 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   self-disclosure, and at least two internally-DISPUTED items already logged in the catalog (a
   cubic-grid-conjecture refutation, a partial Grünbaum-2010-conjecture refutation).
 - evidence:
-  - 2026-10-24 — https://hexagonmath.org/rss/all — Hexagon Mathematics Foundation's own full RSS
-    feed, opened the session this source was promoted to the swept registry (W43); per-category
-    feeds at `hexagonmath.org/rss/<cat>`.
   - 2026-12-02 — https://hexagonmath.org/rss/all — a ~50-item same-day batch (hexagon ids
     ≈2612.00136–2612.00181), bundled in `logs/results_catalog.md`; includes two same-day
     per-submitter clusters (Kadlec, 6 papers; Long, 5 papers).
@@ -5261,6 +5258,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     "finite roadmap to the 1/3–2/3 conjecture" and Heilman's AI-generated completion), appended as
     major evidence to the "Advances in poset linear-extension theory" trend above — a backfill
     catch via community pulse, not today's fresh batch.
+  - 2026-12-31 — https://hexagonmath.org/rss/all — a 50-item same-day batch; 2 items individually
+    queued (a Mather's time-periodic differentiability conjecture counterexample, 2612.12956,
+    AI-generated/unchecked by any human; new methods toward the Tate and BSD conjectures over
+    function fields, 2612.11994, partial/conditional progress noted as relevant to the tracked
+    OpenAI BSD/Tate trend — see `observation_queue`); remainder bundled in `logs/results_catalog.md`.
 - notes: 2026-12-21 (daily): today's batch included two headline-dressed arithmetic-geometry
   titles (one literally claiming "GRH," on inspection a restricted Sato-Tate/error-bound result,
   not the Riemann hypothesis) — a reminder that this producer's own titles can overstate scope;
@@ -5985,7 +5987,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   Bangert, Rademacher, or the broader symplectic/Morse-theory circle).
 
 ### An exact solution to the three-dimensional Ising model (unrefereed preprint — claim, EXTREME caution)
-- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-18
+- stage: seed | confidence: low | first_seen: 2026-12-21 | last_evidence: 2026-12-30
 - what: axis-2/3 LANDMARK CLAIM (mathematical/statistical physics): claims an exact closed-form
   solution for the dimensionless pressure (free energy) of the three-dimensional Ising model with
   ferromagnetic nearest-neighbour interactions on the simple cubic lattice, valid at all positive
@@ -6008,6 +6010,14 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     exact solution to the three-dimensional Ising model: the arithmetic construction." Abstract +
     authors verified via direct arXiv API fetch this session (hep-lat title-triage, physics-
     priority standing sweep).
+  - 2026-12-30 — https://arxiv.org/abs/2612.48504 — Murray T. Batchelor, Yuguan Li, "Is the
+    three-dimensional Ising model integrable?": independent community engagement — proves the
+    maximum number of spins in a non-scalar conserved-charge term grows at least logarithmically
+    with layer period, restricting regular Yang-Baxter and tetrahedron constructions for the
+    nearest-neighbour simple-cubic model. Does not address the claim directly but is the first
+    independent technical response found on this trend, probing the integrability structure the
+    claim would require. Abstract + authors verified via direct arXiv fetch this session (nlin.SI/
+    math-ph title-triage).
 - notes: 2026-12-21 (daily, seed creation): caught via today's hep-lat title-triage. Clears the
   domain-cadence landmark bar decisively on fame/age grounds (this is a first-of-kind resolution
   of arguably the most celebrated open exact-solvability problem in classical statistical
@@ -6016,6 +6026,11 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   mechanics/mathematical-physics community reaction (this would likely draw rapid, prominent
   commentary if the result is genuine, given the problem's fame — the ABSENCE of any reaction yet
   is itself unremarkable at 2-3 days' age but should be watched closely).
+  - 2026-12-31 (daily): first independent technical engagement found (Batchelor-Li, evidence
+    above) — restricts but does not refute the claim's integrability picture; still zero direct
+    commentary on the original paper itself. last_evidence 2026-12-18 → 2026-12-30. Stage/
+    confidence unchanged (`seed`/`low`) — one adjacent technical paper is not yet a vetting
+    outcome.
 
 ### A frontier de Sitter model in M-theory, and companion chiral-lattice-gauge-theory work (OpenAI's new "GPT-Ada"/"Voyager" disclosure program)
 - stage: seed | confidence: low | first_seen: 2026-12-22 | last_evidence: 2026-12-21
@@ -6282,6 +6297,100 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-15 (v1) — LIGO-Virgo-KAGRA Collaboration, "GWTC-6.0: Observations Up to the End of the
+  Fourth LIGO-Virgo-KAGRA Observing Run" — https://arxiv.org/abs/2612.23563 — the third and final
+  part of the O4 catalog: 100 new compact-binary events (cumulative total ~490 since 2015).
+  Highlights: GW250207 (SNR 68.9, second-loudest signal on record); GW250813/GW250818 (negative
+  effective spin, possible dense-cluster formation); GW250830 (best sky localization to date, ~3
+  sq. deg.); seven events with component masses ≳100 solar masses; and — the most notable single
+  claim — the FIRST gravitational-wave-only Hubble-constant measurement (no electromagnetic
+  counterpart) more precise than the original GW170817 standard-siren measurement. Axis 3. Below
+  the landmark bar as a catalog-series UPDATE (not itself first-of-kind, same precedent as prior
+  GWTC releases), but a major axis-3 catch on a day this axis was under floor — also added to
+  `study_shelf`. Found via the monthly LIGO-news re-test (`ligo.org/news`, due ~2026-12-21, healed
+  this session after the standing 403/stale-content pattern); arXiv id confirmed directly via the
+  arXiv abstract page this session.
+- 2026-12-09 (v1) — IceCube Collaboration (R. Abbasi et al.), "Search for Coincidences between
+  IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA
+  Third Observing Run" — https://arxiv.org/abs/2611.41349 — a null result: no significant
+  neutrino-GW coincidence found across 103 archival sub-threshold O3 GW events (10-100 GeV
+  neutrinos), reported as 90% CL flux upper limits. Axis 3, multi-messenger vetting-relevant.
+  Opened directly via `WebFetch`/arXiv this session (IceCube news-feed sweep).
+- 2026-12-31 (v1, EXTREME CAUTION) — anonymous GitHub repository `github.com/constantterm/gln`
+  ("gln") — https://github.com/constantterm/gln — claims (per its own README) Lean proofs of
+  Langlands reciprocity for GL_n over number fields, Ramanujan/Selberg for GL_n, algebraicity of
+  λ=1/4 Maass forms, the grand Riemann hypothesis, the Riemann hypothesis and automorphy for
+  motives, and the Fontaine–Mazur conjecture for abelian varieties. Surfaced via a reader comment
+  on Peter Woit's blog (intake only) but the repository ITSELF was opened directly this session
+  (primary, now verified to exist: 2.6k stars, 544 forks, 238 open issues, 2 commits, Apache-2.0,
+  author listed only as "anonymous," no tool/model stated). Direct inspection of `Challenge.lean`
+  (opened via `raw.githubusercontent.com` this session, first 100k of ~1.79M chars) finds the
+  visible portion riddled with `sorry` placeholders (at least 20+ unproven lemmas/instances) and
+  several Langlands-program statements (`Clozel`, `LocRec`, `GlobRec`, `CentralCharacterExistsUnique`,
+  etc.) taken as ASSUMED hypotheses/axioms rather than proved — i.e., on direct inspection this
+  does NOT look like a complete proof despite the viral attention, matching this ledger's
+  hype-skepticism rule precisely. Open GitHub issues are almost entirely meme/joke titles, not
+  substantive technical critique, so no community vetting verdict exists yet either way. Axis 1.
+  NOT seeded (nowhere near the landmark bar given the direct-inspection finding above); flagged
+  EXTREME caution, watch for either a real technical dissection or the repo's own disappearance/
+  disclaimer.
+- 2026-12-31 (v1) — Teresa Xueshan Li, Yong Liao, Houyi Yu, "A Proof of Stanley's $P$-Partition
+  Conjecture" — https://arxiv.org/abs/2612.49002 — proves Stanley's 1972 conjecture that every
+  finite labeled poset with a symmetric $P$-partition generating function is isomorphic to a
+  Schur-labeled skew-shape poset (i.e. symmetric $P$-partition generating functions are precisely
+  skew Schur functions). Axis 1 (algebraic combinatorics). A named, 54-year-old conjecture by a
+  famous combinatorialist (Richard Stanley), but specialist/subfield-specific rather than
+  celebrated beyond symmetric-function theory — below the landmark bar pending any broader
+  engagement. Abstract + authors verified via direct arXiv fetch this session (math.CO
+  title-triage, baseline sweep).
+- 2026-12-31 (v1) — Hua Li, "Counterexamples to Rouse's generalized Lehmer conjecture" —
+  https://arxiv.org/abs/2612.48513 — disproves Jeremy Rouse's generalized Lehmer-type conjecture
+  (nonvanishing of Hecke-operator traces $t_k(m,N)$ for weight 12 and even $k\ge16$) at weight 12,
+  prime index $m=5843$, constructing a positive-density family of counterexamples. Axis 1 (modular
+  forms/number theory). A modern (contemporary-author), non-long-standing generalization of the
+  classical Lehmer conjecture, not itself Lehmer's original 1947 conjecture — below the landmark
+  bar on age grounds. Abstract + author verified via direct arXiv fetch this session (math.NT
+  title-triage).
+- 2026-12-31 (v1) — Thuy Nguyen, "From degree 104 to degree 107 in the two-dimensional complex
+  Jacobian conjecture" — https://arxiv.org/abs/2612.42914 — proves $JC_2(100) \Leftrightarrow
+  JC_2(104) \Leftrightarrow JC_2(107)$ (degree-bound equivalences for the 2D complex Jacobian
+  conjecture), extending the author's own published proof via regular-corner theory. Axis 1. A
+  further increment in this ledger's standing Jacobian-conjecture/Keller-map queue cluster (see
+  other entries below) — below bar, cross-referenced to that cluster. Abstract + author verified
+  via direct arXiv fetch this session (math.AG title-triage).
+- 2026-12-31 (v1) — "The Magic Hierarchy Collapses" — https://arxiv.org/abs/2612.47533 — proves
+  that alternating Clifford/constant-depth-quantum-circuit computation ("the magic hierarchy")
+  collapses to its 14th level (6th with exponentially small error); consequence: 3 rounds of
+  measurement + classical parity feedback suffice to simulate any constant-depth adaptive circuit
+  in $TC^0$. Axis 4-adjacent (quantum circuit complexity). Below the landmark bar (technical
+  complexity-collapse result, no named long-standing conjecture). Abstract verified via direct
+  arXiv fetch this session (cs.CC standing-lane title-triage, Amendment U).
+- 2026-12-31 (v1) — Brandon Smith, "Refuting the Strong SetIntersection Conjecture" —
+  https://arxiv.org/abs/2612.48857 — gives a deterministic word-RAM data structure beating the
+  conjectured $\tilde\Omega(N^2/T)$ space bound for intersection-reporting by a polynomial factor
+  across the whole range of query-time/space tradeoffs, also separating word-RAM from the pointer
+  machine for this problem. Axis 1/4-adjacent (fine-grained complexity/data structures). Below the
+  landmark bar (a specialist, non-long-standing conjecture in data-structure lower bounds, single
+  author). Abstract + author verified via direct arXiv fetch this session (cs.DS standing-lane
+  title-triage, Amendment U).
+- 2026-12-31 (v1, hexagonmath) — Akram Younso (OpenAI Codex agents, wholly AI-generated, "none of
+  this contribution has been checked and understood by any human"), "A Counterexample to Mather's
+  Differentiability Conjecture and Irrational Corners of Stable Norms" —
+  https://hexagonmath.org/2612.12956v1 — disproves Mather's time-periodic differentiability
+  conjecture (as recorded by D. Massart, math/0612019) for prescribed irrationality $p\ge1$ in
+  dimension $d\ge2p+4$. Axis 1 (dynamical systems/symplectic geometry). Below the landmark bar
+  (specialist conjecture, wholly AI-generated with zero human verification). Opened directly via
+  `WebFetch` this session (hexagonmath batch triage, BATCH PRODUCERS individual pick).
+- 2026-12-31 (v1, hexagonmath) — Dakota Charles Baker (mixed human/AI-drafted, author-reviewed),
+  "New methods for the Tate and Birch–Swinnerton-Dyer conjectures over function fields" —
+  https://hexagonmath.org/2612.11994v1 — partial, several-conditional results: a degree-bounded
+  criterion yielding strong Tate for powers of varieties over finite fields in specific families
+  (Fermat varieties, Artin–Schreier curves), a full BSD formula for a trace kernel in symmetric-
+  group covers, and elliptic surfaces reaching Mordell–Weil rank $13^r-1$ in characteristic 13;
+  states its proofs are independent of OpenAI's later, more general work. Axis 1. Below the
+  landmark bar (partial/family-specific, several results conditional on ERH for Dedekind zeta
+  functions) but directly relevant to the tracked OpenAI BSD/Tate seed trend (family #386/387) —
+  cross-referenced there. Opened directly via `WebFetch` this session (hexagonmath batch triage).
 - 2026-12-29 (v1) — Jian Ge, Zuohai Jiang, Chao Qian, Wilderich Tuschmann, "Polytopes Whose
   Vertices Split into Three Antipodal Sets Satisfy Hadwiger's (1957) Illumination Conjecture" —
   https://hexagonmath.org/2612.12002v1 — proves Hadwiger's 69-year-old illumination conjecture
@@ -9443,6 +9552,10 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-15 (shelf-added 2026-12-31) — [GWTC-6.0: the final O4 gravitational-wave catalog](https://arxiv.org/abs/2612.23563) —
+  100 new LIGO-Virgo-KAGRA events (cumulative ~490), including the first gravitational-wave-only
+  Hubble-constant measurement more precise than the original GW170817 standard siren — a landmark
+  dataset update for any physicist tracking multi-messenger cosmology.
 - 2026-12-29 (shelf-added 2026-12-30) — [Verification of Lean proofs of the Birch and Swinnerton-Dyer and Sato-Tate conjectures for abelian varieties over number fields](https://math.mit.edu/~drew/full-bsd/) —
   Andrew Sutherland's (MIT) completed multi-kernel Lean verification of OpenAI's full-BSD claim:
   all 88 of 88 checks now pass across all eleven comparator challenges, every one depending only

@@ -2781,3 +2781,39 @@ coding) this week. No redirection needed.
   site/tool failure, an extraction-logic bug) so a future session's own ad-hoc scraping code
   parses matched `<dt>...</dt>\s*<dd>...</dd>` pairs together, never two independent global regex
   passes over the same listing page.
+
+- 2026-12-31 (daily) — AXIS FLOOR: axis 3 (modern experimental/phenomenological physics) closed
+  its 2-consecutive-daily under-floor flag (12-29, 12-30) by giving it explicit triage priority
+  this session (the "start with the fewest-routed axis" rule) — the LIGO monthly re-test healed
+  and surfaced GWTC-6.0 (a major catalog release, now on `study_shelf`), plus an IceCube null-
+  result queue item. Confirms the W52 hypothesis that the under-floor stretch was a triage-priority
+  crowding-out (heavy AI-watch-lane/arXiv-landmark volume that week), not a genuine coverage gap or
+  sustained holiday-period quiet — giving the axis first attention was sufficient to clear it in
+  one session.
+- 2026-12-31 (daily) — PROCESS NOTE, capture-leak discipline: the full-file mechanical
+  `grep -oE '[0-9]{4}\.[0-9]{5}'` id-sweep has now been deferred to the weekly for 4 consecutive
+  dailies running (12-28, 12-29, 12-30, 12-31), each citing the prior session's precedent. This is
+  a slow-building risk — a chain of deferrals with no actual run eventually means the check simply
+  never happens. Flag explicitly for W(next): run the full sweep this weekly rather than deferring
+  a 5th time, and if the weekly itself defers again, that is worth an amendment proposal (e.g.
+  splitting the sweep across weeklies by line-range) rather than a 5th silent carry-forward.
+- 2026-12-31 (daily) — HYPE-SKEPTICISM CATCH: an anonymous GitHub repo (`constantterm/gln`)
+  claiming Lean proofs of Langlands reciprocity for GL_n, the grand Riemann hypothesis, and more,
+  went viral via a Woit-blog reader comment (2.6k stars). Direct inspection of its `Challenge.lean`
+  found the visible portion riddled with `sorry` placeholders and axiomatized Langlands-program
+  conjectures taken as unproven hypotheses — i.e. not a complete proof on direct inspection, despite
+  the attention. Queued at EXTREME caution, not seeded. Worth noting as a clean example of this
+  ledger's hard rule working as intended: opening the actual primary artifact (not just the
+  secondhand claim) caught the gap before any seed trend was created.
+- 2026-12-31 (daily) — SELF-CAUGHT DUPLICATE (process note): this session's `axiommath.ai/research/blog`
+  sweep surfaced "A 50-Year Tangle in Topology Is Resolved" (the stable Adams conjecture, Kitchloo
+  2026/AxiomMath) and a draft new seed trend + study_shelf line were written for it before a
+  pre-commit re-check found an IDENTICAL trend already on the ledger (`### Resolution of the
+  (p-local) stable Adams conjecture...`, created 2026-12-16, same two URLs). Both duplicate
+  additions were removed before commit; no new trend/evidence/shelf change results from this
+  catch. Root cause: this session matched new finds against existing trends by memory/grep-for-
+  keywords rather than a full title scan of `## Active trends` before drafting a new block — worth
+  the weekly considering whether `radar-ledger-update`'s "match findings to existing trends by
+  title/topic" step needs a more mechanical prompt (e.g. grep the candidate's key proper nouns
+  against all `### ` headings before drafting) to make this check harder to skip under
+  time-pressure.

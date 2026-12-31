@@ -106,7 +106,14 @@ Experiments & data-release collaborations (the real "new-artifact drop" of this 
   its own) but DOWNGRADE from "re-attempt every run" to "re-test monthly" (next due ~2026-12-21).
   Fallback chain for LVK news in the meantime: DESI/arXiv gr-qc category sweep + INSPIRE-HEP
   most-recent (both already DAILY-tier) catch LVK-collaboration papers directly; do not flag
-  `degraded` for this endpoint again before the next monthly re-test.]** — gravitational-wave detections/catalogs (e.g. GWTC)
+  `degraded` for this endpoint again before the next monthly re-test.
+  **HEALED 2026-12-31 (daily, the due monthly re-test): `WebFetch` on `ligo.org/news` returned a
+  clean, CURRENT listing (no 403, no stale GWTC-5.0 content) — the 7-session-standing staleness/
+  block is resolved. Surfaced GWTC-6.0 (2026-12-15, the final O4 catalog, 100 new events) — a
+  genuine catch that the monthly-cadence downgrade could have delayed up to a month; see TRENDS.md.
+  RESTORE to "re-attempt every run" going forward (the downgrade was a cost-saving measure for a
+  known-broken method, not a permanent cadence choice) — re-test every daily again, and if it
+  regresses, re-apply the monthly-cadence downgrade per the same precedent.]** — gravitational-wave detections/catalogs (e.g. GWTC)
 - DESI (Dark Energy Spectroscopic Instrument) — https://www.desi.lbl.gov/ **[verified 2026-07-02; HTML → `tvly extract`]** — cosmology data releases & results
 - CERN — https://home.cern/news **[verified 2026-07-02; HTML → `tvly extract`. HEALED 2026-08-24:
   the bare `/news` HTML page now Cloudflare/WAF-blocks direct `curl` (`wpewaf.com` challenge), but

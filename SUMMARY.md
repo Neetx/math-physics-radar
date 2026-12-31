@@ -1,7 +1,4 @@
-# Math-Physics Radar — 2026-12-30
+# Math-Physics Radar — 2026-12-31
 
-- **Stage** · [OpenAI's full BSD claim](TRENDS.md#openais-claimed-proof-of-the-strong-full-birchswinnerton-dyer-conjecture-over-every-number-field-sato-tate-equidistribution-finiteness-of-tateshafarevich-groups-the-riemann-hypothesis-for-elliptic-curves-and-symmetric-powers-and-the-tate-conjecture-for-divisors-in-positive-characteristic-families-386387-unrefereed) confidence medium → high — [Verification of Lean proofs of BSD](https://math.mit.edu/~drew/full-bsd/): all 88 checks now succeed.
-- **New trend** · [Talagrand's conjecture (OpenAI)](TRENDS.md#openais-claimed-proof-of-talagrands-conjecture-expectation-vs-fractional-expectation-thresholds-with-the-ascoliheparktalagrand-graph-decomposition-conjecture) — expectation vs. fractional-expectation thresholds, split from the mass-disclosure trend.
-- **New trend** · [Coarse Novikov conjecture (OpenAI)](TRENDS.md#openais-claimed-counterexample-to-the-coarse-novikov-conjecture) — a claimed counterexample in coarse geometry, split from the mass-disclosure trend.
-- **New** · [A finite roadmap to the 1/3–2/3 conjecture](https://hexagonmath.org/2612.01981v2) — claimed, with an AI-generated completion, to fully resolve it (→ [Poset linear-extension theory](TRENDS.md#advances-in-poset-linear-extension-theory-kahn-saks-conjecture-resolved-first-13-23-conjecture-progress-in-30-years)).
-- **New trend** · [Thomas' Conjecture (1991) refuted](TRENDS.md#refutation-of-thomas-conjecture-1991-for-homogeneous-structures-of-finite-relational-signature) — a model-theory conjecture on reducts of homogeneous structures.
+- **Study pick** · [GWTC-6.0](https://arxiv.org/abs/2612.23563) — the final O4 catalog: 100 new events and the first GW-only Hubble constant beating GW170817.
+- **New** · [Is the three-dimensional Ising model integrable?](https://arxiv.org/abs/2612.48504) — restricts the claim's conserved-charge structure (→ [Exact 3D Ising solution claim](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution)).
