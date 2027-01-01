@@ -8016,3 +8016,109 @@ foundations & QI): "The Magic Hierarchy Collapses" is axis-4-adjacent — FLOOR 
 (formalized mathematics, WATCH): no new axis-5 formalization catch today beyond the already-tracked
 stable-Adams-conjecture trend (re-found, not new) — UNDER FLOOR this session, flagged for the next
 run to prioritize.
+
+2027-01-01 (daily): Shallow-clone check ran first (`git rev-parse --is-shallow-repository` →
+true); `git fetch --unshallow` run before any orphan check, confirmed not-shallow after. No
+orphaned `radar:` commits found (two stray branches from `origin`, both confirmed already-merged
+ancestors of `origin/main`). Previous 7 days' commits all have matching reports with `Axes:`
+blocks. `tvly` (re-installed via `pip install -q tavily-cli` this session) is WORKING, quota not
+exhausted — used throughout alongside `curl`/`WebFetch`/`WebSearch`.
+AXIS FLOOR PRIORITY: axis 5 (formalized mathematics, WATCH) was under floor last session (12-31) —
+given first triage priority.
+Primary-feed sweep (radar-source-sweep): CERN Courier RSS, Fermilab RSS, Simons Foundation RSS all
+opened — same stale CERN Courier Nov-13 batch as prior sessions (standing, not re-flagged), nothing
+new/on-axis on Fermilab or Simons. IceCube category-news RSS opened — routine (Week 51 update,
+awards). LIGO's `ligo.org/news` (monthly-re-test-turned-every-run after yesterday's heal) opened
+via `WebFetch` — newest item still yesterday's GWTC-6.0 catch, confirms the heal holds, nothing new.
+DESI homepage opened — newest items (Nov 5/15 blog posts) below-bar, no new result. LZ publications
+page opened — newest listed item is an instrument paper ("Skin Detector System"), not a new
+dark-matter result. CERN home `/feed/` still 404s (standing, monthly-cadence, not due/re-flagged).
+Nature Physics RSS SELF-HEAL CONFIRMED: plain `WebFetch` on `nature.com/nphys.rss` returned 8 clean
+titles/dates, no empty-CDATA or auth-wall issue (the 11-05 failure mode not reproduced) — routine
+condensed-matter/quantum-materials content, nothing on-axis.
+**MAJOR CATCH — AI-watch lane, `github.com/openai/math` `history.md`**: FOUR new result families
+(388-391) disclosed 2026-12-28 through 2026-12-31, the repo's biggest 4-day stretch yet — the
+12-31 daily had explicitly logged "still family 387, no new family," so this entire batch is new to
+this run. Family 388 ("Robust blowup in unforced 3D Navier-Stokes," stable blowup at every
+viscosity — a SECOND independent claim alongside the already-tracked Alpöge-Buckmaster-Coiculescu
+trend), family 389 ("The arithmetic tensor curve" — the grand Riemann hypothesis + generalized
+Ramanujan conjecture for GL_n over every number field, Langlands reciprocity, Fontaine-Mazur,
+Bloch-Kato — 29 papers), and family 390 ("Vacuum gravitational collapse" — failure of weak+strong
+cosmic censorship in a vacuum spacetime) were each promoted straight to their own seed trend
+(cleared the celebrated/long-standing landmark bar outright); family 391 (disproof of Simon's
+celestial-mechanics conjecture for N≥6 bodies) stays below bar, queued. Representative PDFs opened
+and read directly (`curl`/`pdftotext`) for each family. Anthropic's research page (checked early
+per the standing W52 proposal) surfaced a genuine axis-3 item too: an AI-assisted (Claude)
+independent co-discovery, alongside an MIT team, of a bright ~700-910km trans-Neptunian-object/
+dwarf-planet candidate (arXiv:2611.18452, Han et al.) — queued, axis-3 + axis-5 watch note.
+"Introducing Claude Conjectures" (Dec 17) checked and found OFF-SCOPE (a biology-hypothesis
+catalog, not math/physics) — correctly not queued.
+arXiv category-rotation: title-triage math.NT/CO/PR/RT/DS/LO/OA/OC baseline plus Amendment-U
+standing cs.CC/cs.DS (no new items beyond yesterday's). Off-axis exploration slot (math.OC,
+rotating): 20 titles read in full, all routine optimization/control, zero yield, logged per
+convention. quant-ph spot-checked for axis-4 (25 titles): nothing landmark- or even queue-tier
+found — axis 4 UNDER FLOOR today despite the check.
+AI-watch lane (remainder): axiommath.ai/research/blog — "Existence of Minimal Models, Formalized
+in Lean" (BCHM), "Collatz: The Long Way Home," and "Enumerative Combinatorics, Formalized in Lean"
+all RE-CHECKED against existing TRENDS.md headings/queue BEFORE drafting anything (per yesterday's
+self-caught-duplicate root-cause note) — all three confirmed ALREADY tracked (seeded 2026-12-21,
+queued 2026-12-02, queued 2026-12-18 respectively); no duplicate drafted, no ledger change from
+these three. hexagonmath.org/rss/all (50-item same-day batch, BATCH PRODUCERS collection trend
+evidence/catalog rotated as usual) — individually triaged: an "elementary" AI re-proof of the
+ALREADY-SOLVED 8/24-dimension sphere-packing theorems (queued, EXTREME caution) and, MOST
+SIGNIFICANTLY, an exposition paper (Michael O. Rubinstein, U. Waterloo) describing Andrew
+Sutherland's independent comparator verification (6/8 checks pass, standard axioms only, nothing
+rejected) of the anonymous `constantterm/gln` Langlands-reciprocity/GRH Lean repo — the SAME repo
+this ledger flagged EXTREME caution yesterday after finding `sorry`s in the visible portion of its
+`Challenge.lean`. Chased directly to Sutherland's own page (`math.mit.edu/~drew/gln/`, last updated
+2026-12-31) and confirmed the verification result firsthand. PROMOTED this claim from
+`observation_queue` to its own seed trend given the independent verification + named-expert
+exposition — but explicitly did NOT reconcile the sorry-finding against the kernel-pass finding
+(flagged for the next session to re-open `Challenge.lean` in full). icarm.io/feed, vals.ai/blogs,
+mathhelm.org/feed.atom, physicsandprompts.com all opened — nothing new beyond confirming same-day
+community-discussion threads exist for the new OpenAI families (intake only, not evidence).
+Repo watch (radar-repo-watch): `leanprover/lean4` and `rocq-prover/rocq` releases.atom both opened
+via `WebFetch` — unchanged from yesterday, routine. `google-research/google-research`
+`cogentic_research_papers/README.md` opened — still the Dec 2 batch, nothing new.
+`yang-mills-group` org opened — all repos unchanged since Nov 24/25, routine.
+Community pulse (radar-pulse): Tao, Kalai, Woit blogs opened via `curl` — no new posts since the
+12-31 daily's check (Tao 12-21, Woit 12-27). Kalai's 2026-12-25 roundup post opened IN FULL this
+session (not independently re-checked by the 12-31 daily) and found to name ~15 distinct
+results/claims: most already tracked (Ultimate-L refutation, Vaught's conjecture, 3SUM/APSP-
+adjacent PSPACE-hardness of the three-body problem, Sierksma's conjecture, the Erdős matching
+conjecture, the 1/3-2/3/cascade-conjecture cluster, the log-rank conjecture, a 4-term-AP bound) —
+four genuinely new, below-bar items queued as one batch (polytope-diameter bound, Kronecker-
+coefficient interpretations, an unverified 511-page Hales-Jewett AI proof, a percolation one-arm-
+probability result), none independently opened this session (intake only, flagged for next
+session to verify/drop). Hacker News front page checked via Algolia API — no on-axis front-page
+story. MathOverflow/Physics SE/Mathstodon/Reddit: standing patterns unchanged (Reddit still
+domain-blocked).
+DORMANCY PROBES: none run this session (time-budget, consumed entirely by the openai/math mega-
+batch and the gln/Sutherland chase).
+Convergence check: FLAGGED for the weekly — THREE independent groups (Alpöge-anonymous-Claude,
+OpenAI family 389, `constantterm/gln`) now claim Langlands-reciprocity/GRH-class results within
+about two weeks; separately, TWO independent groups (Alpöge-Buckmaster-Coiculescu, OpenAI family
+388) now claim unforced-3D-Navier-Stokes blowup within ~6 weeks. Neither is a merged multi-group
+trend (distinct methods/corpora each), but both are cross-referenced in today's new trend notes
+for the weekly to assess explicitly.
+Self-heal: Nature Physics RSS re-confirmed healthy (see above) — no change to SOURCES.md needed
+(already marked working). No other self-heal attempted this session (cap 1-2/run; this was the
+only standing `degraded:`-adjacent item due for re-test).
+Source-discovery: none newly staged this session (every source used was already tracked).
+`capture-leak`: every primary named this session (arXiv ids, openai/math family PDFs, the gln
+repo/Sutherland page/Rubinstein exposition, hexagon ids) was routed directly to evidence/queue/
+study_shelf/trend as found; 0 leaks in today's own additions. Full-file mechanical `grep -oE`
+id-sweep across ALL history again deferred to the weekly (5th consecutive daily deferring this —
+12-28 through 2027-01-01 — the next weekly MUST run it per the 12-31 daily's own escalation note,
+or this becomes an amendment-worthy pattern per that note).
+`observation_queue` now ~428 items (soft cap ~40, deliberate long-standing over-cap,
+domain-cadence-expected per AGENTS.md). README.md and SUMMARY.md regenerated in the same commit.
+AXIS FLOOR: Axis 1 (pure mathematics): family 389 (GRH/Ramanujan), the gln/Langlands promotion,
+family 391 (Simon's conjecture), the sphere-packing re-proof, the lattice-sphere-packing
+improvement, the ECDLP papers, the Kalai-roundup batch — FLOOR MET, overwhelmingly. Axis 2
+(theoretical & mathematical physics): family 390 (cosmic censorship) — FLOOR MET, strongly. Axis 3
+(modern experimental/phenomenological physics): the Claude-assisted TNO/dwarf-planet-candidate
+co-discovery — FLOOR MET (via today's axis-3 priority catch). Axis 4 (quantum foundations & QI):
+quant-ph spot-checked, nothing cleared even the below-bar queue threshold — UNDER FLOOR. Axis 5
+(formalized mathematics, WATCH): the gln/Sutherland comparator verification is axis-5-heavy
+evidence — FLOOR MET, closing yesterday's under-floor flag (today's explicit triage priority).

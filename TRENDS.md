@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2026-12-31
+Last updated: 2027-01-01
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -1436,7 +1436,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     verification methodology/scope (not yet independently examined in depth this session).
 
 ### OpenAI's mass mathematical-results disclosure (github.com/openai/math, Oct 2026 — 722 manuscripts/372 result families)
-- stage: seed | confidence: medium | first_seen: 2026-10-07 | last_evidence: 2026-12-19
+- stage: seed | confidence: medium | first_seen: 2026-10-07 | last_evidence: 2026-12-31
 - what: axis-5 AI-WATCH-LANE event (track the RESULTS, not the AI method): on 2026-10-06, OpenAI
   published "Sharing AI progress in mathematics" (openai.com) alongside a public GitHub repository,
   `github.com/openai/math` (Apache-2.0), containing 722 manuscripts organized into 372 "result
@@ -1744,6 +1744,19 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     existing Alpöge RH/GRH trend (same subject matter, a second independent approach, not a separate
     claim) rather than given its own block. No last_evidence change for THIS collection trend (the
     individual promotions carry their own dates).
+  - 2027-01-01 (daily): FOUR more result families found via `history.md` (repo's biggest 4-day
+    stretch yet: families 388/389/390/391, disclosed 2026-12-28 through 2026-12-31) — THREE
+    promoted straight out to their own seed trends, same "split into its own seed trend" pattern as
+    382/383/385/386/387: family 388 ("Robust blowup in unforced 3D Navier-Stokes," a second
+    independent claim alongside the already-tracked Alpöge-Buckmaster-Coiculescu trend), family 389
+    ("The arithmetic tensor curve" — the grand Riemann hypothesis and generalized Ramanujan
+    conjecture for GL_n over every number field, plus Langlands reciprocity/functoriality,
+    Fontaine-Mazur, Bloch-Kato), and family 390 ("Vacuum gravitational collapse" — failure of weak
+    and strong cosmic censorship in vacuum GR, axis-2). Family 391 ("Newtonian explosions... ,"
+    disproving Simon's conjecture for N≥6 bodies) stays below the landmark bar (a respected but
+    subfield-specific celestial-mechanics conjecture, not yet independently engaged) — queued
+    separately. last_evidence advances 2026-12-19 → 2026-12-31 (this collection trend's own date
+    tracks the disclosure stream, not the individual promoted trends' dates).
 
 ### Resolution of Serre's intersection-multiplicity positivity conjecture, including ramified mixed characteristic (OpenAI; independent simplification by Linquan Ma)
 - stage: seed | confidence: low | first_seen: 2026-12-01 | last_evidence: 2026-11-24
@@ -4488,6 +4501,15 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     outcome but the first non-author commentary located on this specific claim. No stage/confidence
     change (`seed`/`low`); still watching for the certificate release or a third-party technical
     review.
+  - 2027-01-01 (daily): CONVERGENCE FLAG, not itself new evidence for this trend: OpenAI disclosed
+    (2026-12-31, `github.com/openai/math` family 388) a SECOND, independently-produced claim of
+    stable finite-time blowup for unforced 3D Navier-Stokes at every positive viscosity — a
+    different method (pressure-feedback-stabilized cascade vs. this trend's vorticity-preparation
+    route), different authors, same ~6-week window. See the new "OpenAI's claimed stable
+    finite-time blowup..." seed trend below. Two independent groups now target the identical
+    headline phenomenon; flagged for the weekly's convergence check (not a merge — distinct
+    constructions). No stage/confidence change here (`seed`/`low`); certificate/hash status on
+    THIS trend's own claim still not re-checked this session.
 
 ### Solution to the Banach-Ulam conjecture (1935) on invariant finitely-additive measures on compact metric spaces
 - stage: seed | confidence: medium | first_seen: 2026-11-23 | last_evidence: 2026-06-08
@@ -6293,10 +6315,240 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   `observation_queue` instead — technical completions of a specific calculation, not named-
   conjecture resolutions, below this trend's own bar.
 
+### OpenAI's claimed stable finite-time blowup for unforced 3D Navier–Stokes at every positive viscosity (family 388)
+- stage: seed | confidence: low | first_seen: 2027-01-01 | last_evidence: 2026-12-31
+- what: axis-1/2 DOMAIN-CADENCE LANDMARK CLAIM, direct Clay Millennium Problem relevance.
+  `github.com/openai/math` disclosed (2026-12-31) a five-paper family claiming STABLE finite-time
+  singularity formation for the unforced, incompressible 3D Navier–Stokes equations at EVERY
+  positive viscosity ν>0: open balls of initial data (in H^3, L^∞, and L^3) around a fixed smooth
+  compactly-supported velocity all blow up at a single point, with the blowup time/location
+  depending Hölder-continuously on the data (Type-I blowup rate). This is a SECOND, independently
+  produced claim of unforced 3D Navier–Stokes blowup this ledger tracks — a different
+  author/method from the already-tracked Alpöge–Buckmaster–Coiculescu claim (above): OpenAI's is a
+  stability/robustness result (an open ball of data, not one example) via pressure-feedback
+  stabilizing a self-sustaining cascade, vs. that trend's vorticity-preparation route. Two
+  independent groups now claim the same headline phenomenon within ~6 weeks — flagged for the
+  weekly convergence check. Millennium-Problem-adjacent (Navier–Stokes existence/smoothness is a
+  Clay Problem) — maximally celebrated, long-standing. MAXIMUM hype-skepticism caution: wholly
+  AI-generated, UNREFEREED, zero independent engagement found this session (a same-day
+  mathhelm.org discussion thread exists, intake only, not itself engagement).
+- evidence:
+  - 2026-12-31 — https://raw.githubusercontent.com/openai/math/main/history.md — OpenAI, "Robust
+    blowup in unforced 3D Navier–Stokes" (family 388, Papers I–V): disclosure entry naming the
+    five-paper family (vorticity preparation, harmonic fields, pressure feedback, stability of the
+    cascade, returning profiles). Opened directly via `raw.githubusercontent.com` this session.
+  - 2026-12-28 — https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf
+    — Paper IV, "Stability of a self-sustaining cascade": Theorem 1.1 states the stable-first-
+    singularity result (open H^3/L^∞/L^3 balls, Hölder-continuous blowup time/site). PDF opened
+    and read directly (`curl`/`pdftotext`) this session.
+- notes: 2027-01-01 (daily, seed creation): caught via the AI-watch-lane `openai/math` `history.md`
+  check — the 12-31 daily explicitly logged "still family 387, no new family," so this entire
+  388–391 batch posted after that session's check. Cross-reference: see the "Unforced finite-time
+  blowup claimed for 3D incompressible Euler and Navier-Stokes (Alpöge-Buckmaster-Coiculescu)"
+  trend (note added there this session) and the "OpenAI's mass mathematical-results disclosure"
+  collection trend (last_evidence updated). Watch for: any response/comparison between the two
+  NS-blowup claims; referee/expert reaction; this family's Lean-formalization status (not checked
+  this session).
+
+### OpenAI's claimed proof of the Grand Riemann Hypothesis and generalized Ramanujan conjecture for GL_n over every number field ("the arithmetic tensor curve," family 389)
+- stage: seed | confidence: low | first_seen: 2027-01-01 | last_evidence: 2026-12-30
+- what: axis-1 DOMAIN-CADENCE LANDMARK CLAIM — the single most sweeping Riemann-Hypothesis-class
+  claim this ledger has logged. A 29-paper OpenAI family (`github.com/openai/math`, disclosed
+  2026-12-31) claims that for EVERY number field F, every n≥1, and every unitary cuspidal
+  automorphic representation π of GL_n(A_F): (a) every zero of its completed standard L-function
+  lies on Re s=1/2 (the GRAND Riemann Hypothesis, not merely the extended-RH-for-Dirichlet-
+  L-functions form already tracked), and (b) π is tempered at every place (the GENERALIZED
+  RAMANUJAN CONJECTURE), with Selberg's 1/4 eigenvalue conjecture as a corollary. The series also
+  claims a full global Langlands group with reciprocity/functoriality for GL_n, the strong Artin
+  conjecture, Hasse–Weil for smooth proper varieties, Fontaine–Mazur (Hodge–Tate weights 0/1), and
+  Bloch–Kato on orders of vanishing. This is OpenAI's THIRD distinct attack on RH-class statements
+  this ledger tracks, landing in the SAME ~10-day window as TWO OTHER independent GRH/Langlands-
+  reciprocity-class claims: the Alpöge-anonymous-Claude cluster (top of this ledger) and the
+  `constantterm/gln` claim (new trend below, with a genuine independent Sutherland verification
+  signal) — THREE separate groups now claiming Langlands-reciprocity/GRH-class results within
+  about two weeks, flagged for the weekly's convergence check (each uses a distinct
+  method/corpus, so not itself a merged multi-group trend). GRH is among the most famous open
+  problems in mathematics — maximally celebrated, ancient. MAXIMUM hype-skepticism caution:
+  wholly AI-generated, UNREFEREED, zero independent verification of THIS specific family found
+  this session.
+- evidence:
+  - 2026-12-31 — https://raw.githubusercontent.com/openai/math/main/history.md — OpenAI, "The
+    arithmetic tensor curve" (family 389, Papers I-XXIX plus sub-parts, with a reading guide):
+    disclosure entry describing the claimed GRH/generalized-Ramanujan/Langlands-
+    reciprocity/Fontaine-Mazur/Bloch-Kato results. Opened directly via `raw.githubusercontent.com`
+    this session.
+  - 2026-12-30 — https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf
+    — Paper VII, "The grand Riemann hypothesis and the generalized Ramanujan conjecture": states
+    the theorem exactly as above, introducing a coefficient V_π on "the arithmetic tensor curve."
+    PDF opened and read directly (`curl`/`pdftotext`) this session.
+- notes: 2027-01-01 (daily, seed creation): caught via the same `openai/math` `history.md` check as
+  family 388. Cross-reference: the Alpöge-anonymous-Claude cluster and the new `constantterm/gln`
+  seed trend below are independent, concurrent claims in the same problem space — flag for the
+  weekly's convergence check and for whether any of the three groups cross-cite or dispute the
+  others. Watch for: an independent verifier (e.g. Sutherland) running a comparator pass
+  specifically on family 389's own Lean formalization (not located this session).
+
+### OpenAI's claimed disproof of weak and strong cosmic censorship in vacuum general relativity ("Vacuum gravitational collapse," family 390)
+- stage: seed | confidence: low | first_seen: 2027-01-01 | last_evidence: 2026-12-30
+- what: axis-2 DOMAIN-CADENCE LANDMARK CLAIM. A six-paper OpenAI family (`github.com/openai/math`,
+  disclosed 2026-12-31) claims an open set of smooth vacuum initial data in four spacetime
+  dimensions for which BOTH Penrose's weak and strong cosmic censorship conjectures (1969) fail:
+  no black hole forms in the maximal Cauchy development; light from arbitrarily large curvature
+  reaches every direction at infinity before a finite last Bondi time; almost every freely-falling
+  observer crosses a SMOOTH portion of the resulting Cauchy horizon into a continuum of
+  conformally-inequivalent maximal smooth vacuum extensions; and the collapse can be produced from
+  an exactly flat early past by incoming gravitational radiation alone. Cosmic censorship is one of
+  the oldest, most famous open problems in mathematical GR — squarely celebrated beyond its own
+  subfield and long-standing (57 years) — clears the landmark bar outright. MAXIMUM
+  hype-skepticism caution: wholly AI-generated, UNREFEREED, zero independent engagement found this
+  session; a VACUUM (matter-free) counterexample, if correct, would be an extraordinary result
+  (known heuristic cosmic-censorship violators typically require matter/scalar fields) and should
+  draw strong specialist scrutiny (none found yet from Christodoulou, Dafermos, or other named
+  cosmic-censorship researchers).
+- evidence:
+  - 2026-12-31 — https://raw.githubusercontent.com/openai/math/main/history.md — OpenAI, "Failure
+    of weak and strong cosmic censorship in vacuum" (family 390, Papers I-VI): disclosure entry
+    describing the six-paper structure. Opened directly via `raw.githubusercontent.com` this
+    session.
+  - 2026-12-30 — https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf
+    — Paper I, "Failure of weak and strong cosmic censorship in vacuum": states the construction
+    and the smooth-Cauchy-horizon/continuum-of-extensions/flat-early-past claims exactly as above.
+    PDF opened and read directly (`curl`/`pdftotext`) this session.
+- notes: 2027-01-01 (daily, seed creation): caught via the same `openai/math` `history.md` check as
+  families 388/389/391. Closes any lingering axis-2 thinness for today decisively. Watch for: any
+  reaction from mathematical-GR specialists (the cosmic-censorship literature is small and
+  well-identified, so a lack of comment within a few weeks would itself be notable); scrutiny of
+  the vacuum (no-matter) qualifier specifically.
+
+### Claimed Lean proof of Langlands reciprocity, the Ramanujan/Selberg conjectures, and the grand Riemann hypothesis for GL_n over number fields (anonymous `constantterm/gln` repository; independent Sutherland comparator verification)
+- stage: seed | confidence: low | first_seen: 2027-01-01 | last_evidence: 2026-12-31
+- what: axis-1 DOMAIN-CADENCE LANDMARK CLAIM, PROMOTED from `observation_queue` (queued 2026-12-31
+  at EXTREME caution after the prior session found its `Challenge.lean` file's VISIBLE portion —
+  the first ~100k of ~1.79M chars — riddled with `sorry` placeholders and axiomatized
+  Langlands-program hypotheses). This session found an independent verification page by Andrew
+  Sutherland (MIT — the same verifier already tracked on the Alpöge-anonymous-Claude RH/GRH
+  cluster), "last updated 2026-12-31," running his standard comparator-challenge protocol against
+  `constantterm/gln` at commit `2e2c0bfdd88e` (129,496 Lean files, ~18.2M lines, Lean
+  v4.34.1/Mathlib v4.34.1) against the repo's own `Challenge.lean`/`comparator.json` (3,858
+  theorems, 29 in a `Results` namespace). RESULT: 6 of 8 checks PASS (challenge export, comparator,
+  con-leche [±--compare], Lean paranoid, nanoda); 2 gave NO VERDICT for purely technical capacity
+  reasons (con-ron's checker hit a capacity limit on a 99.7GB export — not a rejection); NOTHING
+  was rejected; only the three standard Lean axioms (propext, Classical.choice, Quot.sound) were
+  used. This is a MATERIAL UPDATE, not a resolution, of the tension flagged in the prior queue
+  item: Sutherland's page explicitly notes the checks confirm the challenge STATEMENTS typecheck
+  "but not whether those statements match their names" (the same statement-faithfulness caveat
+  already tracked on the Alpöge cluster). UNRESOLVED: this session did NOT reconcile the prior
+  day's direct-inspection finding (sorries in the visible portion of `Challenge.lean`) against
+  today's finding (a full kernel pass with no extra axioms) — possible explanations include a repo
+  update between sessions, or the visible portion read being unrepresentative scaffolding; flagged
+  explicitly for the next session to re-open `Challenge.lean` in full and reconcile, rather than
+  silently dropping the EXTREME-caution framing. A separate same-day Hexagon exposition paper by a
+  named, credentialed mathematician (Michael O. Rubinstein, University of Waterloo, ORCID
+  0000-0003-4607-0453) explaining the gln arguments "in classical terms" is independent-expert
+  engagement, satisfying the landmark bar's "independently engaged by experts" prong on top of the
+  claims' own celebrated/long-standing status (Langlands reciprocity ~1967, Ramanujan conjecture
+  1916, Selberg 1965, RH 1859).
+- evidence:
+  - 2026-12-31 — https://github.com/constantterm/gln — the repository itself (README; file tree
+    incl. `Challenge.lean`, `comparator.json`, folders AbcConjecture/ZilberPink/Reciprocity/
+    Motives/PadicHodgeTheory): re-opened directly this session (3.0k stars, 623 forks — up from
+    2.6k/544 the prior session, still gaining attention). Opened via `WebFetch` this session.
+  - 2026-12-31 (page "last updated 2026-12-31") — https://math.mit.edu/~drew/gln/ — Andrew
+    Sutherland's independent verification-status page: the 6-of-8-pass/2-no-verdict result
+    described above, standard-axioms-only, commit `2e2c0bfdd88e`. Opened and read directly via
+    `WebFetch` this session.
+  - 2027-01-01 — https://hexagonmath.org/2701.00220v1 — Michael O. Rubinstein (U. Waterloo), "The
+    Langlands program over number fields: ideas and structure of the proofs": an AI-assisted
+    (Claude/Codex/Gemini) classical-terms exposition of the gln arguments, citing Sutherland's
+    check result directly in its provenance statement; distinguishes steps the authors followed
+    from statements used without independent verification. Opened and read directly via
+    `WebFetch`/`curl` this session.
+- notes: 2027-01-01 (daily, promoted from observation_queue to seed): the promotion is driven by
+  the Sutherland verification + the Rubinstein exposition, both opened fresh this session — NOT by
+  any change in this ledger's own view of the prior day's sorry-finding, which stays on record
+  unreconciled (see "what," above). Held at confidence `low` (not `medium`, unlike the Alpöge
+  cluster's `medium`): the unreconciled sorry-vs-kernel-pass tension is a genuine, unresolved red
+  flag specific to this claim that the Alpöge cluster's own obfuscation controversy does not carry
+  (that controversy is about naming, not about unproven content). Watch for: this session's own
+  flagged re-open-and-reconcile task; whether Sutherland's page updates once con-ron's capacity
+  limit is worked around; any cross-reference between this repository and the Alpöge-anonymous-
+  Claude cluster (both anonymous, overlapping topic folders, never yet found citing each other).
+
 ## observation_queue
 
 Signals not yet promoted to a trend. Format: `date — description — link if available`
 (marked unverified unless the primary was opened this session).
+- 2026-12-29 (v1) — OpenAI, "Newtonian explosions, computation and the semiclassical limit"
+  (family 391, Papers I-V) — https://raw.githubusercontent.com/openai/math/main/history.md — Paper
+  I settles Simon's (celestial-mechanics) Problem 1A on almost-everywhere global motion: for N≥6
+  gravitating bodies, noncollision singularities occur on a set of POSITIVE phase volume for every
+  choice of positive masses (disproving Simon's conjecture); for N≤5 the conjecture holds
+  (proved). Further papers claim a traveling-binary construction, universal-computation/
+  algorithmic-randomness results, and a semiclassical (ℏ→0) entanglement-divergence statement.
+  Axis 1/2 (celestial mechanics/math-ph). Below landmark bar: Simon's conjecture is a respected,
+  long-standing celestial-mechanics problem but not celebrated beyond its own subfield, and no
+  independent engagement found this session (part of the same 388-391 `openai/math` batch as the
+  three trends seeded above — see the "OpenAI's mass mathematical-results disclosure" collection
+  trend). Disclosure entry + Paper I's abstract/Theorem 1.1 (arXiv-style PDF at
+  `preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf`)
+  opened and read directly this session.
+- 2027-01-01 (v1) — a bright trans-Neptunian-object/dwarf-planet CANDIDATE (provisionally "TESS
+  TNO-2"), ~700-910 km across (~1/3 Pluto's diameter), independently co-discovered by an MIT team
+  (Te Han et al., TESS blind search) and a University of Toronto PhD student (Nolan Koblischke)
+  using Claude in under 5 hours — https://arxiv.org/abs/2611.18452 (Han, Audenaert, Shporer,
+  Muthukrishna, Ricker, "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS,"
+  2026-11-13, astro-ph.EP: 11 new TNOs + 8 candidates, diameters ~120-910 km) —
+  https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data (Anthropic's
+  2026-12-08 writeup of the Claude-assisted independent co-discovery and MPC submission). Axis 3
+  (with an axis-5 AI-ASSISTED-DISCOVERY watch note per AGENTS.md — note the assistance, don't
+  track the AI method itself). NOT yet MPC-designated/confirmed. Below landmark bar: a notable but
+  not first-of-kind TNO detection (the underlying Han et al. paper reports eleven such objects in
+  one batch). Both URLs opened and read directly this session; arXiv metadata cross-checked via
+  the arXiv API.
+- 2026-12-31 (v1, EXTREME CAUTION — self-admitted unchecked AI output) — Qiyuan Gu, "Lattice
+  sphere packings of density d^{3-o(1)}2^{-d} in high dimensions" —
+  https://hexagonmath.org/2612.02192v4 — claims a lattice-sphere-packing density lower bound of
+  d^3·2^{-d} (up to a subexponential correction), improving the prior d²·log log d·2^{-d} bound
+  (Gargava-Gröbner-Simkin) and disproving an upper bound conjectured by Akshay Venkatesh; the
+  page states explicitly that "no part has been checked or understood by a human." Axis 1. Below
+  bar (incremental density-exponent improvement, wholly AI-generated and self-admittedly
+  unverified). Opened and read directly via `WebFetch` this session.
+- 2027-01-01 (v1, EXTREME CAUTION) — a same-day AI-re-proof claim of the ALREADY-SOLVED sphere-
+  packing theorems in dimensions 8 and 24 (Viazovska 2016/2017 et al., Fields Medal 2022) via "a
+  theta function identity of Odlyzko and Sloane with the maximum principle" — Lark Song (contrib.),
+  proof "largely due to GPT-6.3 Astra" — https://hexagonmath.org/2701.00234v1. Axis 1. Below bar
+  (re-derivation of an already-resolved, already-celebrated theorem by a new method, not a new
+  resolution; method's correctness not independently checked). Possible `study_shelf` candidate if
+  an independent check later confirms the method is genuinely distinct from Viazovska's modular-
+  form approach. Opened and read directly via `WebFetch` this session.
+- 2027-01-01 (v1, EXTREME CAUTION — self-admitted unchecked AI output) — two hexagonmath
+  elliptic-curve discrete-logarithm papers, both explicitly flagged by their authors/pages as
+  practically irrelevant to current cryptographic curve sizes (large hidden constants; the authors'
+  own estimates put the break-even point far beyond NIST P-256/secp256k1): Kaiyi Zhang (Tsinghua,
+  OpenAI Codex-assisted), "Elliptic Curve Discrete Logarithms in L[1/2] Time" (claimed bound
+  L_q[1/2,√12]; reported 2026-12-15/16 via secondary press, NOT independently opened this
+  session — flag to locate the exact hexagon/GitHub URL next session) — and a same-week follow-up,
+  Eike Kiltz (contrib., OpenAI Codex-assisted), "Elliptic Curve Discrete Logarithms in L[1/2, 2]
+  Time" — https://hexagonmath.org/2612.03048v1 (2026-12-16) — improving Zhang's constant from √12
+  to 2, with a deterministic and a Las Vegas variant. Axis 1/5-adjacent (computational number
+  theory), cross-referenced to the already-tracked "Google Cogentic" unconditional
+  factorization/finite-field-discrete-log trend (a different problem — elliptic-curve DLP, not
+  finite-field DLP). Below bar: purely asymptotic, self-admittedly unchecked, and explicitly NOT a
+  practical cryptographic break per the authors' own estimates. Kiltz page opened and read directly
+  via `WebFetch` this session; Zhang's original page not independently opened (secondary-press only
+  this session).
+- 2026-12-09 through 2026-12-22 (unverified — found via Gil Kalai's 2026-12-25 roundup post,
+  `gilkalai.wordpress.com`, opened directly this session; NONE of the individual primaries below
+  independently opened this session — flagged for the next session to verify/drop) — four further
+  specialist combinatorics/geometry items named in that roundup, none yet clearing the landmark
+  bar on their face: (a) a Claude-assisted improvement to the polytope-diameter bound,
+  Δ(d,n)≤n^{O(√log d)}, sharpening the Kalai–Kleitman quasi-polynomial bound (2026-12-22); (b) two
+  independent Kronecker-coefficient results — Guo/Kang/Xiong's colored-tableaux interpretation and
+  Pak/Slonim's #P-function matching result; (c) Ryan Alweiss's 511-page AI-generated proposed proof
+  of the polynomial density Hales–Jewett conjecture (2026-12-16), explicitly "not yet verified"
+  per the roundup; (d) Yu Feng's polynomial-decay result for the one-arm probability in critical
+  percolation, d≥3. Axis 1. All below bar pending independent verification; intake only (never
+  evidence) per the community-pulse rule.
 - 2026-12-15 (v1) — LIGO-Virgo-KAGRA Collaboration, "GWTC-6.0: Observations Up to the End of the
   Fourth LIGO-Virgo-KAGRA Observing Run" — https://arxiv.org/abs/2612.23563 — the third and final
   part of the O4 catalog: 100 new compact-binary events (cumulative total ~490 since 2015).
@@ -6316,24 +6568,6 @@ Signals not yet promoted to a trend. Format: `date — description — link if a
   neutrino-GW coincidence found across 103 archival sub-threshold O3 GW events (10-100 GeV
   neutrinos), reported as 90% CL flux upper limits. Axis 3, multi-messenger vetting-relevant.
   Opened directly via `WebFetch`/arXiv this session (IceCube news-feed sweep).
-- 2026-12-31 (v1, EXTREME CAUTION) — anonymous GitHub repository `github.com/constantterm/gln`
-  ("gln") — https://github.com/constantterm/gln — claims (per its own README) Lean proofs of
-  Langlands reciprocity for GL_n over number fields, Ramanujan/Selberg for GL_n, algebraicity of
-  λ=1/4 Maass forms, the grand Riemann hypothesis, the Riemann hypothesis and automorphy for
-  motives, and the Fontaine–Mazur conjecture for abelian varieties. Surfaced via a reader comment
-  on Peter Woit's blog (intake only) but the repository ITSELF was opened directly this session
-  (primary, now verified to exist: 2.6k stars, 544 forks, 238 open issues, 2 commits, Apache-2.0,
-  author listed only as "anonymous," no tool/model stated). Direct inspection of `Challenge.lean`
-  (opened via `raw.githubusercontent.com` this session, first 100k of ~1.79M chars) finds the
-  visible portion riddled with `sorry` placeholders (at least 20+ unproven lemmas/instances) and
-  several Langlands-program statements (`Clozel`, `LocRec`, `GlobRec`, `CentralCharacterExistsUnique`,
-  etc.) taken as ASSUMED hypotheses/axioms rather than proved — i.e., on direct inspection this
-  does NOT look like a complete proof despite the viral attention, matching this ledger's
-  hype-skepticism rule precisely. Open GitHub issues are almost entirely meme/joke titles, not
-  substantive technical critique, so no community vetting verdict exists yet either way. Axis 1.
-  NOT seeded (nowhere near the landmark bar given the direct-inspection finding above); flagged
-  EXTREME caution, watch for either a real technical dissection or the repo's own disappearance/
-  disclaimer.
 - 2026-12-31 (v1) — Teresa Xueshan Li, Yong Liao, Houyi Yu, "A Proof of Stanley's $P$-Partition
   Conjecture" — https://arxiv.org/abs/2612.49002 — proves Stanley's 1972 conjecture that every
   finite labeled poset with a symmetric $P$-partition generating function is isomorphic to a
@@ -9552,6 +9786,13 @@ TRENDS.md. Curator scope input and vetoes also live there.
 Single strong items worth knowing, newest first (format: `date — [name](url) — one line of
 why`). The trend bar does NOT apply here; opened primary sources only.
 
+- 2026-12-31 (shelf-added 2027-01-01) — [OpenAI's "arithmetic tensor curve" claim of the grand Riemann hypothesis and generalized Ramanujan conjecture for GL_n](https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf) —
+  a 29-paper claim of the FULL grand RH and generalized Ramanujan conjecture for every unitary
+  cuspidal automorphic representation on GL_n over every number field, part of a 4-day, 4-family
+  OpenAI disclosure (Dec 28-31) that also claims stable unforced-3D-Navier–Stokes blowup and a
+  vacuum cosmic-censorship counterexample — whatever its eventual fate, the single largest
+  mathematical claim batch this ledger has logged from one source in one week; worth knowing the
+  scale even pending any vetting.
 - 2026-12-15 (shelf-added 2026-12-31) — [GWTC-6.0: the final O4 gravitational-wave catalog](https://arxiv.org/abs/2612.23563) —
   100 new LIGO-Virgo-KAGRA events (cumulative ~490), including the first gravitational-wave-only
   Hubble-constant measurement more precise than the original GW170817 standard siren — a landmark

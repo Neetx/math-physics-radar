@@ -2817,3 +2817,36 @@ coding) this week. No redirection needed.
   title/topic" step needs a more mechanical prompt (e.g. grep the candidate's key proper nouns
   against all `### ` headings before drafting) to make this check harder to skip under
   time-pressure.
+
+- 2027-01-01 (daily) — UNRESOLVED TENSION, flagged explicitly for the next session: yesterday's
+  (12-31) direct inspection of `constantterm/gln`'s `Challenge.lean` (first ~100k of ~1.79M chars)
+  found it riddled with `sorry` placeholders and axiomatized Langlands-program hypotheses, leading
+  to an EXTREME-caution queue item, NOT a seed trend. Today's session found Andrew Sutherland's own
+  independent verification page (`math.mit.edu/~drew/gln/`, "last updated 2026-12-31") reporting a
+  full comparator-challenge pass against the SAME repo (6/8 checks pass, 2 no-verdict for capacity
+  reasons only, nothing rejected, standard axioms only) — on its face contradicting yesterday's
+  finding. This session promoted the claim to its own seed trend on the strength of Sutherland's
+  verification + a named-expert (Rubinstein) exposition, but did NOT re-open `Challenge.lean` in
+  full to reconcile the two findings (time-budget). Possible explanations noted in the trend's
+  `what`: a repo update between sessions, or the visible ~100k-char portion read yesterday being
+  unrepresentative scaffolding rather than the actual checked theorems. NEXT SESSION MUST: re-open
+  `Challenge.lean` in full (or at least well past the first 100k chars) and either confirm the
+  sorries are gone/were in non-checked scaffolding, or — if they are NOT gone — flag a genuine
+  conflict between this ledger's own direct-inspection finding and Sutherland's reported comparator
+  result for the weekly to escalate (a apparent contradiction between two primary sources is itself
+  worth a dedicated note, not a silent pick-one-and-move-on).
+- 2027-01-01 (daily) — PROCESS NOTE, self-caught-duplicate discipline holding: per the 12-31
+  daily's root-cause note (re-discoveries drafted before checking existing headings), this session
+  explicitly grep'd/scanned existing TRENDS.md content for three axiommath.ai/research/blog items
+  (BCHM "Existence of Minimal Models" formalization, "Collatz: The Long Way Home," "Enumerative
+  Combinatorics, Formalized in Lean") BEFORE drafting anything, and correctly found all three
+  already tracked (seeded 2026-12-21, queued 2026-12-02, queued 2026-12-18) — zero duplicate
+  drafts, zero wasted ledger churn. Confirms the 12-31 root-cause fix (match-before-draft) is
+  working when actually followed; worth the weekly considering whether to formalize this as an
+  explicit step in `radar-ledger-update` rather than relying on session discipline alone.
+- 2027-01-01 (daily) — MAJOR CATCH, tooling note: `tvly` (Tavily CLI) was fully functional this
+  session after a fresh `pip install -q tavily-cli` — quota NOT exhausted, unlike the several-week
+  standing pattern flagged across multiple prior sessions. Used throughout for hexagon/GitHub/blog
+  fetches alongside `curl`/`WebFetch`. No `degraded:` markers needed this session as a result;
+  worth noting for whoever eventually investigates the intermittent quota pattern that it is not a
+  permanent account-level block.

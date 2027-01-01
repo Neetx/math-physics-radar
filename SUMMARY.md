@@ -1,4 +1,7 @@
-# Math-Physics Radar — 2026-12-31
+# Math-Physics Radar — 2027-01-01
 
-- **Study pick** · [GWTC-6.0](https://arxiv.org/abs/2612.23563) — the final O4 catalog: 100 new events and the first GW-only Hubble constant beating GW170817.
-- **New** · [Is the three-dimensional Ising model integrable?](https://arxiv.org/abs/2612.48504) — restricts the claim's conserved-charge structure (→ [Exact 3D Ising solution claim](TRENDS.md#an-exact-solution-to-the-three-dimensional-ising-model-unrefereed-preprint--claim-extreme-caution)).
+- **New trend** · [OpenAI's arithmetic tensor curve](TRENDS.md#openais-claimed-proof-of-the-grand-riemann-hypothesis-and-generalized-ramanujan-conjecture-for-gln-over-every-number-field-the-arithmetic-tensor-curve-family-389) — claims the grand Riemann hypothesis and generalized Ramanujan conjecture for GL_n (claim).
+- **New trend** · [OpenAI's unforced Navier–Stokes blowup](TRENDS.md#openais-claimed-stable-finite-time-blowup-for-unforced-3d-navierstokes-at-every-positive-viscosity-family-388) — a second independent claim of stable 3D Navier–Stokes blowup (claim).
+- **New trend** · [OpenAI's vacuum cosmic-censorship failure](TRENDS.md#openais-claimed-disproof-of-weak-and-strong-cosmic-censorship-in-vacuum-general-relativity-vacuum-gravitational-collapse-family-390) — claims both weak and strong cosmic censorship fail in vacuum GR (claim).
+- **New trend** · [constantterm/gln Langlands-reciprocity claim](TRENDS.md#claimed-lean-proof-of-langlands-reciprocity-the-ramanujanselberg-conjectures-and-the-grand-riemann-hypothesis-for-gln-over-number-fields-anonymous-constanttermgln-repository-independent-sutherland-comparator-verification) — an independent Lean kernel check confirms 6 of 8 tests, nothing rejected (claim).
+- **New** · [Eleven Trans-Neptunian Objects Discovered by TESS](https://arxiv.org/abs/2611.18452) — a bright dwarf-planet candidate independently co-discovered using Claude.
