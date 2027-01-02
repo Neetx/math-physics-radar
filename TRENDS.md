@@ -1,6 +1,6 @@
 # Trend ledger — Math-Physics Radar
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 Stage legend: `seed` (first signal) → `emerging` (multi-source, forming) →
 `accelerating` (broad, fast) → `mainstreaming` (standard practice) ; `dormant`
@@ -611,7 +611,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     preprints.
 
 ### Resolution of the Komlós / Beck-Fiala discrepancy conjectures (AI-discovered, human-confirmed)
-- stage: emerging | confidence: high | first_seen: 2026-09-24 | last_evidence: 2026-11-03
+- stage: dormant | confidence: high | first_seen: 2026-09-24 | last_evidence: 2026-11-03
 - what: an AI research agent ("Odin Automatic AI Research Agent") is credited with discovering a
   proof of the ~50-year-old Komlós conjecture (vector-signing/discrepancy problem) AND, as a
   corollary, the square-root dependence predicted by the Beck-Fiala conjecture, in one paper
@@ -740,6 +740,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     conjecture due to Kintali" — not yet independently verified (only this exposition's mention
     opened); next session should locate Kintali's own primary. No stage/confidence change.
     last_evidence advances 2026-10-14 → 2026-11-03.
+  - 2027-01-02 (weekly W53, DORMANCY PROBE → dormant): first crossing of the 60-day
+    domain-cadence line (exactly 60 days quiet by last_evidence). Probed via `WebSearch` on the
+    trend's own channel (arXiv math.CO, author-citation chase) for both a general follow-up and
+    specifically Kintali's own "strong Komlós conjecture" counterexample (flagged 2026-11-04, still
+    unresolved) — found nothing past Hollom's already-evidenced Nov-2 exposition; Kintali's own
+    primary still not located anywhere citable (no URL invented per the hard rule, chase item
+    stays open). Genuinely empty probe → moved to `dormant`. Confidence held `high` (a well-vetted,
+    multi-group-confirmed result gone quiet, not a weakening of the underlying vetting). Re-check
+    at the 120-day archive line (~2027-03-03) or sooner if Kintali's primary or any further
+    follow-up surfaces.
 
 ### Resolution of Sarnak's positive trace gap conjecture (hyperbolic lattices)
 - stage: dormant | confidence: medium | first_seen: 2026-09-25 | last_evidence: 2026-09-24
@@ -1159,7 +1169,7 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     graph construction specifically.
 
 ### Proof of the Linear Hadwiger Conjecture (Norin–Steiner, GPT-6 Astra-assisted)
-- stage: seed | confidence: medium | first_seen: 2026-10-06 | last_evidence: 2026-11-03
+- stage: emerging | confidence: high | first_seen: 2026-10-06 | last_evidence: 2026-12-04
 - what: claims a full proof of the LINEAR Hadwiger conjecture — there exists a constant C such that
   every K_t-minor-free graph is Ct-colorable — the asymptotic/linear form of Hadwiger's 1943
   conjecture that has been a central target of structural graph theory for decades (the strongest
@@ -1193,6 +1203,21 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
     is false, it is true up to a constant factor." Opened directly via `tvly extract` this session
     (found via today's dormancy-probe search); a previously-uncaptured independent-expert-engagement
     item, same class as David Wood's refinement above.
+  - 2026-12-04 (v2 2026-12-16, content unchanged per Amendment I version check) —
+    https://arxiv.org/abs/2612.07294 — Sang-il Oum, Luke Postle, David R. Wood, "Every
+    $K_{t+1}$-minor-free graph is $30t$-colourable": a THIRD independent author group (Oum and
+    Postle newly engaging, Wood returning from his own Oct-16 refinement above), slashing the
+    constant from Wood's 1,118,430 down to an explicit 30 (and 34 for the related choosability/
+    "linear list Hadwiger" bound, also proved). MAJOR VETTING UPGRADE: "Both theorems (together
+    with all results on which they depend) have been formally verified in Lean" — the first
+    from-scratch independent formal verification on this trend (not a self-formalization, unlike
+    Norin-Steiner's own Codex build noted below). Abstract/authors/dates verified via the arXiv API
+    this session; found via this week's dormancy probe (the trend sat at exactly 60 days quiet by
+    last_evidence). Confidence raised medium → high on this corroboration (now three independent,
+    named, credentialed author groups engaging substantively with concrete, checkable artifacts —
+    Wood's own refinement, Grechuk's synthesis, and now Oum-Postle-Wood's independently Lean-verified
+    proof). Stage promoted seed → emerging (sustained multi-group engagement over 2 months, now with
+    independent formal verification, not just citation).
 - notes: 2026-10-06 (daily, seed creation): caught in today's full math.CO RSS sweep (same-day v1,
   2 days old). Promoted straight to seed per the Hopf-problem/S⁶ (Alpöge–Claude) and ζ(5)/Lehmer
   precedents — a named, credentialed mathematician (here, the field's own leading expert on this
@@ -1225,6 +1250,16 @@ Trend bar: ≥3 independent sources (different orgs/author groups) + ≥1 concre
   2026-10-16 → 2026-11-03, so NOT dormant (42 days quiet from the corrected date). Confidence held
   `medium` — still no referee report or from-scratch independent re-derivation, only expository
   engagement with the conclusion.
+- notes: 2027-01-02 (weekly W53, DORMANCY PROBE — exactly 60 days quiet by last_evidence, the
+  3rd consecutive probe this trend has triggered): a THIRD capture failure found, same pattern as
+  the Dec-3/Dec-14 probes — Oum-Postle-Wood's independently Lean-verified constant improvement
+  (evidence above, 2612.07294) had never been captured. last_evidence advances 2026-11-03 →
+  2026-12-04; NOT dormant (29 days quiet from the corrected date). Promoted seed → emerging,
+  confidence medium → high (see evidence entry for the justification). Given this is the third
+  dormancy probe in a row on this trend to find an uncaptured item rather than genuine silence,
+  flagging for a future weekly: this trend may warrant a standing citation-chase (Semantic
+  Scholar/INSPIRE "cited by" on arXiv:2610.05291) on a fixed cadence rather than relying on the
+  dormancy-probe trigger to keep finding its own backlog.
 
 ### Refutation of the 3SUM and APSP hypotheses (Alman–Vassilevska Williams, Claude-discovered)
 - stage: seed | confidence: medium | first_seen: 2026-10-09 | last_evidence: 2026-11-12
@@ -10439,46 +10474,6 @@ why`). The trend bar does NOT apply here; opened primary sources only.
   paired with a further improvement on the Ford–Green–Konyagin–Maynard–Tao large-gaps bound
   (itself built on an intermediate GPT-5.6-Sol result); both Lean-formalized, unrefereed OpenAI
   preprints disclosed alongside the GPT-6 Astra launch.
-- 2026-09-03 — [A new, independent proof that >2/3 of the Riemann zeta zeros are simple and on the critical line (Lamzouri)](https://arxiv.org/abs/2609.02882)
-  — a human mathematician (York University) independently re-derives, via a shorter and more
-  transparent unconditional argument, the SAME record bound (>67.25% simple-on-the-line, ≥83.62%
-  distinct) that an unreleased Anthropic Claude research model claimed on 2026-08-10; the paper's
-  own abstract states the Claude proof "was subsequently verified by Alpöge and Furman" — the
-  strongest public vetting signal yet for one of the biggest AI-assisted-math claims this radar
-  has tracked, and a clean worked example (Hilbert-space inequality + Montgomery pair-correlation)
-  a number theorist should read regardless of the AI provenance.
-- 2026-09-02 — [LZ's most compelling dark-matter hint to date: a single 248 keV nuclear-recoil event](https://newscenter.lbl.gov/2026/09/01/lz-sees-surprising-result-in-search-for-dark-matter)
-  — the LUX-ZEPLIN collaboration's own account of an unexplained event in its WIMP search window,
-  presented at TeV Particle Astrophysics 2026; explicitly NOT a claimed detection ("we are not
-  claiming to have seen dark matter" — spokesperson Rick Gaitskell), but the field's most talked-
-  about single data point of the week, already drawing same-day theoretical interpretation papers
-  (e.g. [arXiv:2609.01583](https://arxiv.org/abs/2609.01583)); see also [Nature News](https://www.nature.com/articles/d41586-026-01985-9).
-- 2026-09-01 — [Supercritical sharpness of percolation (Diskin, Easo, Radhakrishnan, Sudakov, Tassion)](https://arxiv.org/abs/2603.03257)
-  — resolves a percolation-theory conjecture open since the 1980s (exponential decay of
-  finite-cluster tails above criticality on every infinite transitive graph); newly spotlighted by
-  Quanta Magazine (2026-08-31) as "a gem" of a proof.
-- 2026-09-01 — [A 112-vertex counterexample to the Petersen Coloring Conjecture (Putman; independently verified by Jooken)](https://arxiv.org/abs/2608.10012)
-  — refutes Jaeger's Petersen Coloring Conjecture via an explicit SAT-verified graph, with a
-  second, fully independent hand-checkable proof ([Jooken](https://arxiv.org/abs/2608.10028))
-  published one day later — a backlog catch, dated 2026-08-08/09.
-- 2026-08-31 — [Evidence for coherent elastic scattering of solar neutrinos (LZ 4.5σ; XENONnT 3.3σ)](https://arxiv.org/abs/2512.08065)
-  — two independent dark-matter direct-detection collaborations, LZ and XENONnT, each report
-  evidence for coherent elastic neutrino-nucleus scattering (CEνNS) from solar ⁸B neutrinos in
-  companion PRL papers published the same day (2026-08-28) — the "neutrino fog" floor that will
-  also bound future dark-matter search sensitivity; see also the [XENONnT paper](https://arxiv.org/abs/2604.06002).
-- 2026-08-31 (v1) — [The Twist Conjecture and the Isomorphism Problem for Coxeter groups (Fioravanti)](https://arxiv.org/abs/2608.28348)
-  — proves Mühlherr's Twist Conjecture, which combined with prior work completes the resolution of
-  the Isomorphism Problem for Coxeter groups — closing a classification question standing since
-  Coxeter groups were first studied via generators and relations.
-- 2026-08-28 (v1 2026-08-27) — [A proof of the Arnold-Givental conjecture (Bai, Shelukhin, Wang, Xu)](https://arxiv.org/abs/2608.27242)
-  — proves the Arnold-Givental conjecture in full generality: for a closed symplectic manifold with
-  an anti-symplectic involution, the Floer-theoretic Lagrangian intersection lower bound holds
-  unconditionally — a 1989 conjecture resolved via integral Floer theory and a new Z/2-equivariant
-  localization argument.
-- 2026-08-28 (v1 2026-08-27) — [Proof of the AGT Conjecture at Generic β (Chen, Zhang)](https://arxiv.org/abs/2608.27447)
-  — an all-level proof of the four-point SU(2) AGT correspondence at generic β, completing the
-  17-year-old Alday-Gaiotto-Tachikawa link between 4d N=2 gauge theory and 2d Liouville/Toda CFT
-  beyond the special/rational-β cases covered by prior partial proofs.
 - 2026-08-20 (shelf-added 2026-09-12, W37 weekly queue-cleanup) — [First Search for Ultraheavy Dark Matter Using a Magnetically Levitated Particle (POLONAISE collaboration), arXiv:2608.20464](https://arxiv.org/abs/2608.20464)
   — the first search for ultraheavy dark matter using a milligram-scale ferromagnet magnetically
   levitated in a superconducting trap, a first-of-kind detection technique (axis 3, dark-matter

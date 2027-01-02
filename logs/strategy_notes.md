@@ -2850,3 +2850,22 @@ coding) this week. No redirection needed.
   fetches alongside `curl`/`WebFetch`. No `degraded:` markers needed this session as a result;
   worth noting for whoever eventually investigates the intermittent quota pattern that it is not a
   permanent account-level block.
+
+- 2027-01-02 (weekly W53) — SOURCE STRATEGY: `zenodo.org` downgraded to triggered-only in
+  SOURCES.md (2nd consecutive fully-unswept week, W52 and W53, with no working "what's new" route
+  ever found — the W52-proposed downgrade applied this session; see SOURCES.md for the exact
+  condition to re-promote). Possible 2nd-cycle coverage gap flagged, NOT acted on: `courant.nyu.edu`
+  (the healed `cims.nyu.edu` redirect) was explicitly logged as checked on only 1 of this week's 5
+  dailies (12-28, and there as "NOT independently re-checked") — future sessions should log this
+  source explicitly every run (opened or degraded) rather than leaving it silently unmentioned on
+  days it IS checked, so next week's coverage diff isn't stuck guessing from absence of evidence.
+  Annual-prize laureate checklist: 0 gap (all 5 tracked prizes + Nobel Physics confirmed present).
+  Tunnel-vision check: NOT an anchoring week. AXIS FLOOR: axes 2, 3, 4 again read under half their
+  fair share this week (axis 2 now 5+ consecutive weeks) — the W51 curator-attention flag stands,
+  not re-escalated with a new automated fix per that session's own domain-cadence reasoning.
+  Amendment L: OpenAI mass-disclosure trend now at 14 notes-only entries, approaching the ~15
+  trigger — watch next weekly. New self-amendment proposal (cooling period, review W54): a
+  capture-leak-sweep deferral chain past 3 consecutive dailies should trigger an immediate
+  mini-sweep rather than waiting for the weekly (motivated by this month's 5-consecutive-daily
+  deferral, 12-28 through 01-01, resolved clean this session but a process risk regardless of its
+  outcome) — see `logs/calibration.md` retro M13 for the full motivation.

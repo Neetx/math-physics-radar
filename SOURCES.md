@@ -376,8 +376,14 @@ the gap is obvious once `hep-lat` was noticed next to it. Listings `https://arxi
   ζ(5)-irrational claim 2026-09-25; Prizmic's abc-derivatives record 2026-12-14)]** — an off-arXiv,
   no-endorsement-gate self-publication venue, same AI-disclosure-lane/independent-verification
   pattern as proofatlas.ai/preprints.org; access via direct `zenodo.org/records/<id>` (plain
-  `WebFetch`/`tvly extract`), no feed found, no "what's new" index located yet (flag for next
-  session: check for a community/search-based browse route).
+  `WebFetch`/`tvly extract`), no feed found, no "what's new" index located yet. **DOWNGRADED TO
+  TRIGGERED-ONLY (2027-01-02, W53 weekly; proposed W52, signal persisted: a 2nd consecutive full
+  week — 12-28 through 2027-01-01 — with zero sweep attempts and no working browse route found
+  by any session): no longer a "swept every run" coverage promise. Check a specific
+  `zenodo.org/records/<id>` only when another lane (arXiv, hexagonmath, community pulse) names a
+  Zenodo record directly; do not log it as `degraded:` for lacking a general index. Re-promote to
+  every-run if a working "what's new" route (community/search-based browse, RSS, or API) is ever
+  found.]**
 
 ## GitHub watch (Phase 5 — repos, profiles, and fork trees)
 

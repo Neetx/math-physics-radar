@@ -992,3 +992,115 @@ peers, while being the one source the dailies' own time-budget notes show droppe
 Regression check: Amendment T (W51) and Amendment U (W51) — one week elapsed, not yet the
 2-consecutive-week window; no rollback due. Amendment S (W50) holds (no new batch-producer
 crossing to re-test it this week).
+
+- 2027-01-02 — retro M13 (fifth monthly hit/miss retrospective; covers December 2026, the
+  month the ledger grew fastest: from ~88 trends to 124, driven by a sustained OpenAI
+  mass-disclosure cadence culminating in the 4-day/4-family 388-391 batch, the full BSD-387
+  vetting arc, and the Alpöge-anonymous-Claude 41-statement cluster).
+  HITS: the BSD conjecture claim was tracked through its full escalation (386→387, rank
+  equality → the complete leading-coefficient form) and its vetting arc end-to-end — Sutherland's
+  comparator verification going from 70/88 to a clean 88/88 across all eleven challenges,
+  confidence correctly raised low→medium→high only as that evidence accumulated, never ahead of
+  it. Amendment S (batch-producer collection trend same-week creation) held up under its first
+  real re-test this month with no new multi-week limbo. The dormancy-probe-before-demotion
+  discipline caught THREE consecutive capture failures on the Linear Hadwiger trend alone
+  (Wood's refinement, Grechuk's synthesis, and this week's Oum-Postle-Wood Lean-verified
+  constant improvement) rather than letting the trend go quietly dormant on a stale
+  last_evidence each time — exactly the backstop the probe exists to be. The `constantterm/gln`
+  claim was correctly held at EXTREME-caution/queue-only on direct `sorry`-inspection on 12-31,
+  not seeded on secondhand virality alone.
+  MISSES (real gaps): (a) the mandatory full-file capture-leak mechanical sweep was deferred by
+  FIVE consecutive dailies (12-28 through 2027-01-01), each citing the prior day's precedent, a
+  slow-building deferral chain the 12-31 daily itself flagged as risking "the check simply never
+  happens." The weekly finally ran it this session (709 ids, 0 genuine leaks) — the backlog
+  cleared clean, but the chain itself is the process failure, independent of its (good) outcome.
+  (b) `zenodo.org` sat entirely unswept for a SECOND consecutive full week (W52 and W53) with no
+  working browse route ever found; the W52-proposed downgrade to triggered-only sat un-applied
+  for a full week before this session finally acted on it. (c) the `constantterm/gln` trend was
+  promoted to seed on 2027-01-01 on the strength of Sutherland's comparator pass WITHOUT
+  reconciling the contradicting `sorry`-finding from the immediately preceding day's direct
+  inspection — a genuine unresolved contradiction between two of this ledger's own primary-source
+  findings, flagged by the daily itself but not yet chased down by any session as of this
+  weekly (still open; flagged again in this week's report). (d) axis 2 (theoretical &
+  mathematical physics) and, more intermittently, axes 3 and 4 have now read under half their
+  fair AXIS FLOOR share in MOST weeks since W48 (five-plus consecutive weeks for axis 2 specifically)
+  despite Amendment T's method fix at W50 — the W51 weekly's own diagnosis (a real structural
+  imbalance, not just a counting artifact) still holds and remains unresolved; flagged to the
+  curator at W51, not re-flagged with a new automated fix since per that session's own reasoning
+  (AGENTS.md's domain-cadence caution against over-correcting a narrow field's natural imbalance).
+  NO ACTION NEEDED: the Komlós/Beck-Fiala trend's move to `dormant` this week (after three
+  genuine capture-failure rescues kept it alive, then a fourth probe came back truly empty) is
+  exactly the intended terminal behavior, not a miss; the 8-item `study_shelf` prune this week
+  (and the parallel 8-item prune at W52) show the rolling 120-day window working as designed, not
+  under- or over-pruning.
+  PROPOSAL MOTIVATED BY THIS RETROSPECTIVE: see Self-amendment below (one new proposal, on the
+  capture-leak deferral-chain pattern).
+
+2026-W53 (weekly, 2027-01-02): queue holds at 429 (soft cap ~40, deliberate long-standing
+domain-cadence over-cap; no drops/promotions this session — documented SAMPLE per Amendment P,
+the 60+-day cohort (129 items, over the ~100 threshold) sampled at 1-in-3 spread across the age
+range (43 items read in full): all correctly classified still-live/settled-record, 0 genuinely
+stale, 0 dropped, process notes already self-caught by the week's dailies) · `study_shelf`
+120-day prune (cutoff 2026-09-04): 148→140 (8 pruned, all preserved verbatim in this week's
+report) · evidence/moves: 2 dormancy probes run this session on the two trends newly crossing
+the 60-day line — Linear Hadwiger Conjecture: 3rd consecutive capture failure found (Oum-Postle-
+Wood's independently Lean-verified constant improvement, arXiv:2612.07294), promoted seed→
+emerging, confidence medium→high, NOT dormant; Komlós/Beck-Fiala: genuinely empty probe (Kintali's
+counterexample still has no locatable primary) → moved `dormant`. RECONCILE check: all 18
+already-dormant trends re-evaluated against current windows (using `first_seen` for the 4
+backfilled-landmark trends per the standing precedent) — none crosses its 120-day archive line
+yet (nearest: M23/sum-product/unit-distance backfills, all due ~2027-02-11/13/14); 0
+reactivations, 0 archivals · Amendment L size-cap: OpenAI mass-disclosure trend now at 14
+notes-only entries (corrected methodology), approaching but still under the ~15 trigger — flagged
+for next weekly's attention, not relocated this session; no other trend exceeds 10 · exploration/
+off-axis: n/a this weekly (daily's duty) · discovery lag: n/a (no exploration-slot catches owned
+by this session) · **coverage: DAILY tier — `anthropic.com/research` checked early/first on at
+least 4 of 5 dailies this week (Amendment V's own motivating practice), producing the TNO/
+dwarf-planet-candidate catch on 01-01; `courant.nyu.edu` (the healed `cims.nyu.edu` redirect)
+was explicitly named checked on only 1 of 5 days this week (12-28, and there only as
+"NOT independently re-checked") — a possible 2nd-cycle coverage gap on this DAILY-tier source,
+NOT conclusively confirmed from the logs alone (absence of a positive log line is not certain
+proof of an unswept source); flagged for next week's sessions to log it explicitly either way,
+rather than acted on this session.** WEEKLY-SWEPT tier not separately re-swept this session
+(triage-for-cost; the Amendment G citation-chase pass substituted for part of it, see below) ·
+routing-leak 0 · **capture-leak: 709 distinct arXiv-style ids in TRENDS.md checked with a
+block-aware (evidence-sub-bullet / queue-entry / shelf-entry) mechanical sweep — 6 candidates
+surfaced, ALL 6 confirmed genuine non-leaks on inspection (background/precedent citations
+explicitly marked "NOT independently re-opened this session, context only" or referencing an
+already-withdrawn/superseded claim in the citing trend's own notes) — 0 genuine leaks. This
+closes the 5-consecutive-daily deferral chain (12-28 through 2027-01-01) the dailies themselves
+flagged as needing a weekly run.** · source-discovery: no new untracked domain staged this
+session (no lane named an on-axis primary from an untracked org this week beyond what was
+already tracked) · Amendment G older-paper citation-chase: INSPIRE-HEP `sort=mostcited&q=de
+2026-10-01->2026-11-01` — deferred this session (time-budget, consumed by the capture-leak
+mechanical sweep and the two dormancy probes); flag as owed next weekly alongside the
+WEEKLY-SWEPT re-sweep · annual-prize laureate checklist: all 5 tracked 2026 laureates (Abel,
+Fields, Breakthrough-Math, Breakthrough-Physics, Shaw) plus Nobel Physics confirmed present (cheap
+presence check; 3 live in `logs/queue_history.md`, Abel on `study_shelf`, Fields cited in-trend,
+Nobel Physics its own dormant trend) — 0 gap · AXIS FLOOR (this week's 5 dailies, 12-28→01-01):
+axis 1 ≈39 (4+8+13+7+7, rough tally) · axis 2 ≈4 (0+1+1+1+1) · axis 3 ≈3 (0+0+0+2+1) · axis 4 ≈4
+(0+2+1+1+0) — fair share ≈12.5, half ≈6.25; axes 2, 3 AND 4 all read under half their fair share
+again this week, continuing the pattern flagged to the curator at W51 (now persisting into a
+5th-plus consecutive week for axis 2 specifically) — not re-escalated with a new automated fix
+this session, consistent with the W51 reasoning (AGENTS.md's domain-cadence caution against
+over-correcting a narrow field's structurally lower physics-axis volume); flagged again for the
+curator's continued attention. Tunnel-vision check: NOT an anchoring week (this week's catches —
+families 388-391, the gln/Sutherland promotion, GWTC-6.0, the TNO candidate — are overwhelmingly
+new sub-themes). Monthly hit/miss retrospective DUE this week (`date +%d` = 02 ≤ 7) — see retro
+M13 above.
+
+Self-amendment: Amendment V (proposed W52: check `anthropic.com/research` FIRST in the
+AI-disclosure-lane portion of the primary-feed sweep) APPLIED this session — cooling period
+elapsed, no curator veto found in `logs/strategy_notes.md`, signal persisted into W53 (checked
+early on at least 4 of 5 dailies, producing a genuine axis-3 catch on 01-01) — added to
+`routines/daily.md`'s primary-feed-sweep step. New proposal (cooling period, review W54): (W)
+when the mandatory capture-leak mechanical sweep is deferred by a daily, the NEXT daily inherits
+the obligation explicitly (not just "owed to the weekly") and a deferral chain past 3 consecutive
+dailies triggers an immediate capture-leak-only mini-session rather than waiting for the weekly —
+motivated by this month's 5-consecutive-daily deferral chain (12-28 through 01-01), which this
+retrospective's own HITS/MISSES split flags as a process risk independent of this week's clean
+(0-leak) outcome. Regression check: Amendment T and U (both W51) — 2 weeks elapsed (W52, W53)
+with no regression signal (axis floor readings continued under-share both weeks but that is the
+UN-resolved baseline the amendments were never meant to fully close, per the W51/W52 framing, not
+a new regression) — no rollback. Amendment S (W50) holds (no new batch-producer crossing this
+week to re-test it).

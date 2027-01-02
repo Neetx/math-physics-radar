@@ -91,6 +91,15 @@ distinction governs what you DO with a hit, not whether you CHECK it.
   physics-priority categories, rather than relying on the exploration slot to eventually land on
   them. Log both categories' fresh-batch triage in `logs/source_rotation.md` every run, same as the
   physics-priority set.**
+  **Amendment V (applied 2026-W53 — proposed W52, motivated by `anthropic.com/research` producing
+  2 significant catches from a single missed week's backlog when the W52 weekly finally healed it
+  — a materially higher catch rate than its AI-disclosure-lane peers — while being the one source
+  dailies' own time-budget notes repeatedly showed dropped first; signal persisted through W53,
+  where checking it early — per this then-informal practice — again produced a genuine axis-3
+  catch on 2027-01-01): within the AI-disclosure-lane portion of the primary-feed sweep
+  (SOURCES.md's OpenAI/Anthropic/hexagonmath/AxiomMath/icarm.io/vals.ai/mathhelm.org/
+  physicsandprompts.com cluster), check `anthropic.com/research` FIRST, before the rest of that
+  lane, every run — not merely when time permits.**
 - **Community pulse (every run, intake only)** — `radar-pulse`: iterate the social/curator
   lists; multi-channel earthquake check; feeds `observation_queue` unverified + the pulse
   note. Never evidence; never name individuals.
